@@ -1,0 +1,213 @@
+{
+  "schema_version": "1.2.0",
+  "case_id": "CASE-MACHERET-1997-2026",
+  "graph_id": "NP-INV-JUSCOGENS-DEFAULT-TO-CONCEALMENT-001",
+  "mode": "HARD_OPPOSITION_DEFAULT_VS_CONCEALMENT",
+  "epistemic_policy": "FACTS_SEPARATED_FROM_HYPOTHESES",
+  "sha256_policy": "PENDING_RAW_BYTES_SHA256",
+  "author_signature": {
+    "display_name": "Мачерет Алексей (Ⓐ Алексей Мачерет)",
+    "latin_variants": [
+      "Alexei Macheret",
+      "Alexei Maceret"
+    ],
+    "key": "A©TOR_KEY=\"# [⚖ A©tor Declaration]\""
+  },
+  "legal_scope": {
+    "included": [
+      "UDHR_1948",
+      "JUS_COGENS",
+      "ERGA_OMNES",
+      "CONSTITUTION_REPUBLIC_OF_MOLDOVA_ART_4"
+    ],
+    "excluded": [
+      "ECHR",
+      "ECTHR"
+    ]
+  },
+  "repository_sync": {
+    "repository": "arhiv1973b/TIULA-A-tor",
+    "branch_context": "evidence-mvd-dec-2025 / main",
+    "prior_base_commit": "f1df0588bca0e8405e861fbf28ea69e6c5e6caba",
+    "confirmed_parent_commit": "03b2331e5c33148444aa08d03f6ee6a6ab0fa9d8",
+    "next_commit_hash": "PENDING_NEXT_COMMIT_HASH",
+    "write_mode": "append-only",
+    "snapshot_file_suggestion": "evidence-graphs/NP-INV-JUSCOGENS-DEFAULT-TO-CONCEALMENT-001_graph_2026-12-04_vec69-71.json",
+    "recorded_at_local": "2026-12-04T01:46:00+02:00"
+  },
+  "documented_facts": {
+    "subject": {
+      "node_id": "ACT-SUBJECT-01",
+      "full_name_cyrillic": "Мачерет Алексей",
+      "latin_names": [
+        "Alexei Macheret",
+        "Alexei Maceret"
+      ],
+      "birth_date": "1973-06-23",
+      "idnp": "2000001159655",
+      "address": "ул. Андрей Дога, 30, кв. 38, мун. Кишинэу, Республика Молдова",
+      "phone": "+373 78 23 84 10"
+    },
+    "records_and_correspondence": [
+      {
+        "node_id": "NODE-ATT-ASP-SN2026003728",
+        "doc_number": "SN2026003728",
+        "date": "2026-11-09",
+        "change": "MACERET -> MACHERET (given name ALEXEI)",
+        "sha256": "PENDING_RAW_BYTES_SHA256"
+      },
+      {
+        "node_id": "EVID-CLAIM-FCB-10809-20261201",
+        "doc_number": "10809/1",
+        "date": "2026-12-01"
+      },
+      {
+        "node_id": "EVID-BANK-6387",
+        "doc_number": "6387/Out",
+        "date": "2026-08-17"
+      },
+      {
+        "node_id": "EVID-BANK-6647",
+        "doc_number": "6647/Out",
+        "date": "2026-08-26"
+      },
+      {
+        "node_id": "EVID-BANK-11096",
+        "doc_number": "11096"
+      }
+    ],
+    "attachments_and_evidence": [
+      {
+        "node_id": "NODE-ATT-GWALLET-897F361C",
+        "transaction_id": "897f361c-3948-4d28-80d8-272138ee06c2",
+        "merchant": "ClarityCheck",
+        "amount": "0.50 USD",
+        "timestamp_local": "2026-04-06T00:11:00",
+        "sha256": "PENDING_RAW_BYTES_SHA256"
+      },
+      {
+        "node_id": "NODE-ATT-FINCOMPAY-SMS-SCREENSHOTS",
+        "channel": "FinComPay / SMS",
+        "sha256": "PENDING_RAW_BYTES_SHA256"
+      },
+      {
+        "node_id": "NODE-ATT-STMT-CARD-5929",
+        "card_mask": "5100xxxxxxxx5929",
+        "period": "2026-02-01..2026-04-28",
+        "stamp_date": "2026-04-28",
+        "balances_noted": {
+          "ledger_balance": "1.17 MDL",
+          "available_balance": "0.00 MDL"
+        },
+        "secondary_card_masks_in_rows": [
+          "5100xxxxxxxx6089"
+        ],
+        "row_dates_with_6089": [
+          "2026-04-10",
+          "2026-04-11",
+          "2026-04-26"
+        ],
+        "sha256": "PENDING_RAW_BYTES_SHA256"
+      }
+    ],
+    "discrepancies_and_refusals": [
+      "NODE-DISCREP-25M-DISPLAY",
+      "NODE-DISCREP-CARD-5929-6089-0430",
+      "NODE-REFUSAL-RAW-LOGS"
+    ]
+  },
+  "analytical_model": {
+    "base_model": "MOD-ALGO-DEFAULT-01",
+    "prior_vectors": [
+      "VEC-53",
+      "VEC-64",
+      "VEC-65",
+      "VEC-66",
+      "VEC-67",
+      "VEC-68"
+    ],
+    "demers_node": "NODE-DEMERS-PRESERVATION-AND-DISCLOSURE-001",
+    "synthesis_vectors": [
+      {
+        "vector_id": "VEC-69-IDENTITY-CONTINUITY-AND-RECORD-LINKAGE",
+        "title": "Непрерывность идентичности и связка актовых/банковских записей",
+        "epistemic_status": "ANALYTICAL_HYPOTHESIS_AND_MODEL",
+        "linked_nodes": [
+          "ACT-SUBJECT-01",
+          "NODE-ATT-ASP-SN2026003728",
+          "EVID-CLAIM-FCB-10809-20261201",
+          "EVID-BANK-6387",
+          "EVID-BANK-6647",
+          "EVID-BANK-11096"
+        ]
+      },
+      {
+        "vector_id": "VEC-70-CROSS-CHANNEL-RECONCILIATION",
+        "title": "Межканальная сверка: интерфейс, SMS, выписка и платёжный токен",
+        "epistemic_status": "ANALYTICAL_HYPOTHESIS_AND_MODEL",
+        "linked_nodes": [
+          "NODE-ATT-GWALLET-897F361C",
+          "NODE-ATT-FINCOMPAY-SMS-SCREENSHOTS",
+          "NODE-ATT-STMT-CARD-5929",
+          "NODE-DISCREP-CARD-5929-6089-0430",
+          "NODE-DISCREP-25M-DISPLAY"
+        ]
+      },
+      {
+        "vector_id": "VEC-71-EVIDENTIARY-CHAIN-AND-HASH-INTEGRITY",
+        "title": "Целостность доказательственной цепи и верификация сырых байтов",
+        "epistemic_status": "ANALYTICAL_HYPOTHESIS_AND_MODEL",
+        "linked_nodes": [
+          "NODE-REFUSAL-RAW-LOGS",
+          "NODE-ATT-ASP-SN2026003728",
+          "NODE-ATT-GWALLET-897F361C",
+          "NODE-ATT-FINCOMPAY-SMS-SCREENSHOTS",
+          "NODE-ATT-STMT-CARD-5929",
+          "NODE-DEMERS-PRESERVATION-AND-DISCLOSURE-001",
+          "VEC-68"
+        ]
+      }
+    ],
+    "new_edges": [
+      {
+        "edge_id": "EDG-22",
+        "from": [
+          "NODE-ATT-ASP-SN2026003728",
+          "EVID-BANK-6387",
+          "EVID-BANK-6647",
+          "EVID-BANK-11096"
+        ],
+        "to": "VEC-69-IDENTITY-CONTINUITY-AND-RECORD-LINKAGE",
+        "relation": "synthesizes_identity_and_record_continuity"
+      },
+      {
+        "edge_id": "EDG-23",
+        "from": [
+          "NODE-ATT-GWALLET-897F361C",
+          "NODE-ATT-FINCOMPAY-SMS-SCREENSHOTS",
+          "NODE-ATT-STMT-CARD-5929"
+        ],
+        "to": "VEC-70-CROSS-CHANNEL-RECONCILIATION",
+        "relation": "correlates_cross_channel_artifacts"
+      },
+      {
+        "edge_id": "EDG-24",
+        "from": [
+          "VEC-69-IDENTITY-CONTINUITY-AND-RECORD-LINKAGE",
+          "VEC-70-CROSS-CHANNEL-RECONCILIATION"
+        ],
+        "to": "VEC-64",
+        "relation": "feeds_evidentiary_convergence"
+      },
+      {
+        "edge_id": "EDG-25",
+        "from": [
+          "VEC-70-CROSS-CHANNEL-RECONCILIATION",
+          "VEC-71-EVIDENTIARY-CHAIN-AND-HASH-INTEGRITY"
+        ],
+        "to": "NODE-DEMERS-PRESERVATION-AND-DISCLOSURE-001",
+        "relation": "supports_preservation_and_disclosure_demers"
+      }
+    ]
+  }
+}
