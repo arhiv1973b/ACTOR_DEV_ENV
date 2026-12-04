@@ -1,0 +1,33 @@
+[submodule "ACTOR_EVIDENCE_MOLDCELL"]
+	path = ACTOR_EVIDENCE_MOLDCELL
+	url = https://github.com/arhiv1973b/ACTOR_EVIDENCE_MOLDCELL.git
+[submodule "Maceret-Forensic-Archive"]
+	path = Maceret-Forensic-Archive
+	url = https://github.com/arhiv1973b/Maceret-Forensic-Archive.git
+[submodule "actor-repos/ACTOR_DEV_ENV"]
+	path = actor-repos/ACTOR_DEV_ENV
+	url = https://github.com/arhiv1973b/ACTOR_DEV_ENV.git
+[submodule "maceret-case-evidence"]
+	path = maceret-case-evidence
+	url = https://github.com/arhiv1973b/maceret-case-evidence.git
+[submodule "projects/antigravity-sdk-python"]
+	path = projects/antigravity-sdk-python
+	url = https://github.com/arhiv1973b/antigravity-sdk-python.git
+[submodule "projects/mcp-servers"]
+	path = projects/mcp-servers
+	url = git@github.com:arhiv1973b/mcp-servers.git
+[submodule "projects/testcontainers-cloud-nodejs-example"]
+	path = projects/testcontainers-cloud-nodejs-example
+	url = https://github.com/AtomicJar/testcontainers-cloud-nodejs-example
+[submodule "rescue_lost_files"]
+	path = rescue_lost_files
+	url = https://github.com/arhiv1973b/rescue_lost_files.git
+[submodule "testcontainers-cloud-nodejs-example"]
+	path = testcontainers-cloud-nodejs-example
+	url = https://github.com/AtomicJar/testcontainers-cloud-nodejs-example
+[submodule "tools/northstar-browser"]
+	path = tools/northstar-browser
+	url = https://github.com/nordstjernen-web/northstar-browser.git
+[submodule "voidImageViewer"]
+	path = voidImageViewer
+	url = https://github.com/voidtools/voidImageViewer.git
