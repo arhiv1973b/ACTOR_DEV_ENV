@@ -1,0 +1,314 @@
+name: Neurohub Audit & Rotational Memory CI
+
+on:
+  push:
+    paths:
+      - 'neurohub-hash-graph/**'
+  pull_request:
+    paths:
+      - 'neurohub-hash-graph/**'
+  workflow_dispatch:
+
+jobs:
+  audit-verification:
+    runs-on: ${{ matrix.os }}
+    strategy:
+      fail-fast: false
+      matrix:
+        os:
+          - ubuntu-24.04
+          - ubuntu-22.04
+        locale:
+          - C.UTF-8
+          - C
+    env:
+      LC_ALL: ${{ matrix.locale }}
+      LANG: ${{ matrix.locale }}
+      ARTIFACT_ROOT: ci-artifacts/${{ matrix.os }}-${{ matrix.locale }}
+      MAX_SCRIPT_LINES: "1200"
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Print bash version and environment diagnostics
+        run: |
+          set -euo pipefail
+          echo "=== ENVIRONMENT DIAGNOSTICS ==="
+          echo "runner_os=${RUNNER_OS:-unknown}"
+          echo "matrix_os=${{ matrix.os }}"
+          echo "lc_all=${LC_ALL:-unset}"
+          echo "lang=${LANG:-unset}"
+          echo "artifact_root=${ARTIFACT_ROOT}"
+          bash --version | head -n 1
+          python3 --version 2>&1 || true
+          jq --version 2>&1 || true
+          openssl version 2>&1 || true
+          sha256sum --version 2>&1 | head -n 1 || true
+
+      - name: Check required dependencies
+        run: |
+          set -euo pipefail
+          for cmd in bash python3 jq openssl sha256sum find git; do
+            if ! command -v "$cmd" >/dev/null 2>&1; then
+              echo "ERROR: missing required dependency: $cmd" >&2
+              exit 2
+            fi
+          done
+          echo "DEPENDENCIES CHECK: OK"
+
+      - name: Validate shell script syntax (bash -n)
+        run: |
+          set -euo pipefail
+          for script in \
+            neurohub-hash-graph/hash-graph.sh \
+            neurohub-hash-graph/action-chain.sh \
+            neurohub-hash-graph/record-audit-link.sh \
+            neurohub-hash-graph/verify-audit-link.sh \
+            neurohub-hash-graph/sign-hash-graph.sh \
+            neurohub-hash-graph/verify-hash-graph.sh \
+            neurohub-hash-graph/verify-snapshot.sh \
+            neurohub-hash-graph/rotational-memory.sh \
+            neurohub-hash-graph/tests/test-hash-graph.sh \
+            neurohub-hash-graph/tests/test-rotational-memory.sh
+          do
+            [[ -f "$script" ]] && bash -n "$script"
+          done
+          echo "BASH SYNTAX CHECK: OK"
+
+      - name: Check line limits and shell script structure
+        run: |
+          set -euo pipefail
+          max_lines="${MAX_SCRIPT_LINES:-1200}"
+          if ! [[ "$max_lines" =~ ^[1-9][0-9]*$ ]]; then
+            echo "ERROR: MAX_SCRIPT_LINES must be a positive integer" >&2
+            exit 1
+          fi
+          violations=0
+          scripts=(
+            neurohub-hash-graph/hash-graph.sh
+            neurohub-hash-graph/action-chain.sh
+            neurohub-hash-graph/record-audit-link.sh
+            neurohub-hash-graph/verify-audit-link.sh
+            neurohub-hash-graph/sign-hash-graph.sh
+            neurohub-hash-graph/verify-hash-graph.sh
+            neurohub-hash-graph/verify-snapshot.sh
+            neurohub-hash-graph/rotational-memory.sh
+            neurohub-hash-graph/tests/test-hash-graph.sh
+            neurohub-hash-graph/tests/test-rotational-memory.sh
+          )
+          for script in "${scripts[@]}"; do
+            if [[ ! -f "$script" ]]; then
+              echo "ERROR: missing required script: $script" >&2
+              violations=$((violations + 1))
+              continue
+            fi
+            line_count="$(awk 'END {print NR}' "$script")"
+            shebang="$(head -n 1 "$script")"
+            if (( line_count > max_lines )); then
+              echo "ERROR: $script exceeds line limit ($line_count > $max_lines)" >&2
+              violations=$((violations + 1))
+            fi
+            case "$shebang" in
+              "#!/usr/bin/env bash")
+                if ! grep -Eq '^[[:space:]]*set -euo pipefail([[:space:]]|$)' "$script"; then
+                  echo "ERROR: missing Bash strict mode in $script" >&2
+                  violations=$((violations + 1))
+                fi
+                ;;
+              "#!/usr/bin/env sh")
+                if ! grep -Eq '^[[:space:]]*set -eu([[:space:]]|$)' "$script"; then
+                  echo "ERROR: missing POSIX sh strict mode in $script" >&2
+                  violations=$((violations + 1))
+                fi
+                ;;
+              *)
+                echo "ERROR: invalid shebang in $script: $shebang" >&2
+                violations=$((violations + 1))
+                ;;
+            esac
+          done
+          if (( violations > 0 )); then
+            echo "SHELL STRUCTURE CHECK: FAILED ($violations violations)" >&2
+            exit 1
+          fi
+          echo "LINE LIMIT AND STRUCTURE CHECK: OK (max_lines=$max_lines)"
+
+      - name: Check CRLF line endings and YAML syntax
+        run: |
+          set -euo pipefail
+          crlf_count=0
+          for script in \
+            neurohub-hash-graph/hash-graph.sh \
+            neurohub-hash-graph/action-chain.sh \
+            neurohub-hash-graph/record-audit-link.sh \
+            neurohub-hash-graph/verify-audit-link.sh \
+            neurohub-hash-graph/sign-hash-graph.sh \
+            neurohub-hash-graph/verify-hash-graph.sh \
+            neurohub-hash-graph/verify-snapshot.sh \
+            neurohub-hash-graph/rotational-memory.sh \
+            neurohub-hash-graph/tests/test-hash-graph.sh \
+            neurohub-hash-graph/tests/test-rotational-memory.sh
+          do
+            if [[ -f "$script" ]] && grep -q $'\r' "$script"; then
+              echo "ERROR: CRLF detected in $script" >&2
+              crlf_count=$((crlf_count + 1))
+            fi
+          done
+          [[ "$crlf_count" -eq 0 ]]
+
+          python3 -c '
+          import pathlib, sys
+          try:
+              import yaml
+          except ImportError:
+              yaml = None
+
+          yaml_files = list(pathlib.Path("neurohub-hash-graph").rglob("*.yml")) + list(pathlib.Path("neurohub-hash-graph").rglob("*.yaml"))
+          for yf in sorted(set(yaml_files)):
+              raw = yf.read_bytes()
+              if b"\r\n" in raw:
+                  print(f"ERROR: CRLF detected in YAML: {yf}", file=sys.stderr)
+                  sys.exit(1)
+              if yaml is not None:
+                  list(yaml.safe_load_all(raw.decode("utf-8")))
+              else:
+                  text = raw.decode("utf-8")
+                  assert text.strip(), f"Empty YAML file: {yf}"
+          print("CRLF AND YAML CHECK: OK")
+          '
+
+      - name: Verify JSON manifests and configurations integrity
+        run: |
+          set -euo pipefail
+          json_count=0
+          while IFS= read -r -d '' jf; do
+            json_count=$((json_count + 1))
+            jq empty "$jf"
+            case "$(basename "$jf")" in
+              *.manifest.json|active_checkpoint.json)
+                jq -e 'type == "object" and (.rotation_id | type == "string") and (.state_version | type == "string")' "$jf" >/dev/null
+                ;;
+              deployment-manifest.json)
+                jq -e 'type == "object"' "$jf" >/dev/null
+                ;;
+            esac
+          done < <(find neurohub-hash-graph -name "*.json" -not -path "*/ci-artifacts/*" -print0)
+          echo "JSON INTEGRITY CHECK: OK (files_checked=$json_count)"
+
+      - name: Verify executable permissions on scripts
+        run: |
+          set -euo pipefail
+          missing_exec=0
+          for script in \
+            neurohub-hash-graph/hash-graph.sh \
+            neurohub-hash-graph/action-chain.sh \
+            neurohub-hash-graph/record-audit-link.sh \
+            neurohub-hash-graph/verify-audit-link.sh \
+            neurohub-hash-graph/sign-hash-graph.sh \
+            neurohub-hash-graph/verify-hash-graph.sh \
+            neurohub-hash-graph/verify-snapshot.sh \
+            neurohub-hash-graph/rotational-memory.sh \
+            neurohub-hash-graph/tests/test-hash-graph.sh \
+            neurohub-hash-graph/tests/test-rotational-memory.sh
+          do
+            if [[ -f "$script" ]] && [[ ! -x "$script" ]]; then
+              echo "ERROR: script is not executable: $script" >&2
+              missing_exec=$((missing_exec + 1))
+            fi
+          done
+          [[ "$missing_exec" -eq 0 ]]
+          echo "EXECUTABLE PERMISSIONS CHECK: OK"
+
+      - name: Verify Ed25519 signatures and ISO-8601 snapshots
+        run: |
+          set -euo pipefail
+          tmp_dir="$(mktemp -d)"
+          trap 'rm -rf "$tmp_dir"' EXIT
+
+          openssl genpkey -algorithm Ed25519 -out "$tmp_dir/ed25519_priv.pem" >/dev/null 2>&1
+          openssl pkey -in "$tmp_dir/ed25519_priv.pem" -pubout -out "$tmp_dir/ed25519_pub.pem" >/dev/null 2>&1
+          printf '{"component":"audit","status":"ok"}\n' > "$tmp_dir/state.json"
+
+          bash neurohub-hash-graph/sign-hash-graph.sh \
+            "$tmp_dir/ed25519_priv.pem" \
+            "$tmp_dir/hash-graph.json" \
+            "$tmp_dir/state.json" >/dev/null
+
+          bash neurohub-hash-graph/verify-hash-graph.sh \
+            "$tmp_dir/ed25519_pub.pem" \
+            "$tmp_dir/hash-graph.json" "$tmp_dir/state.json" >/dev/null
+
+          printf '{"snapshot_time_utc":"2026-12-05T18:39:00Z","root":"valid"}\n' > "$tmp_dir/snap_valid.json"
+          bash neurohub-hash-graph/verify-snapshot.sh "$tmp_dir/snap_valid.json" >/dev/null
+
+          printf '{"snapshot_time_utc":"2100-02-29T00:00:00Z","root":"invalid_leap"}\n' > "$tmp_dir/snap_invalid.json"
+          rc=0
+          bash neurohub-hash-graph/verify-snapshot.sh "$tmp_dir/snap_invalid.json" >/dev/null 2>&1 || rc=$?
+          if [[ "$rc" -ne 1 ]]; then
+            echo "ERROR: expected exit code 1 for invalid ISO-8601 date, got $rc" >&2
+            exit 1
+          fi
+
+          python3 -c '
+          from datetime import datetime, timezone
+          ts = "2026-12-05T18:39:00Z"
+          parsed = datetime.fromisoformat(ts.replace("Z", "+00:00"))
+          assert parsed.tzinfo == timezone.utc
+          assert parsed.year == 2026 and parsed.month == 12 and parsed.day == 5
+          '
+          echo "ED25519 AND ISO-8601 VERIFICATION: OK"
+
+      - name: Run hash graph and rotational memory tests
+        run: |
+          set -euo pipefail
+          mkdir -p "$ARTIFACT_ROOT/rotation-logs"
+          test_rc=0
+          bash neurohub-hash-graph/tests/test-hash-graph.sh > "$ARTIFACT_ROOT/test-hash-graph.log" 2>&1 || test_rc=$?
+          cat "$ARTIFACT_ROOT/test-hash-graph.log"
+          if [[ "$test_rc" -eq 0 ]]; then
+            bash neurohub-hash-graph/tests/test-rotational-memory.sh > "$ARTIFACT_ROOT/test-rotational-memory.log" 2>&1 || test_rc=$?
+            cat "$ARTIFACT_ROOT/test-rotational-memory.log"
+          fi
+          find neurohub-hash-graph -maxdepth 4 \( -name "rotation_journal.jsonl" -o -name "*.manifest.json" -o -name "active_checkpoint.json" \) \
+            -exec cp --parents -t "$ARTIFACT_ROOT/rotation-logs" {} + 2>/dev/null || true
+          exit "$test_rc"
+
+      - name: Verify clean repository state after tests
+        run: |
+          set -euo pipefail
+          dirty_entries="$(git status --porcelain -- . ':!ci-artifacts' ':!ci-artifacts/**')"
+          if [[ -n "$dirty_entries" ]]; then
+            echo "ERROR: repository working tree is dirty after test execution:" >&2
+            printf '%s\n' "$dirty_entries" >&2
+            exit 1
+          fi
+          echo "REPOSITORY STATE: CLEAN"
+
+      - name: Upload test reports and rotation logs
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: neurohub-audit-reports-${{ matrix.os }}-${{ matrix.locale }}
+          path: |
+            ${{ env.ARTIFACT_ROOT }}/test-hash-graph.log
+            ${{ env.ARTIFACT_ROOT }}/test-rotational-memory.log
+            ${{ env.ARTIFACT_ROOT }}/rotation-logs/**
+          if-no-files-found: warn
+
+  matrix-summary:
+    runs-on: ubuntu-latest
+    needs:
+      - audit-verification
+    if: always()
+    steps:
+      - name: Verify all matrix jobs completed successfully
+        run: |
+          set -euo pipefail
+          overall_result="${{ needs.audit-verification.result }}"
+          echo "=== MATRIX VERIFICATION SUMMARY ==="
+          echo "audit_verification_result=${overall_result}"
+          if [[ "$overall_result" != "success" ]]; then
+            echo "ERROR: one or more matrix jobs did not succeed (result=${overall_result})" >&2
+            exit 1
+          fi
+          echo "ALL MATRIX JOBS SUCCEEDED"
