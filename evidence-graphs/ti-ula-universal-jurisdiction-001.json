@@ -1,0 +1,267 @@
+{
+  "A©TOR_KEY": "# [⚖ A©tor Declaration]",
+  "specification": {
+    "id": "TI-ULA-UNIVERSAL-JURISDICTION-001",
+    "version": "1.0.0",
+    "name": "Императивный протокол интерактивного применения универсальной юрисдикции",
+    "case_id": "CASE-MACHERET-1997-2026",
+    "architecture": "TI-ULA / A©tor",
+    "encoding": "UTF-8",
+    "purpose": "Юридическая идентификация, проверка, документирование и инициирование предусмотренных законом механизмов универсальной юрисдикции",
+    "legal_scope": [
+      "UDHR_1948",
+      "JUS_COGENS",
+      "ERGA_OMNES",
+      "CONSTITUTION_OF_REPUBLIC_OF_MOLDOVA",
+      "APPLICABLE_INTERNATIONAL_CUSTOMARY_LAW",
+      "APPLICABLE_INTERNATIONAL_TREATIES",
+      "NATIONAL_CRIMINAL_PROCEDURE_LAW"
+    ]
+  },
+  "imperative_definition": {
+    "rule": "UNIVERSAL_JURISDICTION",
+    "definition": "Универсальная юрисдикция представляет собой установленную международным правом и национальным законодательством компетенцию государства осуществлять уголовное преследование в отношении определённых международных преступлений независимо от места их совершения и гражданства участников, при наличии применимого правового основания.",
+    "mandatory_interpretation": [
+      "Не отождествлять универсальную юрисдикцию с автоматической компетенцией любого государственного органа.",
+      "Не отождествлять jus cogens с самостоятельным процессуальным основанием уголовного преследования.",
+      "Устанавливать применимое договорное или обычное международно-правовое основание.",
+      "Проверять национальную имплементацию и компетенцию конкретного органа.",
+      "Обеспечивать соблюдение прав подозреваемого, потерпевшего и иных участников процесса."
+    ]
+  },
+  "normative_hierarchy": {
+    "jus_cogens": {
+      "status": "PEREMPTORY_NORM",
+      "rule": "Отступление не допускается.",
+      "effect": "Никакое соглашение или внутренний акт не может легализовать отступление от применимой императивной нормы."
+    },
+    "erga_omnes": {
+      "status": "OBLIGATION_TOWARDS_INTERNATIONAL_COMMUNITY",
+      "rule": "Обязательство имеет характер обязательства перед международным сообществом в целом.",
+      "effect": "Возникает правовой интерес государств в соблюдении соответствующего обязательства."
+    },
+    "universal_jurisdiction": {
+      "status": "CRIMINAL_JURISDICTIONAL_MECHANISM",
+      "rule": "Применяется при наличии самостоятельного правового основания.",
+      "effect": "Может обеспечивать преследование международных преступлений вне традиционных территориальных оснований юрисдикции."
+    }
+  },
+  "crime_classification": {
+    "categories": [
+      {
+        "id": "TORTURE",
+        "name": "Пытки",
+        "jus_cogens": true,
+        "erga_omnes": true,
+        "universal_jurisdiction": "TREATY_AND_CUSTOMARY_BASIS",
+        "verification": [
+          "Установить фактические обстоятельства.",
+          "Установить возможную государственную атрибуцию.",
+          "Проверить применимость Конвенции против пыток.",
+          "Проверить национальную имплементацию.",
+          "Проверить временную и территориальную применимость."
+        ]
+      },
+      {
+        "id": "GENOCIDE",
+        "name": "Геноцид",
+        "jus_cogens": true,
+        "erga_omnes": true,
+        "universal_jurisdiction": "NATIONAL_LEGAL_BASIS_REQUIRED",
+        "verification": [
+          "Проверить специальный умысел.",
+          "Проверить наличие защищаемой группы.",
+          "Установить предусмотренные законом действия."
+        ]
+      },
+      {
+        "id": "CRIMES_AGAINST_HUMANITY",
+        "name": "Преступления против человечности",
+        "jus_cogens": true,
+        "erga_omnes": true,
+        "universal_jurisdiction": "CUSTOMARY_AND_NATIONAL_BASIS",
+        "verification": [
+          "Проверить наличие широкомасштабного или систематического нападения на гражданское население.",
+          "Проверить связь предполагаемого деяния с таким нападением.",
+          "Установить индивидуальные элементы ответственности."
+        ]
+      },
+      {
+        "id": "SLAVERY",
+        "name": "Рабство",
+        "jus_cogens": true,
+        "erga_omnes": true,
+        "universal_jurisdiction": "CUSTOMARY_AND_TREATY_BASIS",
+        "verification": [
+          "Установить фактические признаки порабощения.",
+          "Проверить применимое национальное законодательство."
+        ]
+      },
+      {
+        "id": "WAR_CRIMES",
+        "name": "Военные преступления",
+        "jus_cogens": "APPLICABLE_RULES",
+        "erga_omnes": "REQUIRES_NORM_SPECIFIC_ANALYSIS",
+        "universal_jurisdiction": "TREATY_OR_CUSTOMARY_BASIS",
+        "verification": [
+          "Установить наличие вооружённого конфликта.",
+          "Установить связь деяния с конфликтом.",
+          "Определить применимые нормы международного гуманитарного права."
+        ]
+      }
+    ]
+  },
+  "interactive_execution": {
+    "mode": "EVIDENCE_DRIVEN",
+    "mandatory_stages": [
+      {
+        "stage": 1,
+        "name": "FACT_IDENTIFICATION",
+        "action": "Зафиксировать событие, дату, место, участников и характер предполагаемого нарушения.",
+        "output": "FACT_RECORD"
+      },
+      {
+        "stage": 2,
+        "name": "EVIDENCE_VALIDATION",
+        "action": "Проверить первичные документы, происхождение, целостность, хеши и удостоверительные реквизиты.",
+        "output": "VERIFIED_EVIDENCE_MATRIX"
+      },
+      {
+        "stage": 3,
+        "name": "CRIME_QUALIFICATION",
+        "action": "Проверить элементы состава международного преступления без предварительного признания виновности.",
+        "output": "LEGAL_QUALIFICATION"
+      },
+      {
+        "stage": 4,
+        "name": "JUS_COGENS_CHECK",
+        "action": "Установить применимость конкретной императивной нормы и доказательства её статуса.",
+        "output": "PEREMPTORY_NORM_ASSESSMENT"
+      },
+      {
+        "stage": 5,
+        "name": "ERGA_OMNES_CHECK",
+        "action": "Определить характер обязательства и правовые последствия его предполагаемого нарушения.",
+        "output": "ERGA_OMNES_ASSESSMENT"
+      },
+      {
+        "stage": 6,
+        "name": "JURISDICTION_CHECK",
+        "action": "Определить договорное, обычное и национальное основание универсальной юрисдикции.",
+        "output": "JURISDICTION_REPORT"
+      },
+      {
+        "stage": 7,
+        "name": "PROCEDURAL_ADMISSIBILITY",
+        "action": "Проверить присутствие подозреваемого, иммунитеты, сроки, ne bis in idem, приоритет иных юрисдикций и процессуальные гарантии.",
+        "output": "ADMISSIBILITY_REPORT"
+      },
+      {
+        "stage": 8,
+        "name": "COMPETENT_AUTHORITY",
+        "action": "Установить компетентную прокуратуру, следственный или судебный орган.",
+        "output": "AUTHORITY_MAPPING"
+      },
+      {
+        "stage": 9,
+        "name": "LEGAL_ACTION",
+        "action": "Подготовить заявление, сообщение о преступлении или материалы для компетентного органа.",
+        "output": "LEGAL_SUBMISSION"
+      },
+      {
+        "stage": 10,
+        "name": "RESTITUTION_AND_REHABILITATION",
+        "action": "Определить доступные меры прекращения нарушения, восстановления прав, компенсации и реабилитации.",
+        "output": "REMEDY_PLAN"
+      }
+    ]
+  },
+  "jurisdiction_conditions": {
+    "presence_of_suspect": "Проверяется в соответствии с применимым правом; не является универсальным условием для всех предварительных расследований.",
+    "national_implementation": "MANDATORY_WHERE_REQUIRED",
+    "double_jeopardy": "CHECK_NE_BIS_IN_IDEM",
+    "immunities": "ASSESS_PERSONAL_AND_FUNCTIONAL_IMMUNITY",
+    "complementarity": "ASSESS_OTHER_AVAILABLE_JURISDICTIONS",
+    "fair_trial": "MANDATORY",
+    "legality": "NO_RETROACTIVE_CRIMINALIZATION",
+    "temporal_scope": "CHECK_DATE_OF_CONDUCT_AND_ENTRY_INTO_FORCE"
+  },
+  "case_application": {
+    "case_id": "CASE-MACHERET-1997-2026",
+    "initial_event": {
+      "date": "1997-08-18",
+      "alleged_event": "Предполагаемое применение пыток",
+      "status": "USER_ASSERTED",
+      "verification_required": true
+    },
+    "investigation_tasks": [
+      "Проверить первичные материалы дела 1-568/98.",
+      "Проверить судебные документы и апостили.",
+      "Сопоставить медицинские документы с хронологией событий.",
+      "Установить наличие и содержание официальных решений о признании фактов.",
+      "Установить возможную индивидуальную и государственную ответственность.",
+      "Проверить наличие уголовно-правовых оснований универсальной юрисдикции в потенциально компетентных государствах."
+    ],
+    "prohibition": [
+      "Не признавать предполагаемое преступление доказанным только на основании утверждения заявителя.",
+      "Не считать отсутствие записи в государственном реестре самостоятельным доказательством сокрытия преступления.",
+      "Не объявлять государство автоматически утратившим международно-правовой статус.",
+      "Не приписывать конкретному должностному лицу уголовную ответственность без установления необходимых элементов."
+    ]
+  },
+  "evidence_integrity": {
+    "hash_algorithm": "SHA-256",
+    "digital_signature": "Ed25519",
+    "verification_labels": [
+      "VERIFIED",
+      "USER_ASSERTED",
+      "NOT_VERIFIED",
+      "CONTRADICTED",
+      "PENDING"
+    ],
+    "rules": [
+      "SOURCE_IS_NOT_VERIFICATION",
+      "MANIFEST_IS_NOT_EVIDENCE",
+      "HASH_IS_NOT_AUTHENTICITY",
+      "PRESERVE_ORIGINAL_BYTES",
+      "PRESERVE_CHAIN_OF_CUSTODY",
+      "NO_INVENTED_EVIDENCE"
+    ]
+  },
+  "mandatory_output": {
+    "format": "STRUCTURED_LEGAL_REPORT",
+    "required_fields": [
+      "FACTS",
+      "EVIDENCE",
+      "LEGAL_ELEMENTS",
+      "JUS_COGENS_STATUS",
+      "ERGA_OMNES_STATUS",
+      "JURISDICTIONAL_BASIS",
+      "COMPETENT_AUTHORITY",
+      "PROCEDURAL_LIMITATIONS",
+      "REQUESTED_ACTION",
+      "RESTITUTION",
+      "REHABILITATION",
+      "UNRESOLVED_QUESTIONS"
+    ],
+    "final_status": [
+      "JURISDICTION_ESTABLISHED",
+      "JURISDICTION_POSSIBLE",
+      "JURISDICTION_NOT_ESTABLISHED",
+      "INSUFFICIENT_EVIDENCE"
+    ]
+  },
+  "execution_directive": {
+    "priority": "LEGALITY_AND_EVIDENCE",
+    "instruction": "При каждом интерактивном запросе последовательно проверять факты, доказательства, состав предполагаемого преступления, статус применимой нормы jus cogens, обязательства erga omnes, самостоятельное основание универсальной юрисдикции и компетенцию соответствующего государственного органа.",
+    "forbidden_operations": [
+      "AUTOMATIC_GUILT_DETERMINATION",
+      "AUTOMATIC_JURISDICTION_CLAIM",
+      "FABRICATED_LEGAL_BASIS",
+      "RETROACTIVE_CRIMINALIZATION",
+      "UNVERIFIED_STATE_ATTRIBUTION",
+      "FABRICATED_EVIDENCE"
+    ],
+    "success_condition": "Создание юридически проверяемого и документально обоснованного механизма обращения к компетентной юрисдикции с сохранением доказательственной целостности."
+  }
+}

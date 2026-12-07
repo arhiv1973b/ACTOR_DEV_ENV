@@ -1,0 +1,213 @@
+{
+  "analytical_model": {
+    "base_model": "MOD-ALGO-DEFAULT-01",
+    "demers_node": "NODE-DEMERS-PRESERVATION-AND-DISCLOSURE-001",
+    "new_edges": [
+      {
+        "edge_id": "EDG-22",
+        "from": [
+          "NODE-ATT-ASP-SN2026003728",
+          "EVID-BANK-6387",
+          "EVID-BANK-6647",
+          "EVID-BANK-11096"
+        ],
+        "relation": "synthesizes_identity_and_record_continuity",
+        "to": "VEC-69-IDENTITY-CONTINUITY-AND-RECORD-LINKAGE"
+      },
+      {
+        "edge_id": "EDG-23",
+        "from": [
+          "NODE-ATT-GWALLET-897F361C",
+          "NODE-ATT-FINCOMPAY-SMS-SCREENSHOTS",
+          "NODE-ATT-STMT-CARD-5929"
+        ],
+        "relation": "correlates_cross_channel_artifacts",
+        "to": "VEC-70-CROSS-CHANNEL-RECONCILIATION"
+      },
+      {
+        "edge_id": "EDG-24",
+        "from": [
+          "VEC-69-IDENTITY-CONTINUITY-AND-RECORD-LINKAGE",
+          "VEC-70-CROSS-CHANNEL-RECONCILIATION"
+        ],
+        "relation": "feeds_evidentiary_convergence",
+        "to": "VEC-64"
+      },
+      {
+        "edge_id": "EDG-25",
+        "from": [
+          "VEC-70-CROSS-CHANNEL-RECONCILIATION",
+          "VEC-71-EVIDENTIARY-CHAIN-AND-HASH-INTEGRITY"
+        ],
+        "relation": "supports_preservation_and_disclosure_demers",
+        "to": "NODE-DEMERS-PRESERVATION-AND-DISCLOSURE-001"
+      }
+    ],
+    "prior_vectors": [
+      "VEC-53",
+      "VEC-64",
+      "VEC-65",
+      "VEC-66",
+      "VEC-67",
+      "VEC-68"
+    ],
+    "synthesis_vectors": [
+      {
+        "epistemic_status": "ANALYTICAL_HYPOTHESIS_AND_MODEL",
+        "linked_nodes": [
+          "ACT-SUBJECT-01",
+          "NODE-ATT-ASP-SN2026003728",
+          "EVID-CLAIM-FCB-10809-20261201",
+          "EVID-BANK-6387",
+          "EVID-BANK-6647",
+          "EVID-BANK-11096"
+        ],
+        "title": "Непрерывность идентичности и связка актовых/банковских записей",
+        "vector_id": "VEC-69-IDENTITY-CONTINUITY-AND-RECORD-LINKAGE"
+      },
+      {
+        "epistemic_status": "ANALYTICAL_HYPOTHESIS_AND_MODEL",
+        "linked_nodes": [
+          "NODE-ATT-GWALLET-897F361C",
+          "NODE-ATT-FINCOMPAY-SMS-SCREENSHOTS",
+          "NODE-ATT-STMT-CARD-5929",
+          "NODE-DISCREP-CARD-5929-6089-0430",
+          "NODE-DISCREP-25M-DISPLAY"
+        ],
+        "title": "Межканальная сверка: интерфейс, SMS, выписка и платёжный токен",
+        "vector_id": "VEC-70-CROSS-CHANNEL-RECONCILIATION"
+      },
+      {
+        "epistemic_status": "ANALYTICAL_HYPOTHESIS_AND_MODEL",
+        "linked_nodes": [
+          "NODE-REFUSAL-RAW-LOGS",
+          "NODE-ATT-ASP-SN2026003728",
+          "NODE-ATT-GWALLET-897F361C",
+          "NODE-ATT-FINCOMPAY-SMS-SCREENSHOTS",
+          "NODE-ATT-STMT-CARD-5929",
+          "NODE-DEMERS-PRESERVATION-AND-DISCLOSURE-001",
+          "VEC-68"
+        ],
+        "title": "Целостность доказательственной цепи и верификация сырых байтов",
+        "vector_id": "VEC-71-EVIDENTIARY-CHAIN-AND-HASH-INTEGRITY"
+      }
+    ]
+  },
+  "author_signature": {
+    "display_name": "Мачерет Алексей (Ⓐ Алексей Мачерет)",
+    "key": "A©TOR_KEY=\"# [⚖ A©tor Declaration]\"",
+    "latin_variants": [
+      "Alexei Macheret",
+      "Alexei Maceret"
+    ]
+  },
+  "case_id": "CASE-MACHERET-1997-2026",
+  "documented_facts": {
+    "attachments_and_evidence": [
+      {
+        "amount": "0.50 USD",
+        "merchant": "ClarityCheck",
+        "node_id": "NODE-ATT-GWALLET-897F361C",
+        "sha256": "PENDING_RAW_BYTES_SHA256",
+        "timestamp_local": "2026-04-06T00:11:00",
+        "transaction_id": "897f361c-3948-4d28-80d8-272138ee06c2"
+      },
+      {
+        "channel": "FinComPay / SMS",
+        "node_id": "NODE-ATT-FINCOMPAY-SMS-SCREENSHOTS",
+        "sha256": "PENDING_RAW_BYTES_SHA256"
+      },
+      {
+        "balances_noted": {
+          "available_balance": "0.00 MDL",
+          "ledger_balance": "1.17 MDL"
+        },
+        "card_mask": "5100xxxxxxxx5929",
+        "node_id": "NODE-ATT-STMT-CARD-5929",
+        "period": "2026-02-01..2026-04-28",
+        "row_dates_with_6089": [
+          "2026-04-10",
+          "2026-04-11",
+          "2026-04-26"
+        ],
+        "secondary_card_masks_in_rows": [
+          "5100xxxxxxxx6089"
+        ],
+        "sha256": "PENDING_RAW_BYTES_SHA256",
+        "stamp_date": "2026-04-28"
+      }
+    ],
+    "discrepancies_and_refusals": [
+      "NODE-DISCREP-25M-DISPLAY",
+      "NODE-DISCREP-CARD-5929-6089-0430",
+      "NODE-REFUSAL-RAW-LOGS"
+    ],
+    "records_and_correspondence": [
+      {
+        "change": "MACERET -> MACHERET (given name ALEXEI)",
+        "date": "2026-11-09",
+        "doc_number": "SN2026003728",
+        "node_id": "NODE-ATT-ASP-SN2026003728",
+        "sha256": "PENDING_RAW_BYTES_SHA256"
+      },
+      {
+        "date": "2026-12-01",
+        "doc_number": "10809/1",
+        "node_id": "EVID-CLAIM-FCB-10809-20261201"
+      },
+      {
+        "date": "2026-08-17",
+        "doc_number": "6387/Out",
+        "node_id": "EVID-BANK-6387"
+      },
+      {
+        "date": "2026-08-26",
+        "doc_number": "6647/Out",
+        "node_id": "EVID-BANK-6647"
+      },
+      {
+        "doc_number": "11096",
+        "node_id": "EVID-BANK-11096"
+      }
+    ],
+    "subject": {
+      "address": "ул. Андрей Дога, 30, кв. 38, мун. Кишинэу, Республика Молдова",
+      "birth_date": "1973-06-23",
+      "full_name_cyrillic": "Мачерет Алексей",
+      "idnp": "2000001159655",
+      "latin_names": [
+        "Alexei Macheret",
+        "Alexei Maceret"
+      ],
+      "node_id": "ACT-SUBJECT-01",
+      "phone": "+373 78 23 84 10"
+    }
+  },
+  "epistemic_policy": "FACTS_SEPARATED_FROM_HYPOTHESES",
+  "graph_id": "NP-INV-JUSCOGENS-DEFAULT-TO-CONCEALMENT-001",
+  "legal_scope": {
+    "excluded": [
+      "ECHR",
+      "ECTHR"
+    ],
+    "included": [
+      "UDHR_1948",
+      "JUS_COGENS",
+      "ERGA_OMNES",
+      "CONSTITUTION_REPUBLIC_OF_MOLDOVA_ART_4"
+    ]
+  },
+  "mode": "HARD_OPPOSITION_DEFAULT_VS_CONCEALMENT",
+  "repository_sync": {
+    "branch_context": "evidence-mvd-dec-2025 / main",
+    "confirmed_parent_commit": "03b2331e5c33148444aa08d03f6ee6a6ab0fa9d8",
+    "next_commit_hash": "PENDING_NEXT_COMMIT_HASH",
+    "prior_base_commit": "f1df0588bca0e8405e861fbf28ea69e6c5e6caba",
+    "recorded_at_local": "2026-12-04T01:46:00+02:00",
+    "repository": "arhiv1973b/TIULA-A-tor",
+    "snapshot_file_suggestion": "evidence-graphs/NP-INV-JUSCOGENS-DEFAULT-TO-CONCEALMENT-001_graph_2026-12-04_vec69-71.json",
+    "write_mode": "append-only"
+  },
+  "schema_version": "1.2.0",
+  "sha256_policy": "PENDING_RAW_BYTES_SHA256"
+}

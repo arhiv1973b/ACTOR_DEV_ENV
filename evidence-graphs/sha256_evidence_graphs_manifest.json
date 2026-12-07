@@ -1,0 +1,52 @@
+[
+  {
+    "path": "jus-cogens-erga-omnes-canonical.schema.json",
+    "size_bytes": 3486,
+    "sha256": "5d58ff1884ea1cee9360221ad9d3d41affcfe685d590a6b36730e1356a10142b"
+  },
+  {
+    "path": "evidence-graphs/NP-INV-JUSCOGENS-DEFAULT-TO-CONCEALMENT-001_graph_2026-12-04_full.json",
+    "size_bytes": 7893,
+    "sha256": "b8ca5d57d883c05b07181711925123567ecc4a0d36befddcc747820f1a626fc8"
+  },
+  {
+    "path": "evidence-graphs/NP-INV-JUSCOGENS-DEFAULT-TO-CONCEALMENT-001_graph_2026-12-04_vec69-71.json",
+    "size_bytes": 6800,
+    "sha256": "ed175d47b8320c86d89934c44390cd8c27bc178c6720e0598a5d10229533d177"
+  },
+  {
+    "path": "evidence-graphs/NP-INV-JUSCOGENS-DEFAULT-TO-CONCEALMENT-001_medical_nodes_2026-12-04.json",
+    "size_bytes": 2381,
+    "sha256": "142d92f3684c2a0e1ac24ee0acdbd5f04e36330f042c20b3fc6c56ca69cbde8e"
+  },
+  {
+    "path": "evidence-graphs/structured-legal-report-case-maceret-1997.json",
+    "size_bytes": 12193,
+    "sha256": "72200544692a4b123f96389af4599bd5aa2353826fc2cdd669227fac2523b5b3"
+  },
+  {
+    "path": "evidence-graphs/structured-legal-report-ti-ula-uj-001-v1.0.0.json",
+    "size_bytes": 9909,
+    "sha256": "b5555d63240a0abbffaf72c48c12e2fcac172433c460f227cb5a57add87e21f5"
+  },
+  {
+    "path": "evidence-graphs/structured-legal-report-ti-ula-uj-001-v1.1.0.json",
+    "size_bytes": 10068,
+    "sha256": "9eb9222799f0b2122a1710cb6e3bc681fb8079c060bbc3389cfeb8a3d6de81bc"
+  },
+  {
+    "path": "evidence-graphs/structured-legal-report-ti-ula-uj-001-v1.2.0.json",
+    "size_bytes": 11010,
+    "sha256": "c341b6a164c1831004bd25542857e1d93ced8913731591ad90f02d0c3da66154"
+  },
+  {
+    "path": "evidence-graphs/structured-legal-report-ti-ula-uj-001-v1.3.0.json",
+    "size_bytes": 11313,
+    "sha256": "15212d1b260c829910ba045de5c31a98805c9cd9246c47039aae1ff0a8869776"
+  },
+  {
+    "path": "evidence-graphs/ti-ula-universal-jurisdiction-001.json",
+    "size_bytes": 14841,
+    "sha256": "565531d29204cd0bab43f975eb57a02befe393a41637f53b6f90229d01c1b4f8"
+  }
+]

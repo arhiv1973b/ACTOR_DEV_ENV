@@ -1,0 +1,76 @@
+{
+  "case_id": "CASE-MACHERET-1997-2026",
+  "graph_id": "NP-INV-JUSCOGENS-DEFAULT-TO-CONCEALMENT-001",
+  "mode": "HARD_OPPOSITION_DEFAULT_VS_CONCEALMENT",
+  "epistemic_policy": "FACTS_SEPARATED_FROM_HYPOTHESES",
+  "write_mode": "append-only",
+  "repository_context": {
+    "repository": "arhiv1973b/TIULA-A-tor",
+    "branch_context": "evidence-mvd-dec-2025 / main",
+    "confirmed_commit": "cedb2d6afdb87d7d6f08ae78e548afe304a48ecb",
+    "remote_commit_verified_in_session": false
+  },
+  "legal_scope": {
+    "included": [
+      "UDHR_1948",
+      "JUS_COGENS",
+      "ERGA_OMNES",
+      "CONSTITUTION_REPUBLIC_OF_MOLDOVA_ART_4"
+    ],
+    "excluded": [
+      "ECHR",
+      "ECTHR"
+    ]
+  },
+  "medical_nodes_added": [
+    {
+      "evidence_id": "EVID-MED-DCMU-25112026",
+      "event_date": "2026-11-25",
+      "epistemic_class": "DOCUMENTED_FACT",
+      "source_file": "В Прокуратуру.pdf",
+      "page_count_in_pdf": 12,
+      "integrity": {
+        "algorithm": "SHA-256",
+        "calculation_mode": "RAW_BYTES",
+        "hash": "PENDING_RAW_BYTES_SHA256",
+        "byte_size": null,
+        "commit_sha": "cedb2d6afdb87d7d6f08ae78e548afe304a48ecb",
+        "artifact_url": null,
+        "manifest_url": null,
+        "verified_against_raw_bytes": false
+      }
+    },
+    {
+      "evidence_id": "EVID-MED-DCMU-27112026",
+      "event_date": "2026-11-27",
+      "epistemic_class": "DOCUMENTED_FACT",
+      "source_file": "В Прокуратуру.pdf",
+      "page_count_in_pdf": 12,
+      "integrity": {
+        "algorithm": "SHA-256",
+        "calculation_mode": "RAW_BYTES",
+        "hash": "PENDING_RAW_BYTES_SHA256",
+        "byte_size": null,
+        "commit_sha": "cedb2d6afdb87d7d6f08ae78e548afe304a48ecb",
+        "artifact_url": null,
+        "manifest_url": null,
+        "verified_against_raw_bytes": false
+      }
+    },
+    {
+      "evidence_id": "EVID-MED-BLOOD-27112026",
+      "event_date": "2026-11-27",
+      "epistemic_class": "APPLICANT_CLAIM",
+      "source_file": "В Прокуратуру.pdf",
+      "verification_required": true
+    },
+    {
+      "evidence_id": "EVID-MED-SAMPLE-DISPOSAL-01",
+      "event_date": "2026-11-27",
+      "epistemic_class": "APPLICANT_CLAIM",
+      "source_file": "В Прокуратуру.pdf",
+      "verification_required": true
+    }
+  ],
+  "author_key": "A©TOR_KEY=\"# [⚖ A©tor Declaration]\""
+}

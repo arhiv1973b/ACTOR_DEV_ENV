@@ -1,0 +1,325 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://ti-ula.local/schemas/structured-legal-report-ti-ula-uj-001-v1.0.0.json",
+  "title": "STRUCTURED_LEGAL_REPORT — TI-ULA-UNIVERSAL-JURISDICTION-001",
+  "description": "Строгая схема проверки отчёта интерактивного применения универсальной юрисдикции в контуре CASE-MACHERET-1997-2026 / TI-ULA / A©tor.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "A©TOR_KEY",
+    "specification_id",
+    "case_id",
+    "generated_at",
+    "final_status",
+    "FACTS",
+    "EVIDENCE",
+    "LEGAL_ELEMENTS",
+    "JUS_COGENS_STATUS",
+    "ERGA_OMNES_STATUS",
+    "JURISDICTIONAL_BASIS",
+    "COMPETENT_AUTHORITY",
+    "PROCEDURAL_LIMITATIONS",
+    "REQUESTED_ACTION",
+    "RESTITUTION",
+    "REHABILITATION",
+    "UNRESOLVED_QUESTIONS"
+  ],
+  "properties": {
+    "A©TOR_KEY": {
+      "type": "string",
+      "const": "# [⚖ A©tor Declaration]"
+    },
+    "specification_id": {
+      "type": "string",
+      "const": "TI-ULA-UNIVERSAL-JURISDICTION-001"
+    },
+    "case_id": {
+      "type": "string",
+      "const": "CASE-MACHERET-1997-2026"
+    },
+    "generated_at": {
+      "type": "string",
+      "format": "date-time"
+    },
+    "final_status": {
+      "type": "string",
+      "enum": [
+        "JURISDICTION_ESTABLISHED",
+        "JURISDICTION_POSSIBLE",
+        "JURISDICTION_NOT_ESTABLISHED",
+        "INSUFFICIENT_EVIDENCE"
+      ]
+    },
+    "FACTS": {
+      "$ref": "#/$defs/FactSection"
+    },
+    "EVIDENCE": {
+      "$ref": "#/$defs/EvidenceSection"
+    },
+    "LEGAL_ELEMENTS": {
+      "$ref": "#/$defs/LegalElementsSection"
+    },
+    "JUS_COGENS_STATUS": {
+      "$ref": "#/$defs/JusCogensSection"
+    },
+    "ERGA_OMNES_STATUS": {
+      "$ref": "#/$defs/ErgaOmnesSection"
+    },
+    "JURISDICTIONAL_BASIS": {
+      "$ref": "#/$defs/JurisdictionalBasisSection"
+    },
+    "COMPETENT_AUTHORITY": {
+      "$ref": "#/$defs/CompetentAuthoritySection"
+    },
+    "PROCEDURAL_LIMITATIONS": {
+      "$ref": "#/$defs/ProceduralLimitationsSection"
+    },
+    "REQUESTED_ACTION": {
+      "$ref": "#/$defs/RequestedActionSection"
+    },
+    "RESTITUTION": {
+      "$ref": "#/$defs/RemedyMeasureSection"
+    },
+    "REHABILITATION": {
+      "$ref": "#/$defs/RemedyMeasureSection"
+    },
+    "UNRESOLVED_QUESTIONS": {
+      "type": "array",
+      "minItems": 0,
+      "items": {
+        "$ref": "#/$defs/UnresolvedQuestion"
+      }
+    }
+  },
+  "$defs": {
+    "NonEmptyString": {
+      "type": "string",
+      "minLength": 1
+    },
+    "Sha256Hex": {
+      "type": "string",
+      "pattern": "^[0-9a-f]{64}$"
+    },
+    "VerificationLabel": {
+      "type": "string",
+      "enum": [
+        "VERIFIED",
+        "USER_ASSERTED",
+        "NOT_VERIFIED",
+        "CONTRADICTED",
+        "PENDING"
+      ]
+    },
+    "FactRecord": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["fact_id", "date", "description", "verification_label"],
+      "properties": {
+        "fact_id": { "$ref": "#/$defs/NonEmptyString" },
+        "date": {
+          "type": "string",
+          "pattern": "^[0-9]{4}(-[0-9]{2}(-[0-9]{2})?)?$"
+        },
+        "location": { "$ref": "#/$defs/NonEmptyString" },
+        "actors": {
+          "type": "array",
+          "items": { "$ref": "#/$defs/NonEmptyString" }
+        },
+        "description": { "$ref": "#/$defs/NonEmptyString" },
+        "verification_label": { "$ref": "#/$defs/VerificationLabel" }
+      }
+    },
+    "FactSection": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["summary", "records"],
+      "properties": {
+        "summary": { "$ref": "#/$defs/NonEmptyString" },
+        "records": {
+          "type": "array",
+          "minItems": 1,
+          "items": { "$ref": "#/$defs/FactRecord" }
+        }
+      }
+    },
+    "EvidenceItem": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "evidence_id",
+        "source_description",
+        "verification_label",
+        "chain_of_custody_preserved"
+      ],
+      "properties": {
+        "evidence_id": { "$ref": "#/$defs/NonEmptyString" },
+        "source_description": { "$ref": "#/$defs/NonEmptyString" },
+        "verification_label": { "$ref": "#/$defs/VerificationLabel" },
+        "chain_of_custody_preserved": { "type": "boolean" },
+        "sha256_raw": { "$ref": "#/$defs/Sha256Hex" },
+        "signature_alg": {
+          "type": "string",
+          "const": "Ed25519"
+        },
+        "notes": { "$ref": "#/$defs/NonEmptyString" }
+      }
+    },
+    "EvidenceSection": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["summary", "items", "integrity_rules_enforced"],
+      "properties": {
+        "summary": { "$ref": "#/$defs/NonEmptyString" },
+        "items": {
+          "type": "array",
+          "items": { "$ref": "#/$defs/EvidenceItem" }
+        },
+        "integrity_rules_enforced": {
+          "type": "array",
+          "minItems": 6,
+          "uniqueItems": true,
+          "items": {
+            "type": "string",
+            "enum": [
+              "SOURCE_IS_NOT_VERIFICATION",
+              "MANIFEST_IS_NOT_EVIDENCE",
+              "HASH_IS_NOT_AUTHENTICITY",
+              "PRESERVE_ORIGINAL_BYTES",
+              "PRESERVE_CHAIN_OF_CUSTODY",
+              "NO_INVENTED_EVIDENCE"
+            ]
+          }
+        }
+      }
+    },
+    "LegalElementsSection": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["crime_category", "elements_assessment", "no_presumption_of_guilt"],
+      "properties": {
+        "crime_category": {
+          "type": "string",
+          "enum": [
+            "TORTURE",
+            "GENOCIDE",
+            "CRIMES_AGAINST_HUMANITY",
+            "SLAVERY",
+            "WAR_CRIMES",
+            "OTHER_OR_UNCLASSIFIED"
+          ]
+        },
+        "elements_assessment": { "$ref": "#/$defs/NonEmptyString" },
+        "no_presumption_of_guilt": {
+          "type": "boolean",
+          "const": true
+        }
+      }
+    },
+    "JusCogensSection": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["applicable", "norm_identification", "non_derogability_effect"],
+      "properties": {
+        "applicable": { "type": "boolean" },
+        "norm_identification": { "$ref": "#/$defs/NonEmptyString" },
+        "non_derogability_effect": { "$ref": "#/$defs/NonEmptyString" }
+      }
+    },
+    "ErgaOmnesSection": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["applicable", "obligation_scope", "legal_consequences"],
+      "properties": {
+        "applicable": { "type": "boolean" },
+        "obligation_scope": { "$ref": "#/$defs/NonEmptyString" },
+        "legal_consequences": { "$ref": "#/$defs/NonEmptyString" }
+      }
+    },
+    "JurisdictionalBasisSection": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "independent_basis_established",
+        "treaty_basis",
+        "customary_basis",
+        "national_implementation_basis",
+        "temporal_law_check"
+      ],
+      "properties": {
+        "independent_basis_established": { "type": "boolean" },
+        "treaty_basis": { "$ref": "#/$defs/NonEmptyString" },
+        "customary_basis": { "$ref": "#/$defs/NonEmptyString" },
+        "national_implementation_basis": { "$ref": "#/$defs/NonEmptyString" },
+        "temporal_law_check": { "$ref": "#/$defs/NonEmptyString" }
+      }
+    },
+    "CompetentAuthoritySection": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["authority_identified", "authority_details", "competence_notes"],
+      "properties": {
+        "authority_identified": { "type": "boolean" },
+        "authority_details": { "$ref": "#/$defs/NonEmptyString" },
+        "competence_notes": { "$ref": "#/$defs/NonEmptyString" }
+      }
+    },
+    "ProceduralLimitationsSection": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "presence_of_suspect",
+        "double_jeopardy_ne_bis_in_idem",
+        "immunities",
+        "complementarity",
+        "fair_trial_and_legality"
+      ],
+      "properties": {
+        "presence_of_suspect": { "$ref": "#/$defs/NonEmptyString" },
+        "double_jeopardy_ne_bis_in_idem": { "$ref": "#/$defs/NonEmptyString" },
+        "immunities": { "$ref": "#/$defs/NonEmptyString" },
+        "complementarity": { "$ref": "#/$defs/NonEmptyString" },
+        "fair_trial_and_legality": { "$ref": "#/$defs/NonEmptyString" }
+      }
+    },
+    "RequestedActionSection": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["action_type", "description"],
+      "properties": {
+        "action_type": {
+          "type": "string",
+          "enum": [
+            "EVIDENCE_VERIFICATION",
+            "CRIMINAL_COMPLAINT_OR_REPORT",
+            "JURISDICTION_INQUIRY",
+            "REMEDY_AND_REHABILITATION_REQUEST",
+            "NONE_PENDING_EVIDENCE"
+          ]
+        },
+        "description": { "$ref": "#/$defs/NonEmptyString" }
+      }
+    },
+    "RemedyMeasureSection": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["available", "measures"],
+      "properties": {
+        "available": { "type": "boolean" },
+        "measures": {
+          "type": "array",
+          "items": { "$ref": "#/$defs/NonEmptyString" }
+        }
+      }
+    },
+    "UnresolvedQuestion": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["question_id", "question", "required_for_resolution"],
+      "properties": {
+        "question_id": { "$ref": "#/$defs/NonEmptyString" },
+        "question": { "$ref": "#/$defs/NonEmptyString" },
+        "required_for_resolution": { "$ref": "#/$defs/NonEmptyString" }
+      }
+    }
+  }
+}

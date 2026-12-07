@@ -1,0 +1,446 @@
+{
+  "all_valid": false,
+  "canonical_required": true,
+  "fix_canonical_dir": "evidence-graphs\\_canonical_fixed",
+  "fixed_files_count": 9,
+  "fixed_files": [
+    {
+      "source": "evidence-graphs\\NP-INV-JUSCOGENS-DEFAULT-TO-CONCEALMENT-001_graph_2026-12-04_full.json",
+      "output": "evidence-graphs\\_canonical_fixed\\evidence-graphs\\NP-INV-JUSCOGENS-DEFAULT-TO-CONCEALMENT-001_graph_2026-12-04_full.json",
+      "byte_size": 8913,
+      "sha256_raw": "2fcc7ed83dad512415d5eefcb8d089911451ce38bc85292ada821fccd5baf094"
+    },
+    {
+      "source": "evidence-graphs\\NP-INV-JUSCOGENS-DEFAULT-TO-CONCEALMENT-001_graph_2026-12-04_vec69-71.json",
+      "output": "evidence-graphs\\_canonical_fixed\\evidence-graphs\\NP-INV-JUSCOGENS-DEFAULT-TO-CONCEALMENT-001_graph_2026-12-04_vec69-71.json",
+      "byte_size": 6800,
+      "sha256_raw": "5443093177e53cd6d70124953544db80b1cbe740c4fbcfef74918f8261f7bfd7"
+    },
+    {
+      "source": "evidence-graphs\\NP-INV-JUSCOGENS-DEFAULT-TO-CONCEALMENT-001_medical_nodes_2026-12-04.json",
+      "output": "evidence-graphs\\_canonical_fixed\\evidence-graphs\\NP-INV-JUSCOGENS-DEFAULT-TO-CONCEALMENT-001_medical_nodes_2026-12-04.json",
+      "byte_size": 2381,
+      "sha256_raw": "5de4fe2f641a7363bf3a28a3d5a0cef66256fe0af1914b211a98fb9d5e1235b9"
+    },
+    {
+      "source": "evidence-graphs\\structured-legal-report-case-maceret-1997.json",
+      "output": "evidence-graphs\\_canonical_fixed\\evidence-graphs\\structured-legal-report-case-maceret-1997.json",
+      "byte_size": 12193,
+      "sha256_raw": "450348040905f3f2d968e5293faa634480ac1062a734444f780a459f71497149"
+    },
+    {
+      "source": "evidence-graphs\\structured-legal-report-ti-ula-uj-001-v1.0.0.json",
+      "output": "evidence-graphs\\_canonical_fixed\\evidence-graphs\\structured-legal-report-ti-ula-uj-001-v1.0.0.json",
+      "byte_size": 10967,
+      "sha256_raw": "9476d5bacfcfa32fa525ec022df6815085a311b133117c08de338dc2a55cf4fd"
+    },
+    {
+      "source": "evidence-graphs\\structured-legal-report-ti-ula-uj-001-v1.1.0.json",
+      "output": "evidence-graphs\\_canonical_fixed\\evidence-graphs\\structured-legal-report-ti-ula-uj-001-v1.1.0.json",
+      "byte_size": 11148,
+      "sha256_raw": "2df6ebfe5633910c8c304fad8eb45a95cfb87308fa1e80c67230fdbf9cbc4d85"
+    },
+    {
+      "source": "evidence-graphs\\structured-legal-report-ti-ula-uj-001-v1.2.0.json",
+      "output": "evidence-graphs\\_canonical_fixed\\evidence-graphs\\structured-legal-report-ti-ula-uj-001-v1.2.0.json",
+      "byte_size": 12264,
+      "sha256_raw": "a1f9c7c70318fd307a6b642b25f45d0a349a5539b803c02e4fb18cafbe7ec8ac"
+    },
+    {
+      "source": "evidence-graphs\\structured-legal-report-ti-ula-uj-001-v1.3.0.json",
+      "output": "evidence-graphs\\_canonical_fixed\\evidence-graphs\\structured-legal-report-ti-ula-uj-001-v1.3.0.json",
+      "byte_size": 12609,
+      "sha256_raw": "6ef35247fec47cd2b360a84fa162565acd641cd1b78195e879fde2281e063796"
+    },
+    {
+      "source": "evidence-graphs\\ti-ula-universal-jurisdiction-001.json",
+      "output": "evidence-graphs\\_canonical_fixed\\evidence-graphs\\ti-ula-universal-jurisdiction-001.json",
+      "byte_size": 14841,
+      "sha256_raw": "158d02d8e3fc6aa9d5c5a44b4afe9b32746ebc3951c6c295b6d1e52c60413774"
+    }
+  ],
+  "merkle_root": null,
+  "merkle_leaf_count": 0,
+  "unique_sha256_among_valid": true,
+  "duplicate_sha256_count": 0,
+  "duplicate_sha256_hashes": [],
+  "report_file": "evidence-graphs\\batch_validation_fixed_report.json",
+  "report_sha256_raw": "64581b6d224731829ce9da1b6e770b5c01ffdb1ee70826ab7a62106f59d50db5",
+  "summary": {
+    "total": 9,
+    "valid": 0,
+    "invalid": 9
+  },
+  "schema": "jus-cogens-erga-omnes-canonical.schema.json",
+  "results": [
+    {
+      "valid": false,
+      "file": "evidence-graphs\\NP-INV-JUSCOGENS-DEFAULT-TO-CONCEALMENT-001_graph_2026-12-04_full.json",
+      "byte_size": 7893,
+      "utf8_bom_absent": true,
+      "canonical_json": false,
+      "sha256_raw": null,
+      "duplicate_sha256": null,
+      "merkle_proof": null,
+      "merkle_proof_verified": null,
+      "errors": [
+        {
+          "path": "<canonical>",
+          "message": "JSON is not canonical (expected sorted keys, 2-space indent, LF newline, no BOM)."
+        },
+        {
+          "path": "<root>",
+          "message": "Additional properties are not allowed ('author_signature', 'case_id', 'edges', 'epistemic_policy', 'github_sync', 'graph_id', 'mode', 'nodes', 'sha256_policy', 'snapshot_date' were unexpected)"
+        },
+        {
+          "path": "<root>",
+          "message": "'title' is a required property"
+        },
+        {
+          "path": "<root>",
+          "message": "'status' is a required property"
+        },
+        {
+          "path": "<root>",
+          "message": "'blocks' is a required property"
+        },
+        {
+          "path": "legal_scope",
+          "message": "Additional properties are not allowed ('excluded', 'included' were unexpected)"
+        },
+        {
+          "path": "legal_scope",
+          "message": "'vienna_convention_1969' is a required property"
+        },
+        {
+          "path": "legal_scope",
+          "message": "'arsiwa_2001' is a required property"
+        },
+        {
+          "path": "legal_scope",
+          "message": "'ilc_conclusions_2022' is a required property"
+        }
+      ]
+    },
+    {
+      "valid": false,
+      "file": "evidence-graphs\\NP-INV-JUSCOGENS-DEFAULT-TO-CONCEALMENT-001_graph_2026-12-04_vec69-71.json",
+      "byte_size": 6800,
+      "utf8_bom_absent": true,
+      "canonical_json": false,
+      "sha256_raw": null,
+      "duplicate_sha256": null,
+      "merkle_proof": null,
+      "merkle_proof_verified": null,
+      "errors": [
+        {
+          "path": "<canonical>",
+          "message": "JSON is not canonical (expected sorted keys, 2-space indent, LF newline, no BOM)."
+        },
+        {
+          "path": "<root>",
+          "message": "Additional properties are not allowed ('analytical_model', 'author_signature', 'case_id', 'documented_facts', 'epistemic_policy', 'graph_id', 'mode', 'repository_sync', 'schema_version', 'sha256_policy' were unexpected)"
+        },
+        {
+          "path": "<root>",
+          "message": "'title' is a required property"
+        },
+        {
+          "path": "<root>",
+          "message": "'status' is a required property"
+        },
+        {
+          "path": "<root>",
+          "message": "'blocks' is a required property"
+        },
+        {
+          "path": "legal_scope",
+          "message": "Additional properties are not allowed ('excluded', 'included' were unexpected)"
+        },
+        {
+          "path": "legal_scope",
+          "message": "'vienna_convention_1969' is a required property"
+        },
+        {
+          "path": "legal_scope",
+          "message": "'arsiwa_2001' is a required property"
+        },
+        {
+          "path": "legal_scope",
+          "message": "'ilc_conclusions_2022' is a required property"
+        }
+      ]
+    },
+    {
+      "valid": false,
+      "file": "evidence-graphs\\NP-INV-JUSCOGENS-DEFAULT-TO-CONCEALMENT-001_medical_nodes_2026-12-04.json",
+      "byte_size": 2381,
+      "utf8_bom_absent": true,
+      "canonical_json": false,
+      "sha256_raw": null,
+      "duplicate_sha256": null,
+      "merkle_proof": null,
+      "merkle_proof_verified": null,
+      "errors": [
+        {
+          "path": "<canonical>",
+          "message": "JSON is not canonical (expected sorted keys, 2-space indent, LF newline, no BOM)."
+        },
+        {
+          "path": "<root>",
+          "message": "Additional properties are not allowed ('author_key', 'case_id', 'epistemic_policy', 'graph_id', 'medical_nodes_added', 'mode', 'repository_context', 'write_mode' were unexpected)"
+        },
+        {
+          "path": "<root>",
+          "message": "'title' is a required property"
+        },
+        {
+          "path": "<root>",
+          "message": "'status' is a required property"
+        },
+        {
+          "path": "<root>",
+          "message": "'blocks' is a required property"
+        },
+        {
+          "path": "legal_scope",
+          "message": "Additional properties are not allowed ('excluded', 'included' were unexpected)"
+        },
+        {
+          "path": "legal_scope",
+          "message": "'vienna_convention_1969' is a required property"
+        },
+        {
+          "path": "legal_scope",
+          "message": "'arsiwa_2001' is a required property"
+        },
+        {
+          "path": "legal_scope",
+          "message": "'ilc_conclusions_2022' is a required property"
+        }
+      ]
+    },
+    {
+      "valid": false,
+      "file": "evidence-graphs\\structured-legal-report-case-maceret-1997.json",
+      "byte_size": 12193,
+      "utf8_bom_absent": true,
+      "canonical_json": false,
+      "sha256_raw": null,
+      "duplicate_sha256": null,
+      "merkle_proof": null,
+      "merkle_proof_verified": null,
+      "errors": [
+        {
+          "path": "<canonical>",
+          "message": "JSON is not canonical (expected sorted keys, 2-space indent, LF newline, no BOM)."
+        },
+        {
+          "path": "<root>",
+          "message": "Additional properties are not allowed ('A©TOR_KEY', 'COMPETENT_AUTHORITY', 'ERGA_OMNES_STATUS', 'EVIDENCE', 'FACTS', 'JURISDICTIONAL_BASIS', 'JUS_COGENS_STATUS', 'LEGAL_ELEMENTS', 'PROCEDURAL_LIMITATIONS', 'REHABILITATION', 'REQUESTED_ACTION', 'RESTITUTION', 'UNRESOLVED_QUESTIONS', 'case_id', 'final_status', 'generated_at', 'specification_id' were unexpected)"
+        },
+        {
+          "path": "<root>",
+          "message": "'title' is a required property"
+        },
+        {
+          "path": "<root>",
+          "message": "'status' is a required property"
+        },
+        {
+          "path": "<root>",
+          "message": "'legal_scope' is a required property"
+        },
+        {
+          "path": "<root>",
+          "message": "'blocks' is a required property"
+        }
+      ]
+    },
+    {
+      "valid": false,
+      "file": "evidence-graphs\\structured-legal-report-ti-ula-uj-001-v1.0.0.json",
+      "byte_size": 9909,
+      "utf8_bom_absent": true,
+      "canonical_json": false,
+      "sha256_raw": null,
+      "duplicate_sha256": null,
+      "merkle_proof": null,
+      "merkle_proof_verified": null,
+      "errors": [
+        {
+          "path": "<canonical>",
+          "message": "JSON is not canonical (expected sorted keys, 2-space indent, LF newline, no BOM)."
+        },
+        {
+          "path": "<root>",
+          "message": "Additional properties are not allowed ('$defs', '$id', '$schema', 'additionalProperties', 'description', 'properties', 'required', 'type' were unexpected)"
+        },
+        {
+          "path": "<root>",
+          "message": "'status' is a required property"
+        },
+        {
+          "path": "<root>",
+          "message": "'legal_scope' is a required property"
+        },
+        {
+          "path": "<root>",
+          "message": "'blocks' is a required property"
+        },
+        {
+          "path": "title",
+          "message": "'ПРИНЦИП ИМПЕРАТИВНОСТИ И ОБЯЗАТЕЛЬСТВ ERGA OMNES' was expected"
+        }
+      ]
+    },
+    {
+      "valid": false,
+      "file": "evidence-graphs\\structured-legal-report-ti-ula-uj-001-v1.1.0.json",
+      "byte_size": 10068,
+      "utf8_bom_absent": true,
+      "canonical_json": false,
+      "sha256_raw": null,
+      "duplicate_sha256": null,
+      "merkle_proof": null,
+      "merkle_proof_verified": null,
+      "errors": [
+        {
+          "path": "<canonical>",
+          "message": "JSON is not canonical (expected sorted keys, 2-space indent, LF newline, no BOM)."
+        },
+        {
+          "path": "<root>",
+          "message": "Additional properties are not allowed ('$defs', '$id', '$schema', 'additionalProperties', 'description', 'properties', 'required', 'type' were unexpected)"
+        },
+        {
+          "path": "<root>",
+          "message": "'status' is a required property"
+        },
+        {
+          "path": "<root>",
+          "message": "'legal_scope' is a required property"
+        },
+        {
+          "path": "<root>",
+          "message": "'blocks' is a required property"
+        },
+        {
+          "path": "title",
+          "message": "'ПРИНЦИП ИМПЕРАТИВНОСТИ И ОБЯЗАТЕЛЬСТВ ERGA OMNES' was expected"
+        }
+      ]
+    },
+    {
+      "valid": false,
+      "file": "evidence-graphs\\structured-legal-report-ti-ula-uj-001-v1.2.0.json",
+      "byte_size": 11010,
+      "utf8_bom_absent": true,
+      "canonical_json": false,
+      "sha256_raw": null,
+      "duplicate_sha256": null,
+      "merkle_proof": null,
+      "merkle_proof_verified": null,
+      "errors": [
+        {
+          "path": "<canonical>",
+          "message": "JSON is not canonical (expected sorted keys, 2-space indent, LF newline, no BOM)."
+        },
+        {
+          "path": "<root>",
+          "message": "Additional properties are not allowed ('$defs', '$id', '$schema', 'additionalProperties', 'allOf', 'description', 'properties', 'required', 'type' were unexpected)"
+        },
+        {
+          "path": "<root>",
+          "message": "'status' is a required property"
+        },
+        {
+          "path": "<root>",
+          "message": "'legal_scope' is a required property"
+        },
+        {
+          "path": "<root>",
+          "message": "'blocks' is a required property"
+        },
+        {
+          "path": "title",
+          "message": "'ПРИНЦИП ИМПЕРАТИВНОСТИ И ОБЯЗАТЕЛЬСТВ ERGA OMNES' was expected"
+        }
+      ]
+    },
+    {
+      "valid": false,
+      "file": "evidence-graphs\\structured-legal-report-ti-ula-uj-001-v1.3.0.json",
+      "byte_size": 11313,
+      "utf8_bom_absent": true,
+      "canonical_json": false,
+      "sha256_raw": null,
+      "duplicate_sha256": null,
+      "merkle_proof": null,
+      "merkle_proof_verified": null,
+      "errors": [
+        {
+          "path": "<canonical>",
+          "message": "JSON is not canonical (expected sorted keys, 2-space indent, LF newline, no BOM)."
+        },
+        {
+          "path": "<root>",
+          "message": "Additional properties are not allowed ('$defs', '$id', '$schema', 'additionalProperties', 'allOf', 'description', 'properties', 'required', 'type' were unexpected)"
+        },
+        {
+          "path": "<root>",
+          "message": "'status' is a required property"
+        },
+        {
+          "path": "<root>",
+          "message": "'legal_scope' is a required property"
+        },
+        {
+          "path": "<root>",
+          "message": "'blocks' is a required property"
+        },
+        {
+          "path": "title",
+          "message": "'ПРИНЦИП ИМПЕРАТИВНОСТИ И ОБЯЗАТЕЛЬСТВ ERGA OMNES' was expected"
+        }
+      ]
+    },
+    {
+      "valid": false,
+      "file": "evidence-graphs\\ti-ula-universal-jurisdiction-001.json",
+      "byte_size": 14841,
+      "utf8_bom_absent": true,
+      "canonical_json": false,
+      "sha256_raw": null,
+      "duplicate_sha256": null,
+      "merkle_proof": null,
+      "merkle_proof_verified": null,
+      "errors": [
+        {
+          "path": "<canonical>",
+          "message": "JSON is not canonical (expected sorted keys, 2-space indent, LF newline, no BOM)."
+        },
+        {
+          "path": "<root>",
+          "message": "Additional properties are not allowed ('A©TOR_KEY', 'case_application', 'crime_classification', 'evidence_integrity', 'execution_directive', 'imperative_definition', 'interactive_execution', 'jurisdiction_conditions', 'mandatory_output', 'normative_hierarchy', 'specification' were unexpected)"
+        },
+        {
+          "path": "<root>",
+          "message": "'title' is a required property"
+        },
+        {
+          "path": "<root>",
+          "message": "'status' is a required property"
+        },
+        {
+          "path": "<root>",
+          "message": "'legal_scope' is a required property"
+        },
+        {
+          "path": "<root>",
+          "message": "'blocks' is a required property"
+        }
+      ]
+    }
+  ]
+}

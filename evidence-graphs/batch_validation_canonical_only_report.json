@@ -1,0 +1,21 @@
+{
+  "all_valid": true,
+  "canonical_required": true,
+  "fix_canonical_dir": null,
+  "fixed_files_count": 0,
+  "fixed_files": [],
+  "merkle_root": null,
+  "merkle_leaf_count": 0,
+  "unique_sha256_among_valid": true,
+  "duplicate_sha256_count": 0,
+  "duplicate_sha256_hashes": [],
+  "report_file": "evidence-graphs\\batch_validation_canonical_only_report.json",
+  "report_sha256_raw": "5bc35cd326135db3a5645de5716484c2b2ec4831c79aeff60c1b654e1e62b063",
+  "summary": {
+    "total": 0,
+    "valid": 0,
+    "invalid": 0
+  },
+  "schema": "jus-cogens-erga-omnes-canonical.schema.json",
+  "results": []
+}

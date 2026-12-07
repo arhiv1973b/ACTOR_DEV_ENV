@@ -1,0 +1,165 @@
+{
+  "case_id": "CASE-MACHERET-1997-2026",
+  "graph_id": "NP-INV-JUSCOGENS-DEFAULT-TO-CONCEALMENT-001",
+  "snapshot_date": "2026-12-04",
+  "mode": "HARD_OPPOSITION_DEFAULT_VS_CONCEALMENT",
+  "epistemic_policy": "FACTS_SEPARATED_FROM_HYPOTHESES",
+  "legal_scope": {
+    "included": [
+      "UDHR_1948",
+      "JUS_COGENS",
+      "ERGA_OMNES",
+      "CONSTITUTION_REPUBLIC_OF_MOLDOVA_ART_4"
+    ],
+    "excluded": [
+      "ECHR",
+      "ECTHR"
+    ]
+  },
+  "author_signature": {
+    "key": "A©TOR_KEY=\"# [⚖ A©tor Declaration]\"",
+    "author": "Ⓐ Алексей Мачерет"
+  },
+  "sha256_policy": "PENDING_RAW_BYTES_SHA256",
+  "github_sync": {
+    "repository": "arhiv1973b/TIULA-A-tor",
+    "branch": "main",
+    "parent_commit": "f1df0588bca0e8405e861fbf28ea69e6c5e6caba",
+    "target_file": "evidence-graphs/NP-INV-JUSCOGENS-DEFAULT-TO-CONCEALMENT-001_graph_2026-12-04_full.json",
+    "write_mode": "append-only"
+  },
+  "nodes": {
+    "core_and_discrepancy": [
+      {
+        "id": "EVID-CLAIM-FCB-10809-20261201",
+        "epistemic_status": "DOCUMENTED_FACT",
+        "sha256": "PENDING_RAW_BYTES_SHA256",
+        "summary": "Petition 10809/1 stamped 2026-12-01"
+      },
+      {
+        "id": "EVID-BANK-6387",
+        "epistemic_status": "DOCUMENTED_FACT",
+        "summary": "Bank response 6387/Out dated 2026-08-17"
+      },
+      {
+        "id": "EVID-BANK-6647",
+        "epistemic_status": "DOCUMENTED_FACT",
+        "summary": "Bank response 6647/Out dated 2026-08-26"
+      },
+      {
+        "id": "EVID-BANK-11096",
+        "epistemic_status": "DOCUMENTED_FACT",
+        "summary": "Bank record/response 11096"
+      },
+      {
+        "id": "NODE-DISCREP-25M-DISPLAY",
+        "epistemic_status": "DOCUMENTED_FACT",
+        "summary": "Discrepancy between FinComPay display (25,210,256.15 MDL / unlock prompt for 04/30 card), statement balances on 28.04.2026 (1.17 MDL / 0.00 MDL), and bank responses 6387/Out and 6647/Out"
+      },
+      {
+        "id": "NODE-DISCREP-CARD-5929-6089-0430",
+        "epistemic_status": "DOCUMENTED_FACT",
+        "summary": "Discrepancies and gaps across card *5929, mask *6089 (entries on 10.04.2026, 11.04.2026, 26.04.2026), 04/30 card issuance (06.04.2026) and activation (08.04.2026) vs April 2026 records/SMS, and ClarityCheck (0.50 USD, 2026-04-06 00:11, ID 897f361c-3948-4d28-80d8-272138ee06c2)"
+      },
+      {
+        "id": "NODE-REFUSAL-RAW-LOGS",
+        "epistemic_status": "DOCUMENTED_FACT",
+        "summary": "Refusal in 6387/Out (confirmed in 6647/Out) to disclose detailed technical logs outside an authorized state body request under Law No. 202/2017 Art. 96-97"
+      }
+    ],
+    "attachments": [
+      {
+        "id": "NODE-ATT-ASP-SN2026003728",
+        "type": "APPLICATION_NODE",
+        "epistemic_status": "DOCUMENTED_FACT",
+        "sha256": "PENDING_RAW_BYTES_SHA256",
+        "document_number": "SN2026003728",
+        "issue_date": "2026-11-09",
+        "idnp": "2000001159655",
+        "name_change": "MACERET ALEXEI -> MACHERET ALEXEI"
+      },
+      {
+        "id": "NODE-ATT-GWALLET-897F361C",
+        "type": "APPLICATION_NODE",
+        "epistemic_status": "DOCUMENTED_FACT",
+        "sha256": "PENDING_RAW_BYTES_SHA256",
+        "transaction_id": "897f361c-3948-4d28-80d8-272138ee06c2",
+        "merchant": "ClarityCheck",
+        "amount": "0.50 USD",
+        "timestamp_local": "2026-04-06T00:11:00"
+      },
+      {
+        "id": "NODE-ATT-FINCOMPAY-SMS-SCREENSHOTS",
+        "type": "APPLICATION_NODE",
+        "epistemic_status": "DOCUMENTED_FACT",
+        "sha256": "PENDING_RAW_BYTES_SHA256",
+        "sources": ["SMS", "FinComPay"]
+      },
+      {
+        "id": "NODE-ATT-STMT-CARD-5929",
+        "type": "APPLICATION_NODE",
+        "epistemic_status": "DOCUMENTED_FACT",
+        "sha256": "PENDING_RAW_BYTES_SHA256",
+        "card_mask": "5100xxxxxxxx5929",
+        "period": "2026-02-01..2026-04-28",
+        "statement_date": "2026-04-28"
+      }
+    ],
+    "vectors_and_models": [
+      {
+        "id": "MOD-ALGO-DEFAULT-01",
+        "epistemic_status": "ANALYTICAL_HYPOTHESIS_AND_MODEL"
+      },
+      {
+        "id": "VEC-53-DEFAULT-VS-CONCEALMENT",
+        "epistemic_status": "ANALYTICAL_HYPOTHESIS_AND_MODEL"
+      },
+      {
+        "id": "VEC-64-EVIDENTIARY-CONVERGENCE",
+        "epistemic_status": "ANALYTICAL_HYPOTHESIS_AND_MODEL"
+      },
+      {
+        "id": "VEC-65-CHRONOLOGY-AND-TOKEN-PROVENANCE",
+        "epistemic_status": "ANALYTICAL_HYPOTHESIS_AND_MODEL"
+      },
+      {
+        "id": "VEC-66-SETTLEMENT-RAIL-AND-TARGET-0604",
+        "epistemic_status": "ANALYTICAL_HYPOTHESIS_AND_MODEL"
+      },
+      {
+        "id": "VEC-67-DISPLAY-VS-LEDGER-INTEGRITY",
+        "epistemic_status": "ANALYTICAL_HYPOTHESIS_AND_MODEL"
+      },
+      {
+        "id": "VEC-68-NON-DISCLOSURE-AND-PRESERVATION-DUTY",
+        "epistemic_status": "ANALYTICAL_HYPOTHESIS_AND_MODEL"
+      }
+    ],
+    "procedural_actions": [
+      {
+        "id": "NODE-DEMERS-PRESERVATION-AND-DISCLOSURE-001",
+        "type": "ACTION_OR_DEMAND_NODE",
+        "epistemic_status": "ANALYTICAL_HYPOTHESIS_AND_MODEL",
+        "scope_period": "2026-04-01..2026-04-28",
+        "settlement_window": "2026-04-02..2026-04-07"
+      }
+    ]
+  },
+  "edges": [
+    {"id": "EDG-07", "epistemic_status": "ANALYTICAL_HYPOTHESIS_AND_MODEL"},
+    {"id": "EDG-08", "from": ["EVID-CLAIM-FCB-10809-20261201"], "to": ["NODE-DISCREP-25M-DISPLAY"], "epistemic_status": "DOCUMENTED_FACT"},
+    {"id": "EDG-09", "from": ["EVID-CLAIM-FCB-10809-20261201"], "to": ["NODE-DISCREP-CARD-5929-6089-0430"], "epistemic_status": "DOCUMENTED_FACT"},
+    {"id": "EDG-10", "from": ["EVID-BANK-6387", "EVID-BANK-6647"], "to": ["NODE-REFUSAL-RAW-LOGS", "EDG-07"], "epistemic_status": "ANALYTICAL_HYPOTHESIS_AND_MODEL"},
+    {"id": "EDG-11", "from": ["VEC-53-DEFAULT-VS-CONCEALMENT"], "to": ["VEC-64-EVIDENTIARY-CONVERGENCE"], "epistemic_status": "ANALYTICAL_HYPOTHESIS_AND_MODEL"},
+    {"id": "EDG-12", "from": ["EVID-CLAIM-FCB-10809-20261201", "NODE-DISCREP-CARD-5929-6089-0430"], "to": ["VEC-65-CHRONOLOGY-AND-TOKEN-PROVENANCE"], "epistemic_status": "ANALYTICAL_HYPOTHESIS_AND_MODEL"},
+    {"id": "EDG-13", "from": ["EVID-CLAIM-FCB-10809-20261201"], "to": ["VEC-66-SETTLEMENT-RAIL-AND-TARGET-0604"], "epistemic_status": "ANALYTICAL_HYPOTHESIS_AND_MODEL"},
+    {"id": "EDG-14", "from": ["NODE-DISCREP-25M-DISPLAY", "EVID-BANK-6387", "EVID-BANK-6647"], "to": ["VEC-67-DISPLAY-VS-LEDGER-INTEGRITY"], "epistemic_status": "ANALYTICAL_HYPOTHESIS_AND_MODEL"},
+    {"id": "EDG-15", "from": ["NODE-REFUSAL-RAW-LOGS", "EVID-CLAIM-FCB-10809-20261201"], "to": ["VEC-68-NON-DISCLOSURE-AND-PRESERVATION-DUTY"], "epistemic_status": "ANALYTICAL_HYPOTHESIS_AND_MODEL"},
+    {"id": "EDG-16", "from": ["NODE-ATT-ASP-SN2026003728"], "to": ["EVID-CLAIM-FCB-10809-20261201"], "epistemic_status": "DOCUMENTED_FACT"},
+    {"id": "EDG-17", "from": ["NODE-ATT-GWALLET-897F361C"], "to": ["NODE-DISCREP-CARD-5929-6089-0430"], "epistemic_status": "DOCUMENTED_FACT"},
+    {"id": "EDG-18", "from": ["NODE-ATT-FINCOMPAY-SMS-SCREENSHOTS"], "to": ["NODE-DISCREP-25M-DISPLAY", "NODE-DISCREP-CARD-5929-6089-0430"], "epistemic_status": "DOCUMENTED_FACT"},
+    {"id": "EDG-19", "from": ["NODE-ATT-STMT-CARD-5929"], "to": ["NODE-DISCREP-CARD-5929-6089-0430", "NODE-DISCREP-25M-DISPLAY"], "epistemic_status": "DOCUMENTED_FACT"},
+    {"id": "EDG-20", "from": ["NODE-REFUSAL-RAW-LOGS", "VEC-68-NON-DISCLOSURE-AND-PRESERVATION-DUTY"], "to": ["NODE-DEMERS-PRESERVATION-AND-DISCLOSURE-001"], "epistemic_status": "ANALYTICAL_HYPOTHESIS_AND_MODEL"},
+    {"id": "EDG-21", "from": ["NODE-DISCREP-25M-DISPLAY", "NODE-DISCREP-CARD-5929-6089-0430", "VEC-65-CHRONOLOGY-AND-TOKEN-PROVENANCE", "VEC-66-SETTLEMENT-RAIL-AND-TARGET-0604", "VEC-67-DISPLAY-VS-LEDGER-INTEGRITY"], "to": ["NODE-DEMERS-PRESERVATION-AND-DISCLOSURE-001"], "epistemic_status": "ANALYTICAL_HYPOTHESIS_AND_MODEL"}
+  ]
+}
