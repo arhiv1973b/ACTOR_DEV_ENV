@@ -1,3 +1,4 @@
+# -*- coding: utf-8 -*-
 from sentence_transformers import SentenceTransformer, util
 import json
 

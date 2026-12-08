@@ -541,7 +541,7 @@ def main(argv: list[str]) -> int:
         instance_paths,
         schema_path,
         require_canonical=require_canonical,
-        fix_canonical_dir=fix_canonical_dir,
+        fix_canonical_dir=fix_dir,
     )
 
     if out_path is not None:

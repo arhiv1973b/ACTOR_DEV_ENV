@@ -1,3 +1,4 @@
+# -*- coding: utf-8 -*-
 # ingest_evidence.py
 import os
 import shutil

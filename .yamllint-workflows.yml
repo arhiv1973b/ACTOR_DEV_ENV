@@ -1,0 +1,73 @@
+extends: default
+
+rules:
+  indentation:
+    spaces: 2
+    indent-sequences: consistent
+    check-multi-line-strings: false
+
+  line-length:
+    max: 140
+    level: error
+    allow-non-breakable-inline-mappings: true
+    allow-non-breakable-words: true
+
+  key-duplicates:
+    level: error
+
+  trailing-spaces:
+    level: error
+
+  new-line-at-end-of-file:
+    level: error
+
+  empty-lines:
+    max: 1
+    max-start: 0
+    max-end: 1
+
+  comments:
+    min-spaces-from-content: 1
+
+  comments-indentation:
+    level: warning
+
+  colons:
+    max-spaces-before: 0
+    max-spaces-after: 1
+
+  commas:
+    max-spaces-before: 0
+    min-spaces-after: 1
+
+  hyphens:
+    max-spaces-after: 1
+
+  brackets:
+    min-spaces-inside: 0
+    max-spaces-inside: 0
+
+  braces:
+    min-spaces-inside: 0
+    max-spaces-inside: 1
+
+  empty-values:
+    forbid-in-flow-mappings: true
+    forbid-in-block-mappings: false
+
+  document-start:
+    present: false
+
+  document-end:
+    present: false
+
+  # КРИТИЧНО ДЛЯ GITHUB ACTIONS: отключает проверку truthy для ключей,
+  # чтобы 'on:' не интерпретировался как 'true'.
+  truthy:
+    check-keys: false
+
+ignore: |
+  .git/
+  .venv/
+  venv/
+  node_modules/

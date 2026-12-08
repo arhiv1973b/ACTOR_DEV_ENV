@@ -1,3 +1,4 @@
+# -*- coding: utf-8 -*-
 #!/usr/bin/env python3
 """
 Jus Cogens Dossier & Judicial Decision Evaluation Engine

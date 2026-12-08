@@ -1,4 +1,5 @@
-﻿from mcp_drive_indexer import DatabaseManager
+# -*- coding: utf-8 -*-
+from mcp_drive_indexer import DatabaseManager
 
 db = DatabaseManager("drive_index.db")
 with db.get_connection() as conn:

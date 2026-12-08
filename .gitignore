@@ -75,3 +75,5 @@ evidence-vault/*.jpg
 evidence-vault-tmp/
 *.lock
 *.corrupt 
+
+.vercel

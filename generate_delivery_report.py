@@ -1,3 +1,4 @@
+# -*- coding: utf-8 -*-
 #!/usr/bin/env python3
 """
 DELIVERY STATUS REPORT & EVIDENCE COMPILER

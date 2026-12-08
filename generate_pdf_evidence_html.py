@@ -137,7 +137,7 @@ Directo interimar: Stela PÎNZARU.
   </ul>
 
   <div class="footer">
-    <p><strong>A©TOR_KEY="# [⚖ A©tor Declaration]"</strong></p>
+    <p><strong>ACTOR_KEY="# [⚖ A©tor Declaration]"</strong></p>
     <p>Канонический депозитарий: <code>ACTOR_DEV_ENV</code> | Merkle Root: <code>CFC9a2465bde77</code></p>
   </div>
 </div>

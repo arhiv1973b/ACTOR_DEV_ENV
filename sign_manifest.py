@@ -1,3 +1,4 @@
+# -*- coding: utf-8 -*-
 import pathlib
 from cryptography.hazmat.primitives import serialization
 

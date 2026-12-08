@@ -1,3 +1,4 @@
+# -*- coding: utf-8 -*-
 # file_clerk_agent.py
 import os
 from flask import Flask, request, jsonify

@@ -1,3 +1,4 @@
+# -*- coding: utf-8 -*-
 import pydicom
 import nibabel as nib
 import numpy as np

@@ -1,3 +1,4 @@
+# -*- coding: utf-8 -*-
 # mcp_monitor.py
 """Advanced MCP monitor with heartbeat tracking, restart limits, and config validation.
 

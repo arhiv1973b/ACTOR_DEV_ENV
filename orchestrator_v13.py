@@ -1,3 +1,4 @@
+# -*- coding: utf-8 -*-
 # orchestrator_v13.py – A©t0r CORE ORCHESTRATOR v13
 # Универсальные веса (Universal Weights) – локальный MCP‑сервер.
 # Этот скрипт создаёт TCP‑сервер (AF_INET) на localhost:5000 и принимает

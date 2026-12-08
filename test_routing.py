@@ -1,3 +1,4 @@
+# -*- coding: utf-8 -*-
 from gemini_router import AliasRouter
 import os
 

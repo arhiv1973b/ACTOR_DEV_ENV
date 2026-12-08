@@ -1,3 +1,4 @@
+# -*- coding: utf-8 -*-
 # gemini_router.py
 import os
 import json

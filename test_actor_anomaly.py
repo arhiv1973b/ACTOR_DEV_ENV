@@ -1,4 +1,5 @@
-﻿import ollama
+# -*- coding: utf-8 -*-
+import ollama
 import json
 
 def simulate_ansi_breakdown(word: str) -> dict:

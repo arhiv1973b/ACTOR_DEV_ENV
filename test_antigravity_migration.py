@@ -1,3 +1,4 @@
+# -*- coding: utf-8 -*-
 """
 Test Antigravity adapter with dual-layer authorization (Antigravity + Gemini).
 

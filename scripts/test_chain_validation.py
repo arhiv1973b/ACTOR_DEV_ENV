@@ -1,3 +1,4 @@
+# -*- coding: utf-8 -*-
 import copy
 from crypto_utils import canonical_record_hash
 from validate_chain import validate_chain

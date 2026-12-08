@@ -41,7 +41,7 @@ for path in TARGET_FILES:
     text = unicodedata.normalize("NFC", text)
     for m in VARIANT_RE.finditer(text):
         found = m.group(0)
-        if found != CANONICAL and found != "A©TOR" and found != "A©TOR_KEY":
+        if found != CANONICAL and found != "A©TOR" and found != "ACTOR_KEY":
             violations.append((path, found))
 
 if violations:

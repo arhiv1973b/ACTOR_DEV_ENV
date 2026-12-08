@@ -1,16 +1,16 @@
 {
   "url": "https://share.gemini.google/LR2ljxn55vBY",
   "title": "‎Gemini - direct access to Google AI",
-  "html_length": 1791928,
-  "body_length": 31812,
-  "request_count": 89,
-  "response_count": 89,
-  "network_count": 42,
+  "html_length": 1866458,
+  "body_length": 34198,
+  "request_count": 95,
+  "response_count": 95,
+  "network_count": 46,
   "candidate_script_count": 7,
   "candidateScripts": [
     {
       "index": 2,
-      "length": 145861
+      "length": 150941
     },
     {
       "index": 5,
@@ -18,22 +18,22 @@
     },
     {
       "index": 6,
-      "length": 21411
+      "length": 21475
     },
     {
       "index": 7,
       "length": 112
     },
     {
-      "index": 10,
-      "length": 48644
+      "index": 9,
+      "length": 54158
     },
     {
-      "index": 11,
+      "index": 10,
       "length": 385
     },
     {
-      "index": 15,
+      "index": 14,
       "length": 2295
     }
   ],

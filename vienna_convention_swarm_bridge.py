@@ -1,3 +1,4 @@
+# -*- coding: utf-8 -*-
 #!/usr/init/env python3
 """
 Vienna Convention & Swarm Bridge (vienna_convention_swarm_bridge.py)

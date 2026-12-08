@@ -1,31 +1,27 @@
 {
-  "name": "actor_dev_env",
+  "name": "actor-dev-env",
   "version": "1.0.0",
-  "description": "Эта система создана как вычислительный барьер против процедурного обнуления фактов. Верховенство факта обеспечено неизменяемым реестром (Append-only) и математическим инвариантом L0.",
-  "main": "app.js",
-  "directories": {
-    "doc": "docs"
-  },
+  "description": "Sign in with Vercel Next.js App Router integration",
+  "private": true,
   "scripts": {
+    "dev": "next dev",
+    "build": "NODE_OPTIONS='--max-old-space-size=4096' next build",
+    "start": "next start",
     "test": "echo \"Error: no test specified\" && exit 1"
   },
-  "repository": {
-    "type": "git",
-    "url": "git+https://github.com/arhiv1973b/ACTOR_DEV_ENV.git"
-  },
-  "keywords": [],
-  "author": "",
-  "license": "ISC",
-  "type": "commonjs",
-  "bugs": {
-    "url": "https://github.com/arhiv1973b/ACTOR_DEV_ENV/issues"
-  },
-  "homepage": "https://github.com/arhiv1973b/ACTOR_DEV_ENV#readme",
   "dependencies": {
     "@modelcontextprotocol/sdk": "^1.32.1",
     "cheerio": "^1.2.0",
     "jsdom": "^29.1.1",
+    "next": "^15.1.0",
     "playwright": "^1.64.1",
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0",
     "zod": "^4.6.7"
+  },
+  "devDependencies": {
+    "@types/node": "^20.17.6",
+    "@types/react": "^19.0.0",
+    "typescript": "^5.7.3"
   }
 }

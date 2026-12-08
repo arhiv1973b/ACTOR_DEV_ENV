@@ -1,0 +1,133 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://ti-ula.local/schemas/verified-sha256-link-index.schema.json",
+  "title": "TI-ULA Verified SHA-256 Link Index",
+  "type": "object",
+  "required": [
+    "schema_version",
+    "case_id",
+    "graph_id",
+    "parent_commit",
+    "encoding",
+    "entries"
+  ],
+  "additionalProperties": false,
+  "properties": {
+    "schema_version": {
+      "type": "string",
+      "const": "1.0.0"
+    },
+    "case_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "graph_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "parent_commit": {
+      "type": "string",
+      "pattern": "^[0-9a-f]{7,64}$"
+    },
+    "encoding": {
+      "type": "string",
+      "const": "UTF-8-no-BOM"
+    },
+    "entries": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/HashLinkEntry"
+      }
+    }
+  },
+  "$defs": {
+    "HashLinkEntry": {
+      "type": "object",
+      "required": [
+        "sha256",
+        "byte_size",
+        "verification_status",
+        "node_id",
+        "file_path",
+        "target_url"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "sha256": {
+          "type": "string",
+          "pattern": "^[0-9a-f]{64}$"
+        },
+        "byte_size": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "verification_status": {
+          "type": "string",
+          "enum": [
+            "VERIFIED_RAW_BYTES_SHA256",
+            "PENDING_RAW_BYTES_SHA256"
+          ]
+        },
+        "node_id": {
+          "type": "string",
+          "pattern": "^(NODE|EVID|FACT)-[A-Za-z0-9_.-]+$"
+        },
+        "edge_ids": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "pattern": "^EDG-[A-Za-z0-9_.-]+$"
+          },
+          "default": []
+        },
+        "file_path": {
+          "type": "string",
+          "minLength": 1
+        },
+        "target_url": {
+          "type": ["string", "null"],
+          "format": "uri-reference"
+        },
+        "link_kind": {
+          "type": ["string", "null"],
+          "enum": [
+            "local_viewer",
+            "github_blob",
+            "ipfs_gateway",
+            "doi_archive",
+            null
+          ]
+        },
+        "notes_fact_only": {
+          "type": "string"
+        }
+      },
+      "allOf": [
+        {
+          "if": {
+            "properties": {
+              "verification_status": {
+                "const": "VERIFIED_RAW_BYTES_SHA256"
+              }
+            }
+          },
+          "then": {
+            "properties": {
+              "target_url": {
+                "type": "string",
+                "minLength": 1
+              }
+            }
+          },
+          "else": {
+            "properties": {
+              "target_url": {
+                "type": ["null"]
+              }
+            }
+          }
+        }
+      ]
+    }
+  }
+}

@@ -1,3 +1,4 @@
+# -*- coding: utf-8 -*-
 # vclt_legal_api.py
 """Simple legal API for VCLT articles.
 Provides a function `get_article_text(article_number)` that reads the JSON index

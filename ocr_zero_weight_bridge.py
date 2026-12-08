@@ -1,3 +1,4 @@
+# -*- coding: utf-8 -*-
 # ocr_zero_weight_bridge.py
 import os, json, hashlib, re
 from pathlib import Path

@@ -1,3 +1,4 @@
+# -*- coding: utf-8 -*-
 import sys
 # Принудительно подключаем здоровые библиотеки из C:\Python314
 sys.path.insert(0, r"C:\Python314\Lib\site-packages")

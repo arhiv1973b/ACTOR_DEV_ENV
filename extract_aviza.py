@@ -1,3 +1,4 @@
+# -*- coding: utf-8 -*-
 import os
 
 pdf_path = r"H:\Загрузки\Aviza..pdf"

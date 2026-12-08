@@ -1,3 +1,4 @@
+# -*- coding: utf-8 -*-
 import sys, time, argparse, hashlib, json, os, shutil
 from watchdog.observers import Observer
 from watchdog.events import FileSystemEventHandler

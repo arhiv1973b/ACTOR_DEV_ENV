@@ -1,3 +1,4 @@
+# -*- coding: utf-8 -*-
 # orchestrator.py
 """
 Orchestrator for the Dual‑Resilience workflow.

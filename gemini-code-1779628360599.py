@@ -1,3 +1,4 @@
+# -*- coding: utf-8 -*-
 # A©tor_Financial_Evidence_Miner.py v15.2
 # Модификация: Поиск "событий блокировки" (Theft/Donation Events)
 import sqlite3

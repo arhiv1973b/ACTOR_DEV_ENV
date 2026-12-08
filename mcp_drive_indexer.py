@@ -1,3 +1,4 @@
+# -*- coding: utf-8 -*-
 #!/usr/bin/env python3
 r"""
 MCP Drive Indexer & Local LLM Orchestrator (Extended with Lazy Hashing, Retry Policy & Multilingual Support)

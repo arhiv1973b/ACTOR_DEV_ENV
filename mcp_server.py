@@ -1,3 +1,4 @@
+# -*- coding: utf-8 -*-
 import json, os, logging
 from mcp.server.fastmcp import FastMCP
 from model_orchestrator import ModelOrchestrator

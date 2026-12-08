@@ -1,3 +1,4 @@
+# -*- coding: utf-8 -*-
 #!/usr/bin/env python3
 """
 Progress Trend Visualizer for MCP Drive Indexer Pipeline

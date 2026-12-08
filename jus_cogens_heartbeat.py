@@ -1,3 +1,4 @@
+# -*- coding: utf-8 -*-
 #!/usr/bin/env python3
 """
 Jus Cogens Heartbeat Miner (Proof-of-Integrity Daemon with Air-Gapped Resilience)

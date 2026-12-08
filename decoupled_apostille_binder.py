@@ -1,3 +1,4 @@
+# -*- coding: utf-8 -*-
 import fitz  # PyMuPDF
 import cv2
 import numpy as np

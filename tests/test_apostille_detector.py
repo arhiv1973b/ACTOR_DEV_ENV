@@ -1,3 +1,4 @@
+# -*- coding: utf-8 -*-
 import pytest
 from actor.ocr_utils import (
     detect_document_type,

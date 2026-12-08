@@ -49,6 +49,19 @@ function Check-MCPServers {
         if ($disconnected) {
             Log-Step "Found disconnected MCP servers!" "Warning"
             $script:report += "Disconnected servers found."
+            if ($AutoRepair) {
+                Log-Step "Attempting Auto-Repair: Reconnecting MCP servers..." "Info"
+                & gemini mcp reconnect 2>&1 | Out-Null
+                Start-Sleep -Seconds 3
+                $mcpListRetry = & gemini mcp list 2>&1
+                if ($mcpListRetry | Select-String "Disconnected") {
+                    Log-Step "Auto-Repair failed to reconnect all MCP servers." "Error"
+                    return $false
+                } else {
+                    Log-Step "Auto-Repair successfully reconnected MCP servers." "Success"
+                    return $true
+                }
+            }
             return $false
         } else {
             Log-Step "All MCP servers appear connected." "Success"
@@ -58,6 +71,10 @@ function Check-MCPServers {
     catch {
         Log-Step "Error retrieving MCP list: $_" "Error"
         $script:report += "Error: $_"
+        if ($AutoRepair) {
+            Log-Step "Attempting Auto-Repair: Restarting gemini MCP service..." "Info"
+            & gemini mcp restart 2>&1 | Out-Null
+        }
         return $false
     }
 }
@@ -71,6 +88,11 @@ function Check-Containers {
         if ($containers -match "Cannot connect to Docker daemon") {
             Log-Step "Docker daemon not running!" "Error"
             $script:report += "Docker daemon is not running."
+            if ($AutoRepair) {
+                Log-Step "Auto-Repair: Attempting to start Docker daemon / service..." "Info"
+                Start-Service com.docker.service -ErrorAction SilentlyContinue
+                Start-Sleep -Seconds 5
+            }
             return $false
         }
         Log-Step "Docker containers retrieved." "Success"
@@ -81,6 +103,7 @@ function Check-Containers {
         Log-Step "Running containers: $runningCount" "Info"
         return $true
     }
+    catch {
     catch {
         Log-Step "Error retrieving containers: $_" "Error"
         $script:report += "Error: $_"

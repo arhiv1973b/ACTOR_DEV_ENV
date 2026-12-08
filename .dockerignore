@@ -1,0 +1,17 @@
+# Ignore everything by default
+*
+
+# Allow only necessary files and directories
+!Dockerfile
+!requirements.txt
+!requirements/
+!workflows/
+!migrations/
+!migrate.py
+!registry/
+!src/
+!docker/
+!docker-compose.yml
+!apostille_registry_working_18.signed_3.pdf
+!certs/
+!scripts/

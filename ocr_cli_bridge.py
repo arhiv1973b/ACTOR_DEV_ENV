@@ -1,3 +1,4 @@
+# -*- coding: utf-8 -*-
 # ocr_cli_bridge.py
 # A©tor_KEY="# [⚖ A©tor Declaration]"
 # Thin scan → raw-with-errors → process_ocr_to_udhr_pointer

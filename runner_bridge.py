@@ -1,3 +1,4 @@
+# -*- coding: utf-8 -*-
 #!/usr/bin/env python3
 """Подпроцессный ранер с декодированием UTF-8 и таймаутами для RollbackFSM."""
 

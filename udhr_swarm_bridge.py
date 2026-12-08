@@ -1,3 +1,4 @@
+# -*- coding: utf-8 -*-
 #!/usr/bin/env python3
 """
 UDHR 1948 & Swarm Bridge (udhr_swarm_bridge.py)

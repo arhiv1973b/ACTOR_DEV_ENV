@@ -1,0 +1,49 @@
+{
+  "schema_version": "1.0.0",
+  "case_id": "CASE-MACHERET-1997-2026",
+  "graph_id": "NP-INV-JUSCOGENS-DEFAULT-TO-CONCEALMENT-001",
+  "parent_commit": "cedb2d6afdb87d7d6f08ae78e548afe304a48ecb",
+  "encoding": "UTF-8-no-BOM",
+  "entries": [
+    {
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "byte_size": 0,
+      "verification_status": "VERIFIED_RAW_BYTES_SHA256",
+      "node_id": "EVID-CASE-1-568-98",
+      "edge_ids": [
+        "EDG-001",
+        "EDG-002"
+      ],
+      "file_path": "evidence/empty_marker.bin",
+      "target_url": "viewer.html?sha256=e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "link_kind": "local_viewer",
+      "notes_fact_only": "Верифицированный пустой маркерный файл (0 байт) для проверки отображения активной ссылки в hash_link_viewer.html."
+    },
+    {
+      "sha256": "ba7816bf8f01cfea414140de5dae2223b00361a396177a9cb410ff61f20015ad",
+      "byte_size": 3,
+      "verification_status": "VERIFIED_RAW_BYTES_SHA256",
+      "node_id": "FACT-1997-08-18-01",
+      "edge_ids": [
+        "EDG-002"
+      ],
+      "file_path": "evidence/abc_sample.bin",
+      "target_url": "https://github.com/arhiv1973b/TIULA-A-tor/blob/main/evidence/abc_sample.bin",
+      "link_kind": "github_blob",
+      "notes_fact_only": "Верифицированная запись (3 байта, 'abc') с внешним целевым URL типа github_blob."
+    },
+    {
+      "sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+      "byte_size": 0,
+      "verification_status": "PENDING_RAW_BYTES_SHA256",
+      "node_id": "NODE-PENDING-AUDIT-01",
+      "edge_ids": [
+        "EDG-003"
+      ],
+      "file_path": "evidence/pending_artifact.pdf",
+      "target_url": null,
+      "link_kind": null,
+      "notes_fact_only": "Ожидающая запись: проверка сырых байтов ещё не выполнена, target_url строго null и неактивна в просмотрщике."
+    }
+  ]
+}

@@ -1,3 +1,4 @@
+# -*- coding: utf-8 -*-
 import json, pathlib, sys
 from vclt_legal_api import get_article_text
 

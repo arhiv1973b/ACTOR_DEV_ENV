@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <title>TI-ULA Verified SHA-256 Link Index Viewer</title>
+    <style>
+        body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; margin: 2rem; background: #f8fafc; color: #1e293b; }
+        h1 { font-size: 1.5rem; margin-bottom: 0.5rem; }
+        .meta { background: #e2e8f0; padding: 1rem; border-radius: 0.5rem; margin-bottom: 1.5rem; font-size: 0.9rem; }
+        .meta span { margin-right: 1.5rem; }
+        table { width: 100%; border-collapse: collapse; background: #ffffff; border-radius: 0.5rem; overflow: hidden; box-shadow: 0 1px 3px rgba(0,0,0,0.1); }
+        th, td { padding: 0.75rem 1rem; text-align: left; border-bottom: 1px solid #e2e8f0; font-size: 0.9rem; }
+        th { background: #f1f5f9; font-weight: 600; }
+        tr:hover { background: #f8fafc; }
+        code { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; font-size: 0.85rem; background: #f1f5f9; padding: 0.2rem 0.4rem; border-radius: 0.25rem; }
+        .verified { color: #059669; font-weight: 600; }
+        .pending { color: #d97706; font-weight: 600; }
+        .highlight { background: #fef08a !important; }
+        .error { color: #dc2626; font-weight: 600; padding: 2rem; background: #fee2e2; border-radius: 0.5rem; }
+    </style>
+</head>
+<body>
+    <h1>TI-ULA Verified SHA-256 Link Index Viewer</h1>
+    <div id="meta" class="meta">Загрузка манифеста...</div>
+    <div id="content">
+        <table id="index-table">
+            <thead>
+                <tr>
+                    <th>Node ID</th>
+                    <th>File Path</th>
+                    <th>Status</th>
+                    <th>SHA-256 (Target Link)</th>
+                    <th>Size (Bytes)</th>
+                    <th>Notes</th>
+                </tr>
+            </thead>
+            <tbody id="table-body">
+            </tbody>
+        </table>
+    </div>
+
+    <script>
+        async function initViewer() {
+            try {
+                const urlParams = new URLSearchParams(window.location.search);
+                const indexPath = urlParams.get('index') || 'hash_link_index.json';
+                const targetSha = urlParams.get('sha256');
+
+                const response = await fetch(indexPath);
+                if (!response.ok) throw new Error(`HTTP error! status: ${response.status} for ${indexPath}`);
+                const data = await response.json();
+
+                document.getElementById('meta').innerHTML = `
+                    <span><strong>Source:</strong> <code>${indexPath}</code></span>
+                    <span><strong>Case:</strong> ${data.case_id}</span>
+                    <span><strong>Graph:</strong> ${data.graph_id}</span>
+                    <span><strong>Commit:</strong> <code>${data.parent_commit}</code></span>
+                `;
+
+                const tbody = document.getElementById('table-body');
+                tbody.innerHTML = '';
+
+                data.entries.forEach(entry => {
+                    const tr = document.createElement('tr');
+                    const isTarget = targetSha && entry.sha256 === targetSha;
+                    if (isTarget) tr.classList.add('highlight');
+
+                    let shaCell = '';
+                    if (entry.verification_status === 'VERIFIED_RAW_BYTES_SHA256' && entry.target_url) {
+                        shaCell = `<a href="${entry.target_url}" title="Открыть объект" target="_blank"><code>${entry.sha256}</code></a>`;
+                    } else {
+                        shaCell = `<code>${entry.sha256}</code> <span class="pending">(неактивен)</span>`;
+                    }
+
+                    const statusClass = entry.verification_status === 'VERIFIED_RAW_BYTES_SHA256' ? 'verified' : 'pending';
+
+                    tr.innerHTML = `
+                        <td><code>${entry.node_id}</code></td>
+                        <td><code>${entry.file_path}</code></td>
+                        <td><span class="${statusClass}">${entry.verification_status}</span></td>
+                        <td>${shaCell}</td>
+                        <td>${entry.byte_size}</td>
+                        <td>${entry.notes_fact_only || ''}</td>
+                    `;
+                    tbody.appendChild(tr);
+                });
+            } catch (err) {
+                document.getElementById('content').innerHTML = `<div class="error">Ошибка загрузки индекса: ${err.message}</div>`;
+                document.getElementById('meta').innerHTML = '<strong>Ошибка</strong>';
+            }
+        }
+        initViewer();
+    </script>
+</body>
+</html>

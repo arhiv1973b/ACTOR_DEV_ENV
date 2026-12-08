@@ -1,3 +1,4 @@
+# -*- coding: utf-8 -*-
 #!/usr/bin/env python3
 """
 UNCAT 1984 Kernel & Multilingual Harmonizer / DAG Integrator

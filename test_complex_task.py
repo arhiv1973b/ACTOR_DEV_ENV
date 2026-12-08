@@ -1,4 +1,5 @@
-﻿import actor_agent_core
+# -*- coding: utf-8 -*-
+import actor_agent_core
 
 complex_prompt = """
 [ВВОДНЫЕ ДАННЫЕ]

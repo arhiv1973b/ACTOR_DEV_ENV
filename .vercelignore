@@ -1,0 +1,7 @@
+*
+!app/**
+!package.json
+!package-lock.json
+!tsconfig.json
+!vercel.json
+!.env*

@@ -1,3 +1,4 @@
+# -*- coding: utf-8 -*-
 #!/usr/bin/env python3
 """
 Build Entity Graph & Finalize State (build_entity_graph_finalize.py)

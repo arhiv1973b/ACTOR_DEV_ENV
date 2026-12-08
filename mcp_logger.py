@@ -1,3 +1,4 @@
+# -*- coding: utf-8 -*-
 # mcp_logger.py
 """Simple logger for MCP server.
 

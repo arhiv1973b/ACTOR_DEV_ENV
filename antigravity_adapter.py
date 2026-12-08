@@ -1,3 +1,4 @@
+# -*- coding: utf-8 -*-
 """
 Antigravity CLI Adapter Layer with Multi-Backend Fallback
 Abstracts 'agy' CLI calls for TI-ULA model orchestration.

@@ -1,3 +1,4 @@
+# -*- coding: utf-8 -*-
 import os
 import fnmatch
 from datetime import datetime

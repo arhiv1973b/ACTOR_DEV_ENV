@@ -1,3 +1,4 @@
+# -*- coding: utf-8 -*-
 #!/usr/bin/env python3
 """
 TI-ULA Manifest Generator with A©tor_KEY Integration

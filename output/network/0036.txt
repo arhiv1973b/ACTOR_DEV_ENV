@@ -1,4 +1,12 @@
-URL: https://www.google-analytics.com/g/collect?v=2&tid=G-WC57KJ50ZZ&gtm=45je6b31v9134258191z89113054662za20gzb9113054662zd9113054662xf1&_p=1793888173122&gcd=13l3l3l3l1l1&npa=0&dma=0&_eu=EA&cid=856105425.1793888176&frm=0&ir=1&ngs=1&pscdl=noapi&rcb=3&sr=1920x1080&uaa=x86&uab=64&uafvl=Not%253AA-Brand%3B8.0.0.0%7CChromium%3B156.0.8078.4%7CHeadlessChrome%3B156.0.8078.4&uam=&uamb=0&uap=Windows&uapv=19.0.0&uaw=0&ul=ru&_s=1&tag_exp=115616985~115938465~115938469~118897920~118897930~120213116~120385422~120412526~120420414~120469145~120469153~121246026~121246034~123814183&dl=https%3A%2F%2Fgemini.google-b197145817.com%2Fshare%2F&sid=1793888175&sct=1&seg=0&dt=%E2%80%8EGemini%20-%20direct%20access%20to%20Google%20AI&en=page_view&_fv=1&_nsi=1&_ss=1&ep.page_locale=default&ep.user_agent=Mozilla%2F5.0%20(Windows%20NT%2010.0%3B%20Win64%3B%20x64)%20AppleWebKit%2F537.36%20(KHTML%2C%20like%20Gecko)%20HeadlessChrome%2F156.0.8078.4%20Safari%2F537.36&ep.is_eea=false&ep.user_onboarding_status=unauthenticated&ep.percent_scrolled=0&ep.scroll_increment=0&ep.scroll_instance=1&up.signed_in=no&up.is_u18=no&tfd=6236
-STATUS: 204
-CONTENT_TYPE: text/plain
+URL: https://gemini.gstatic.com/_/mss/boq-gemini-web-uiserver/_/js/k=boq-gemini-web-uiserver.BardChatUi.en_US.W-OS7_1mRsc.2018.O/ck=boq-gemini-web-uiserver.BardChatUi.vrdtF7Q9qUc.L.B1.O/am=CN8IgCL2AVjn_8MF_gl0oAEJKAJygiB0AQAAAAAIAQ/d=1/exm=ABELSd,AdpaDf,BenWQc,Bincme,GzXWE,LVUOyb,MGIlxc,NZxDxd,No94jc,QuxHpf,TRJwtb,UE0P2d,Wg2iZc,Z8wCif,_b,fSXoCf,gCv9Fc,mlMvR,o2mxrc,v9r4Te,xqG9Nd/excm=_b/ed=1/br=1/wt=2/ujg=1/rs=AKrAJMovJ-gJ-U498GFu0xMw4V6ELUbl0A/ee=EmZ2Bf:zr1jrb;NJ1rfe:yGfSdd;Pjplud:PoEs9b;QGR0gd:Mlhmy;ScI3Yc:e7Hzgb;USPTDe:samWqd;UYRIEb:HzTAQc;Uvc8o:VDovNc;YIZmRd:A1yn5d;cEt90b:ws9Tlc;dIoSBb:SpsfSb;dowIGb:ebZ3mb;eBAeSb:zbML3c;iFQyKf:vfuNJf;lOO0Vd:OTA3Ae;oGtAuc:sOXFj;qQEoOc:KUM7Z;qddgKe:xQtZb;wR5FRb:siKnQd;yxTchf:KUM7Z/dti=1/m=CK6Z6b?wli=BardChatUi.OdN0xxKvxzQ.mediaIntentWasm.O%3A%3B
+STATUS: 200
+CONTENT_TYPE: text/javascript; charset=UTF-8
 
+"use strict";this.default_BardChatUi=this.default_BardChatUi||{};(function(_){var window=this;
+try{
+_.Lc("CK6Z6b");
+_.s1c=class{transform(a){var b;return(b=_.vB(a))!=null?b:""}};_.s1c.Fa=function(a){return new (a||_.s1c)};_.s1c.Ug=_.jy({name:"turnIdToPublic",type:_.s1c,Lg:!0});
+_.Mc();
+}catch(e){_._DumpException(e)}
+}).call(this,this.default_BardChatUi);
+// Google Inc.

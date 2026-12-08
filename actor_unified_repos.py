@@ -1,3 +1,4 @@
+# -*- coding: utf-8 -*-
 #!/usr/bin/env python3
 """
 actor_unified_repos.py — A©tor / CASE-MACHERET Unified Repository Manager (Python Edition)

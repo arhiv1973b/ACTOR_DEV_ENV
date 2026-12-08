@@ -1,4 +1,5 @@
-﻿import json
+# -*- coding: utf-8 -*-
+import json
 import os
 
 dataset_path = 'H:\\ACTOR_DEV_ENV\\agent_dataset.jsonl'

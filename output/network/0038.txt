@@ -1,10 +1,5 @@
-URL: https://gemini.google.com/_/BardChatUi/data/batchexecute?rpcids=aPya6c&source-path=%2Fshare%2Fa103080d994b&bl=boq_gemini-web-uiserver_20261103.01_p0&f.sid=-664045252460787911&hl=en-US&_reqid=658575&rt=c
+URL: https://linkshortener.pa.clients6.google.com/$rpc/linkshortener.LinkShortenerService/BuildShortLink
 STATUS: 200
-CONTENT_TYPE: application/json; charset=utf-8
+CONTENT_TYPE: application/json+protobuf; charset=UTF-8
 
-)]}'
-
-116
-[["wrb.fr","aPya6c","[false,0,[]]",null,null,null,"generic"],["di",55],["af.httprm",54,"-8509424520929474648",62]]
-25
-[["e",4,null,null,152]]
+["https://share.gemini.google/hrxyke8T6GHk","4b75eb2a-f87f-4c0c-9720-b8036bac45a9"]

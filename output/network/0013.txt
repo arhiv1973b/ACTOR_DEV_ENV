@@ -1,5 +1,4 @@
-URL: https://gemini.google.com/_/bscframe
+URL: https://www.google.com/ccm/collect?rcb=11&frm=0&apvc=1&ae=g&auid=1466563906.1795712864&dt=%E2%80%8EGemini%20-%20direct%20access%20to%20Google%20AI&en=page_view&dl=https%3A%2F%2Fgemini.google.com%2Fshare%2Fa103080d994b%3Fsocial_preview%3Dtrue%26skid%3D7cb98d8b-307b-4711-85d9-2c5e8976eee2&scrsrc=www.googletagmanager.com&rnd=1461082416.1795712864&navt=n&npa=0&ep.ads_data_redaction=0&gtm=45He6bh1v9113054662za200zd9113054662xeaxf1&gcd=13l3l3l3l1l1&dma=0&tag_exp=115938466~115938469~120469145~120469153~121049589~121246026~121246034~123322202&tft=1795712864190&tfd=5109&fmt=8
 STATUS: 200
-CONTENT_TYPE: text/html; charset=utf-8
+CONTENT_TYPE: 
 
-<!DOCTYPE html>

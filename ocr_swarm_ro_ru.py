@@ -1,3 +1,4 @@
+# -*- coding: utf-8 -*-
 # ocr_swarm_ro_ru.py
 # A©tor_KEY="# [⚖ A©tor Declaration]"
 # Swarm OCR: Romanian + Russian via public catalogs / public OCR APIs.

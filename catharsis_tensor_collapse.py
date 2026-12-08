@@ -1,3 +1,4 @@
+# -*- coding: utf-8 -*-
 import os
 import torch
 from sentence_transformers import SentenceTransformer, util

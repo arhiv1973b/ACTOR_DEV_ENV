@@ -1,0 +1,102 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<title>TI-ULA Apostille Fulltext Search</title>
+<style>
+body{font-family:sans-serif;margin:16px;background:#111;color:#eee}
+input,button,label{margin:4px 6px 4px 0;padding:6px 10px}
+.bar{background:#1c1c1c;padding:10px;border-radius:6px;margin-bottom:12px}
+.card{border:1px solid #333;background:#181818;padding:10px;margin:8px 0;border-radius:6px}
+.hw{border-color:#c90;color:#ffd27d}
+pre{white-space:pre-wrap;word-break:break-word;background:#101010;padding:8px;border-radius:4px}
+small{color:#aaa}
+</style>
+</head>
+<body>
+<h2>TI-ULA Apostille Search</h2>
+<div class="bar">
+  <input id="q" type="text" placeholder="Поиск по тексту или ID..." size="32">
+  <label><input id="hwOnly" type="checkbox"> Только ручной/мануальный кандидат</label>
+  <input id="filePick" type="file" accept=".json">
+  <span id="meta"><small>Загрузка ../searchable/apostilles_fulltext.json...</small></span>
+</div>
+<div id="out"></div>
+<script>
+let DATA = null;
+function render() {
+  const q = document.getElementById("q").value.trim().toLowerCase();
+  const hwOnly = document.getElementById("hwOnly").checked;
+  const out = document.getElementById("out");
+  out.replaceChildren();
+  if (!DATA || !Array.isArray(DATA.documents)) return;
+  let hits = 0;
+  for (const doc of DATA.documents) {
+    const pages = doc.pages || [];
+    for (const pg of pages) {
+      const isHw = Boolean(pg.handwritten_candidate || pg.has_manual_candidate || doc.has_manual_candidate);
+      if (hwOnly && !isHw) continue;
+      const txt = String(pg.text || pg.full_text || "");
+      const hay = `${doc.document_id || doc.id || ""} ${doc.pdf || doc.file || ""} ${pg.page || ""} ${txt}`.toLowerCase();
+      if (q && !hay.includes(q)) continue;
+      hits++;
+      const div = document.createElement("div");
+      div.className = "card" + (isHw ? " hw" : "");
+
+      const header = document.createElement("div");
+      const title = document.createElement("b");
+      title.textContent = String(doc.document_id || doc.pdf || "doc");
+      header.appendChild(title);
+      header.appendChild(document.createTextNode(
+        ` — стр. ${pg.page || "?"} ${isHw ? "[MANUAL_CANDIDATE]" : ""}`
+      ));
+      header.appendChild(document.createElement("br"));
+      const sha = document.createElement("small");
+      sha.textContent = `SHA-256 PDF: ${doc.pdf_sha256 || doc.sha256 || "—"}`;
+      header.appendChild(sha);
+      
+      const pre = document.createElement("pre");
+      pre.textContent = txt.slice(0, 1200);
+      
+      div.append(header, pre);
+      out.appendChild(div);
+    }
+  }
+  document.getElementById("meta").textContent = `Найдено страниц: ${hits} | Ключ: ${DATA.declaration_key || DATA["A©TOR_KEY"] || ""}`;
+}
+fetch("../searchable/apostilles_fulltext.json")
+  .then(r => { if (!r.ok) throw new Error("File not found"); return r.json(); })
+  .then(j => { DATA = j; render(); })
+  .catch(e => {
+    const meta = document.getElementById("meta");
+    meta.textContent = "";
+    const err = document.createElement("small");
+    err.style.color = "red";
+    err.textContent = `Ошибка загрузки: ${e.message}. Выберите файл вручную.`;
+    meta.appendChild(err);
+  });
+
+document.getElementById("filePick").addEventListener("change", e => {
+  const f = e.target.files[0];
+  if (!f) return;
+  const fr = new FileReader();
+  fr.onload = () => {
+    try {
+      DATA = JSON.parse(fr.result);
+      render();
+    } catch(e) {
+      const meta = document.getElementById("meta");
+      meta.textContent = "";
+      const err = document.createElement("small");
+      err.style.color = "red";
+      err.textContent = `Ошибка разбора JSON: ${e.message}`;
+      meta.appendChild(err);
+    }
+  };
+  fr.readAsText(f, "utf-8");
+});
+document.getElementById("q").addEventListener("input", render);
+document.getElementById("hwOnly").addEventListener("change", render);
+</script>
+</body>
+</html>

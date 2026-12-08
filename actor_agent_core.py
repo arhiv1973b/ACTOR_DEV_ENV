@@ -1,4 +1,5 @@
-﻿import ollama
+# -*- coding: utf-8 -*-
+import ollama
 import json
 import hashlib
 import os

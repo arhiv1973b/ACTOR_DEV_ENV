@@ -1,3 +1,4 @@
+# -*- coding: utf-8 -*-
 #!/usr/bin/env python3
 """
 Rebuilds apostille_80UQ636YBZG17_2013073978518.pdf with a clean text layer (Page 1 Apostille, Page 2 Curtea de Apel Chișinău letter mentioning judge Sergiu Furdui).
