@@ -1,0 +1,11 @@
+﻿==================================================
+TI-ULA FORENSIC AUDIT RUN METADATA
+==================================================
+Script: H:\ACTOR_DEV_ENV\ti_ula_audit.py
+Start Time (UTC): 2026-12-08 22:21:36
+End Time (UTC): 2026-12-08 22:22:18
+Duration: 00:00:42.2764646
+Exit Code: 0
+Log File: H:\ACTOR_DEV_ENV\ti_ula_audit_full.log
+Log SHA256: F2FA7C0AF137D9E7B2269EF361BAF2173FB5701ECA28326D25C87806B8D32B34
+==================================================
