@@ -1,0 +1,282 @@
+{
+  "registry_id": "REG-CASE-MACHERET-1997-2026-001",
+  "case_id": "CASE-MACHERET-1997-2026",
+  "created_at": "2026-12-09T20:30:00Z",
+  "created_by": "AuditSystem",
+  "version": "2.0",
+
+  "entries": [
+    {
+      "id": "F-001",
+      "category": "fact",
+      "statement": "Получен код ошибки 2147943860 (0x800705B4) с сообщением 'Transient system error'.",
+      "status": "confirmed",
+      "confidence": 100,
+      "confidence_level": "very_high",
+      "reasoning": "Код непосредственно зафиксирован в системном логе с Correlation ID.",
+      "artifact_refs": [
+        "ERR-2026-12-09-001"
+      ],
+      "evidence_sources": [
+        {
+          "source_type": "system_log",
+          "description": "Сообщение ошибки с Correlation ID 91973466-76c4-43c8-a8a8-3a8456890bc3",
+          "artifact_id": "ERR-2026-12-09-001",
+          "collector": "AuditSystem",
+          "collected_at": "2026-12-09T18:48:45Z"
+        }
+      ],
+      "review_status": "validated",
+      "tags": ["timeout", "error", "windows"]
+    },
+    {
+      "id": "F-002",
+      "category": "fact",
+      "statement": "Домен msign.gov.md успешно разрешается через DNS в IP-адрес 185.108.181.18.",
+      "status": "confirmed",
+      "confidence": 95,
+      "confidence_level": "very_high",
+      "reasoning": "Получен корректный IPv4-адрес.",
+      "artifact_refs": [
+        "DNS-001"
+      ],
+      "evidence_sources": [
+        {
+          "source_type": "network_test",
+          "description": "Результат nslookup msign.gov.md",
+          "artifact_id": "DNS-001",
+          "collector": "Investigator"
+        }
+      ],
+      "review_status": "validated",
+      "tags": ["dns", "msign"]
+    },
+    {
+      "id": "F-003",
+      "category": "fact",
+      "statement": "TCP-соединение с msign.gov.md:443 устанавливается успешно (TcpTestSucceeded = True).",
+      "status": "confirmed",
+      "confidence": 95,
+      "confidence_level": "very_high",
+      "reasoning": "Успешный TCP handshake через PowerShell Test-NetConnection.",
+      "artifact_refs": [
+        "NET-443-001"
+      ],
+      "evidence_sources": [
+        {
+          "source_type": "network_test",
+          "description": "Test-NetConnection msign.gov.md -Port 443",
+          "artifact_id": "NET-443-001"
+        }
+      ],
+      "review_status": "validated",
+      "tags": ["tcp", "tls", "443"]
+    },
+    {
+      "id": "F-004",
+      "category": "fact",
+      "statement": "HTTPS-запрос к порталу msign.gov.md возвращает статус 200 OK и заголовки nginx.",
+      "status": "confirmed",
+      "confidence": 95,
+      "confidence_level": "very_high",
+      "reasoning": "Получен корректный HTTP-ответ веб-сервера.",
+      "artifact_refs": [
+        "HTTP-001"
+      ],
+      "evidence_sources": [
+        {
+          "source_type": "network_test",
+          "description": "HTTPS GET https://msign.gov.md",
+          "artifact_id": "HTTP-001"
+        }
+      ],
+      "review_status": "validated",
+      "tags": ["https", "nginx", "http200"]
+    },
+    {
+      "id": "C-001",
+      "category": "conclusion",
+      "statement": "Общая недоступность веб-портала MSign не подтверждается.",
+      "status": "supported",
+      "confidence": 90,
+      "confidence_level": "high",
+      "reasoning": "DNS, TCP/TLS и HTTPS работают штатно на момент проверки.",
+      "derived_from": ["F-002", "F-003", "F-004"],
+      "evidence_sources": [
+        {
+          "source_type": "expert_report",
+          "description": "Сводная оценка результатов сетевой диагностики"
+        }
+      ],
+      "review_status": "validated",
+      "tags": ["availability", "msign"]
+    },
+    {
+      "id": "H-001",
+      "category": "hypothesis",
+      "statement": "Тайм-аут возник при обращении к OCSP-серверу удостоверяющего центра.",
+      "status": "under_review",
+      "confidence": 40,
+      "confidence_level": "low",
+      "reasoning": "Соответствует типичному сценарию PKI-валидации при подписании документов.",
+      "derived_from": ["F-001", "C-001"],
+      "evidence_sources": [
+        {
+          "source_type": "expert_report",
+          "description": "Техническая гипотеза на основании характера ошибки тайм-аута"
+        }
+      ],
+      "review_status": "reviewed",
+      "tags": ["ocsp", "pki", "certificate"]
+    },
+    {
+      "id": "H-002",
+      "category": "hypothesis",
+      "statement": "Тайм-аут возник при загрузке или обновлении CRL.",
+      "status": "under_review",
+      "confidence": 40,
+      "confidence_level": "low",
+      "reasoning": "Возможный сценарий задержки проверки сертификатной цепочки.",
+      "derived_from": ["F-001"],
+      "evidence_sources": [
+        {
+          "source_type": "expert_report",
+          "description": "Анализ процесса проверки отзывов сертификатов"
+        }
+      ],
+      "review_status": "reviewed",
+      "tags": ["crl", "certificate"]
+    },
+    {
+      "id": "R-001",
+      "category": "refutation",
+      "statement": "Гипотеза о полной недоступности портала MSign опровергнута результатами DNS, TCP/TLS и HTTPS проверок.",
+      "status": "confirmed",
+      "confidence": 90,
+      "confidence_level": "high",
+      "reasoning": "Данные сетевой диагностики полностью противоречат предположению о недоступности сервера.",
+      "evidence_sources": [
+        {
+          "source_type": "expert_report",
+          "description": "Экспертное заключение по результатам сетевого аудита"
+        }
+      ],
+      "review_status": "validated",
+      "tags": ["refutation", "network"]
+    }
+  ],
+
+  "relations": [
+    {
+      "relation_id": "REL-0001",
+      "source_id": "REF-0001",
+      "target_id": "F-001",
+      "relation_type": "confirms",
+      "confidence": 100,
+      "reasoning": "Системный лог напрямую подтверждает зафиксированный факт ошибки."
+    },
+    {
+      "relation_id": "REL-0002",
+      "source_id": "REF-0003",
+      "target_id": "F-002",
+      "relation_type": "confirms",
+      "confidence": 95,
+      "reasoning": "Результат nslookup подтверждает DNS-разрешение."
+    },
+    {
+      "relation_id": "REL-0003",
+      "source_id": "REF-0004",
+      "target_id": "F-003",
+      "relation_type": "confirms",
+      "confidence": 95,
+      "reasoning": "Test-NetConnection подтверждает TCP-соединение."
+    },
+    {
+      "relation_id": "REL-0004",
+      "source_id": "REF-0002",
+      "target_id": "F-004",
+      "relation_type": "confirms",
+      "confidence": 95,
+      "reasoning": "HTTPS GET подтверждает ответ 200 OK."
+    },
+    {
+      "relation_id": "REL-0005",
+      "source_id": "F-002",
+      "target_id": "C-001",
+      "relation_type": "supports",
+      "confidence": 95,
+      "reasoning": "Успешный DNS поддерживает вывод о доступности."
+    },
+    {
+      "relation_id": "REL-0006",
+      "source_id": "F-003",
+      "target_id": "C-001",
+      "relation_type": "supports",
+      "confidence": 95,
+      "reasoning": "Успешный TCP handshake поддерживает вывод о доступности."
+    },
+    {
+      "relation_id": "REL-0007",
+      "source_id": "F-004",
+      "target_id": "C-001",
+      "relation_type": "supports",
+      "confidence": 95,
+      "reasoning": "Успешный HTTP 200 поддерживает вывод о доступности."
+    },
+    {
+      "relation_id": "REL-0008",
+      "source_id": "C-001",
+      "target_id": "R-001",
+      "relation_type": "refutes",
+      "confidence": 90,
+      "reasoning": "Вывод о доступности сервиса опровергает гипотезу о его недоступности."
+    },
+    {
+      "relation_id": "REL-0009",
+      "source_id": "F-001",
+      "target_id": "H-001",
+      "relation_type": "supports",
+      "confidence": 40,
+      "reasoning": "Факт тайм-аута является косвенным основанием для гипотезы об OCSP."
+    },
+    {
+      "relation_id": "REL-0010",
+      "source_id": "F-001",
+      "target_id": "H-002",
+      "relation_type": "supports",
+      "confidence": 40,
+      "reasoning": "Факт тайм-аута является косвенным основанием для гипотезы о CRL."
+    }
+  ],
+
+  "references": [
+    {
+      "reference_id": "REF-0001",
+      "reference_type": "event_log",
+      "title": "Windows Error 2147943860",
+      "sha256": "2aa38d963cabafc39b3573f1ba5df5c06ec1eb9e4c8f602f6e1157f95f23390a",
+      "collected_at": "2026-12-09T18:48:45Z",
+      "collector": "AuditSystem",
+      "description": "Лог ошибки ОС с кодом 0x800705B4"
+    },
+    {
+      "reference_id": "REF-0002",
+      "reference_type": "url",
+      "title": "https://msign.gov.md",
+      "uri": "https://msign.gov.md",
+      "description": "Основной эндпоинт правительственного портала подписи"
+    },
+    {
+      "reference_id": "REF-0003",
+      "reference_type": "network_capture",
+      "title": "DNS Lookup msign.gov.md",
+      "description": "Результат nslookup"
+    },
+    {
+      "reference_id": "REF-0004",
+      "reference_type": "network_capture",
+      "title": "TCP Test Port 443",
+      "description": "Результат Test-NetConnection"
+    }
+  ]
+}

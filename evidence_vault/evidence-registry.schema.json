@@ -1,0 +1,298 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://evidence-vault.local/schemas/evidence-registry.schema.json",
+  "title": "Evidence Registry with DAG Relations and References",
+  "type": "object",
+  "required": [
+    "registry_id",
+    "case_id",
+    "created_at",
+    "entries",
+    "relations",
+    "references"
+  ],
+  "properties": {
+    "registry_id": {
+      "type": "string",
+      "description": "Уникальный идентификатор реестра"
+    },
+    "case_id": {
+      "type": "string",
+      "description": "Идентификатор дела"
+    },
+    "created_at": {
+      "type": "string",
+      "format": "date-time"
+    },
+    "created_by": {
+      "type": "string"
+    },
+    "version": {
+      "type": "string"
+    },
+    "entries": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/registryEntry"
+      }
+    },
+    "relations": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/relation"
+      }
+    },
+    "references": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/reference"
+      }
+    }
+  },
+
+  "$defs": {
+    "registryEntry": {
+      "type": "object",
+      "required": [
+        "id",
+        "category",
+        "statement",
+        "status",
+        "confidence"
+      ],
+      "properties": {
+        "id": {
+          "type": "string",
+          "pattern": "^(F|C|H|R)-[0-9]{3,}$",
+          "description": "F=Fact, C=Conclusion, H=Hypothesis, R=Refutation"
+        },
+        "category": {
+          "type": "string",
+          "enum": [
+            "fact",
+            "conclusion",
+            "hypothesis",
+            "refutation"
+          ]
+        },
+        "statement": {
+          "type": "string",
+          "minLength": 1
+        },
+        "status": {
+          "type": "string",
+          "enum": [
+            "confirmed",
+            "supported",
+            "under_review",
+            "unverified",
+            "refuted"
+          ]
+        },
+        "confidence": {
+          "type": "number",
+          "minimum": 0,
+          "maximum": 100
+        },
+        "confidence_level": {
+          "type": "string",
+          "enum": [
+            "very_high",
+            "high",
+            "medium",
+            "low",
+            "very_low"
+          ]
+        },
+        "reasoning": {
+          "type": "string"
+        },
+        "evidence_sources": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/evidenceSource"
+          }
+        },
+        "artifact_refs": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "derived_from": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "verification_method": {
+          "type": "string"
+        },
+        "review_status": {
+          "type": "string",
+          "enum": [
+            "draft",
+            "reviewed",
+            "validated",
+            "archived"
+          ]
+        },
+        "tags": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "created_at": {
+          "type": "string",
+          "format": "date-time"
+        },
+        "updated_at": {
+          "type": "string",
+          "format": "date-time"
+        }
+      }
+    },
+
+    "relation": {
+      "type": "object",
+      "required": [
+        "relation_id",
+        "source_id",
+        "target_id",
+        "relation_type"
+      ],
+      "properties": {
+        "relation_id": {
+          "type": "string",
+          "pattern": "^REL-[0-9]{4,}$"
+        },
+        "source_id": {
+          "type": "string"
+        },
+        "target_id": {
+          "type": "string"
+        },
+        "relation_type": {
+          "type": "string",
+          "enum": [
+            "supports",
+            "derived_from",
+            "contradicts",
+            "refutes",
+            "confirms",
+            "corroborates",
+            "depends_on",
+            "generated_from",
+            "references"
+          ]
+        },
+        "confidence": {
+          "type": "number",
+          "minimum": 0,
+          "maximum": 100
+        },
+        "reasoning": {
+          "type": "string"
+        },
+        "created_at": {
+          "type": "string",
+          "format": "date-time"
+        }
+      }
+    },
+
+    "reference": {
+      "type": "object",
+      "required": [
+        "reference_id",
+        "reference_type",
+        "title"
+      ],
+      "properties": {
+        "reference_id": {
+          "type": "string",
+          "pattern": "^REF-[0-9]{4,}$"
+        },
+        "reference_type": {
+          "type": "string",
+          "enum": [
+            "document",
+            "url",
+            "certificate",
+            "event_log",
+            "screenshot",
+            "network_capture",
+            "email",
+            "court_record",
+            "expert_report",
+            "hash_manifest",
+            "other"
+          ]
+        },
+        "title": {
+          "type": "string"
+        },
+        "uri": {
+          "type": "string"
+        },
+        "sha256": {
+          "type": "string",
+          "pattern": "^[A-Fa-f0-9]{64}$"
+        },
+        "collected_at": {
+          "type": "string",
+          "format": "date-time"
+        },
+        "collector": {
+          "type": "string"
+        },
+        "description": {
+          "type": "string"
+        }
+      }
+    },
+
+    "evidenceSource": {
+      "type": "object",
+      "required": [
+        "source_type",
+        "description"
+      ],
+      "properties": {
+        "source_type": {
+          "type": "string",
+          "enum": [
+            "system_log",
+            "network_test",
+            "certificate",
+            "screenshot",
+            "document",
+            "witness_statement",
+            "expert_report",
+            "email",
+            "web_evidence",
+            "other"
+          ]
+        },
+        "description": {
+          "type": "string"
+        },
+        "artifact_id": {
+          "type": "string"
+        },
+        "sha256": {
+          "type": "string",
+          "pattern": "^[A-Fa-f0-9]{64}$"
+        },
+        "collected_at": {
+          "type": "string",
+          "format": "date-time"
+        },
+        "collector": {
+          "type": "string"
+        }
+      }
+    }
+  }
+}

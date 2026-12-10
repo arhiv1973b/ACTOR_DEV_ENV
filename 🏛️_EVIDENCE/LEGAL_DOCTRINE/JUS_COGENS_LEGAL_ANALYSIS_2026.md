@@ -30,11 +30,13 @@ The Universal Declaration of Human Rights (1948) acts as the supreme axiomatic f
 
 ---
 
-## III. Evidentiary Pillars & Archival Anchoring
+## IV. Evolution of Rights & TI-ULA Cryptographic Integration (2026)
 
-### 1. Core Archival Case Records
-- **Case No. 1-568/98 (dated October 13, 1998):** Judicial certification of acts of torture committed by Inspector Victor Dulcea, suppressed for over 24 years until official certified disclosure in February 2021/2022.
-- **Case No. 1-28/11:** Judicial record certifying subsequent systemic non-rehabilitation, fraudulent renumbering, and judicial cover-up by domestic actors (e.g., judges C. Vîrlan, D. Babalău).
+### 1. Historical-Legal Evolution to Jus Cogens Standards
+The evolution of human rights has progressed from local customs and declarations to universal peremptory standards (*jus cogens*, Articles 53 and 64 of the Vienna Convention on the Law of Treaties 1969). The progressive development of legal consciousness renders any regressive acts or violations of fundamental freedoms (torture, arbitrary detention, systemic falsifications originating from August 18, 1997, Case No. 1-568/98) **legally void ab initio**, regardless of the passage of time or domestic procedural preclusion.
 
-### 2. Cryptographic Anchoring & Evidentiary DAG
-To secure institutional submission, the evidentiary Directed Acyclic Graph (`ECHR_IMPUNITY_DAG.json`) is bound via cryptographic hashing (SHA-256) and Ed25519 digital signatures. Every node representing state sabotage, manual OCR blocking, and *jus cogens* breaches is immutably anchored in the TI-ULA broadcast ledger, guaranteeing absolute integrity and tamper-proof verification for external international monitoring bodies.
+### 2. Retroactive Isolation of Defects & Fruit of the Poisonous Tree
+Under international human rights law and peremptory norms, the evolution of protection standards retroactively blocks and annuls the legal consequences of unlawful procedural acts. Applying the doctrine of the "fruit of the poisonous tree," all derivative national judicial decisions (including the 2012 CPT and 2013 single-judge ECtHR findings) lose legal force, exposing institutional bad faith and bad-faith cover-ups.
+
+### 3. Technological Reflection via TI-ULA & Swarm Evolution Map
+The transition from manual legal administration to autonomous cognitive agent networks (Swarm Evolution Map) and cryptographic audit architecture (SHA-256, Ed25519 signatures, immutable DAG registries) guarantees absolute integrity, transparency, and unalterability of the evidentiary matrix. For case **CASE-MACHERET-1997-2026** (protecting assets of **25 210 256,15 MDL** at FinComBank S.A., IDNP `2000001159655`, upholding the Will of Alexander Veniaminovich Macheret 1977-1979, and isolating abusive adoption claims), the TI-ULA engine provides a tamper-proof digital framework that ensures complete legal restoration and full compensation of damages.

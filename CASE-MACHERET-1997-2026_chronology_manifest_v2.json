@@ -1,0 +1,651 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "manifest_metadata": {
+    "case_id": "CASE-MACHERET-1997-2026",
+    "title": "Chronological Evidence & Legal Consequences Manifest (1998–2026)",
+    "generated_at_utc": "2026-12-08T22:33:33Z",
+    "encoding": "UTF-8 (no BOM)",
+    "author_identity": {
+      "cyrillic": "Мачерет Алексей Артурович",
+      "latin_variants": [
+        "Alexei Macheret",
+        "Alexei Maceret"
+      ],
+      "author_key": "# [⚖ A©tor Declaration]",
+      "signature_mark": "Ⓐ Алексей Мачерет",
+      "idnp": "2000001159655"
+    },
+    "legal_perimeter": {
+      "included_norms": [
+        "Universal Declaration of Human Rights (1948) — Articles 5, 8",
+        "Peremptory norms of general international law (jus cogens)",
+        "Obligations owed to the international community as a whole (erga omnes)",
+        "Constitution of the Republic of Moldova — Articles 4, 20, 28, 54, 140",
+        "Administrative Code of the Republic of Moldova",
+        "Constitutional Court of Moldova Judgment No. 20 of 26.09.2024 (§§ 100–101)"
+      ]
+    },
+    "manifest_version": "2.0",
+    "previous_manifest_sha256": "18275176ad4b8d8543965878daf7ef717cbbb9d3c4d7da0da994fab808d6cdf8"
+  },
+  "primary_evidence": [
+    {
+      "event_id": "EVT-1998-10-13-01",
+      "date": "1998-10-13",
+      "event_summary": "Установление факта применения пыток в отношении Алексея Артуровича Мачерета судебным актом первой инстанции.",
+      "document": {
+        "type": "Приговор суда первой инстанции",
+        "issuing_authority": "Суд сектора Центр мун. Кишинэу",
+        "case_number": "1-568/98"
+      },
+      "apostille_verification": [
+        {
+          "date": "2021-05-18",
+          "apostille_number": "7H2Q3790FZEI5",
+          "security_code": "2013073926618",
+          "signatory": "Алёна Мирон",
+          "portal": "www.apostila.gov.md"
+        },
+        {
+          "date": "2021-07-21",
+          "apostille_number": "FL2VB340JYEG5",
+          "security_code": "2013073998714",
+          "signatory": "Алёна Мирон",
+          "portal": "www.apostila.gov.md"
+        }
+      ]
+    },
+    {
+      "event_id": "EVT-2003-02-21-02",
+      "date": "2003-02-21",
+      "event_summary": "Вынесение судебного акта по уголовному производству в Суде сектора Центр мун. Кишинэу.",
+      "document": {
+        "type": "Судебный акт по уголовному делу",
+        "issuing_authority": "Суд сектора Центр мун. Кишинэу",
+        "case_number": "1-272/03"
+      },
+      "apostille_verification": [
+        {
+          "date": "2021-09-16",
+          "apostille_number": "5S2WF92X7X4R8",
+          "security_code": "2013074079955",
+          "signatory": "Алёна Мирон",
+          "portal": "www.apostila.gov.md"
+        }
+      ]
+    },
+    {
+      "event_id": "EVT-2003-11-12-03",
+      "date": "2003-11-12",
+      "event_summary": "Вынесение приговора Судом сектора Центр мун. Кишинэу.",
+      "document": {
+        "type": "Приговор суда первой инстанции",
+        "issuing_authority": "Суд сектора Центр мун. Кишинэу",
+        "case_number": "1-649/2003"
+      },
+      "apostille_verification": [
+        {
+          "date": "2021-04-05",
+          "apostille_number": "DR4Y1584JW9F4",
+          "security_code": "2013073886585",
+          "signatory": null,
+          "portal": "www.apostila.gov.md"
+        },
+        {
+          "date": "2021-07-21",
+          "apostille_number": "8I6O30ASHY6M6",
+          "security_code": "2013073998714",
+          "signatory": null,
+          "portal": "www.apostila.gov.md"
+        }
+      ]
+    },
+    {
+      "event_id": "EVT-2006-11-08-04",
+      "date": "2006-11-08",
+      "event_summary": "Осуждение Судом Рышкань мун. Кишинэу по ч. (2) ст. 217 УК РМ к 150 часам неоплачиваемого труда в пользу общества.",
+      "document": {
+        "type": "Приговор суда первой инстанции",
+        "issuing_authority": "Суд Рышкань мун. Кишинэу",
+        "case_number": "1-989/06"
+      },
+      "apostille_verification": [
+        {
+          "date": "2021-07-02",
+          "apostille_number": "3R3T11BQ6TJI1",
+          "security_code": "2013073973599",
+          "signatory": "Корнелиу Гузун",
+          "portal": "www.apostila.gov.md"
+        },
+        {
+          "date": "2021-10-25",
+          "apostille_number": "FJXU588SHPDP2",
+          "security_code": "2013074127359",
+          "signatory": null,
+          "portal": "www.apostila.gov.md"
+        }
+      ]
+    },
+    {
+      "event_id": "EVT-2008-03-19-05",
+      "date": "2008-03-19",
+      "event_summary": "Осуждение Судом Рышкань мун. Кишинэу по ч. (2) ст. 217 УК РМ к штрафу в размере 600 у.е. (по эпизоду осмотра от 23.07.2007).",
+      "document": {
+        "type": "Приговор суда первой инстанции",
+        "issuing_authority": "Суд Рышкань мун. Кишинэу",
+        "case_number": "1-157/08"
+      },
+      "apostille_verification": [
+        {
+          "date": "2021-05-19",
+          "apostille_number": "3S6V078ZELJK9",
+          "security_code": "2013073928629",
+          "signatory": "Корнелиу Гузун",
+          "portal": "www.apostila.gov.md"
+        }
+      ]
+    },
+    {
+      "event_id": "EVT-2008-08-15-06",
+      "date": "2008-08-15",
+      "date_end": "2008-09-29",
+      "event_summary": "Замена 150 часов неоплачиваемого труда по делу № 1-989/06 (определение № Р.А-44/08 от 15.08.2008) и снятие с учета (определение Суда Рышкань от 29.09.2008).",
+      "document": {
+        "type": "Определения об исполнении и снятии с учета",
+        "issuing_authority": "Суд Рышкань мун. Кишинэу",
+        "case_number": "1-989/06 (Р.А-44/08)"
+      },
+      "apostille_verification": [
+        {
+          "date": "2022-07-08",
+          "apostille_number": "DLTP7B8ZHWGQ7",
+          "security_code": "2013074484667",
+          "signatory": "Юлиана Мырзак",
+          "portal": "www.apostila.gov.md",
+          "note": "Подтверждено в тексте Определения ВСП № 1ra-719/2022"
+        }
+      ]
+    },
+    {
+      "event_id": "EVT-2009-02-03-07",
+      "date": "2009-02-03",
+      "event_summary": "Рассмотрение дела в апелляционном порядке Коллегией по уголовным делам Апелляционной палаты Кишинэу.",
+      "document": {
+        "type": "Определение апелляционной инстанции",
+        "issuing_authority": "Апелляционная палата Кишинэу",
+        "case_number": "1a-42/09"
+      },
+      "apostille_verification": [
+        {
+          "date": "2021-05-19",
+          "apostille_number": "6R3U2Y63JZ6M3",
+          "security_code": "2013073928629",
+          "signatory": null,
+          "portal": "www.apostila.gov.md"
+        },
+        {
+          "date": "2021-10-25",
+          "apostille_number": "CK5O133ZKLJE8",
+          "security_code": "2013074127359",
+          "signatory": "Юрий Иордан",
+          "portal": "www.apostila.gov.md"
+        }
+      ]
+    },
+    {
+      "event_id": "EVT-2009-07-21-08",
+      "date": "2009-07-21",
+      "event_summary": "Удовлетворение кассационной жалобы расширенной коллегией по уголовным делам Высшей судебной палаты (применение обратной силы уголовного закона).",
+      "document": {
+        "type": "Определение кассационной инстанции (res judicata)",
+        "issuing_authority": "Высшая судебная палата Республики Молдова",
+        "case_number": "1ra-834/09"
+      },
+      "apostille_verification": [
+        {
+          "date": "2021-05-19",
+          "apostille_number": "5GTUD58SJQ5N6",
+          "security_code": "2013073928629",
+          "signatory": null,
+          "portal": "www.apostila.gov.md"
+        },
+        {
+          "date": "2022-07-12",
+          "apostille_number": "CG0T6Y1TBUEL7",
+          "security_code": "2013074491511",
+          "signatory": null,
+          "portal": "www.apostila.gov.md"
+        }
+      ]
+    },
+    {
+      "event_id": "EVT-2021-04-05-09",
+      "date": "2021-04-05",
+      "event_summary": "Установление тяжелой степени ограничения возможностей (I группа инвалидности) бессрочно (пожизненно).",
+      "document": {
+        "type": "Отчет и Удостоверение об установлении степени ограничения возможностей",
+        "issuing_authority": "Национальный консилиум установления ограничения возможностей и трудоспособности (CNDDCM)",
+        "case_number": "C013564402308"
+      },
+      "apostille_verification": []
+    },
+    {
+      "event_id": "EVT-2021-01-18-10",
+      "date": "2021-01-18",
+      "date_end": "2023-07-03",
+      "event_summary": "Системная легализация (апостилирование) 97 первичных документов и судебных актов через Агентство правовых информационных ресурсов (ARIJ) при Минюсте РМ.",
+      "document": {
+        "type": "Сводный реестр апостилей",
+        "issuing_authority": "ARIJ при Министерстве юстиции Республики Молдова",
+        "case_number": "apostille_registry_working.signed.pdf / apostilles_registry_90.json"
+      },
+      "apostille_verification": [
+        {
+          "date": "2026-02-17",
+          "apostille_number": "97_RECORDS_BATCH",
+          "security_code": "MOLDSIGN_QUALIFIED_SIGNATURE",
+          "signatory": "Alexei Macheret",
+          "portal": "www.apostila.gov.md"
+        }
+      ]
+    },
+    {
+      "event_id": "EVT-2022-02-10-11",
+      "date": "2022-02-10",
+      "event_summary": "Официальное подтверждение статуса и учетных данных пенитенциарным учреждением.",
+      "document": {
+        "type": "Официальная справка",
+        "issuing_authority": "Пенитенциарное учреждение № 15 Крикова",
+        "case_number": "13/22"
+      },
+      "apostille_verification": []
+    },
+    {
+      "event_id": "EVT-2022-06-08-12",
+      "date": "2022-06-08",
+      "event_summary": "Рассмотрение ВСП кассационных жалоб на определение АП Кишинэу от 02.06.2020 (по ревизионному производству от 05.12.2019 относительно приговора № 1-989/06).",
+      "document": {
+        "type": "Определение кассационной инстанции",
+        "issuing_authority": "Высшая судебная палата Республики Молдова",
+        "case_number": "1ra-719/2022 (PIGD I-19096143-01-1ra-16052022)"
+      },
+      "apostille_verification": [
+        {
+          "date": "2022-07-08",
+          "apostille_number": "DLTP7B8ZHWGQ7",
+          "security_code": "2013074484667",
+          "signatory": "Юлиана Мырзак",
+          "portal": "www.apostila.gov.md"
+        }
+      ]
+    },
+    {
+      "event_id": "EVT-2023-08-15-13",
+      "date": "2023-08-15",
+      "event_summary": "Выдача детализированной справки о судимости (Cazier judiciar detaliat), содержащей записи, искажающие содержание окончательного Определения ВСП № 1ra-834/09 от 21.07.2009.",
+      "document": {
+        "type": "Детализированная справка о судимости (Cazier judiciar detaliat)",
+        "issuing_authority": "Служба информационных технологий МВД Республики Молдова (СТИ МВД)",
+        "case_number": "CJMD-23-090634 (серия STI-D1 007392)"
+      },
+      "apostille_verification": []
+    },
+    {
+      "event_id": "EVT-2026-10-01-14",
+      "date": "2026-10-01",
+      "event_summary": "Научно-лингвистическое подтверждение антропонимической эквивалентности написаний фамилии и имени (Maceret / Macheret / Мачерет).",
+      "document": {
+        "type": "Научное лингвистическое заключение",
+        "issuing_authority": "Институт румынской филологии им. Богдана Петричейку-Хашдеу",
+        "case_number": "269"
+      },
+      "apostille_verification": []
+    },
+    {
+      "event_id": "EVT-2026-11-09-15",
+      "date": "2026-11-09",
+      "event_summary": "Подача предварительного заявления в МВД РМ с требованием признать незаконными и исправить ошибочные записи в криминологическом учете.",
+      "document": {
+        "type": "Предварительное заявление (досудебный порядок)",
+        "issuing_authority": "Министерство внутренних дел Республики Молдова",
+        "case_number": "M-3808/26"
+      },
+      "apostille_verification": []
+    },
+    {
+      "event_id": "EVT-2026-11-18-16",
+      "date": "2026-11-18",
+      "date_end": "2026-11-19",
+      "event_summary": "Подача административного иска в Суд Кишинэу (офис Рышкань) против МВД РМ, ГИП и Управления судебного регистра и оперативного учета (СТИ МВД); вынесение определения об устранении недостатков.",
+      "document": {
+        "type": "Исковое заявление и Определение суда",
+        "issuing_authority": "Суд Кишинэу (офис Рышкань), судья Ина Прутяну",
+        "case_number": "3-2917/2026 (PIGD 2-26147280-12-3-18112026)"
+      },
+      "apostille_verification": []
+    },
+    {
+      "event_id": "EVT-2026-12-04-17",
+      "date": "2026-12-04",
+      "date_end": "2026-12-06",
+      "event_summary": "Получение актуального временного удостоверения личности (04.12.2026) и подача ходатайства об освобождении от гербового сбора, приобщении доказательств и назначении дела к рассмотрению по существу (06.12.2026).",
+      "document": {
+        "type": "Временное удостоверение личности и Процессуальное ходатайство",
+        "issuing_authority": "Агентство государственных услуг РМ / Суд Кишинэу (офис Рышкань)",
+        "case_number": "EC 0079904 / дело № 3-2917/2026"
+      },
+      "apostille_verification": []
+    }
+  ],
+  "integrity_and_chain_of_custody": {
+    "policy": "Raw-byte SHA-256 verification required; placeholder or synthetic hashes are strictly prohibited.",
+    "signed_master_registry": {
+      "filename": "apostille_registry_working.signed.pdf",
+      "signature_type": "MoldSign Qualified Electronic Signature",
+      "signature_date": "2026-02-17",
+      "total_apostille_entries": 97
+    },
+    "documented_ocr_discrepancies": [
+      {
+        "source_file": "apostila (25).pdf",
+        "ocr_extracted_apostille_number": "GGTUEBEZGYGH7",
+        "registry_reference_apostille_number": "EJ3U9703FPFS4",
+        "shared_security_code": "2013074155734",
+        "remediation_rule": "Приобщать к судебным материалам исключительно прямые верифицированные выгрузки с официального портала www.apostila.gov.md."
+      }
+    ],
+    "evidence_hash_slots": [
+      {
+        "event_id": "EVT-1998-10-13-01",
+        "document_ref": "Приговор Суда сектора Центр № 1-568/98 (апостиль 7H2Q3790FZEI5 / FL2VB340JYEG5)",
+        "sha256_raw_bytes": null,
+        "byte_size": null,
+        "ed25519_signature": null,
+        "verification_status": "PENDING_RAW_BYTE_HASH"
+      },
+      {
+        "event_id": "EVT-2003-02-21-02",
+        "document_ref": "Судебный акт Суда сектора Центр № 1-272/03 (апостиль 5S2WF92X7X4R8)",
+        "sha256_raw_bytes": null,
+        "byte_size": null,
+        "ed25519_signature": null,
+        "verification_status": "PENDING_RAW_BYTE_HASH"
+      },
+      {
+        "event_id": "EVT-2003-11-12-03",
+        "document_ref": "Приговор Суда сектора Центр № 1-649/2003 (апостиль DR4Y1584JW9F4 / 8I6O30ASHY6M6)",
+        "sha256_raw_bytes": null,
+        "byte_size": null,
+        "ed25519_signature": null,
+        "verification_status": "PENDING_RAW_BYTE_HASH"
+      },
+      {
+        "event_id": "EVT-2006-11-08-04",
+        "document_ref": "Приговор Суда Рышкань № 1-989/06 (апостиль 3R3T11BQ6TJI1 / FJXU588SHPDP2)",
+        "sha256_raw_bytes": null,
+        "byte_size": null,
+        "ed25519_signature": null,
+        "verification_status": "PENDING_RAW_BYTE_HASH"
+      },
+      {
+        "event_id": "EVT-2008-03-19-05",
+        "document_ref": "Приговор Суда Рышкань № 1-157/08 (апостиль 3S6V078ZELJK9)",
+        "sha256_raw_bytes": null,
+        "byte_size": null,
+        "ed25519_signature": null,
+        "verification_status": "PENDING_RAW_BYTE_HASH"
+      },
+      {
+        "event_id": "EVT-2009-02-03-07",
+        "document_ref": "Определение АП Кишинэу № 1a-42/09 (апостиль 6R3U2Y63JZ6M3 / CK5O133ZKLJE8)",
+        "sha256_raw_bytes": null,
+        "byte_size": null,
+        "ed25519_signature": null,
+        "verification_status": "PENDING_RAW_BYTE_HASH"
+      },
+      {
+        "event_id": "EVT-2009-07-21-08",
+        "document_ref": "Определение ВСП № 1ra-834/09 (апостиль 5GTUD58SJQ5N6 / CG0T6Y1TBUEL7)",
+        "sha256_raw_bytes": null,
+        "byte_size": null,
+        "ed25519_signature": null,
+        "verification_status": "PENDING_RAW_BYTE_HASH"
+      },
+      {
+        "event_id": "EVT-2021-04-05-09",
+        "document_ref": "Удостоверение CNDDCM № C013564402308 от 05.04.2021",
+        "sha256_raw_bytes": null,
+        "byte_size": null,
+        "ed25519_signature": null,
+        "verification_status": "PENDING_RAW_BYTE_HASH"
+      },
+      {
+        "event_id": "EVT-2022-02-10-11",
+        "document_ref": "Справка ПУ № 15 Крикова № 13/22 от 10.02.2022",
+        "sha256_raw_bytes": null,
+        "byte_size": null,
+        "ed25519_signature": null,
+        "verification_status": "PENDING_RAW_BYTE_HASH"
+      },
+      {
+        "event_id": "EVT-2022-06-08-12",
+        "document_ref": "Определение ВСП № 1ra-719/2022 (апостиль DLTP7B8ZHWGQ7)",
+        "sha256_raw_bytes": null,
+        "byte_size": null,
+        "ed25519_signature": null,
+        "verification_status": "PENDING_RAW_BYTE_HASH"
+      },
+      {
+        "event_id": "EVT-2023-08-15-13",
+        "document_ref": "Детализированная справка СТИ МВД № CJMD-23-090634 (серия STI-D1 007392)",
+        "sha256_raw_bytes": null,
+        "byte_size": null,
+        "ed25519_signature": null,
+        "verification_status": "PENDING_RAW_BYTE_HASH"
+      },
+      {
+        "event_id": "EVT-2026-10-01-14",
+        "document_ref": "Научное заключение Института румынской филологии № 269 от 01.10.2026",
+        "sha256_raw_bytes": null,
+        "byte_size": null,
+        "ed25519_signature": null,
+        "verification_status": "PENDING_RAW_BYTE_HASH"
+      },
+      {
+        "event_id": "EVT-2026-11-09-15",
+        "document_ref": "Предварительное заявление в МВД РМ № M-3808/26 от 09.11.2026",
+        "sha256_raw_bytes": null,
+        "byte_size": null,
+        "ed25519_signature": null,
+        "verification_status": "PENDING_RAW_BYTE_HASH"
+      },
+      {
+        "event_id": "EVT-2026-11-18-16",
+        "document_ref": "Определение Суда Кишинэу по делу № 3-2917/2026 от 19.11.2026",
+        "sha256_raw_bytes": null,
+        "byte_size": null,
+        "ed25519_signature": null,
+        "verification_status": "PENDING_RAW_BYTE_HASH"
+      },
+      {
+        "event_id": "EVT-2026-12-04-17",
+        "document_ref": "Временное удостоверение личности № EC 0079904 и Ходатайство от 06.12.2026",
+        "sha256_raw_bytes": null,
+        "byte_size": null,
+        "ed25519_signature": null,
+        "verification_status": "PENDING_RAW_BYTE_HASH"
+      }
+    ]
+  },
+  "analytical_logic": {
+    "causal_model": "detention -> non-rehabilitation -> continuing-consequences -> international-obligations",
+    "legal_consequences_mapping": [
+      {
+        "event_id": "EVT-1998-10-13-01",
+        "norms": [
+          "ст. 5 ДУПЧ 1948",
+          "jus cogens (абсолютный запрет пыток)",
+          "erga omnes",
+          "ст. 4 Конституции РМ"
+        ],
+        "legal_effect": "Возникновение безусловных обязательств государства по полному расследованию, реабилитации и устранению всех длящихся последствий без срока давности. Императивная норма jus cogens не допускает отступлений."
+      },
+      {
+        "event_id": "EVT-2003-02-21-02",
+        "norms": [
+          "ст. 8 ДУПЧ 1948",
+          "ст. 20 Конституции РМ"
+        ],
+        "legal_effect": "Фиксация процессуальной преемственности преследования и продолжения последствий нарушений права на справедливое судебное разбирательство и эффективную защиту."
+      },
+      {
+        "event_id": "EVT-2003-11-12-03",
+        "norms": [
+          "ст. 8 ДУПЧ 1948",
+          "ст. 28 Конституции РМ"
+        ],
+        "legal_effect": "Закрепление в государственных оперативных учетах сведений, порождающих каскадные ограничения прав в отсутствие реабилитации."
+      },
+      {
+        "event_id": "EVT-2006-11-08-04",
+        "norms": [
+          "ст. 217 ч. (2) УК РМ",
+          "ст. 28 Конституции РМ"
+        ],
+        "legal_effect": "Формирование базовой учетной записи в криминологическом регистре, ставшей предметом последующих ревизионных производств и споров о законности."
+      },
+      {
+        "event_id": "EVT-2008-03-19-05",
+        "norms": [
+          "ст. 217 ч. (2) УК РМ",
+          "ст. 22 Конституции РМ"
+        ],
+        "legal_effect": "Применение уголовной санкции, впоследствии утратившей законную силу ввиду обратной силы уголовного закона."
+      },
+      {
+        "event_id": "EVT-2008-08-15-06",
+        "norms": [
+          "ст. 28 Конституции РМ",
+          "Закон РМ об оперативном и криминологическом учете"
+        ],
+        "legal_effect": "Юридическое прекращение исполнения наказания по приговору № 1-989/06 и обязательность актуализации статуса в государственных базах данных."
+      },
+      {
+        "event_id": "EVT-2009-02-03-07",
+        "norms": [
+          "ст. 20 Конституции РМ",
+          "ст. 8 ДУПЧ 1948"
+        ],
+        "legal_effect": "Промежуточный судебный акт, ставший объектом кассационного пересмотра в Высшей судебной палате."
+      },
+      {
+        "event_id": "EVT-2009-07-21-08",
+        "norms": [
+          "res judicata",
+          "ст. 20, 22, 28, 120 Конституции РМ",
+          "ст. 8 ДУПЧ 1948"
+        ],
+        "legal_effect": "Окончательный судебный акт высшей инстанции, устраняющий уголовно-правовые последствия приговора от 19.03.2008 и обязывающий органы МВД/СТИ исключить искажающие записи о судимости."
+      },
+      {
+        "event_id": "EVT-2021-04-05-09",
+        "norms": [
+          "ст. 20 Конституции РМ",
+          "Постановление КС РМ № 20 от 26.09.2024"
+        ],
+        "legal_effect": "Подтверждение особо уязвимого статуса лица и материально-правовое основание для полного освобождения от судебных расходов."
+      },
+      {
+        "event_id": "EVT-2021-01-18-10",
+        "norms": [
+          "Гаагская конвенция от 05.10.1961 г.",
+          "ст. 4 Конституции РМ"
+        ],
+        "legal_effect": "Придание корпусу первичных доказательств международной юридической силы для защиты прав во внутренних и международных процедурах."
+      },
+      {
+        "event_id": "EVT-2022-02-10-11",
+        "norms": [
+          "ст. 28 Конституции РМ",
+          "Административный кодекс РМ"
+        ],
+        "legal_effect": "Документальное опровержение некорректных сведений, сохраняемых в оперативных регистрах МВД."
+      },
+      {
+        "event_id": "EVT-2022-06-08-12",
+        "norms": [
+          "ст. 20, 120 Конституции РМ",
+          "ст. 8 ДУПЧ 1948"
+        ],
+        "legal_effect": "Фиксация исчерпания внутренних процедур ревизионного пересмотра и подтверждение в тексте ВСП факта снятия с учета еще 29.09.2008."
+      },
+      {
+        "event_id": "EVT-2023-08-15-13",
+        "norms": [
+          "ст. 28, 54, 120 Конституции РМ",
+          "ст. 8 ДУПЧ 1948",
+          "erga omnes"
+        ],
+        "legal_effect": "Прямое нарушение принципа правовой определенности, права на уважение частной жизни, защиту персональных данных и обязанности государства устранять последствия незаконного преследования."
+      },
+      {
+        "event_id": "EVT-2026-10-01-14",
+        "norms": [
+          "ст. 20, 28 Конституции РМ"
+        ],
+        "legal_effect": "Устранение административных барьеров при идентификации личности (IDNP 2000001159655) и предотвращение отказов в правосудии по формальным расхождениям транслитерации."
+      },
+      {
+        "event_id": "EVT-2026-11-09-15",
+        "norms": [
+          "Административный кодекс РМ (предварительное производство)"
+        ],
+        "legal_effect": "Соблюдение обязательной досудебной процедуры оспаривания незаконных регистрационных записей МВД РМ."
+      },
+      {
+        "event_id": "EVT-2026-11-18-16",
+        "norms": [
+          "ст. 20 Конституции РМ",
+          "ст. 8 ДУПЧ 1948",
+          "Административный кодекс РМ"
+        ],
+        "legal_effect": "Возбуждение судебного контроля в порядке административного судопроизводства."
+      },
+      {
+        "event_id": "EVT-2026-12-04-17",
+        "norms": [
+          "ст. 20, 140 Конституции РМ",
+          "Постановление КС РМ № 20 от 26.09.2024 (§§ 100–101)"
+        ],
+        "legal_effect": "Фиксация процессуальной готовности дела № 3-2917/2026 к рассмотрению по существу и возложение бремени последствий административной ошибки на государство."
+      }
+    ]
+  },
+  "working_hypotheses": [
+    {
+      "hypothesis_id": "HYP-01",
+      "status": "UNVERIFIED_ANALYTICAL_HYPOTHESIS",
+      "statement": "Сохранение в детализированной справке № CJMD-23-090634 записей, противоречащих Определению ВСП № 1ra-834/09 от 21.07.2009, носит системный характер (несинхронизация баз данных СТИ МВД с судебными актами кассационной инстанции) и выступает первопричиной последующих блокировок банковских счетов и ограничений в оформлении документов.",
+      "required_verification": [
+        "Истребование судом в рамках дела № 3-2917/2026 полного электронного журнала изменений учетной карточки в Регистре криминалистической и криминологической информации СТИ МВД РМ.",
+        "Сопоставление дат банковских отказов/блокировок с запросами к базам данных СТИ МВД."
+      ]
+    },
+    {
+      "hypothesis_id": "HYP-02",
+      "status": "UNVERIFIED_ANALYTICAL_HYPOTHESIS",
+      "statement": "Расхождение 13-значного номера в текстовом слое OCR файла apostila (25).pdf (GGTUEBEZGYGH7) по сравнению со справочным номером (EJ3U9703FPFS4) при идентичном коде безопасности 2013074155734 вызвано ошибкой оптического распознавания символов или сведением многодокументного пакета, а не подменой акта.",
+      "required_verification": [
+        "Прямая сверка PDF-оригинала, загруженного с портала www.apostila.gov.md по коду безопасности 2013074155734, с вычислением сырого SHA-256 хэша."
+      ]
+    },
+    {
+      "hypothesis_id": "HYP-03",
+      "status": "UNVERIFIED_ANALYTICAL_HYPOTHESIS",
+      "statement": "Ссылки государственных органов на «технические коллизии» или несвоевременную синхронизацию баз данных как на оправдание сохранения порочащих записей после вынесения res judicata (Определение ВСП № 1ra-834/09) юридически ничтожны в силу приоритета императивных норм jus cogens и статьи 4 Конституции РМ.",
+      "required_verification": [
+        "Правовая оценка судом в деле № 3-2917/2026 непрерывности государственной ответственности за длящиеся последствия незаконного преследования."
+      ]
+    }
+  ]
+}

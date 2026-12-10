@@ -1,0 +1,152 @@
+{
+  "registry_id": "REG-CASE-MACHERET-1997-2026-001",
+  "case_id": "CASE-MACHERET-1997-2026",
+  "version": "1.0",
+  "created_at": "2026-12-09T20:30:00Z",
+
+  "references": [
+    {
+      "reference_id": "REF-0001",
+      "reference_type": "event_log",
+      "title": "Windows Timeout Error"
+    },
+    {
+      "reference_id": "REF-0002",
+      "reference_type": "url",
+      "title": "MSign Portal",
+      "uri": "https://msign.gov.md"
+    },
+    {
+      "reference_id": "REF-0003",
+      "reference_type": "network_capture",
+      "title": "DNS Lookup"
+    },
+    {
+      "reference_id": "REF-0004",
+      "reference_type": "network_capture",
+      "title": "TCP Port Test"
+    }
+  ],
+
+  "entries": [
+    {
+      "id": "F-001",
+      "category": "fact",
+      "status": "confirmed",
+      "confidence": 100,
+      "statement": "Получен код ошибки 2147943860."
+    },
+    {
+      "id": "F-002",
+      "category": "fact",
+      "status": "confirmed",
+      "confidence": 95,
+      "statement": "DNS-разрешение msign.gov.md успешно."
+    },
+    {
+      "id": "F-003",
+      "category": "fact",
+      "status": "confirmed",
+      "confidence": 95,
+      "statement": "TCP 443 доступен."
+    },
+    {
+      "id": "F-004",
+      "category": "fact",
+      "status": "confirmed",
+      "confidence": 95,
+      "statement": "HTTPS возвращает 200 OK."
+    },
+    {
+      "id": "C-001",
+      "category": "conclusion",
+      "status": "supported",
+      "confidence": 90,
+      "statement": "Недоступность MSign не подтверждается."
+    },
+    {
+      "id": "H-001",
+      "category": "hypothesis",
+      "status": "under_review",
+      "confidence": 40,
+      "statement": "Тайм-аут связан с OCSP."
+    },
+    {
+      "id": "H-002",
+      "category": "hypothesis",
+      "status": "under_review",
+      "confidence": 40,
+      "statement": "Тайм-аут связан с CRL."
+    },
+    {
+      "id": "R-001",
+      "category": "refutation",
+      "status": "confirmed",
+      "confidence": 90,
+      "statement": "Версия о полной недоступности MSign опровергнута."
+    }
+  ],
+
+  "relations": [
+    {
+      "relation_id": "REL-0001",
+      "source_id": "REF-0001",
+      "target_id": "F-001",
+      "relation_type": "confirms"
+    },
+    {
+      "relation_id": "REL-0002",
+      "source_id": "REF-0003",
+      "target_id": "F-002",
+      "relation_type": "confirms"
+    },
+    {
+      "relation_id": "REL-0003",
+      "source_id": "REF-0004",
+      "target_id": "F-003",
+      "relation_type": "confirms"
+    },
+    {
+      "relation_id": "REL-0004",
+      "source_id": "REF-0002",
+      "target_id": "F-004",
+      "relation_type": "confirms"
+    },
+    {
+      "relation_id": "REL-0005",
+      "source_id": "F-002",
+      "target_id": "C-001",
+      "relation_type": "supports"
+    },
+    {
+      "relation_id": "REL-0006",
+      "source_id": "F-003",
+      "target_id": "C-001",
+      "relation_type": "supports"
+    },
+    {
+      "relation_id": "REL-0007",
+      "source_id": "F-004",
+      "target_id": "C-001",
+      "relation_type": "supports"
+    },
+    {
+      "relation_id": "REL-0008",
+      "source_id": "F-001",
+      "target_id": "H-001",
+      "relation_type": "supports"
+    },
+    {
+      "relation_id": "REL-0009",
+      "source_id": "F-001",
+      "target_id": "H-002",
+      "relation_type": "supports"
+    },
+    {
+      "relation_id": "REL-0010",
+      "source_id": "C-001",
+      "target_id": "R-001",
+      "relation_type": "refutes"
+    }
+  ]
+}

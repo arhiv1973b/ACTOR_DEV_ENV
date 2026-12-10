@@ -34,13 +34,25 @@ class SmartCommutator:
 
     # Рекурсивная логика ожидания (Backoff): если 429, ждем дольше
 
-    @retry(
-        wait=wait_exponential(multiplier=1, min=4, max=60),
-        stop=stop_after_attempt(5),
-        retry=retry_if_exception_type(errors.APIError),
-    )
     def _call_model(self, model_id, prompt):
-        return self.client.models.generate_content(model=model_id, contents=prompt)
+        try:
+            return self.client.models.generate_content(model=model_id, contents=prompt)
+        except Exception as e:
+            err_str = str(e)
+            if (
+                "Please retry in" in err_str
+                or "quota" in err_str.lower()
+                or "429" in err_str
+            ):
+                import re
+
+                match = re.search(r"Please retry in\s+([\d\.]+)s", err_str)
+                sleep_sec = float(match.group(1)) if match else 35.0
+                logging.warning(
+                    f"Превышена квота токенов для {model_id}. Интеллектуальная пауза на {sleep_sec:.2f} сек..."
+                )
+                time.sleep(sleep_sec + 1.0)
+            raise e
 
     def execute(self, prompt):
         is_jus_cogens = any(
