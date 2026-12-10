@@ -1,0 +1,381 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://a2a-sync.local/schemas/messages.schema.json",
+  "title": "A2A-SYNC/1.0 Protocol Messages",
+  "oneOf": [
+    {
+      "$ref": "#/$defs/HELLO_INIT"
+    },
+    {
+      "$ref": "#/$defs/HELLO_ACK"
+    },
+    {
+      "$ref": "#/$defs/OBJECT_QUERY"
+    },
+    {
+      "$ref": "#/$defs/OBJECT_REPLY"
+    },
+    {
+      "$ref": "#/$defs/RELAY"
+    }
+  ],
+  "$defs": {
+    "sha1_hex": {
+      "type": "string",
+      "pattern": "^[0-9a-f]{40}$"
+    },
+    "sha256_hex": {
+      "type": "string",
+      "pattern": "^[0-9a-f]{64}$"
+    },
+    "uuid_str": {
+      "type": "string",
+      "pattern": "^[0-9a-fA-F]{8}-[0-9a-fA-F]{4}-[0-9a-fA-F]{4}-[0-9a-fA-F]{4}-[0-9a-fA-F]{12}$"
+    },
+    "HELLO_INIT": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "protocol",
+        "type",
+        "session_id",
+        "sender",
+        "responder",
+        "timestamp_utc",
+        "nonce",
+        "capabilities",
+        "signature"
+      ],
+      "properties": {
+        "protocol": {
+          "const": "A2A-SYNC/1.0"
+        },
+        "type": {
+          "const": "HELLO_INIT"
+        },
+        "session_id": {
+          "$ref": "#/$defs/uuid_str"
+        },
+        "sender": {
+          "type": "string",
+          "minLength": 1
+        },
+        "responder": {
+          "type": "string",
+          "minLength": 1
+        },
+        "timestamp_utc": {
+          "type": "string",
+          "minLength": 10
+        },
+        "nonce": {
+          "type": "string",
+          "pattern": "^[0-9a-f]{16,128}$"
+        },
+        "capabilities": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          },
+          "minItems": 1
+        },
+        "signature": {
+          "type": "string",
+          "minLength": 16
+        }
+      }
+    },
+    "HELLO_ACK": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "protocol",
+        "type",
+        "session_id",
+        "sender",
+        "responder",
+        "timestamp_utc",
+        "echo_nonce",
+        "status",
+        "signature"
+      ],
+      "properties": {
+        "protocol": {
+          "const": "A2A-SYNC/1.0"
+        },
+        "type": {
+          "const": "HELLO_ACK"
+        },
+        "session_id": {
+          "$ref": "#/$defs/uuid_str"
+        },
+        "sender": {
+          "type": "string",
+          "minLength": 1
+        },
+        "responder": {
+          "type": "string",
+          "minLength": 1
+        },
+        "timestamp_utc": {
+          "type": "string",
+          "minLength": 10
+        },
+        "echo_nonce": {
+          "type": "string",
+          "pattern": "^[0-9a-f]{16,128}$"
+        },
+        "status": {
+          "enum": [
+            "LINK_ESTABLISHED",
+            "ACCESS_DENIED"
+          ]
+        },
+        "error_detail": {
+          "type": "string"
+        },
+        "signature": {
+          "type": "string",
+          "minLength": 16
+        }
+      }
+    },
+    "OBJECT_QUERY": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "protocol",
+        "type",
+        "session_id",
+        "request_id",
+        "sender",
+        "responder",
+        "timestamp_utc",
+        "nonce",
+        "action",
+        "target",
+        "signature"
+      ],
+      "properties": {
+        "protocol": {
+          "const": "A2A-SYNC/1.0"
+        },
+        "type": {
+          "const": "OBJECT_QUERY"
+        },
+        "session_id": {
+          "$ref": "#/$defs/uuid_str"
+        },
+        "request_id": {
+          "$ref": "#/$defs/uuid_str"
+        },
+        "sender": {
+          "type": "string",
+          "minLength": 1
+        },
+        "responder": {
+          "type": "string",
+          "minLength": 1
+        },
+        "timestamp_utc": {
+          "type": "string",
+          "minLength": 10
+        },
+        "nonce": {
+          "type": "string",
+          "pattern": "^[0-9a-f]{16,128}$"
+        },
+        "action": {
+          "enum": [
+            "GIT_OBJECT_CHECK",
+            "GIT_BUNDLE_FETCH"
+          ]
+        },
+        "target": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "repo",
+            "commit_sha"
+          ],
+          "properties": {
+            "repo": {
+              "type": "string",
+              "minLength": 1
+            },
+            "commit_sha": {
+              "$ref": "#/$defs/sha1_hex"
+            },
+            "expected_parent": {
+              "$ref": "#/$defs/sha1_hex"
+            }
+          }
+        },
+        "signature": {
+          "type": "string",
+          "minLength": 16
+        }
+      }
+    },
+    "OBJECT_REPLY": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "protocol",
+        "type",
+        "session_id",
+        "request_id",
+        "sender",
+        "responder",
+        "timestamp_utc",
+        "status",
+        "signature"
+      ],
+      "properties": {
+        "protocol": {
+          "const": "A2A-SYNC/1.0"
+        },
+        "type": {
+          "const": "OBJECT_REPLY"
+        },
+        "session_id": {
+          "$ref": "#/$defs/uuid_str"
+        },
+        "request_id": {
+          "$ref": "#/$defs/uuid_str"
+        },
+        "sender": {
+          "type": "string",
+          "minLength": 1
+        },
+        "responder": {
+          "type": "string",
+          "minLength": 1
+        },
+        "timestamp_utc": {
+          "type": "string",
+          "minLength": 10
+        },
+        "status": {
+          "enum": [
+            "FOUND_VERIFIED",
+            "OBJECT_NOT_FOUND",
+            "ACCESS_DENIED",
+            "HASH_MISMATCH"
+          ]
+        },
+        "verification": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "commit_sha",
+            "parent_sha",
+            "tree_sha",
+            "cat_file_raw"
+          ],
+          "properties": {
+            "commit_sha": {
+              "$ref": "#/$defs/sha1_hex"
+            },
+            "parent_sha": {
+              "oneOf": [
+                {
+                  "$ref": "#/$defs/sha1_hex"
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            },
+            "tree_sha": {
+              "$ref": "#/$defs/sha1_hex"
+            },
+            "cat_file_raw": {
+              "type": "string",
+              "minLength": 1
+            }
+          }
+        },
+        "bundle": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "format",
+            "encoding",
+            "sha256",
+            "data"
+          ],
+          "properties": {
+            "format": {
+              "const": "git-bundle"
+            },
+            "encoding": {
+              "const": "base64"
+            },
+            "sha256": {
+              "$ref": "#/$defs/sha256_hex"
+            },
+            "data": {
+              "type": "string",
+              "minLength": 1
+            }
+          }
+        },
+        "error_detail": {
+          "type": "string"
+        },
+        "signature": {
+          "type": "string",
+          "minLength": 16
+        }
+      }
+    },
+    "RELAY": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "protocol",
+        "type",
+        "relay_id",
+        "route_to",
+        "timestamp_utc",
+        "payload"
+      ],
+      "properties": {
+        "protocol": {
+          "const": "A2A-SYNC/1.0"
+        },
+        "type": {
+          "const": "RELAY"
+        },
+        "relay_id": {
+          "$ref": "#/$defs/uuid_str"
+        },
+        "route_to": {
+          "type": "string",
+          "minLength": 1
+        },
+        "timestamp_utc": {
+          "type": "string",
+          "minLength": 10
+        },
+        "payload": {
+          "oneOf": [
+            {
+              "$ref": "#/$defs/HELLO_INIT"
+            },
+            {
+              "$ref": "#/$defs/HELLO_ACK"
+            },
+            {
+              "$ref": "#/$defs/OBJECT_QUERY"
+            },
+            {
+              "$ref": "#/$defs/OBJECT_REPLY"
+            }
+          ]
+        }
+      }
+    }
+  }
+}
