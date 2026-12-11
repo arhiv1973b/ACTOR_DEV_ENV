@@ -1,0 +1,35 @@
+{
+  "nodes_count": 6,
+  "edges": [
+    {
+      "from_event": "doc_forgery_1997",
+      "to_event": "unlawful_detention_1_568_98",
+      "relation": "causes",
+      "evidence_sha256": "38ea85841771..."
+    },
+    {
+      "from_event": "unlawful_detention_1_568_98",
+      "to_event": "financial_sabotage_fincombank",
+      "relation": "enables",
+      "evidence_sha256": "f669291013e3..."
+    },
+    {
+      "from_event": "financial_sabotage_fincombank",
+      "to_event": "property_expropriation",
+      "relation": "results_in",
+      "evidence_sha256": "3c353ed72b80..."
+    },
+    {
+      "from_event": "property_expropriation",
+      "to_event": "right_to_property_violation",
+      "relation": "violates",
+      "evidence_sha256": "4df67ac60041..."
+    },
+    {
+      "from_event": "right_to_property_violation",
+      "to_event": "denial_of_effective_remedy",
+      "relation": "triggers",
+      "evidence_sha256": "562cb4f57833..."
+    }
+  ]
+}

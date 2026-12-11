@@ -1,0 +1,16 @@
+digraph CausalGraph {
+    rankdir=TB;
+    node [shape=box, style=filled, fillcolor=lightyellow, fontname="Arial"];
+    doc_forgery [label="Document Forgery & Identity Sabotage"];
+    unlawful_detention [label="Unlawful Detention (Case 1-568/98)"];
+    financial_sabotage [label="Financial Sabotage (FinComBank)"];
+    property_expropriation [label="Property Expropriation"];
+    right_violation [label="Violation of ECHR Art. 6 & Protocol 1 Art. 1"];
+    remedy_claim [label="International Remedy & ECtHR Application"];
+    
+    doc_forgery -> unlawful_detention [label="causes"];
+    unlawful_detention -> financial_sabotage [label="enables"];
+    financial_sabotage -> property_expropriation [label="results_in"];
+    property_expropriation -> right_violation [label="violates"];
+    right_violation -> remedy_claim [label="triggers"];
+}
