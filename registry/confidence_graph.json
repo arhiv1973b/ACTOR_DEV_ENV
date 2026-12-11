@@ -1,11 +1,12 @@
 {
-  "confidence_version": "1.0.0",
+  "confidence_version": "2.0.0",
   "claims": [
     {
       "claim_id": "claim_document_authenticity",
       "claim": "Apostille verification status",
       "value": "verified",
       "confidence": 1.0,
+      "calculation_method": "evidence_weighting_v1",
       "basis": "cryptographic_sha256_match"
     },
     {
@@ -13,6 +14,7 @@
       "claim": "causal_relation",
       "value": "administrative concealment of records",
       "confidence": 0.45,
+      "calculation_method": "manual_analyst_assessment",
       "basis": "analyst_hypothesis"
     }
   ]

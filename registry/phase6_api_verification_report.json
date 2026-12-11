@@ -1,0 +1,118 @@
+{
+  "http://127.0.0.1:8000/health": {
+    "status": 200,
+    "response": {
+      "protocol": "A2A-SYNC/1.0",
+      "status": "ok",
+      "ollama_status": "active"
+    }
+  },
+  "http://127.0.0.1:8000/api/debt": {
+    "status": 200,
+    "response": {
+      "knowledge_debt_version": "1.0.0",
+      "items": [
+        {
+          "claim_id": "hyp_forgery_general",
+          "confidence": 0.42,
+          "calculation_method": "manual_analyst_assessment",
+          "debt_level": "high",
+          "required_evidence": [
+            "court_decision",
+            "primary_archive"
+          ]
+        }
+      ]
+    }
+  },
+  "http://127.0.0.1:8000/api/acquisition/plan": {
+    "status": 200,
+    "response": {
+      "plan_version": "1.0.0",
+      "plans": [
+        {
+          "gap_id": "gap_court_decision_1_568_98",
+          "priority": "critical",
+          "source_type": "court_archive",
+          "target_repository_or_drive_path": "F:\\Мой диск\\CASE-MACHERET-1997-2026",
+          "expected_effect": "increase_confidence"
+        }
+      ]
+    }
+  },
+  "http://127.0.0.1:8000/api/integrity/jus-cogens": {
+    "status": 200,
+    "response": {
+      "integrity_version": "1.0.0",
+      "chains": [
+        {
+          "vector": "PROHIBITION_OF_TORTURE",
+          "evidence": "verified",
+          "norm": "ECHR_ARTICLE_3",
+          "right": "human_dignity",
+          "remedy": "individual_application",
+          "status": "VALID"
+        },
+        {
+          "vector": "RIGHT_TO_FAIR_TRIAL",
+          "evidence": "verified",
+          "norm": "ECHR_ARTICLE_6",
+          "right": "right_to_fair_trial",
+          "remedy": "judicial_rehabilitation",
+          "status": "VALID"
+        },
+        {
+          "vector": "JUDICIAL_FORGERY_IMMUNITY",
+          "evidence": "unverified",
+          "norm": "HAGUE_CONVENTION_1961",
+          "right": "right_to_effective_remedy",
+          "remedy": "state_responsibility_claim",
+          "status": "CHAIN_BREAK",
+          "missing_link": "primary_court_decision"
+        }
+      ]
+    }
+  },
+  "http://127.0.0.1:8000/api/erga-omnes/propagation": {
+    "status": 200,
+    "response": {
+      "propagation_version": "1.0.0",
+      "routes": [
+        {
+          "right": "human_dignity",
+          "duty_holder": "international_community",
+          "state_obligations": [
+            "respect",
+            "protect",
+            "fulfill"
+          ],
+          "institutional_obligations": [
+            "monitor",
+            "adjudicate",
+            "sanction"
+          ],
+          "enforcement_nodes": [
+            "UN",
+            "ECtHR",
+            "ICJ"
+          ]
+        },
+        {
+          "right": "right_to_fair_trial",
+          "duty_holder": "member_states_and_bodies",
+          "state_obligations": [
+            "guarantee_independence",
+            "provide_remedy"
+          ],
+          "institutional_obligations": [
+            "enforce_convention_standards"
+          ],
+          "enforcement_nodes": [
+            "ECtHR",
+            "UN_HRC"
+          ]
+        }
+      ]
+    }
+  }
+}

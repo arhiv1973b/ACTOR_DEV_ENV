@@ -1,0 +1,15 @@
+{
+  "knowledge_debt_version": "1.0.0",
+  "items": [
+    {
+      "claim_id": "hyp_forgery_general",
+      "confidence": 0.42,
+      "calculation_method": "manual_analyst_assessment",
+      "debt_level": "high",
+      "required_evidence": [
+        "court_decision",
+        "primary_archive"
+      ]
+    }
+  ]
+}

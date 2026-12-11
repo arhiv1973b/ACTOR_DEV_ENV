@@ -1,0 +1,12 @@
+{
+  "plan_version": "1.0.0",
+  "plans": [
+    {
+      "gap_id": "gap_court_decision_1_568_98",
+      "priority": "critical",
+      "source_type": "court_archive",
+      "target_repository_or_drive_path": "F:\\Мой диск\\CASE-MACHERET-1997-2026",
+      "expected_effect": "increase_confidence"
+    }
+  ]
+}
