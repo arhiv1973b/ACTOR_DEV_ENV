@@ -1,14 +1,13 @@
 {
   "sha256": "38250d39737e1ddb23dd01408f9c139206bfc6778d54520cbfbd9ce2a294639b",
-  "filename": "icc_dispatch_log.md",
-  "relative_path_on_drive": "apostille-archive-english\\legal_sealed\\icc_dispatch_log.md",
-  "mime_type": "text/markdown",
+  "relative_path": "apostille-archive-english\\legal_sealed\\icc_dispatch_log.md",
   "size_bytes": 830,
-  "jus_cogens_vector": "APOSTILLE_VERIFICATION_CLUSTER",
-  "erga_omnes_edges": [
-    "UN_OHCHR",
-    "ECHR_ARTICLE_6_13",
-    "UDHR_1948_ARTICLE_8"
+  "mime_type": "text/markdown",
+  "repository_links": [
+    "H:\\ACTOR_DEV_ENV"
+  ],
+  "docker_links": [
+    "case_macheret_registry"
   ],
   "witness_status": "verified"
 }

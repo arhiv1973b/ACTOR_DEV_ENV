@@ -1,0 +1,16 @@
+digraph TI_ULA_Ecosystem {
+    rankdir=LR;
+    node [shape=box, style=filled, fillcolor=lightblue, fontname="Arial"];
+    google_drive [label="Google Drive\n(F:\\Мой диск)"];
+    a2a_gateway [label="A2A-SYNC Gateway\n(127.0.0.1:8000)", fillcolor=lightyellow];
+    ollama [label="Ollama LLM\n(127.0.0.1:11434)", fillcolor=lightgreen];
+    docker_fabric [label="Docker Fabric\n(21 containers)", fillcolor=lightgrey];
+    repositories [label="37 Repositories\n(H:\\ACTOR_DEV_ENV)", fillcolor=orange];
+    github_pages [label="GitHub Pages\n(apostille-archive-english)", fillcolor=gold];
+    
+    google_drive -> a2a_gateway [label="Corpus Index"];
+    a2a_gateway -> ollama [label="Inference"];
+    docker_fabric -> a2a_gateway [label="Fabric Bus"];
+    repositories -> github_pages [label="Deploy (_site)"];
+    a2a_gateway -> github_pages [label="Live API"];
+}

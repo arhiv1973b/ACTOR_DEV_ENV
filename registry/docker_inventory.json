@@ -1,0 +1,130 @@
+[
+  {
+    "container": "neo4j-evidence",
+    "image": "neo4j:latest",
+    "status": "exited",
+    "ports": []
+  },
+  {
+    "container": "happy_booth",
+    "image": "hello-world",
+    "status": "exited",
+    "ports": []
+  },
+  {
+    "container": "gemini-gateway-gateway-1",
+    "image": "gemini-gateway-gateway",
+    "status": "exited",
+    "ports": []
+  },
+  {
+    "container": "busy_wilbur",
+    "image": "hello-world",
+    "status": "exited",
+    "ports": []
+  },
+  {
+    "container": "swarm-rethinking-actor-app-dev-1",
+    "image": "swarm-rethinking-actor-app-dev",
+    "status": "exited",
+    "ports": []
+  },
+  {
+    "container": "swarm-rethinking-actor-audit-1",
+    "image": "anchore/grype:latest",
+    "status": "exited",
+    "ports": []
+  },
+  {
+    "container": "mcp_filesystem_full",
+    "image": "mcp/filesystem",
+    "status": "exited",
+    "ports": []
+  },
+  {
+    "container": "mcp_test",
+    "image": "mcp/filesystem",
+    "status": "exited",
+    "ports": []
+  },
+  {
+    "container": "analysis_container",
+    "image": "alpine",
+    "status": "exited",
+    "ports": []
+  },
+  {
+    "container": "rag_engine-indexer-1",
+    "image": "rag_engine-indexer",
+    "status": "exited",
+    "ports": []
+  },
+  {
+    "container": "actor_robot",
+    "image": "robot-actor-robot",
+    "status": "exited",
+    "ports": []
+  },
+  {
+    "container": "magical_poincare",
+    "image": "sambathl/grammar-fixer-ollama-gemma3:latest",
+    "status": "exited",
+    "ports": []
+  },
+  {
+    "container": "actor_site",
+    "image": "nginx:alpine",
+    "status": "exited",
+    "ports": []
+  },
+  {
+    "container": "actor_watchtower",
+    "image": "containrrr/watchtower",
+    "status": "exited",
+    "ports": []
+  },
+  {
+    "container": "aytor-sentinel",
+    "image": "aytor-bastion",
+    "status": "running",
+    "ports": []
+  },
+  {
+    "container": "qwen-3b",
+    "image": "ollama/ollama",
+    "status": "exited",
+    "ports": []
+  },
+  {
+    "container": "act0r-robot",
+    "image": "robot-actor-robot",
+    "status": "running",
+    "ports": []
+  },
+  {
+    "container": "case_macheret_registry",
+    "image": "registry:2",
+    "status": "running",
+    "ports": [
+      "5000/tcp"
+    ]
+  },
+  {
+    "container": "genai-stack-api-1",
+    "image": "genai-stack-api",
+    "status": "exited",
+    "ports": []
+  },
+  {
+    "container": "genai-stack-database-1",
+    "image": "neo4j:5.26",
+    "status": "exited",
+    "ports": []
+  },
+  {
+    "container": "genai-stack-pull-model-1",
+    "image": "genai-stack/pull-model:latest",
+    "status": "exited",
+    "ports": []
+  }
+]

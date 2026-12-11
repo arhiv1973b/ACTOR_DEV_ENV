@@ -1,0 +1,13 @@
+{
+  "sha256": "15659d705fd0ad3a96e086e03b3dda9b86e0c5200b8ce77b971e7ecd827bce44",
+  "relative_path": "EvidenceVault\\EXCEPȚIE DE NECONSTITUȚIONALITATE.signed.pdf",
+  "size_bytes": 383439,
+  "mime_type": "application/pdf",
+  "repository_links": [
+    "H:\\ACTOR_DEV_ENV"
+  ],
+  "docker_links": [
+    "case_macheret_registry"
+  ],
+  "witness_status": "verified"
+}

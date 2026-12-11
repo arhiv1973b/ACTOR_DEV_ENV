@@ -1,14 +1,13 @@
 {
   "sha256": "5fd04cc751ed1027de6203e57807ec3eaa5a0e34919c9c3b3a8298523ce317dc",
-  "filename": "apostille_GO5V1W1R7XCF7_2013074127359.pdf",
-  "relative_path_on_drive": "apostille-archive-english\\apostille_GO5V1W1R7XCF7_2013074127359.pdf",
-  "mime_type": "application/pdf",
+  "relative_path": "apostille-archive-english\\apostille_GO5V1W1R7XCF7_2013074127359.pdf",
   "size_bytes": 6017377,
-  "jus_cogens_vector": "APOSTILLE_VERIFICATION_CLUSTER",
-  "erga_omnes_edges": [
-    "UN_OHCHR",
-    "ECHR_ARTICLE_6_13",
-    "UDHR_1948_ARTICLE_8"
+  "mime_type": "application/pdf",
+  "repository_links": [
+    "H:\\ACTOR_DEV_ENV"
+  ],
+  "docker_links": [
+    "case_macheret_registry"
   ],
   "witness_status": "verified"
 }

@@ -1,0 +1,13 @@
+{
+  "sha256": "1c2263d4ce40e54a31c161befe0632bcf4ce8a8944674e2149a1fdd088951fc5",
+  "relative_path": "EvidenceVault\\Casatia dou pdf.pdf",
+  "size_bytes": 915503,
+  "mime_type": "application/pdf",
+  "repository_links": [
+    "H:\\ACTOR_DEV_ENV"
+  ],
+  "docker_links": [
+    "case_macheret_registry"
+  ],
+  "witness_status": "verified"
+}

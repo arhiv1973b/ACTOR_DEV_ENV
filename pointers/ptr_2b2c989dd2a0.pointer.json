@@ -1,0 +1,13 @@
+{
+  "sha256": "2b2c989dd2a0d5eedada9d6a918bbaac8944a582dc5aaac287ab947d9d7ddb44",
+  "relative_path": "EvidenceVault\\08 11 2006 - для Судов по ИДНП. 2005 года определяя невиность.pdf",
+  "size_bytes": 9963467,
+  "mime_type": "application/pdf",
+  "repository_links": [
+    "H:\\ACTOR_DEV_ENV"
+  ],
+  "docker_links": [
+    "case_macheret_registry"
+  ],
+  "witness_status": "verified"
+}

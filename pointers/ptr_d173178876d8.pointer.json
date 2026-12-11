@@ -1,0 +1,13 @@
+{
+  "sha256": "d173178876d83a7add07eb7ab4274a816f241a2913a1d1aa946855b7a371909a",
+  "relative_path": "EvidenceVault\\Dosarul nr_1. 21-40_2021.pdf",
+  "size_bytes": 2554644,
+  "mime_type": "application/pdf",
+  "repository_links": [
+    "H:\\ACTOR_DEV_ENV"
+  ],
+  "docker_links": [
+    "case_macheret_registry"
+  ],
+  "witness_status": "verified"
+}

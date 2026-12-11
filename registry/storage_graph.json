@@ -1,0 +1,22 @@
+{
+  "primary_storage": {
+    "path": "F:\\Мой диск",
+    "role": "Primary Evidence Corpus (5000+ files, PDF & images)",
+    "read_only": true
+  },
+  "gateway": {
+    "endpoint": "http://127.0.0.1:8000",
+    "service": "A2A-SYNC FastAPI Gateway & WebSocket bus"
+  },
+  "local_environment": {
+    "root": "H:\\ACTOR_DEV_ENV",
+    "branch": "evidence-mvd-dec-2025",
+    "ollama": "http://127.0.0.1:11434",
+    "docker_registry": "http://127.0.0.1:5000"
+  },
+  "repositories_count": 10,
+  "publishing_target": {
+    "url": "https://arhiv1973b.github.io/apostille-archive-english/",
+    "platform": "GitHub Pages"
+  }
+}

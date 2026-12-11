@@ -1,0 +1,13 @@
+{
+  "sha256": "4284907c6056a533c0274fc9ba3e088c20fa842f4cd0d99bdef0aedb0fc38c5f",
+  "relative_path": "EvidenceVault\\Dosarul nr.1-983 07.pdf",
+  "size_bytes": 360895,
+  "mime_type": "application/pdf",
+  "repository_links": [
+    "H:\\ACTOR_DEV_ENV"
+  ],
+  "docker_links": [
+    "case_macheret_registry"
+  ],
+  "witness_status": "verified"
+}

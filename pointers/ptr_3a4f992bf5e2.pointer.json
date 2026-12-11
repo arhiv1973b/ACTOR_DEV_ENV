@@ -1,14 +1,13 @@
 {
   "sha256": "3a4f992bf5e244008d14188901dd8d432eff95a6bbf88db092c21ecf9c25f966",
-  "filename": "ACFrOgAJHmzLksM9ft-bs3tvXinFr1q2E6JSjT7K2r0kl2iJE1-I6XEjcctcjBjuRF0WmPAvUI8qGBO5VLcF3zykXHF4F2cu8N2-ucTUobX5XlHT8s0VIwQyeoFulJskJNOUPFPSdK65zr7sZaEetSIbkOi_XzZYGboaOH3RuA==.pdf",
-  "relative_path_on_drive": "EvidenceVault\\ACFrOgAJHmzLksM9ft-bs3tvXinFr1q2E6JSjT7K2r0kl2iJE1-I6XEjcctcjBjuRF0WmPAvUI8qGBO5VLcF3zykXHF4F2cu8N2-ucTUobX5XlHT8s0VIwQyeoFulJskJNOUPFPSdK65zr7sZaEetSIbkOi_XzZYGboaOH3RuA==.pdf",
-  "mime_type": "application/pdf",
+  "relative_path": "EvidenceVault\\ACFrOgAJHmzLksM9ft-bs3tvXinFr1q2E6JSjT7K2r0kl2iJE1-I6XEjcctcjBjuRF0WmPAvUI8qGBO5VLcF3zykXHF4F2cu8N2-ucTUobX5XlHT8s0VIwQyeoFulJskJNOUPFPSdK65zr7sZaEetSIbkOi_XzZYGboaOH3RuA==.pdf",
   "size_bytes": 1058408,
-  "jus_cogens_vector": "JUS_COGENS_GENERAL",
-  "erga_omnes_edges": [
-    "UN_OHCHR",
-    "ECHR_ARTICLE_6_13",
-    "UDHR_1948_ARTICLE_8"
+  "mime_type": "application/pdf",
+  "repository_links": [
+    "H:\\ACTOR_DEV_ENV"
+  ],
+  "docker_links": [
+    "case_macheret_registry"
   ],
   "witness_status": "verified"
 }

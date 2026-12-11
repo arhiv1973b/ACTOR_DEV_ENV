@@ -1,0 +1,244 @@
+[
+  {
+    "container": "neo4j-evidence",
+    "state": "exited",
+    "health": "healthy",
+    "ports": [],
+    "mounts": [
+      "/var/lib/docker/volumes/d2a1574dd6fb9ccdb59d0bf83320453a0dd8ad402aa00b6686e1fefb300d8ed5/_data",
+      "/var/lib/docker/volumes/85849a46127286bc2236dbaddb7381a14de44056ee4f764d86d268dc8f918a17/_data"
+    ],
+    "repositories": [
+      "H:\\ACTOR_DEV_ENV"
+    ]
+  },
+  {
+    "container": "happy_booth",
+    "state": "exited",
+    "health": "healthy",
+    "ports": [],
+    "mounts": [],
+    "repositories": [
+      "H:\\ACTOR_DEV_ENV"
+    ]
+  },
+  {
+    "container": "gemini-gateway-gateway-1",
+    "state": "exited",
+    "health": "healthy",
+    "ports": [],
+    "mounts": [],
+    "repositories": [
+      "H:\\ACTOR_DEV_ENV"
+    ]
+  },
+  {
+    "container": "busy_wilbur",
+    "state": "exited",
+    "health": "healthy",
+    "ports": [],
+    "mounts": [],
+    "repositories": [
+      "H:\\ACTOR_DEV_ENV"
+    ]
+  },
+  {
+    "container": "swarm-rethinking-actor-app-dev-1",
+    "state": "exited",
+    "health": "healthy",
+    "ports": [],
+    "mounts": [
+      "/var/lib/docker/volumes/swarm-rethinking_audit_data/_data"
+    ],
+    "repositories": [
+      "H:\\ACTOR_DEV_ENV"
+    ]
+  },
+  {
+    "container": "swarm-rethinking-actor-audit-1",
+    "state": "exited",
+    "health": "healthy",
+    "ports": [],
+    "mounts": [
+      "/var/lib/docker/volumes/swarm-rethinking_audit_data/_data"
+    ],
+    "repositories": [
+      "H:\\ACTOR_DEV_ENV"
+    ]
+  },
+  {
+    "container": "mcp_filesystem_full",
+    "state": "exited",
+    "health": "healthy",
+    "ports": [],
+    "mounts": [
+      "H:\\ACTOR_DEV_ENV\\run"
+    ],
+    "repositories": [
+      "H:\\ACTOR_DEV_ENV"
+    ]
+  },
+  {
+    "container": "mcp_test",
+    "state": "exited",
+    "health": "healthy",
+    "ports": [],
+    "mounts": [],
+    "repositories": [
+      "H:\\ACTOR_DEV_ENV"
+    ]
+  },
+  {
+    "container": "analysis_container",
+    "state": "exited",
+    "health": "healthy",
+    "ports": [],
+    "mounts": [
+      "F:\\Мой диск"
+    ],
+    "repositories": [
+      "H:\\ACTOR_DEV_ENV"
+    ]
+  },
+  {
+    "container": "rag_engine-indexer-1",
+    "state": "exited",
+    "health": "healthy",
+    "ports": [],
+    "mounts": [
+      "C:\\Users\\arhiv\\.gemini\\tmp\\project-1\\rag_engine",
+      "/run/desktop/mnt/host/f",
+      "C:\\Users\\arhiv\\Google Drive\\Мой диск"
+    ],
+    "repositories": [
+      "H:\\ACTOR_DEV_ENV"
+    ]
+  },
+  {
+    "container": "actor_robot",
+    "state": "exited",
+    "health": "healthy",
+    "ports": [],
+    "mounts": [
+      "H:\\Загрузки\\MACHERET_SITE_DEPLOY\\assets\\data",
+      "/var/lib/docker/volumes/actor_robot_logs/_data"
+    ],
+    "repositories": [
+      "H:\\ACTOR_DEV_ENV"
+    ]
+  },
+  {
+    "container": "magical_poincare",
+    "state": "exited",
+    "health": "unhealthy",
+    "ports": [],
+    "mounts": [],
+    "repositories": [
+      "H:\\ACTOR_DEV_ENV"
+    ]
+  },
+  {
+    "container": "actor_site",
+    "state": "exited",
+    "health": "healthy",
+    "ports": [],
+    "mounts": [],
+    "repositories": [
+      "H:\\ACTOR_DEV_ENV"
+    ]
+  },
+  {
+    "container": "actor_watchtower",
+    "state": "exited",
+    "health": "unhealthy",
+    "ports": [],
+    "mounts": [
+      "/var/run/docker.sock"
+    ],
+    "repositories": [
+      "H:\\ACTOR_DEV_ENV"
+    ]
+  },
+  {
+    "container": "aytor-sentinel",
+    "state": "running",
+    "health": "healthy",
+    "ports": [],
+    "mounts": [],
+    "repositories": [
+      "H:\\ACTOR_DEV_ENV"
+    ]
+  },
+  {
+    "container": "qwen-3b",
+    "state": "exited",
+    "health": "healthy",
+    "ports": [],
+    "mounts": [],
+    "repositories": [
+      "H:\\ACTOR_DEV_ENV"
+    ]
+  },
+  {
+    "container": "act0r-robot",
+    "state": "running",
+    "health": "healthy",
+    "ports": [],
+    "mounts": [
+      "H:\\Загрузки\\MACHERET_SITE_DEPLOY\\docker\\robot\\data",
+      "H:\\Загрузки\\MACHERET_SITE_DEPLOY\\docker\\robot\\drive-key.json"
+    ],
+    "repositories": [
+      "H:\\ACTOR_DEV_ENV"
+    ]
+  },
+  {
+    "container": "case_macheret_registry",
+    "state": "running",
+    "health": "healthy",
+    "ports": [
+      "5000/tcp"
+    ],
+    "mounts": [
+      "/var/lib/docker/volumes/8e53672460a1441d8179cf0e4ef96ca0e5ffa318d249d6d6a1e72fc62004b5ac/_data"
+    ],
+    "repositories": [
+      "H:\\ACTOR_DEV_ENV"
+    ]
+  },
+  {
+    "container": "genai-stack-api-1",
+    "state": "exited",
+    "health": "unhealthy",
+    "ports": [],
+    "mounts": [
+      "/mnt/c/A-Vault/genai-stack/embedding_model"
+    ],
+    "repositories": [
+      "H:\\ACTOR_DEV_ENV"
+    ]
+  },
+  {
+    "container": "genai-stack-database-1",
+    "state": "exited",
+    "health": "unhealthy",
+    "ports": [],
+    "mounts": [
+      "/mnt/c/A-Vault/genai-stack/data",
+      "/var/lib/docker/volumes/622f5c405f3e3a497f388125b29a0aefb4de7285aa5a1f80977ca0ea917d2ccd/_data"
+    ],
+    "repositories": [
+      "H:\\ACTOR_DEV_ENV"
+    ]
+  },
+  {
+    "container": "genai-stack-pull-model-1",
+    "state": "exited",
+    "health": "healthy",
+    "ports": [],
+    "mounts": [],
+    "repositories": [
+      "H:\\ACTOR_DEV_ENV"
+    ]
+  }
+]

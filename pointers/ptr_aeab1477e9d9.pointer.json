@@ -1,14 +1,13 @@
 {
   "sha256": "aeab1477e9d934119f2f34e2f752c13fa3c0fcee232b43998ec83ab8f1741288",
-  "filename": "A©t0r_ClosedProtocol_Commission.подписан.pdf",
-  "relative_path_on_drive": "EvidenceVault\\A©t0r_ClosedProtocol_Commission.подписан.pdf",
-  "mime_type": "application/pdf",
+  "relative_path": "EvidenceVault\\A©t0r_ClosedProtocol_Commission.подписан.pdf",
   "size_bytes": 229776,
-  "jus_cogens_vector": "JUS_COGENS_GENERAL",
-  "erga_omnes_edges": [
-    "UN_OHCHR",
-    "ECHR_ARTICLE_6_13",
-    "UDHR_1948_ARTICLE_8"
+  "mime_type": "application/pdf",
+  "repository_links": [
+    "H:\\ACTOR_DEV_ENV"
+  ],
+  "docker_links": [
+    "case_macheret_registry"
   ],
   "witness_status": "verified"
 }

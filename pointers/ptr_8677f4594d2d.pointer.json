@@ -1,0 +1,13 @@
+{
+  "sha256": "8677f4594d2db4a1e438d4f127ea8a8114cf943c4fd8d1ffd76d5a8afb97bd4f",
+  "relative_path": "EvidenceVault\\Centr - А©тор.pdf",
+  "size_bytes": 10198705,
+  "mime_type": "application/pdf",
+  "repository_links": [
+    "H:\\ACTOR_DEV_ENV"
+  ],
+  "docker_links": [
+    "case_macheret_registry"
+  ],
+  "witness_status": "verified"
+}

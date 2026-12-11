@@ -1,0 +1,13 @@
+{
+  "sha256": "7e0bac53ebdf3f6e3d6fcd986c891ee6671791e551f8480a2a8c7ca374dba29d",
+  "relative_path": "EvidenceVault\\1-649 2003 дата доступного перевода - не мог быть получен из-за принуд продажи квартиры.signed.pdf",
+  "size_bytes": 2601981,
+  "mime_type": "application/pdf",
+  "repository_links": [
+    "H:\\ACTOR_DEV_ENV"
+  ],
+  "docker_links": [
+    "case_macheret_registry"
+  ],
+  "witness_status": "verified"
+}

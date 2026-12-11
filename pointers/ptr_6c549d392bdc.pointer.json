@@ -1,0 +1,13 @@
+{
+  "sha256": "6c549d392bdca9f86a11b961ffb074f626c8b0f9b0da6818047a59c2b5c4ac5d",
+  "relative_path": "EvidenceVault\\ANALIZA MOTIVAȚIILOR JUDECĂTORILOR NEGRU ȘI STAMBOLA.pdf",
+  "size_bytes": 12116633,
+  "mime_type": "application/pdf",
+  "repository_links": [
+    "H:\\ACTOR_DEV_ENV"
+  ],
+  "docker_links": [
+    "case_macheret_registry"
+  ],
+  "witness_status": "verified"
+}

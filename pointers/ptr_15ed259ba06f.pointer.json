@@ -1,14 +1,13 @@
 {
   "sha256": "15ed259ba06ff33264e6ddc3a30125368d013eff7e09ca00e84aca0c69713690",
-  "filename": "Casatia jus cogens and erga omnes.pdf",
-  "relative_path_on_drive": "EvidenceVault\\Casatia jus cogens and erga omnes.pdf",
-  "mime_type": "application/pdf",
+  "relative_path": "EvidenceVault\\Casatia jus cogens and erga omnes.pdf",
   "size_bytes": 503202,
-  "jus_cogens_vector": "JUS_COGENS_GENERAL",
-  "erga_omnes_edges": [
-    "UN_OHCHR",
-    "ECHR_ARTICLE_6_13",
-    "UDHR_1948_ARTICLE_8"
+  "mime_type": "application/pdf",
+  "repository_links": [
+    "H:\\ACTOR_DEV_ENV"
+  ],
+  "docker_links": [
+    "case_macheret_registry"
   ],
   "witness_status": "verified"
 }

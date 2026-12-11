@@ -1,0 +1,13 @@
+{
+  "sha256": "6a13e0ababa3826e4a4e577998d2e001678c214bc95dfe11924b06ee14e0c236",
+  "relative_path": "EvidenceVault\\17 васильева_compressed_compressed (1)_1.pdf",
+  "size_bytes": 13532053,
+  "mime_type": "application/pdf",
+  "repository_links": [
+    "H:\\ACTOR_DEV_ENV"
+  ],
+  "docker_links": [
+    "case_macheret_registry"
+  ],
+  "witness_status": "verified"
+}

@@ -1,14 +1,13 @@
 {
   "sha256": "eea8e50eb0b0174d48a31e2d510f1740f9a66881576b1d5774a65ce5e3910cb9",
-  "filename": "Explanatory_Memorandum_Ac_t0r-1.pdf",
-  "relative_path_on_drive": "EvidenceVault\\Explanatory_Memorandum_Ac_t0r-1.pdf",
-  "mime_type": "application/pdf",
+  "relative_path": "EvidenceVault\\Explanatory_Memorandum_Ac_t0r-1.pdf",
   "size_bytes": 181715,
-  "jus_cogens_vector": "JUS_COGENS_GENERAL",
-  "erga_omnes_edges": [
-    "UN_OHCHR",
-    "ECHR_ARTICLE_6_13",
-    "UDHR_1948_ARTICLE_8"
+  "mime_type": "application/pdf",
+  "repository_links": [
+    "H:\\ACTOR_DEV_ENV"
+  ],
+  "docker_links": [
+    "case_macheret_registry"
   ],
   "witness_status": "verified"
 }

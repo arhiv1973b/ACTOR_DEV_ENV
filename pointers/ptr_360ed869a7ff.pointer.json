@@ -1,0 +1,13 @@
+{
+  "sha256": "360ed869a7fffd4b33ed5d75400e788f47e912bb3c5d64e3f6465d565b172c94",
+  "relative_path": "EvidenceVault\\Curtea Suprema.подписан.pdf",
+  "size_bytes": 401884,
+  "mime_type": "application/pdf",
+  "repository_links": [
+    "H:\\ACTOR_DEV_ENV"
+  ],
+  "docker_links": [
+    "case_macheret_registry"
+  ],
+  "witness_status": "verified"
+}

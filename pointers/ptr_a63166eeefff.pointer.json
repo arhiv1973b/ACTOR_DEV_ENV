@@ -1,14 +1,13 @@
 {
   "sha256": "a63166eeefff58158afa3a71b7bccdbe339908d637d7f5ae71cd65699033b9a1",
-  "filename": "ENGLISH VERSION — Official Request for Confirmation of Receipt and Registration of Registered Mail.pdf",
-  "relative_path_on_drive": "EvidenceVault\\ENGLISH VERSION — Official Request for Confirmation of Receipt and Registration of Registered Mail.pdf",
-  "mime_type": "application/pdf",
+  "relative_path": "EvidenceVault\\ENGLISH VERSION — Official Request for Confirmation of Receipt and Registration of Registered Mail.pdf",
   "size_bytes": 240008,
-  "jus_cogens_vector": "JUS_COGENS_GENERAL",
-  "erga_omnes_edges": [
-    "UN_OHCHR",
-    "ECHR_ARTICLE_6_13",
-    "UDHR_1948_ARTICLE_8"
+  "mime_type": "application/pdf",
+  "repository_links": [
+    "H:\\ACTOR_DEV_ENV"
+  ],
+  "docker_links": [
+    "case_macheret_registry"
   ],
   "witness_status": "verified"
 }

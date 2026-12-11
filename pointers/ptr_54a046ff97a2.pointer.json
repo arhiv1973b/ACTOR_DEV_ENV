@@ -1,0 +1,13 @@
+{
+  "sha256": "54a046ff97a2b3b833a04211543afbca9db8aed132d3a4c9c77f2964cbb092dc",
+  "relative_path": "EvidenceVault\\17 Дело(1).pdf",
+  "size_bytes": 52068726,
+  "mime_type": "application/pdf",
+  "repository_links": [
+    "H:\\ACTOR_DEV_ENV"
+  ],
+  "docker_links": [
+    "case_macheret_registry"
+  ],
+  "witness_status": "verified"
+}

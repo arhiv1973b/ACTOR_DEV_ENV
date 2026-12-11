@@ -1,0 +1,13 @@
+{
+  "sha256": "8fbcf3f3a4c2f2dbe71b0eaf62214287c8c7c90255163aca36878f1748e06ca1",
+  "relative_path": "EvidenceVault\\(res judicata). Конституционный Суд_и решение 2019 года.pdf",
+  "size_bytes": 8927272,
+  "mime_type": "application/pdf",
+  "repository_links": [
+    "H:\\ACTOR_DEV_ENV"
+  ],
+  "docker_links": [
+    "case_macheret_registry"
+  ],
+  "witness_status": "verified"
+}

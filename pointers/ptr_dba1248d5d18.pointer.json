@@ -1,14 +1,13 @@
 {
   "sha256": "dba1248d5d185a0f93d56f318a18963f136aed466342836852b7406d67cc5caf",
-  "filename": "24_1.07.2007 Генадий Морозан 2 суто.pdf",
-  "relative_path_on_drive": "EvidenceVault\\24_1.07.2007 Генадий Морозан 2 суто.pdf",
-  "mime_type": "application/pdf",
+  "relative_path": "EvidenceVault\\24_1.07.2007 Генадий Морозан 2 суто.pdf",
   "size_bytes": 529668,
-  "jus_cogens_vector": "JUS_COGENS_GENERAL",
-  "erga_omnes_edges": [
-    "UN_OHCHR",
-    "ECHR_ARTICLE_6_13",
-    "UDHR_1948_ARTICLE_8"
+  "mime_type": "application/pdf",
+  "repository_links": [
+    "H:\\ACTOR_DEV_ENV"
+  ],
+  "docker_links": [
+    "case_macheret_registry"
   ],
   "witness_status": "verified"
 }

@@ -1,0 +1,13 @@
+{
+  "sha256": "de1ba6376d861d6d7eeb4d1656e2223b57e50547197b84a7bf9d6b0804356ea5",
+  "relative_path": "EvidenceVault\\1-984_07 (nr. 1-137_08).подписан.pdf",
+  "size_bytes": 493768,
+  "mime_type": "application/pdf",
+  "repository_links": [
+    "H:\\ACTOR_DEV_ENV"
+  ],
+  "docker_links": [
+    "case_macheret_registry"
+  ],
+  "witness_status": "verified"
+}

@@ -1,0 +1,13 @@
+{
+  "sha256": "e95dbd84e448c2d8a868a466d25dcdf785ef3458c6b793aad34db40c24a8e7ef",
+  "relative_path": "EvidenceVault\\Auditilui EU.signed.pdf",
+  "size_bytes": 3160845,
+  "mime_type": "application/pdf",
+  "repository_links": [
+    "H:\\ACTOR_DEV_ENV"
+  ],
+  "docker_links": [
+    "case_macheret_registry"
+  ],
+  "witness_status": "verified"
+}

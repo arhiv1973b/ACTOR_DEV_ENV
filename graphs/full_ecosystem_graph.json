@@ -1,0 +1,62 @@
+{
+  "nodes": [
+    {
+      "id": "google_drive",
+      "label": "Google Drive (F:\\Мой диск)",
+      "type": "storage"
+    },
+    {
+      "id": "a2a_gateway",
+      "label": "A2A-SYNC Gateway (127.0.0.1:8000)",
+      "type": "gateway"
+    },
+    {
+      "id": "ollama",
+      "label": "Ollama LLM (127.0.0.1:11434)",
+      "type": "ai"
+    },
+    {
+      "id": "docker_fabric",
+      "label": "Docker Fabric (21 containers)",
+      "type": "infrastructure"
+    },
+    {
+      "id": "repositories",
+      "label": "37 Local Repositories",
+      "type": "codebase"
+    },
+    {
+      "id": "github_pages",
+      "label": "GitHub Pages Portal",
+      "type": "publishing",
+      "url": "https://arhiv1973b.github.io/apostille-archive-english/"
+    }
+  ],
+  "edges": [
+    {
+      "from": "google_drive",
+      "to": "a2a_gateway",
+      "label": "Corpus Index & Pointers"
+    },
+    {
+      "from": "a2a_gateway",
+      "to": "ollama",
+      "label": "Local LLM Inference"
+    },
+    {
+      "from": "docker_fabric",
+      "to": "a2a_gateway",
+      "label": "Container Bus"
+    },
+    {
+      "from": "repositories",
+      "to": "github_pages",
+      "label": "CD / GitHub Actions (_site)"
+    },
+    {
+      "from": "a2a_gateway",
+      "to": "github_pages",
+      "label": "Live WebSocket & API"
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "sha256": "2b33632fbce2acfb8c4c4a64a053b42071fb2d0819583dc8dc10d5a747e2511e",
+  "relative_path": "EvidenceVault\\1vqSR2nYNZYV-nqERddNtVUx65xahZn5j.pdf",
+  "size_bytes": 5299838,
+  "mime_type": "application/pdf",
+  "repository_links": [
+    "H:\\ACTOR_DEV_ENV"
+  ],
+  "docker_links": [
+    "case_macheret_registry"
+  ],
+  "witness_status": "verified"
+}

@@ -1,14 +1,13 @@
 {
   "sha256": "cbc82e2fda2d8f701249069faf035938715384c7e10ce1a2bf359a66753231af",
-  "filename": "1997 решение по августу.pdf",
-  "relative_path_on_drive": "EvidenceVault\\1997 решение по августу.pdf",
-  "mime_type": "application/pdf",
+  "relative_path": "EvidenceVault\\1997 решение по августу.pdf",
   "size_bytes": 1139983,
-  "jus_cogens_vector": "JUS_COGENS_GENERAL",
-  "erga_omnes_edges": [
-    "UN_OHCHR",
-    "ECHR_ARTICLE_6_13",
-    "UDHR_1948_ARTICLE_8"
+  "mime_type": "application/pdf",
+  "repository_links": [
+    "H:\\ACTOR_DEV_ENV"
+  ],
+  "docker_links": [
+    "case_macheret_registry"
   ],
   "witness_status": "verified"
 }

@@ -1,0 +1,162 @@
+[
+  {
+    "repository": "ACTOR_EVIDENCE_MOLDCELL",
+    "branch": "main",
+    "head_commit": "0fe2aef3ea437bf6760035dac6d0ed9d2f82e1fd",
+    "modified_files": 0,
+    "untracked_files": 0,
+    "remotes": [
+      "https://github.com/arhiv1973b/ACTOR_EVIDENCE_MOLDCELL.git"
+    ],
+    "submodules": [],
+    "services_exposed": [],
+    "depends_on": [
+      "H:\\ACTOR_DEV_ENV"
+    ],
+    "used_by": [
+      "H:\\ACTOR_DEV_ENV"
+    ]
+  },
+  {
+    "repository": "Maceret-Forensic-Archive",
+    "branch": "master",
+    "head_commit": "d58b227576502e99ca73512372d8b818e286ff3c",
+    "modified_files": 4,
+    "untracked_files": 0,
+    "remotes": [],
+    "submodules": [],
+    "services_exposed": [],
+    "depends_on": [
+      "H:\\ACTOR_DEV_ENV"
+    ],
+    "used_by": [
+      "H:\\ACTOR_DEV_ENV"
+    ]
+  },
+  {
+    "repository": "maceret-case-evidence",
+    "branch": "main",
+    "head_commit": "7558e3e4739051f79bbc7982b79c2218bfaa29b7",
+    "modified_files": 4,
+    "untracked_files": 0,
+    "remotes": [
+      "https://github.com/arhiv1973b/maceret-case-evidence.git"
+    ],
+    "submodules": [],
+    "services_exposed": [],
+    "depends_on": [
+      "H:\\ACTOR_DEV_ENV"
+    ],
+    "used_by": [
+      "H:\\ACTOR_DEV_ENV"
+    ]
+  },
+  {
+    "repository": "projects/antigravity-sdk-python",
+    "branch": "main",
+    "head_commit": "ed4e5264f9dfdb282b0da2a9c28f0df6008fe44e",
+    "modified_files": 27,
+    "untracked_files": 0,
+    "remotes": [
+      "https://github.com/arhiv1973b/antigravity-sdk-python.git"
+    ],
+    "submodules": [],
+    "services_exposed": [],
+    "depends_on": [
+      "H:\\ACTOR_DEV_ENV"
+    ],
+    "used_by": [
+      "H:\\ACTOR_DEV_ENV"
+    ]
+  },
+  {
+    "repository": "projects/mcp-servers",
+    "branch": "main",
+    "head_commit": "dcf4889af34e3010d3641717b04e68de100635d5",
+    "modified_files": 2,
+    "untracked_files": 0,
+    "remotes": [
+      "git@github.com:arhiv1973b/mcp-servers.git"
+    ],
+    "submodules": [],
+    "services_exposed": [],
+    "depends_on": [
+      "H:\\ACTOR_DEV_ENV"
+    ],
+    "used_by": [
+      "H:\\ACTOR_DEV_ENV"
+    ]
+  },
+  {
+    "repository": "rescue_lost_files",
+    "branch": "master",
+    "head_commit": "f2b2ce808fa061c759f6a96eafeac3251666a254",
+    "modified_files": 0,
+    "untracked_files": 0,
+    "remotes": [
+      "https://github.com/arhiv1973b/rescue_lost_files.git"
+    ],
+    "submodules": [],
+    "services_exposed": [],
+    "depends_on": [
+      "H:\\ACTOR_DEV_ENV"
+    ],
+    "used_by": [
+      "H:\\ACTOR_DEV_ENV"
+    ]
+  },
+  {
+    "repository": "testcontainers-cloud-nodejs-example",
+    "branch": "main",
+    "head_commit": "ab21aeb32d4bb8fd9bd947a026af62ad79ff862d",
+    "modified_files": 1,
+    "untracked_files": 1,
+    "remotes": [
+      "https://github.com/AtomicJar/testcontainers-cloud-nodejs-example"
+    ],
+    "submodules": [],
+    "services_exposed": [],
+    "depends_on": [
+      "H:\\ACTOR_DEV_ENV"
+    ],
+    "used_by": [
+      "H:\\ACTOR_DEV_ENV"
+    ]
+  },
+  {
+    "repository": "tools/northstar-browser",
+    "branch": "main",
+    "head_commit": "45bf05c54327cbbd3fd0731ccfe020f9f1c4104f",
+    "modified_files": 3,
+    "untracked_files": 0,
+    "remotes": [
+      "https://github.com/nordstjernen-web/northstar-browser.git"
+    ],
+    "submodules": [],
+    "services_exposed": [],
+    "depends_on": [
+      "H:\\ACTOR_DEV_ENV"
+    ],
+    "used_by": [
+      "H:\\ACTOR_DEV_ENV"
+    ]
+  },
+  {
+    "repository": "voidImageViewer",
+    "branch": "master",
+    "head_commit": "265fb9225ec7a73da190bd76abf6dbd4f6c1535e",
+    "modified_files": 0,
+    "untracked_files": 0,
+    "remotes": [
+      "https://github.com/voidtools/voidImageViewer.git"
+    ],
+    "submodules": [],
+    "services_exposed": [],
+    "depends_on": [
+      "H:\\ACTOR_DEV_ENV"
+    ],
+    "used_by": [
+      "H:\\ACTOR_DEV_ENV"
+    ]
+  }
+]

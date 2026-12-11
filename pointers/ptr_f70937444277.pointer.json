@@ -1,0 +1,13 @@
+{
+  "sha256": "f7093744427721c430961f568633c3e0135e671c0f17e9bca6b46f0ecf3862b2",
+  "relative_path": "EvidenceVault\\Citație MACERET ALEXEI vs. CONSILIUL PENTRU EGALITATE, SA Moldcell - Acţiuni pri.pdf",
+  "size_bytes": 165403,
+  "mime_type": "application/pdf",
+  "repository_links": [
+    "H:\\ACTOR_DEV_ENV"
+  ],
+  "docker_links": [
+    "case_macheret_registry"
+  ],
+  "witness_status": "verified"
+}

@@ -1,14 +1,13 @@
 {
   "sha256": "e6610603e30989fbdd0a00979efbf3bf89403a32185395298e491bae4214b62f",
-  "filename": "Germania inprotiv Italy.pdf",
-  "relative_path_on_drive": "EvidenceVault\\Germania inprotiv Italy.pdf",
-  "mime_type": "application/pdf",
+  "relative_path": "EvidenceVault\\Germania inprotiv Italy.pdf",
   "size_bytes": 93821,
-  "jus_cogens_vector": "JUS_COGENS_GENERAL",
-  "erga_omnes_edges": [
-    "UN_OHCHR",
-    "ECHR_ARTICLE_6_13",
-    "UDHR_1948_ARTICLE_8"
+  "mime_type": "application/pdf",
+  "repository_links": [
+    "H:\\ACTOR_DEV_ENV"
+  ],
+  "docker_links": [
+    "case_macheret_registry"
   ],
   "witness_status": "verified"
 }

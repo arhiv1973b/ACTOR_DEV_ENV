@@ -1,0 +1,13 @@
+{
+  "sha256": "f16b1be182d334c8df8ec793b8a3b73dc005cad08ebb7e72847b56a872386dc2",
+  "relative_path": "EvidenceVault\\DOSARUL21-30 (1).подписан.pdf",
+  "size_bytes": 22454199,
+  "mime_type": "application/pdf",
+  "repository_links": [
+    "H:\\ACTOR_DEV_ENV"
+  ],
+  "docker_links": [
+    "case_macheret_registry"
+  ],
+  "witness_status": "verified"
+}

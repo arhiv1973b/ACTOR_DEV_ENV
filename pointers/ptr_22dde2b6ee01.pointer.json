@@ -1,0 +1,13 @@
+{
+  "sha256": "22dde2b6ee015d3866d04d556278770a0502c7ca734d6ecbcd0285244d74f085",
+  "relative_path": "Verified_Apostilles_PNG\\CTTO324Z8MDO7_EVIDENCE-1.png",
+  "size_bytes": 270705,
+  "mime_type": "image/png",
+  "repository_links": [
+    "H:\\ACTOR_DEV_ENV"
+  ],
+  "docker_links": [
+    "case_macheret_registry"
+  ],
+  "witness_status": "verified"
+}

@@ -1,0 +1,13 @@
+{
+  "sha256": "0f7a1192c136cd0bfe0f4fd90a8d243acdd3b7c5d598b17db1cfae2325a390c2",
+  "relative_path": "Verified_Apostilles_PNG\\5PWVD5A28PBS8_EVIDENCE-1.png",
+  "size_bytes": 276767,
+  "mime_type": "image/png",
+  "repository_links": [
+    "H:\\ACTOR_DEV_ENV"
+  ],
+  "docker_links": [
+    "case_macheret_registry"
+  ],
+  "witness_status": "verified"
+}

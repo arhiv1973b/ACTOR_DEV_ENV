@@ -1,0 +1,13 @@
+{
+  "sha256": "1a9484bc107a0096b807c90d2bbd42d06e95d80901b1aa68f51b59629eacde10",
+  "relative_path": "EvidenceVault\\Cerere_CSJ_traducere_ro (копия).pdf",
+  "size_bytes": 104861,
+  "mime_type": "application/pdf",
+  "repository_links": [
+    "H:\\ACTOR_DEV_ENV"
+  ],
+  "docker_links": [
+    "case_macheret_registry"
+  ],
+  "witness_status": "verified"
+}

@@ -1,0 +1,13 @@
+{
+  "sha256": "8301726c3432fe10767237f4551aae8864d32aa27c22d3ea97721d6cd6079ae4",
+  "relative_path": "EvidenceVault\\1 том дела № 1-137.pdf",
+  "size_bytes": 644763,
+  "mime_type": "application/pdf",
+  "repository_links": [
+    "H:\\ACTOR_DEV_ENV"
+  ],
+  "docker_links": [
+    "case_macheret_registry"
+  ],
+  "witness_status": "verified"
+}

@@ -1,0 +1,13 @@
+{
+  "sha256": "48bc1c9ca01ab8a1a7fb5ed577eb5625fb2e240a9842a418c44e10564d8bbc6c",
+  "relative_path": "EvidenceVault\\apostila.1-137_08.pdf",
+  "size_bytes": 3635699,
+  "mime_type": "application/pdf",
+  "repository_links": [
+    "H:\\ACTOR_DEV_ENV"
+  ],
+  "docker_links": [
+    "case_macheret_registry"
+  ],
+  "witness_status": "verified"
+}

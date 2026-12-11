@@ -1,0 +1,13 @@
+{
+  "sha256": "035001c632b8c190de06894040dc19dc6637d5078b2af2007cccbac73e79b766",
+  "relative_path": "EvidenceVault\\95 статьяя подтверждённая в 2017 (3).подписан.подписан.pdf",
+  "size_bytes": 11681460,
+  "mime_type": "application/pdf",
+  "repository_links": [
+    "H:\\ACTOR_DEV_ENV"
+  ],
+  "docker_links": [
+    "case_macheret_registry"
+  ],
+  "witness_status": "verified"
+}

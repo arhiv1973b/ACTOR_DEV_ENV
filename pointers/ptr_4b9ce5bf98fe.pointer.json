@@ -1,0 +1,13 @@
+{
+  "sha256": "4b9ce5bf98fe62f5f94d893cc11217f38d491e8e90de76536509070e4795ebbe",
+  "relative_path": "EvidenceVault\\Biography of the Criminal Judicial Rehabilitation of Alexei (A©tor).pdf",
+  "size_bytes": 10520659,
+  "mime_type": "application/pdf",
+  "repository_links": [
+    "H:\\ACTOR_DEV_ENV"
+  ],
+  "docker_links": [
+    "case_macheret_registry"
+  ],
+  "witness_status": "verified"
+}

@@ -1,0 +1,13 @@
+{
+  "sha256": "d9891ceb2bc60ec54ea35330f5e80bc1cae690cc77018f0daa7a11cac6e8f36c",
+  "relative_path": "EvidenceVault\\2012 год Вместо реабилитации осуждение и пытки .pdf",
+  "size_bytes": 1040287,
+  "mime_type": "application/pdf",
+  "repository_links": [
+    "H:\\ACTOR_DEV_ENV"
+  ],
+  "docker_links": [
+    "case_macheret_registry"
+  ],
+  "witness_status": "verified"
+}

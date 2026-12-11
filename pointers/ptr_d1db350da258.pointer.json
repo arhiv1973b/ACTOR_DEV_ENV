@@ -1,0 +1,13 @@
+{
+  "sha256": "d1db350da258d5d3bd5b99c2187b908085a34f394cdf5cfd1dc13a5ca0f4a62f",
+  "relative_path": "EvidenceVault\\Alexandru Sandu_1.pdf",
+  "size_bytes": 1665763,
+  "mime_type": "application/pdf",
+  "repository_links": [
+    "H:\\ACTOR_DEV_ENV"
+  ],
+  "docker_links": [
+    "case_macheret_registry"
+  ],
+  "witness_status": "verified"
+}

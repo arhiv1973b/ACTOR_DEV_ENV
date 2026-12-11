@@ -1,0 +1,13 @@
+{
+  "sha256": "f2be0ff6b343b3b44beadeac84810fbb9e582661b112e9b7769dfafda8450eb8",
+  "relative_path": "EvidenceVault\\Dosar nr. 2â€_1903_2019 Ð¡ÑƒÐ´ Ñ_ÐµÐºÑ‚Ð¾Ñ€ Ð¦ÐµÐ½Ñ‚Ñ€ Ð¼ÑƒÐ½. ÐšÐ¸ÑˆÐ¸Ð½Ñ‘Ð².pdf",
+  "size_bytes": 4349362,
+  "mime_type": "application/pdf",
+  "repository_links": [
+    "H:\\ACTOR_DEV_ENV"
+  ],
+  "docker_links": [
+    "case_macheret_registry"
+  ],
+  "witness_status": "verified"
+}

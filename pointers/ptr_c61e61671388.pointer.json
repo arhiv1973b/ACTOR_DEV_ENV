@@ -1,14 +1,13 @@
 {
   "sha256": "c61e61671388f05658e0996461c897d8692c130f2d245d71c1c4d47182ec9259",
-  "filename": "Complaint_Full_PCCOCS_Gen (копия).pdf",
-  "relative_path_on_drive": "EvidenceVault\\Complaint_Full_PCCOCS_Gen (копия).pdf",
-  "mime_type": "application/pdf",
+  "relative_path": "EvidenceVault\\Complaint_Full_PCCOCS_Gen (копия).pdf",
   "size_bytes": 960669,
-  "jus_cogens_vector": "JUS_COGENS_GENERAL",
-  "erga_omnes_edges": [
-    "UN_OHCHR",
-    "ECHR_ARTICLE_6_13",
-    "UDHR_1948_ARTICLE_8"
+  "mime_type": "application/pdf",
+  "repository_links": [
+    "H:\\ACTOR_DEV_ENV"
+  ],
+  "docker_links": [
+    "case_macheret_registry"
   ],
   "witness_status": "verified"
 }

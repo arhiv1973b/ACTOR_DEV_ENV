@@ -1,0 +1,13 @@
+{
+  "sha256": "1e7f6cc1da8272b78bbe47bca7f2659fcc7fc1009d63bc217b7b7ae2bf3812ca",
+  "relative_path": "EvidenceVault\\21 февраля 2003 Приговор - найденный и подлежащий легализации для CJ и_ICC (1)_3.pdf",
+  "size_bytes": 1096374,
+  "mime_type": "application/pdf",
+  "repository_links": [
+    "H:\\ACTOR_DEV_ENV"
+  ],
+  "docker_links": [
+    "case_macheret_registry"
+  ],
+  "witness_status": "verified"
+}

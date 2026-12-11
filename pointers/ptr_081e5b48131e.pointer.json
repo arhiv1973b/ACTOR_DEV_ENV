@@ -1,0 +1,13 @@
+{
+  "sha256": "081e5b48131e0f2fee542df587e56192cb9ed514e79db63f73ca846580eb04f3",
+  "relative_path": "EvidenceVault\\1-649_растровый (1).pdf",
+  "size_bytes": 9737298,
+  "mime_type": "application/pdf",
+  "repository_links": [
+    "H:\\ACTOR_DEV_ENV"
+  ],
+  "docker_links": [
+    "case_macheret_registry"
+  ],
+  "witness_status": "verified"
+}

@@ -1,14 +1,13 @@
 {
   "sha256": "2289b26f51ec66b7e1b10eddd60688bc57140f76511af213e64f8b12f9ef3f0e",
-  "filename": "Exlip of Judecator and Fin. Com.Bank.pdf",
-  "relative_path_on_drive": "EvidenceVault\\Exlip of Judecator and Fin. Com.Bank.pdf",
-  "mime_type": "application/pdf",
+  "relative_path": "EvidenceVault\\Exlip of Judecator and Fin. Com.Bank.pdf",
   "size_bytes": 363607,
-  "jus_cogens_vector": "JUS_COGENS_GENERAL",
-  "erga_omnes_edges": [
-    "UN_OHCHR",
-    "ECHR_ARTICLE_6_13",
-    "UDHR_1948_ARTICLE_8"
+  "mime_type": "application/pdf",
+  "repository_links": [
+    "H:\\ACTOR_DEV_ENV"
+  ],
+  "docker_links": [
+    "case_macheret_registry"
   ],
   "witness_status": "verified"
 }

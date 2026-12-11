@@ -1,14 +1,13 @@
 {
   "sha256": "c2bd7a87ffe6d91f93763105251426f8c74874cd4058a430fe763d82b6eae64b",
-  "filename": "apostille_CFYN438ZLLFN2_2013074127359.pdf",
-  "relative_path_on_drive": "apostille-archive-english\\apostille_CFYN438ZLLFN2_2013074127359.pdf",
-  "mime_type": "application/pdf",
+  "relative_path": "apostille-archive-english\\apostille_CFYN438ZLLFN2_2013074127359.pdf",
   "size_bytes": 4705189,
-  "jus_cogens_vector": "APOSTILLE_VERIFICATION_CLUSTER",
-  "erga_omnes_edges": [
-    "UN_OHCHR",
-    "ECHR_ARTICLE_6_13",
-    "UDHR_1948_ARTICLE_8"
+  "mime_type": "application/pdf",
+  "repository_links": [
+    "H:\\ACTOR_DEV_ENV"
+  ],
+  "docker_links": [
+    "case_macheret_registry"
   ],
   "witness_status": "verified"
 }

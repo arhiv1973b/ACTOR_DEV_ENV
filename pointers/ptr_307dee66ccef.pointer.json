@@ -1,0 +1,13 @@
+{
+  "sha256": "307dee66ccefd14a4ba808048bb3e83b4e5e6c7fbeffcc814a83e4a449d1243a",
+  "relative_path": "EvidenceVault\\A©tor arhiv si actual reestrf.pdf",
+  "size_bytes": 52206708,
+  "mime_type": "application/pdf",
+  "repository_links": [
+    "H:\\ACTOR_DEV_ENV"
+  ],
+  "docker_links": [
+    "case_macheret_registry"
+  ],
+  "witness_status": "verified"
+}

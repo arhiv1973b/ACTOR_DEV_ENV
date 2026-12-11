@@ -1,14 +1,13 @@
 {
   "sha256": "7a352e0cb645f170ede66f9751f8623c9c59c1d0174fee8eea9be6b180c4003e",
-  "filename": "DOSARUL21-30.plus 21-40-сжатый.подписан 2.pdf",
-  "relative_path_on_drive": "DOSARUL21-30.plus 21-40-сжатый.подписан 2.pdf",
-  "mime_type": "application/pdf",
+  "relative_path": "EvidenceVault\\DOSARUL21-30.plus 21-40-сжатый.подписан 2.pdf",
   "size_bytes": 12900334,
-  "jus_cogens_vector": "JUS_COGENS_GENERAL",
-  "erga_omnes_edges": [
-    "UN_OHCHR",
-    "ECHR_ARTICLE_6_13",
-    "UDHR_1948_ARTICLE_8"
+  "mime_type": "application/pdf",
+  "repository_links": [
+    "H:\\ACTOR_DEV_ENV"
+  ],
+  "docker_links": [
+    "case_macheret_registry"
   ],
   "witness_status": "verified"
 }

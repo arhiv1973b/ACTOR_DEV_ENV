@@ -1,14 +1,13 @@
 {
   "sha256": "9bdc64e2964b61b792fa5122a088902d138cdd8aa402ee326c5b80f85b3ee506",
-  "filename": "archive_manifest.md",
-  "relative_path_on_drive": "apostille-archive-english\\archive_manifest.md",
-  "mime_type": "text/markdown",
+  "relative_path": "apostille-archive-english\\archive_manifest.md",
   "size_bytes": 1464,
-  "jus_cogens_vector": "APOSTILLE_VERIFICATION_CLUSTER",
-  "erga_omnes_edges": [
-    "UN_OHCHR",
-    "ECHR_ARTICLE_6_13",
-    "UDHR_1948_ARTICLE_8"
+  "mime_type": "text/markdown",
+  "repository_links": [
+    "H:\\ACTOR_DEV_ENV"
+  ],
+  "docker_links": [
+    "case_macheret_registry"
   ],
   "witness_status": "verified"
 }

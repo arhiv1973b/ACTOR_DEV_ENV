@@ -1,0 +1,13 @@
+{
+  "sha256": "1bb0b9b09f60253861029adf42f92e257dc64ab280660dd686a960ca5ebda82c",
+  "relative_path": "EvidenceVault\\Curtea Suprema - Holban.signed.pdf",
+  "size_bytes": 1203643,
+  "mime_type": "application/pdf",
+  "repository_links": [
+    "H:\\ACTOR_DEV_ENV"
+  ],
+  "docker_links": [
+    "case_macheret_registry"
+  ],
+  "witness_status": "verified"
+}

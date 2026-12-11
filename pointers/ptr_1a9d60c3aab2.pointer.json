@@ -1,14 +1,13 @@
 {
   "sha256": "1a9d60c3aab29d1f2a0c4bb9672055abf382b24b9df40e74288944433b5042ef",
-  "filename": "apostille_356V078ZELIK9_2013073928629.pdf",
-  "relative_path_on_drive": "apostille-archive-english\\apostille_356V078ZELIK9_2013073928629.pdf",
-  "mime_type": "application/pdf",
+  "relative_path": "apostille-archive-english\\apostille_356V078ZELIK9_2013073928629.pdf",
   "size_bytes": 3686843,
-  "jus_cogens_vector": "APOSTILLE_VERIFICATION_CLUSTER",
-  "erga_omnes_edges": [
-    "UN_OHCHR",
-    "ECHR_ARTICLE_6_13",
-    "UDHR_1948_ARTICLE_8"
+  "mime_type": "application/pdf",
+  "repository_links": [
+    "H:\\ACTOR_DEV_ENV"
+  ],
+  "docker_links": [
+    "case_macheret_registry"
   ],
   "witness_status": "verified"
 }

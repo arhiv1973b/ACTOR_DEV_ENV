@@ -1,14 +1,13 @@
 {
   "sha256": "ab2a053b26cafd945da39c8c69ed072535ae8b409eba446fc701103e7da0f7e4",
-  "filename": "CASE_AUDIT_REPORT_2026.md",
-  "relative_path_on_drive": "apostille-archive-english\\CASE_AUDIT_REPORT_2026.md",
-  "mime_type": "text/markdown",
+  "relative_path": "apostille-archive-english\\CASE_AUDIT_REPORT_2026.md",
   "size_bytes": 8726,
-  "jus_cogens_vector": "APOSTILLE_VERIFICATION_CLUSTER",
-  "erga_omnes_edges": [
-    "UN_OHCHR",
-    "ECHR_ARTICLE_6_13",
-    "UDHR_1948_ARTICLE_8"
+  "mime_type": "text/markdown",
+  "repository_links": [
+    "H:\\ACTOR_DEV_ENV"
+  ],
+  "docker_links": [
+    "case_macheret_registry"
   ],
   "witness_status": "verified"
 }

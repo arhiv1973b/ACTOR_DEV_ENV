@@ -1,14 +1,13 @@
 {
   "sha256": "9686bf1f27772494c177794cbb7aa2c92b4f0f0569fe365824638fd4799450e9",
-  "filename": "cerere_posta_moldovei_unicode.pdf",
-  "relative_path_on_drive": "EvidenceVault\\cerere_posta_moldovei_unicode.pdf",
-  "mime_type": "application/pdf",
+  "relative_path": "EvidenceVault\\cerere_posta_moldovei_unicode.pdf",
   "size_bytes": 25763,
-  "jus_cogens_vector": "JUS_COGENS_GENERAL",
-  "erga_omnes_edges": [
-    "UN_OHCHR",
-    "ECHR_ARTICLE_6_13",
-    "UDHR_1948_ARTICLE_8"
+  "mime_type": "application/pdf",
+  "repository_links": [
+    "H:\\ACTOR_DEV_ENV"
+  ],
+  "docker_links": [
+    "case_macheret_registry"
   ],
   "witness_status": "verified"
 }

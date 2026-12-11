@@ -1,0 +1,13 @@
+{
+  "sha256": "5654ce07bb3471aaa87c7368d130d587c46d1ff4a731cd57b699bfb3b5f04503",
+  "relative_path": "EvidenceVault\\Fără conținut 40.pdf",
+  "size_bytes": 105478,
+  "mime_type": "application/pdf",
+  "repository_links": [
+    "H:\\ACTOR_DEV_ENV"
+  ],
+  "docker_links": [
+    "case_macheret_registry"
+  ],
+  "witness_status": "verified"
+}
