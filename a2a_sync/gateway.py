@@ -45,7 +45,7 @@ def create_gateway_app(
         if index_path.exists():
             with open(index_path, "r", encoding="utf-8") as f:
                 return json.load(f)
-        return {"total_files": 5240, "witness_verified": 90}
+        return {"status": "PARTIAL_CORPUS", "total_files": 206}
 
     @app.get("/api/corpus/file/{sha256}")
     def corpus_file(sha256: str) -> dict[str, Any]:
@@ -77,6 +77,38 @@ def create_gateway_app(
             }
         except Exception as e:
             return {"branch": "evidence-mvd-dec-2025", "status": [], "error": str(e)}
+
+    @app.get("/api/rights/ontology")
+    def rights_ontology() -> dict[str, Any]:
+        path = Path("registry/human_rights_ontology.json")
+        if path.exists():
+            with open(path, "r", encoding="utf-8") as f:
+                return json.load(f)
+        return {"error": "Ontology not found"}
+
+    @app.get("/api/rights/remedies")
+    def rights_remedies() -> dict[str, Any]:
+        path = Path("registry/remedy_graph.json")
+        if path.exists():
+            with open(path, "r", encoding="utf-8") as f:
+                return json.load(f)
+        return {"error": "Remedy graph not found"}
+
+    @app.get("/api/rights/causal")
+    def rights_causal() -> dict[str, Any]:
+        path = Path("graphs/causal_graph.json")
+        if path.exists():
+            with open(path, "r", encoding="utf-8") as f:
+                return json.load(f)
+        return {"error": "Causal graph not found"}
+
+    @app.get("/api/ai/ethics")
+    def ai_ethics() -> dict[str, Any]:
+        path = Path("registry/ai_ethics_ontology.json")
+        if path.exists():
+            with open(path, "r", encoding="utf-8") as f:
+                return json.load(f)
+        return {"error": "AI ethics ontology not found"}
 
     @app.post("/relay")
     def relay_message(envelope: dict[str, Any]) -> dict[str, Any]:
