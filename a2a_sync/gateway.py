@@ -365,6 +365,38 @@ def create_gateway_app(
             "phase_invariants_preserved": inv_check,
         }
 
+    @app.get("/api/semantics/compliance")
+    def get_semantics_compliance() -> dict[str, Any]:
+        path = Path("registry/semantic_compliance_matrix.json")
+        if path.exists():
+            with open(path, "r", encoding="utf-8") as f:
+                return json.load(f)
+        return {"error": "Semantic compliance matrix not found"}
+
+    @app.get("/api/semantics/consensus")
+    def get_semantics_consensus() -> dict[str, Any]:
+        path = Path("registry/consensus_registry.json")
+        if path.exists():
+            with open(path, "r", encoding="utf-8") as f:
+                return json.load(f)
+        return {"error": "Consensus registry not found"}
+
+    @app.get("/api/semantics/provenance")
+    def get_semantics_provenance() -> dict[str, Any]:
+        path = Path("registry/definition_provenance.json")
+        if path.exists():
+            with open(path, "r", encoding="utf-8") as f:
+                return json.load(f)
+        return {"error": "Definition provenance not found"}
+
+    @app.get("/api/continuity/semantic-audit")
+    def get_semantic_audit() -> dict[str, Any]:
+        path = Path("registry/semantic_recovery_audit.json")
+        if path.exists():
+            with open(path, "r", encoding="utf-8") as f:
+                return json.load(f)
+        return {"error": "Semantic recovery audit not found"}
+
     @app.post("/relay")
     def relay_message(envelope: dict[str, Any]) -> dict[str, Any]:
         validate_schema(envelope)
