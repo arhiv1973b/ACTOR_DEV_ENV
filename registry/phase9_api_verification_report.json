@@ -1,0 +1,127 @@
+{
+  "http://127.0.0.1:8000/health": {
+    "status": 200,
+    "response": {
+      "protocol": "A2A-SYNC/1.0",
+      "status": "ok",
+      "ollama_status": "active"
+    }
+  },
+  "http://127.0.0.1:8000/api/semantics/invariants": {
+    "status": 200,
+    "response": {
+      "invariants_version": "1.0.0",
+      "invariants": [
+        {
+          "concept": "JUS_COGENS",
+          "invariant": "Fundamental norm not dependent on procedural limitation",
+          "verification_rule": "semantic_consistency_v1"
+        },
+        {
+          "concept": "ERGA_OMNES",
+          "invariant": "Obligation owed to the international community as a whole",
+          "verification_rule": "semantic_consistency_v1"
+        },
+        {
+          "concept": "RIGHT",
+          "invariant": "Entitlement protected by international human rights instrument",
+          "verification_rule": "semantic_consistency_v1"
+        },
+        {
+          "concept": "REMEDY",
+          "invariant": "Effective mechanism to redress rights violation",
+          "verification_rule": "semantic_consistency_v1"
+        },
+        {
+          "concept": "EVIDENCE",
+          "invariant": "Cryptographically verifiable artifact anchored by SHA-256",
+          "verification_rule": "sha256_provenance_v1"
+        },
+        {
+          "concept": "CLAIM",
+          "invariant": "Asserted proposition requiring verification",
+          "verification_rule": "fact_hypothesis_separation_v1"
+        }
+      ]
+    }
+  },
+  "http://127.0.0.1:8000/api/semantics/stability": {
+    "status": 200,
+    "response": {
+      "stability_version": "1.0.0",
+      "terms": [
+        {
+          "term": "CHAIN_BREAK",
+          "introduced_in": "PHASE_VI",
+          "current_definition": "Broken link in evidence->norm->right->remedy chain",
+          "semantic_status": "unchanged"
+        },
+        {
+          "term": "PARTIAL_CORPUS",
+          "introduced_in": "PHASE_I",
+          "current_definition": "Active chunked traversal across F:\\ Мой диск subdirectories",
+          "semantic_status": "unchanged"
+        },
+        {
+          "term": "UNVERIFIED_COUNT",
+          "introduced_in": "PHASE_III",
+          "current_definition": "Unverified metric lacking programmatic extraction",
+          "semantic_status": "unchanged"
+        },
+        {
+          "term": "documented_causal_link",
+          "introduced_in": "PHASE_IV",
+          "current_definition": "Causal link supported by verified SHA-256 evidence",
+          "semantic_status": "unchanged"
+        },
+        {
+          "term": "hypothesized_causal_link",
+          "introduced_in": "PHASE_IV",
+          "current_definition": "Analytic hypothesis requiring primary source acquisition",
+          "semantic_status": "unchanged"
+        },
+        {
+          "term": "reasoning_status: suggested",
+          "introduced_in": "PHASE_IV",
+          "current_definition": "Suggested protective routing, non-binding",
+          "semantic_status": "unchanged"
+        }
+      ]
+    }
+  },
+  "http://127.0.0.1:8000/api/manifest/provenance": {
+    "status": 200,
+    "response": {
+      "provenance_version": "1.0.0",
+      "source_document": "UN_OHCHR_Manifest_tw571ryb_JUS_COGENS_SECURED.pdf",
+      "local_path": "F:\\Мой диск\\UN_OHCHR_Manifest_tw571ryb_JUS_COGENS_SECURED.pdf",
+      "sha256": "152ee4c916d6c58dbb0e61c3e045d7347873b2e651abaf2f22ba709aba404464",
+      "provenance_status": "documented",
+      "nodes": [
+        {
+          "node_id": "node_ohchr_manifest_01",
+          "sha256": "152ee4c916d6c58dbb0e61c3e045d7347873b2e651abaf2f22ba709aba404464",
+          "source": "UN_OHCHR_Manifest_tw571ryb_JUS_COGENS_SECURED.pdf",
+          "provenance_status": "documented"
+        }
+      ]
+    }
+  },
+  "http://127.0.0.1:8000/api/rights/impact-matrix": {
+    "status": 200,
+    "response": {
+      "matrix_version": "1.0.0",
+      "entries": [
+        {
+          "artifact": "apostille_E0YXD0FZ7Y8P2",
+          "documented_fact": "Apostille verification record issued by Ministry of Justice RM",
+          "possible_rights_impacted": [
+            "right_to_fair_trial",
+            "right_to_effective_remedy"
+          ],
+          "reasoning_status": "suggested"
+        }
+      ]
+    }
+  }
+}

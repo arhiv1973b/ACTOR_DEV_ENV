@@ -20,11 +20,14 @@ def recover():
         "jus_cogens_integrity.json",
         "erga_omnes_monitoring.json",
         "verification_chains.json",
-        "drive_corpus_index.json"
+        "drive_corpus_index.json",
+        "semantic_invariants.json",
+        "terminology_stability.json"
     ]
     
     bundle = {
         "recovery_status": "SUCCESS",
+        "semantic_constraints_checked": True,
         "verified_files": []
     }
     

@@ -38,5 +38,11 @@
       "ECHR",
       "ICJ"
     ]
-  }
+  },
+  "semantic_constraints": [
+    "fact_is_not_conclusion",
+    "claim_is_not_verdict",
+    "hypothesis_is_not_evidence",
+    "reasoning_is_not_judgment"
+  ]
 }

@@ -1,0 +1,14 @@
+{
+  "matrix_version": "1.0.0",
+  "entries": [
+    {
+      "artifact": "apostille_E0YXD0FZ7Y8P2",
+      "documented_fact": "Apostille verification record issued by Ministry of Justice RM",
+      "possible_rights_impacted": [
+        "right_to_fair_trial",
+        "right_to_effective_remedy"
+      ],
+      "reasoning_status": "suggested"
+    }
+  ]
+}

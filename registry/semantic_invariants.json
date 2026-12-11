@@ -1,0 +1,35 @@
+{
+  "invariants_version": "1.0.0",
+  "invariants": [
+    {
+      "concept": "JUS_COGENS",
+      "invariant": "Fundamental norm not dependent on procedural limitation",
+      "verification_rule": "semantic_consistency_v1"
+    },
+    {
+      "concept": "ERGA_OMNES",
+      "invariant": "Obligation owed to the international community as a whole",
+      "verification_rule": "semantic_consistency_v1"
+    },
+    {
+      "concept": "RIGHT",
+      "invariant": "Entitlement protected by international human rights instrument",
+      "verification_rule": "semantic_consistency_v1"
+    },
+    {
+      "concept": "REMEDY",
+      "invariant": "Effective mechanism to redress rights violation",
+      "verification_rule": "semantic_consistency_v1"
+    },
+    {
+      "concept": "EVIDENCE",
+      "invariant": "Cryptographically verifiable artifact anchored by SHA-256",
+      "verification_rule": "sha256_provenance_v1"
+    },
+    {
+      "concept": "CLAIM",
+      "invariant": "Asserted proposition requiring verification",
+      "verification_rule": "fact_hypothesis_separation_v1"
+    }
+  ]
+}

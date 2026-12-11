@@ -1,0 +1,41 @@
+{
+  "stability_version": "1.0.0",
+  "terms": [
+    {
+      "term": "CHAIN_BREAK",
+      "introduced_in": "PHASE_VI",
+      "current_definition": "Broken link in evidence->norm->right->remedy chain",
+      "semantic_status": "unchanged"
+    },
+    {
+      "term": "PARTIAL_CORPUS",
+      "introduced_in": "PHASE_I",
+      "current_definition": "Active chunked traversal across F:\\ Мой диск subdirectories",
+      "semantic_status": "unchanged"
+    },
+    {
+      "term": "UNVERIFIED_COUNT",
+      "introduced_in": "PHASE_III",
+      "current_definition": "Unverified metric lacking programmatic extraction",
+      "semantic_status": "unchanged"
+    },
+    {
+      "term": "documented_causal_link",
+      "introduced_in": "PHASE_IV",
+      "current_definition": "Causal link supported by verified SHA-256 evidence",
+      "semantic_status": "unchanged"
+    },
+    {
+      "term": "hypothesized_causal_link",
+      "introduced_in": "PHASE_IV",
+      "current_definition": "Analytic hypothesis requiring primary source acquisition",
+      "semantic_status": "unchanged"
+    },
+    {
+      "term": "reasoning_status: suggested",
+      "introduced_in": "PHASE_IV",
+      "current_definition": "Suggested protective routing, non-binding",
+      "semantic_status": "unchanged"
+    }
+  ]
+}
