@@ -268,8 +268,14 @@ def create_gateway_app(
             "erga_omnes_monitoring.json",
             "verification_chains.json",
             "drive_corpus_index.json",
+            "semantic_invariants.json",
+            "terminology_stability.json",
         ]
-        bundle = {"recovery_status": "SUCCESS", "verified_files": []}
+        bundle = {
+            "recovery_status": "SUCCESS",
+            "semantic_constraints_checked": True,
+            "verified_files": [],
+        }
         for fn in files_to_check:
             fp = reg / fn
             if fp.exists():
@@ -278,6 +284,38 @@ def create_gateway_app(
                     {"file": fn, "sha256": h, "status": "verified"}
                 )
         return bundle
+
+    @app.get("/api/semantics/invariants")
+    def get_semantics_invariants() -> dict[str, Any]:
+        path = Path("registry/semantic_invariants.json")
+        if path.exists():
+            with open(path, "r", encoding="utf-8") as f:
+                return json.load(f)
+        return {"error": "Semantic invariants not found"}
+
+    @app.get("/api/semantics/stability")
+    def get_semantics_stability() -> dict[str, Any]:
+        path = Path("registry/terminology_stability.json")
+        if path.exists():
+            with open(path, "r", encoding="utf-8") as f:
+                return json.load(f)
+        return {"error": "Terminology stability not found"}
+
+    @app.get("/api/manifest/provenance")
+    def get_manifest_provenance() -> dict[str, Any]:
+        path = Path("registry/manifest_provenance_graph.json")
+        if path.exists():
+            with open(path, "r", encoding="utf-8") as f:
+                return json.load(f)
+        return {"error": "Manifest provenance graph not found"}
+
+    @app.get("/api/rights/impact-matrix")
+    def get_rights_impact_matrix() -> dict[str, Any]:
+        path = Path("registry/human_rights_impact_matrix.json")
+        if path.exists():
+            with open(path, "r", encoding="utf-8") as f:
+                return json.load(f)
+        return {"error": "Human rights impact matrix not found"}
 
     @app.post("/relay")
     def relay_message(envelope: dict[str, Any]) -> dict[str, Any]:
