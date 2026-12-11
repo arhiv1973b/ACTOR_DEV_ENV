@@ -1,1 +1,5 @@
-[]
+[]{
+    "message":  "System rebooted. Gemini CLI auto-audit activated.",
+    "timestamp":  "1796976964.05056",
+    "event":  "system_reboot"
+}

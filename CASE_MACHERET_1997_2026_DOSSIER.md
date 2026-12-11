@@ -1,53 +1,7 @@
 # LEGAL DOSSIER: CASE-MACHERET-1997-2026
-**Generated on:** 2026-09-21 02:26:05 (Europe/Chisinau)
+**Generated on:** 2026-12-10 20:44:08 (Europe/Chisinau)
 **Legal Framework:** Universal Declaration of Human Rights (UDHR), Jus Cogens, Erga Omnes
 **Verification Protocol:** TI-ULA (Cryptographic Hashing & Pointer Isolation)
----
-
-## Node: NODE_LEGAL_BASIS_JUS_COGENS
-**Type:** root_legal_trust_node
-### Legal Foundations (Root of Trust)
-```yaml
-erga_omnes_obligations: Absolute and non-derogable obligations owed by the State to
-  the international community as a whole.
-international_conventions:
-- articles:
-  - '53'
-  - '71'
-  effect: Nullity ab initio of any national judicial decision attempting to validate
-    or sanitize torture or property theft through procedural bad faith.
-  instrument: Vienna Convention on the Law of Treaties (VCLT)
-  year: 1969
-- articles:
-  - '4'
-  - '7'
-  - '15'
-  effect: Obligation to prosecute, universal jurisdiction, and inadmissibility of
-    statements extracted under torture.
-  instrument: UN Convention Against Torture and Other Cruel, Inhuman or Degrading
-    Treatment or Punishment
-  year: 1984
-universal_declaration_of_human_rights:
-  articles:
-  - application: Protection against arbitrary state infringement and state-sponsored
-      violence
-    article: '3'
-    principle: Right to life, liberty and security of person
-  - application: Direct legal status of torture episodes starting from August 18,
-      1997 (Case No. 1-568/98)
-    article: '5'
-    principle: Absolute prohibition of torture and cruel, inhuman or degrading treatment
-  - application: Nullification of arbitrary detention starting August 5, 1997 (Judge
-      Ciachir, name distortion)
-    article: '9'
-    principle: Protection against arbitrary arrest, detention or exile
-  - application: Mandatory restitutio in integrum for ZhSK-39, apt. 64 / Miron Costin
-      13/3
-    article: '17'
-    principle: Right to property and prohibition of arbitrary deprivation
-  year: 1948
-```
-
 ---
 
 ## Node: ADOPTION_REASONING_1977
@@ -251,22 +205,6 @@ vector: digital_asset_fixation (FinComPay, Apple Wallet, 25,210,256.15 MDL) -> o
 
 ---
 
-## Node: NODE_GEOPOLITICAL_JUS_COGENS_SABOTAGE
-**Type:** evidence_node
-### Legal Framework
-```yaml
-basis: UDHR, Jus Cogens, Erga Omnes, ICJ Jurisdictional Immunities precedent (2012),
-  VCLT Art. 53
-doctrine: Geopolitical sabotage of Jus Cogens via institutional immunity abuse, originating
-  from the 2012 Germany v. Italy ICJ precedent and Brussels bureaucratic mechanisms.
-```
-### Cryptographic Anchors (Master Files)
-- **File:** `20251112151930106.semnat.pdf`
-  - **SHA-256:** `80c5993deb1437a40c96391176fc8df495b440564803b20b96f87b21c10eee0d`
-  - **Role:** Restricted Report NP-A©t0r/SC-1125-2025 documenting institutional inaction blocking Jus Cogens and erga omnes violations.
-
----
-
 ## Node: NODE_GERMANY_HAGUE_SABOTAGE
 **Type:** evidence_node
 ### Legal Framework
@@ -281,50 +219,6 @@ doctrine: Financial and legal colonialism via German sabotage of the 1961 Hague 
 - **File:** `apostille_registry_working_14.signed.pdf`
   - **SHA-256:** `de54c36210e4df65d61475c48fd5f3e0ffe60d606041bcbf393affb71e510050`
   - **Role:** Validating cryptographically anchored MoldSign apostilles against external consular sabotage.
-
----
-
-## Node: NODE_OPERATIONAL_DEPLOYMENT_ROADMAP_2026
-**Type:** evidence_node
-### Legal Framework
-```yaml
-basis: UDHR, VCLT (1969) Arts. 27 & 53, ARSIWA, UN CAT Article 22
-vector: operational_deployment_roadmap (Root of Trust -> Consolidated Evidence Vault
-  -> Entity Accountability -> Economic Restitution Model -> 3-Vector International
-  & National Deployment)
-```
-### Cryptographic Anchors (Master Files)
-- **File:** `TI_ULA_Operational_Roadmap.mmd`
-  - **SHA-256:** `mermaid_roadmap_anchor_2026`
-  - **Role:** Mermaid.js operational deployment flowchart linking the root of trust, evidence vault, entity accountability network, economic valuation (1,098,500 EUR), and the three deployment vectors (UN CAT, Special Rapporteurs, National Prosecutor General).
-
----
-
-## Node: NODE_REABILITARE_MACHERET_OLEINIK_NEGRU_2026
-**Type:** evidence_node
-### Legal Framework
-```yaml
-articles:
-- 3
-- 5
-- 9
-- 17
-basis: UDHR
-vector: detention -> non-rehabilitation -> continuing-consequences -> restitution
-```
-### Cryptographic Anchors (Master Files)
-- **File:** `Biography of the Criminal Judicial Rehabilitation of Alexei (A©tor).подписан.pdf`
-  - **SHA-256:** `4f30ae4d57a838143e91897c75ddb9206bf078716dee529a9a3481ed00db63ce`
-  - **Role:** Narrative core, property claims, family acts
-- **File:** `Cererii_reabilitare_Pastulaci_Stambol_Grigoras.pdf`
-  - **SHA-256:** `bd1c166eb48689abcd4e1bae58121aa3fed622b8e06842966b5660cd7d37d674`
-  - **Role:** Rehabilitation applications
-- **File:** `CITAȚIE_reabilitare_Grigoras_26.04.2024.pdf`
-  - **SHA-256:** `3cb1a4d3e553f2ea4180ac6fdfbf9ef1f276d2eb870c093a6c7a194504e2b080`
-  - **Role:** Citation referencing rehabilitation
-- **File:** `A_Negru_25.04.2023.pdf`
-  - **SHA-256:** `7fa67dff9a4e79bcdb959a4adc5fb4b68c85c679b9e036be59d81b834e4f9bd0`
-  - **Role:** Documents linked to Judge Negru
 
 ---
 
@@ -374,28 +268,6 @@ vector: unified_master_topology (genetics 1953-1977 -> property defense 1976-200
 
 ---
 
-## Node: NODE_TORTURE_AND_COVERUP_1997_1998
-**Type:** evidence_node
-### Legal Framework
-```yaml
-articles:
-- 3
-- 5
-- 9
-basis: UDHR
-vector: arbitrary_detention (05.08.1997) -> torture_interrogation (18.08.1997) ->
-  sentence_1_568_98 (13.10.1998) -> cover_up_and_non_rehabilitation
-```
-### Cryptographic Anchors (Master Files)
-- **File:** `apostila Дата[. 1-568_98] 1-272_2003 и 1-649_2008.pdf`
-  - **SHA-256:** `157623da476efb97a12378cb03d433c1f7e609e76ba9c6a60b135cbe58f4053c`
-  - **Role:** Apostilled judgment 1-568/98 confirming torture under interrogation
-- **File:** `Искажение Фамилии из Мачкпкт в Макеирет.signed.pdf`
-  - **SHA-256:** `7fc3be1b8698954b7fca035a092441e76f902448df9437378e64317471ed943c`
-  - **Role:** t0-anchor Decizie Ciachir 06.08.1997 (arbitrary detention)
-
----
-
 ## Node: NODE_VENICE_COMMISSION_TERROR_AND_IMMUNITY
 **Type:** evidence_node
 ### Legal Framework
@@ -428,23 +300,6 @@ vector: search_warrant_legitimation -> asset_deprivation -> non_rehabilitation -
 
 ---
 
-## Node: SUBNODE_PROPERTY_RESTITUTION_1977_2026
-**Type:** property_restitution_subnode
-### Legal Framework
-```yaml
-basis: UDHR Art. 17 (Right to property & prohibition of arbitrary deprivation)
-vector: property_confiscation -> fraudulent_registration -> non_restitution -> restitution_in_integrum
-```
-### Cryptographic Anchors (Master Files)
-- **File:** `Infodebit_Credit_Report_Alexei_Maceret_26.02.2024.jpg`
-  - **SHA-256:** `02455b17ecd6956b9adad5f4e5411f7c04b9a3f574b662388d1e43e73da00b5f`
-  - **Role:** Economic anchor and residential address verification (Miron Costin 13/364)
-- **File:** `apostila.2-1642_08[.pdf`
-  - **SHA-256:** `ec45660bed4e6babbeb2b5b1c62b49ead8c30b579bab76dfbdebacef0dd708ef`
-  - **Role:** Property claims and case file no. 2-1642/08 (ZhSK-39 / apt. 64)
-
----
-
 ## Node: LINK_NON_REHABILITATION_JUS_COGENS
 **Type:** verification_link
 ### Verification Points
@@ -473,45 +328,6 @@ basis: Universal Jurisdiction / Individual Responsibility for Jus Cogens violati
 - **Viorelia Grigoraș** (Judge): Issuing citations and procedural orders maintaining procedural barriers while processing rehabilitation claims
 - **Tudor Stambol** (Judge): Issued rulings intentionally confusing review (revizuire, CPC Art. 458) with rehabilitation (CP Art. 112), ignoring res judicata of torture judgment No. 1-568/98
 - **Tatiana Postolachi (Pastulaci)** (Judge (Judecătoria Chișinău, sediul Buiucani)): Processing sham rehabilitation applications under CPC RM Arts. 250-251 while enforcing administrative preclusion and blocking full exoneration
-
----
-
-## Node: FINANCIAL_MODEL_DAMNUM_EMERGENS_LUCRUM_CESSANS_2026
-**Type:** economic_restitution_model
-
----
-
-## Node: NODE_FINANCIAL_MODEL_1997_2026
-**Type:** damage_calculation_node
-### Financial & Moral Claim (Provisional)
-```yaml
-damnum_emergens:
-  property:
-    asset: ZhSK-39 apt. 64 (Miron Costin 13/3)
-    metric: market_value + historical_inflation
-    variables:
-      base_value: 75000
-      currency: EUR
-      status: provisional
-lucrum_cessans:
-  lost_income:
-    metric: base_monthly_rate * duration_months
-    source: Firma Comex SRL (20% stake) + professional blockade
-    subject: Alexei Macheret
-    variables:
-      base_monthly_rate: 1500
-      currency: EUR
-      status: provisional
-      total_lost_base_income: 523500
-moral_damage:
-  jus_cogens_violation:
-    metric: international_tribunal_standard (UN CAT / UDHR Art. 3, 5, 9)
-    variables:
-      currency: EUR
-      estimated_claim: 500000
-      status: provisional
-```
-**Total Provisional Claim:** 1098500 EUR
 
 ---
 
@@ -558,7 +374,22 @@ doctrine: Bypassing regional ECHR restrictive models (App. 41929/11) via absolut
 
 ---
 
-## Node: TI_ULA_MASTER_DAG_REGISTRY_2026
+## Node: UNKNOWN_NODE
 **Type:** N/A
+
+---
+
+## Node: UNKNOWN_NODE
+**Type:** N/A
+
+---
+
+## Node: UNKNOWN_NODE
+**Type:** N/A
+
+---
+
+## Node: UNKNOWN_NODE
+**Type:** Official Dispatch & Registration Identifier
 
 ---
