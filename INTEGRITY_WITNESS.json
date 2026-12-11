@@ -97,7 +97,7 @@
             "page": 1,
             "status": "failed",
             "local_file": "apostille-mirror/mirrors/apostille_3R3T11BQ6TJI1_2013073973599.pdf",
-            "sha256": "636d4a02bc7c184ad0a302c576509feed28afa679f451631d31ce44be078604d"
+            "sha256": "38ea85841771be030cefa2a63066a4887b20968f51949845c9db841b9e7759da"
         },
         {
             "apostille": "8I2N14CVELIQ5",
@@ -150,7 +150,7 @@
             "url": "https://apostila.gov.md/apostila/site/downloadApostila/apostileCode/FN5P1X6ZIP6R3/securityCode/2013074048357",
             "page": 2,
             "status": "failed",
-            "local_file": "apostille-mirror/mirrors/apostille_FN5P1X6ZIP6R3_2013074048357.pdf",
+            "local_file": "apostille-mirror/mirrors/apostille_FN5P1X6ZIP6R3_2013074048357 (2).pdf",
             "sha256": "6baa6e6129584fab184934948ad897bbc098cf5ad362b7e8c6d516ca389347d6"
         },
         {
@@ -160,7 +160,7 @@
             "page": 2,
             "status": "failed",
             "local_file": "apostille-mirror/mirrors/apostille_3HWVD912FN7H4_2013074053054.pdf",
-            "sha256": "636d4a02bc7c184ad0a302c576509feed28afa679f451631d31ce44be078604d"
+            "sha256": "f669291013e353e09c186385950b1c55d121d83346a51a120786223303cd55b2"
         },
         {
             "apostille": "BO2TCZ6WHSFG4",
@@ -376,7 +376,7 @@
             "page": 3,
             "status": "failed",
             "local_file": "apostille-mirror/mirrors/apostille_3QWY79726SDN4_2013073987916.pdf",
-            "sha256": "636d4a02bc7c184ad0a302c576509feed28afa679f451631d31ce44be078604d"
+            "sha256": "3c353ed72b80a325ba1153234eb6009391d701dde83bc35f27b066e7bc830c30"
         },
         {
             "apostille": "FJXU588SHPDP2",
@@ -447,7 +447,7 @@
             "url": "https://apostila.gov.md/apostila/site/downloadApostila/apostileCode/5J1O95ARLQJN5/securityCode/2013073986643",
             "page": 4,
             "status": "failed",
-            "local_file": "downloaded_apostilles/030_5J1O95ARLQJN5.pdf",
+            "local_file": "apostille-mirror/mirrors/apostille_5J1095ARLQJN5_2013073986643.pdf",
             "sha256": "c515e7e56386d6a2e957dc2f05b68a6b8efd4935d15dc47b91508acd6f516ab6"
         },
         {
@@ -555,8 +555,8 @@
             "url": "https://apostila.gov.md/apostila/site/downloadApostila/apostileCode/8OUQ636YBZGI7/securityCode/2013073978518",
             "page": 4,
             "status": "failed",
-            "local_file": "actor-repos/ACTOR_DEV_ENV/apostille-archive-english/apostille_8OUQ636YBZGI7_2013073978518.pdf",
-            "sha256": "aaa0c708ea4795f51a33f569903034973ba5025f85ff8099a2a083ce1f92dda7"
+            "local_file": "apostille-mirror/mirrors/apostille_80UQ636YBZG17_2013073978518.pdf",
+            "sha256": "c33801060e91e295d23215177c237ff27e395708359a6ef0dd89eef4450cbe75"
         },
         {
             "apostille": "6S1Q564XIRJJ8",
@@ -645,7 +645,7 @@
             "url": "https://apostila.gov.md/apostila/site/downloadApostila/apostileCode/4O3WF02QGRCI1/securityCode/2013074897031",
             "page": 5,
             "status": "failed",
-            "local_file": "downloaded_apostilles/042_4O3WF02QGRCI1.pdf",
+            "local_file": "apostille-mirror/mirrors/apostille_403WF02QGRCI1_2013074897031.pdf",
             "sha256": "b799e2171912fe0a2199e073d52171c7c035b449d469bf496707d6127b39b86a"
         },
         {
@@ -690,7 +690,7 @@
             "url": "https://apostila.gov.md/apostila/site/downloadApostila/apostileCode/8I6O30ASHY6M6/securityCode/2013073998714",
             "page": 5,
             "status": "failed",
-            "local_file": "downloaded_apostilles/066_8I6O30ASHY6M6.pdf",
+            "local_file": "apostille-mirror/mirrors/apostille_816030ASHY6M6_2013073998714.pdf",
             "sha256": "f706a784efa8f8556bcc391bf47a0dff1c1af026f638b9da990040938061bdf6"
         },
         {
@@ -708,8 +708,8 @@
             "url": "https://apostila.gov.md/apostila/site/downloadApostila/apostileCode/HS0W3X5SGO6O3/securityCode/2013074683466",
             "page": 6,
             "status": "failed",
-            "local_file": "downloaded_apostilles/024_HS0W3X5SGO6O3.pdf",
-            "sha256": "c324061461ad069ca2e5d3cad101ac58ce9b1767d4499c8ce147ce4f20423b60"
+            "local_file": "apostille-mirror/mirrors/apostille_HS0W3X5SGO603_2013074683466.pdf",
+            "sha256": "1fd4fe5a2a8de1ba886dc0178245772aec299a2c8eb7f0c77d1726418adda2db"
         },
         {
             "apostille": "6R2V5Z4XBZBH8",
@@ -735,8 +735,8 @@
             "url": "https://apostila.gov.md/apostila/site/downloadApostila/apostileCode/EQ6RD50ZGP8M0/securityCode/2013073967178",
             "page": 6,
             "status": "failed",
-            "local_file": "downloaded_apostilles/028_EQ6RD50ZGP8M0.pdf",
-            "sha256": "3237cff317c0957ddb8a0419bc9aae365faffeee34d23d32a1c03aa10003234b"
+            "local_file": "apostille-mirror/mirrors/apostille_7G6YCW5R9NCP4_2013073967178.pdf",
+            "sha256": "f7209200c2cb778b43451a0a7da894bc8370b9e30ad44313f7ce32a46bb6161a"
         },
         {
             "apostille": "CQ5PF42YCMDO5",
@@ -762,7 +762,7 @@
             "url": "https://apostila.gov.md/apostila/site/downloadApostila/apostileCode/8OUW0ZDQJZGQ2/securityCode/2013074009846",
             "page": 6,
             "status": "failed",
-            "local_file": "downloaded_apostilles/006_8OUW0ZDQJZGQ2.pdf",
+            "local_file": "apostille-mirror/mirrors/apostille_8OUWOZDQJZGQ2_2013074009846.pdf",
             "sha256": "757951a1ea7714143421a6ca6ac6edb19e2997aaaee5314fb7882b1c0251b6d7"
         },
         {
