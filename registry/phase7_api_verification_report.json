@@ -1,0 +1,104 @@
+{
+  "http://127.0.0.1:8000/health": {
+    "status": 200,
+    "response": {
+      "protocol": "A2A-SYNC/1.0",
+      "status": "ok",
+      "ollama_status": "active"
+    }
+  },
+  "http://127.0.0.1:8000/api/compliance/summary": {
+    "status": 200,
+    "response": {
+      "summary_version": "1.0.0",
+      "answers": {
+        "1_verified_knowledge": 90,
+        "2_hypotheses_knowledge": 1,
+        "3_knowledge_debt_items": 1,
+        "4_provenance_delta": "Incremental cryptographic additions via SHA-256 witness manifest",
+        "5_jus_cogens_broken_chains": 1,
+        "6_unmonitored_erga_omnes": 1
+      }
+    }
+  },
+  "http://127.0.0.1:8000/api/verification/chains": {
+    "status": 200,
+    "response": {
+      "engine_version": "1.0.0",
+      "chains": [
+        {
+          "chain_id": "chain_sha256_provenance_to_remedy",
+          "links": [
+            "sha256_anchor",
+            "evidence_node",
+            "norm",
+            "right",
+            "remedy"
+          ],
+          "verification_rule": "sha256_provenance_to_remedy_v1",
+          "verification_source": "INTEGRITY_WITNESS.json",
+          "verification_result": "verified",
+          "status": "verified"
+        }
+      ]
+    }
+  },
+  "http://127.0.0.1:8000/api/confidence/recalculate": {
+    "status": 200,
+    "response": {
+      "engine_version": "1.0.0",
+      "projections": [
+        {
+          "claim_id": "hyp_forgery_general",
+          "current_confidence": 0.42,
+          "required_evidence": "court_decision",
+          "predicted_confidence": 0.71,
+          "recalculation_formula": "evidence_weighting_v1"
+        }
+      ]
+    }
+  },
+  "http://127.0.0.1:8000/api/compliance/jus-cogens": {
+    "status": 200,
+    "response": {
+      "matrix_version": "1.0.0",
+      "rows": [
+        {
+          "vector": "RIGHT_TO_FAIR_TRIAL",
+          "evidence": "verified",
+          "norm": "ECHR_ARTICLE_6",
+          "right": "right_to_fair_trial",
+          "remedy": "judicial_rehabilitation",
+          "verification_rule": "compliance_matrix_rule_v1",
+          "verification_source": "INTEGRITY_WITNESS.json",
+          "verification_result": "COMPLIANT"
+        },
+        {
+          "vector": "JUDICIAL_FORGERY_IMMUNITY",
+          "evidence": "unverified",
+          "norm": "HAGUE_CONVENTION_1961",
+          "right": "right_to_effective_remedy",
+          "remedy": "state_responsibility_claim",
+          "verification_rule": "compliance_matrix_rule_v1",
+          "verification_source": "knowledge_debt_graph.json",
+          "verification_result": "NON_COMPLIANT"
+        }
+      ]
+    }
+  },
+  "http://127.0.0.1:8000/api/monitoring/erga-omnes": {
+    "status": 200,
+    "response": {
+      "monitoring_version": "1.0.0",
+      "monitors": [
+        {
+          "obligation": "provide_remedy",
+          "monitor": "ECtHR",
+          "verification_status": "pending",
+          "verification_rule": "external_docket_status_check_v1",
+          "verification_source": "ECtHR HUDOC database"
+        }
+      ]
+    }
+  }
+}

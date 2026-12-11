@@ -1,0 +1,25 @@
+{
+  "matrix_version": "1.0.0",
+  "rows": [
+    {
+      "vector": "RIGHT_TO_FAIR_TRIAL",
+      "evidence": "verified",
+      "norm": "ECHR_ARTICLE_6",
+      "right": "right_to_fair_trial",
+      "remedy": "judicial_rehabilitation",
+      "verification_rule": "compliance_matrix_rule_v1",
+      "verification_source": "INTEGRITY_WITNESS.json",
+      "verification_result": "COMPLIANT"
+    },
+    {
+      "vector": "JUDICIAL_FORGERY_IMMUNITY",
+      "evidence": "unverified",
+      "norm": "HAGUE_CONVENTION_1961",
+      "right": "right_to_effective_remedy",
+      "remedy": "state_responsibility_claim",
+      "verification_rule": "compliance_matrix_rule_v1",
+      "verification_source": "knowledge_debt_graph.json",
+      "verification_result": "NON_COMPLIANT"
+    }
+  ]
+}

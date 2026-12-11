@@ -1,0 +1,12 @@
+{
+  "monitoring_version": "1.0.0",
+  "monitors": [
+    {
+      "obligation": "provide_remedy",
+      "monitor": "ECtHR",
+      "verification_status": "pending",
+      "verification_rule": "external_docket_status_check_v1",
+      "verification_source": "ECtHR HUDOC database"
+    }
+  ]
+}

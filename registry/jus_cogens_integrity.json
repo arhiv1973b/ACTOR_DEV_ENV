@@ -1,30 +1,23 @@
 {
-  "integrity_version": "1.0.0",
+  "integrity_version": "2.0.0",
   "chains": [
     {
-      "vector": "PROHIBITION_OF_TORTURE",
-      "evidence": "verified",
-      "norm": "ECHR_ARTICLE_3",
-      "right": "human_dignity",
-      "remedy": "individual_application",
-      "status": "VALID"
+      "chain_id": "chain_torture_prohibition",
+      "integrity_rule": "evidence->norm->right->remedy",
+      "verification_source": "INTEGRITY_WITNESS.json",
+      "rule_result": "VALID"
     },
     {
-      "vector": "RIGHT_TO_FAIR_TRIAL",
-      "evidence": "verified",
-      "norm": "ECHR_ARTICLE_6",
-      "right": "right_to_fair_trial",
-      "remedy": "judicial_rehabilitation",
-      "status": "VALID"
+      "chain_id": "chain_fair_trial",
+      "integrity_rule": "evidence->norm->right->remedy",
+      "verification_source": "INTEGRITY_WITNESS.json",
+      "rule_result": "VALID"
     },
     {
-      "vector": "JUDICIAL_FORGERY_IMMUNITY",
-      "evidence": "unverified",
-      "norm": "HAGUE_CONVENTION_1961",
-      "right": "right_to_effective_remedy",
-      "remedy": "state_responsibility_claim",
-      "status": "CHAIN_BREAK",
-      "missing_link": "primary_court_decision"
+      "chain_id": "chain_judicial_forgery",
+      "integrity_rule": "evidence->norm->right->remedy",
+      "verification_source": "INTEGRITY_WITNESS.json",
+      "rule_result": "CHAIN_BREAK"
     }
   ]
 }

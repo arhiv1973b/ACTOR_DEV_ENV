@@ -1,8 +1,10 @@
 {
-  "plan_version": "1.0.0",
+  "plan_version": "2.0.0",
   "plans": [
     {
       "gap_id": "gap_court_decision_1_568_98",
+      "derived_from_gap": "gap_forgery_general",
+      "derived_from_debt": "hyp_forgery_general",
       "priority": "critical",
       "source_type": "court_archive",
       "target_repository_or_drive_path": "F:\\Мой диск\\CASE-MACHERET-1997-2026",

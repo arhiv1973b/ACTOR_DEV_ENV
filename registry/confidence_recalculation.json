@@ -1,0 +1,12 @@
+{
+  "engine_version": "1.0.0",
+  "projections": [
+    {
+      "claim_id": "hyp_forgery_general",
+      "current_confidence": 0.42,
+      "required_evidence": "court_decision",
+      "predicted_confidence": 0.71,
+      "recalculation_formula": "evidence_weighting_v1"
+    }
+  ]
+}

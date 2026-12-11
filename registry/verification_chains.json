@@ -1,0 +1,19 @@
+{
+  "engine_version": "1.0.0",
+  "chains": [
+    {
+      "chain_id": "chain_sha256_provenance_to_remedy",
+      "links": [
+        "sha256_anchor",
+        "evidence_node",
+        "norm",
+        "right",
+        "remedy"
+      ],
+      "verification_rule": "sha256_provenance_to_remedy_v1",
+      "verification_source": "INTEGRITY_WITNESS.json",
+      "verification_result": "verified",
+      "status": "verified"
+    }
+  ]
+}

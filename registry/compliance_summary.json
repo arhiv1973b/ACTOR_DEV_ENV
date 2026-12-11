@@ -1,0 +1,11 @@
+{
+  "summary_version": "1.0.0",
+  "answers": {
+    "1_verified_knowledge": 90,
+    "2_hypotheses_knowledge": 1,
+    "3_knowledge_debt_items": 1,
+    "4_provenance_delta": "Incremental cryptographic additions via SHA-256 witness manifest",
+    "5_jus_cogens_broken_chains": 1,
+    "6_unmonitored_erga_omnes": 1
+  }
+}
