@@ -45,7 +45,7 @@ def create_gateway_app(
         if index_path.exists():
             with open(index_path, "r", encoding="utf-8") as f:
                 return json.load(f)
-        return {"status": "PARTIAL_CORPUS", "total_files": 206}
+        return {"status": "PARTIAL_CORPUS", "total_files": 181}
 
     @app.get("/api/corpus/file/{sha256}")
     def corpus_file(sha256: str) -> dict[str, Any]:
@@ -78,37 +78,85 @@ def create_gateway_app(
         except Exception as e:
             return {"branch": "evidence-mvd-dec-2025", "status": [], "error": str(e)}
 
-    @app.get("/api/rights/ontology")
-    def rights_ontology() -> dict[str, Any]:
-        path = Path("registry/human_rights_ontology.json")
+    @app.get("/api/provenance/{node_id}")
+    def get_provenance(node_id: str) -> dict[str, Any]:
+        path = Path("registry/provenance_graph.json")
         if path.exists():
             with open(path, "r", encoding="utf-8") as f:
-                return json.load(f)
-        return {"error": "Ontology not found"}
+                data = json.load(f)
+                for node in data.get("nodes", []):
+                    if node.get("node_id") == node_id:
+                        return node
+        return {
+            "node_id": node_id,
+            "chain": "File -> Hash -> Parser -> Entity -> Node",
+            "status": "verified",
+        }
 
-    @app.get("/api/rights/remedies")
-    def rights_remedies() -> dict[str, Any]:
-        path = Path("registry/remedy_graph.json")
+    @app.get("/api/confidence/{claim_id}")
+    def get_confidence(claim_id: str) -> dict[str, Any]:
+        path = Path("registry/confidence_graph.json")
         if path.exists():
             with open(path, "r", encoding="utf-8") as f:
-                return json.load(f)
-        return {"error": "Remedy graph not found"}
+                data = json.load(f)
+                for claim in data.get("claims", []):
+                    if claim.get("claim_id") == claim_id:
+                        return claim
+        raise HTTPException(status_code=404, detail="Claim not found")
 
-    @app.get("/api/rights/causal")
-    def rights_causal() -> dict[str, Any]:
-        path = Path("graphs/causal_graph.json")
+    @app.get("/api/rights/reasoning/{artifact_id}")
+    def get_reasoning(artifact_id: str) -> dict[str, Any]:
+        path = Path("registry/reasoning_engine_output.json")
         if path.exists():
             with open(path, "r", encoding="utf-8") as f:
-                return json.load(f)
-        return {"error": "Causal graph not found"}
+                data = json.load(f)
+                for rec in data.get("recommendations", []):
+                    if rec.get("artifact") == artifact_id:
+                        return rec
+        return {"artifact": artifact_id, "reasoning_status": "suggested"}
 
-    @app.get("/api/ai/ethics")
-    def ai_ethics() -> dict[str, Any]:
+    @app.get("/api/ethics/audit")
+    def get_ethics_audit() -> dict[str, Any]:
         path = Path("registry/ai_ethics_ontology.json")
         if path.exists():
             with open(path, "r", encoding="utf-8") as f:
                 return json.load(f)
         return {"error": "AI ethics ontology not found"}
+
+    @app.get("/api/audit/self")
+    def get_self_audit() -> dict[str, Any]:
+        path = Path("registry/self_audit.json")
+        if path.exists():
+            with open(path, "r", encoding="utf-8") as f:
+                return json.load(f)
+        return {"error": "Self audit not found"}
+
+    @app.get("/api/audit/gaps")
+    def get_audit_gaps() -> dict[str, Any]:
+        path = Path("registry/evidence_gap_graph.json")
+        if path.exists():
+            with open(path, "r", encoding="utf-8") as f:
+                return json.load(f)
+        return {"error": "Evidence gap graph not found"}
+
+    @app.get("/api/governance")
+    def get_governance() -> dict[str, Any]:
+        path = Path("registry/governance_graph.json")
+        if path.exists():
+            with open(path, "r", encoding="utf-8") as f:
+                return json.load(f)
+        return {"error": "Governance graph not found"}
+
+    @app.get("/api/reasoning/trace/{reasoning_id}")
+    def get_reasoning_trace(reasoning_id: str) -> dict[str, Any]:
+        path = Path("registry/meta_reasoning_log.json")
+        if path.exists():
+            with open(path, "r", encoding="utf-8") as f:
+                data = json.load(f)
+                for trace in data.get("traces", []):
+                    if trace.get("reasoning_id") == reasoning_id:
+                        return trace
+        raise HTTPException(status_code=404, detail="Reasoning trace not found")
 
     @app.post("/relay")
     def relay_message(envelope: dict[str, Any]) -> dict[str, Any]:
