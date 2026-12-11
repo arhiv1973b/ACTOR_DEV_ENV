@@ -1,0 +1,17 @@
+{
+  "provenance_version": "1.0.0",
+  "definitions": [
+    {
+      "concept": "EVIDENCE",
+      "original_source": "registry/semantic_invariants.json",
+      "definition_hash": "37391943498177671502a70f0828393a20082c9b2e93f5eb6e7561370c8c2ef3",
+      "first_phase": "PHASE_IX"
+    },
+    {
+      "concept": "JUS_COGENS",
+      "original_source": "registry/semantic_invariants.json",
+      "definition_hash": "0d2a281ac182a7fb5282e8225553dcd2a3a1660bcdcd9af7f9d0fb94aaab3873",
+      "first_phase": "PHASE_IX"
+    }
+  ]
+}

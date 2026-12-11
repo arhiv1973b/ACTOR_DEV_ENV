@@ -1,18 +1,19 @@
 {
-  "drift_version": "1.0.0",
+  "drift_version": "2.0.0",
+  "distance_formula": "1.0 - (|tokens(A) ∩ tokens(B)| / |tokens(A) ∪ tokens(B)|)",
   "checks": [
     {
-      "term": "CHAIN_BREAK",
-      "previous_definition": "Broken link in evidence->norm->right->remedy chain",
-      "current_definition": "Broken link in evidence->norm->right->remedy chain",
+      "term": "JUS_COGENS",
+      "previous_definition": "Fundamental norm not dependent on procedural limitation",
+      "current_definition": "Fundamental norm not dependent on procedural limitation",
       "semantic_distance": 0.0,
       "calculation_method": "token_jaccard_and_hash_v1",
       "drift_status": "unchanged"
     },
     {
-      "term": "PARTIAL_CORPUS",
-      "previous_definition": "Active chunked traversal across F:\\ Мой диск subdirectories",
-      "current_definition": "Active chunked traversal across F:\\ Мой диск subdirectories",
+      "term": "CHAIN_BREAK",
+      "previous_definition": "Broken link in evidence->norm->right->remedy chain",
+      "current_definition": "Broken link in evidence->norm->right->remedy chain",
       "semantic_distance": 0.0,
       "calculation_method": "token_jaccard_and_hash_v1",
       "drift_status": "unchanged"

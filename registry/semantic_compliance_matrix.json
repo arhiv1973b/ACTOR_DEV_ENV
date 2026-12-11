@@ -1,0 +1,23 @@
+{
+  "matrix_version": "1.0.0",
+  "entries": [
+    {
+      "concept": "JUS_COGENS",
+      "proof_status": "verified",
+      "drift_status": "unchanged",
+      "compliance": "passed",
+      "verification_rule": "semantic_compliance_v1",
+      "verification_source": "registry/semantic_proofs.json + registry/concept_drift_graph.json",
+      "verification_result": "passed"
+    },
+    {
+      "concept": "ERGA_OMNES",
+      "proof_status": "verified",
+      "drift_status": "unchanged",
+      "compliance": "passed",
+      "verification_rule": "semantic_compliance_v1",
+      "verification_source": "registry/semantic_proofs.json + registry/concept_drift_graph.json",
+      "verification_result": "passed"
+    }
+  ]
+}

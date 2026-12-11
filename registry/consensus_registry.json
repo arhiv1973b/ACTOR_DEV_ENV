@@ -1,0 +1,23 @@
+{
+  "consensus_version": "1.0.0",
+  "entries": [
+    {
+      "concept": "EVIDENCE",
+      "copilot_source": "registry/agent_role_contracts.json",
+      "gemini_gui_source": "registry/continuity_manifest.json",
+      "gemini_cli_source": "registry/semantic_invariants.json",
+      "semantic_distance": 0.0,
+      "distance_formula": "1.0 - (|tokens(A) ∩ tokens(B)| / |tokens(A) ∪ tokens(B)|)",
+      "consensus_status": "PASSED"
+    },
+    {
+      "concept": "JUS_COGENS",
+      "copilot_source": "agent_role_contracts.json",
+      "gemini_gui_source": "continuity_manifest.json",
+      "gemini_cli_source": "semantic_invariants.json",
+      "semantic_distance": 0.0,
+      "distance_formula": "1.0 - (|tokens(A) ∩ tokens(B)| / |tokens(A) ∪ tokens(B)|)",
+      "consensus_status": "PASSED"
+    }
+  ]
+}

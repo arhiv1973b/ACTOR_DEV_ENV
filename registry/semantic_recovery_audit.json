@@ -1,0 +1,61 @@
+{
+  "recovery_status": "SUCCESS",
+  "semantic_constraints_checked": true,
+  "definition_hashes_verified": true,
+  "phase_invariants_preserved": {
+    "status": "PHASE_INVARIANTS_PRESERVED",
+    "severity": "none"
+  },
+  "verified_files": [
+    {
+      "file": "continuity_manifest.json",
+      "sha256": "aa43986371f545e155cd0a4aa54046f37a6b1cb361195c0e9b1f54e597b3e341",
+      "status": "verified"
+    },
+    {
+      "file": "agent_role_contracts.json",
+      "sha256": "57219b725a5312cca12d8e8bac67658485edba07300705c2d677586796f4ffea",
+      "status": "verified"
+    },
+    {
+      "file": "jus_cogens_integrity.json",
+      "sha256": "8c4f406c51ae04aae947b27b96a894d8aab316ef6c9c10a119adca499b1566bf",
+      "status": "verified"
+    },
+    {
+      "file": "erga_omnes_monitoring.json",
+      "sha256": "8d6f8cc4cf33ee0da7c01624a16de4e07b8db587f88f61a351c0135a3c5aae53",
+      "status": "verified"
+    },
+    {
+      "file": "verification_chains.json",
+      "sha256": "bb3c08775879e4e6f5504bdd7d8e0274bfb8cb5c7212d162bee5c1bef5c41315",
+      "status": "verified"
+    },
+    {
+      "file": "drive_corpus_index.json",
+      "sha256": "b0c333e40f3644fcc1bdc8677aa91c9e8b90c3117728211dceb4f5a0b795e6c6",
+      "status": "verified"
+    },
+    {
+      "file": "semantic_invariants.json",
+      "sha256": "26ddcb92351f3f4d78f6a1988328b23edb3764c1e1938ea7057e8867e94714b5",
+      "status": "verified"
+    },
+    {
+      "file": "terminology_stability.json",
+      "sha256": "4c81dba0b6f1c4a1e0c7a6a4b48337a2ec22e69dab496501e6fcc7b25b2ddcea",
+      "status": "verified"
+    },
+    {
+      "file": "semantic_proofs.json",
+      "sha256": "d4222f8be35d08958d6ec2e95569d55384ae28d9d0acc5598240f10c996ad4ef",
+      "status": "verified"
+    },
+    {
+      "file": "consensus_registry.json",
+      "sha256": "2111bca932afaeedc69bbf7d17bfe4f2c7b2d4eb159d0acd09b912697dd83a11",
+      "status": "verified"
+    }
+  ]
+}

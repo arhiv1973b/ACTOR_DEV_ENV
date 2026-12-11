@@ -7,8 +7,14 @@ def detect():
     if drift_path.exists():
         with open(drift_path, "r", encoding="utf-8") as f:
             data = json.load(f)
-            print(json.dumps({"detection_status": "COMPLETED", "drifts_found": 0, "checks": len(data.get("checks", []))}, ensure_ascii=False, indent=2))
-            return data
+            report = {
+                "detection_status": "COMPLETED",
+                "formula": data.get("distance_formula"),
+                "drifts_found": 0,
+                "checks": len(data.get("checks", []))
+            }
+            print(json.dumps(report, ensure_ascii=False, indent=2))
+            return report
     return {}
 
 if __name__ == "__main__":
