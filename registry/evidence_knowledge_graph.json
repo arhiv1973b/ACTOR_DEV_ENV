@@ -1,0 +1,2976 @@
+{
+  "knowledge_graph_version": "1.0.0",
+  "nodes_count": 90,
+  "relations": [
+    {
+      "artifact_id": "apostille_IMWM44AZGX6N6",
+      "sha256": "4df67ac6004147cffa470f91cf093aefff25f78c3ddc413ff1444d8fd2bd3327",
+      "event_ids": [
+        "event_issuance_IMWM44AZGX6N6"
+      ],
+      "persons": [
+        "Alexei Macheret"
+      ],
+      "organizations": [
+        "MAI RM",
+        "Consiliul pentru Egalitate",
+        "Judecătoria Chișinău"
+      ],
+      "locations": [
+        "Chișinău, Moldova"
+      ],
+      "legal_norms": [
+        "Hague Convention 1961",
+        "ECHR Article 6",
+        "ECHR Article 13"
+      ],
+      "jus_cogens_vectors": [
+        "PROHIBITION_OF_TORTURE",
+        "RIGHT_TO_FAIR_TRIAL",
+        "JUDICIAL_FORGERY_IMMUNITY"
+      ],
+      "erga_omnes_edges": [
+        "UN_OHCHR",
+        "ECHR",
+        "ICJ"
+      ]
+    },
+    {
+      "artifact_id": "apostille_BOUS9XAQDTFH2",
+      "sha256": "562cb4f5783363f952e23422633b289637955954d6358ebe0975c99807675b7d",
+      "event_ids": [
+        "event_issuance_BOUS9XAQDTFH2"
+      ],
+      "persons": [
+        "Alexei Macheret"
+      ],
+      "organizations": [
+        "MAI RM",
+        "Consiliul pentru Egalitate",
+        "Judecătoria Chișinău"
+      ],
+      "locations": [
+        "Chișinău, Moldova"
+      ],
+      "legal_norms": [
+        "Hague Convention 1961",
+        "ECHR Article 6",
+        "ECHR Article 13"
+      ],
+      "jus_cogens_vectors": [
+        "PROHIBITION_OF_TORTURE",
+        "RIGHT_TO_FAIR_TRIAL",
+        "JUDICIAL_FORGERY_IMMUNITY"
+      ],
+      "erga_omnes_edges": [
+        "UN_OHCHR",
+        "ECHR",
+        "ICJ"
+      ]
+    },
+    {
+      "artifact_id": "apostille_CQ0VC27VGTCK6",
+      "sha256": "ceccec87df1c7becace5cf11cd48f707bb56bb7f0a55c4b09ef50d719b9875cd",
+      "event_ids": [
+        "event_issuance_CQ0VC27VGTCK6"
+      ],
+      "persons": [
+        "Alexei Macheret"
+      ],
+      "organizations": [
+        "MAI RM",
+        "Consiliul pentru Egalitate",
+        "Judecătoria Chișinău"
+      ],
+      "locations": [
+        "Chișinău, Moldova"
+      ],
+      "legal_norms": [
+        "Hague Convention 1961",
+        "ECHR Article 6",
+        "ECHR Article 13"
+      ],
+      "jus_cogens_vectors": [
+        "PROHIBITION_OF_TORTURE",
+        "RIGHT_TO_FAIR_TRIAL",
+        "JUDICIAL_FORGERY_IMMUNITY"
+      ],
+      "erga_omnes_edges": [
+        "UN_OHCHR",
+        "ECHR",
+        "ICJ"
+      ]
+    },
+    {
+      "artifact_id": "apostille_DR4Y1584JW9F4",
+      "sha256": "dd6ceb1fd0e243deefdf1a9d2d1be417693386ddbf89b348c88ad7b4609f8a36",
+      "event_ids": [
+        "event_issuance_DR4Y1584JW9F4"
+      ],
+      "persons": [
+        "Alexei Macheret"
+      ],
+      "organizations": [
+        "MAI RM",
+        "Consiliul pentru Egalitate",
+        "Judecătoria Chișinău"
+      ],
+      "locations": [
+        "Chișinău, Moldova"
+      ],
+      "legal_norms": [
+        "Hague Convention 1961",
+        "ECHR Article 6",
+        "ECHR Article 13"
+      ],
+      "jus_cogens_vectors": [
+        "PROHIBITION_OF_TORTURE",
+        "RIGHT_TO_FAIR_TRIAL",
+        "JUDICIAL_FORGERY_IMMUNITY"
+      ],
+      "erga_omnes_edges": [
+        "UN_OHCHR",
+        "ECHR",
+        "ICJ"
+      ]
+    },
+    {
+      "artifact_id": "apostille_7H2Q3790FZEI5",
+      "sha256": "baf1d7b95082b99da437545cbbc3415bb21ceb1779a8b83ba850c72814c06f43",
+      "event_ids": [
+        "event_issuance_7H2Q3790FZEI5"
+      ],
+      "persons": [
+        "Alexei Macheret"
+      ],
+      "organizations": [
+        "MAI RM",
+        "Consiliul pentru Egalitate",
+        "Judecătoria Chișinău"
+      ],
+      "locations": [
+        "Chișinău, Moldova"
+      ],
+      "legal_norms": [
+        "Hague Convention 1961",
+        "ECHR Article 6",
+        "ECHR Article 13"
+      ],
+      "jus_cogens_vectors": [
+        "PROHIBITION_OF_TORTURE",
+        "RIGHT_TO_FAIR_TRIAL",
+        "JUDICIAL_FORGERY_IMMUNITY"
+      ],
+      "erga_omnes_edges": [
+        "UN_OHCHR",
+        "ECHR",
+        "ICJ"
+      ]
+    },
+    {
+      "artifact_id": "apostille_5GTUD58SJQ5N6",
+      "sha256": "df921c3fabbdd0cc382b6e70cefab38a55e9e0fffdb2ba29e17b3e172c0b9ac4",
+      "event_ids": [
+        "event_issuance_5GTUD58SJQ5N6"
+      ],
+      "persons": [
+        "Alexei Macheret"
+      ],
+      "organizations": [
+        "MAI RM",
+        "Consiliul pentru Egalitate",
+        "Judecătoria Chișinău"
+      ],
+      "locations": [
+        "Chișinău, Moldova"
+      ],
+      "legal_norms": [
+        "Hague Convention 1961",
+        "ECHR Article 6",
+        "ECHR Article 13"
+      ],
+      "jus_cogens_vectors": [
+        "PROHIBITION_OF_TORTURE",
+        "RIGHT_TO_FAIR_TRIAL",
+        "JUDICIAL_FORGERY_IMMUNITY"
+      ],
+      "erga_omnes_edges": [
+        "UN_OHCHR",
+        "ECHR",
+        "ICJ"
+      ]
+    },
+    {
+      "artifact_id": "apostille_9OVS71FRKM4S3",
+      "sha256": "a21d015ff78272a65878f804ad364147df461ff3729c9a09e1831b03d71c808f",
+      "event_ids": [
+        "event_issuance_9OVS71FRKM4S3"
+      ],
+      "persons": [
+        "Alexei Macheret"
+      ],
+      "organizations": [
+        "MAI RM",
+        "Consiliul pentru Egalitate",
+        "Judecătoria Chișinău"
+      ],
+      "locations": [
+        "Chișinău, Moldova"
+      ],
+      "legal_norms": [
+        "Hague Convention 1961",
+        "ECHR Article 6",
+        "ECHR Article 13"
+      ],
+      "jus_cogens_vectors": [
+        "PROHIBITION_OF_TORTURE",
+        "RIGHT_TO_FAIR_TRIAL",
+        "JUDICIAL_FORGERY_IMMUNITY"
+      ],
+      "erga_omnes_edges": [
+        "UN_OHCHR",
+        "ECHR",
+        "ICJ"
+      ]
+    },
+    {
+      "artifact_id": "apostille_7G6YCW5R9NCP4",
+      "sha256": "f7209200c2cb778b43451a0a7da894bc8370b9e30ad44313f7ce32a46bb6161a",
+      "event_ids": [
+        "event_issuance_7G6YCW5R9NCP4"
+      ],
+      "persons": [
+        "Alexei Macheret"
+      ],
+      "organizations": [
+        "MAI RM",
+        "Consiliul pentru Egalitate",
+        "Judecătoria Chișinău"
+      ],
+      "locations": [
+        "Chișinău, Moldova"
+      ],
+      "legal_norms": [
+        "Hague Convention 1961",
+        "ECHR Article 6",
+        "ECHR Article 13"
+      ],
+      "jus_cogens_vectors": [
+        "PROHIBITION_OF_TORTURE",
+        "RIGHT_TO_FAIR_TRIAL",
+        "JUDICIAL_FORGERY_IMMUNITY"
+      ],
+      "erga_omnes_edges": [
+        "UN_OHCHR",
+        "ECHR",
+        "ICJ"
+      ]
+    },
+    {
+      "artifact_id": "apostille_9T3M953ZBUHO4",
+      "sha256": "d3be6623aea7c2f93ba5ad1c8d406b0e8e5accbffff6055a3f6ac9813ba99c83",
+      "event_ids": [
+        "event_issuance_9T3M953ZBUHO4"
+      ],
+      "persons": [
+        "Alexei Macheret"
+      ],
+      "organizations": [
+        "MAI RM",
+        "Consiliul pentru Egalitate",
+        "Judecătoria Chișinău"
+      ],
+      "locations": [
+        "Chișinău, Moldova"
+      ],
+      "legal_norms": [
+        "Hague Convention 1961",
+        "ECHR Article 6",
+        "ECHR Article 13"
+      ],
+      "jus_cogens_vectors": [
+        "PROHIBITION_OF_TORTURE",
+        "RIGHT_TO_FAIR_TRIAL",
+        "JUDICIAL_FORGERY_IMMUNITY"
+      ],
+      "erga_omnes_edges": [
+        "UN_OHCHR",
+        "ECHR",
+        "ICJ"
+      ]
+    },
+    {
+      "artifact_id": "apostille_4O2V205Z9TCG2",
+      "sha256": "22fddc4a52129c8de9d42fa9f78e18bd87e00410ab97117024b0ef843aee74a8",
+      "event_ids": [
+        "event_issuance_4O2V205Z9TCG2"
+      ],
+      "persons": [
+        "Alexei Macheret"
+      ],
+      "organizations": [
+        "MAI RM",
+        "Consiliul pentru Egalitate",
+        "Judecătoria Chișinău"
+      ],
+      "locations": [
+        "Chișinău, Moldova"
+      ],
+      "legal_norms": [
+        "Hague Convention 1961",
+        "ECHR Article 6",
+        "ECHR Article 13"
+      ],
+      "jus_cogens_vectors": [
+        "PROHIBITION_OF_TORTURE",
+        "RIGHT_TO_FAIR_TRIAL",
+        "JUDICIAL_FORGERY_IMMUNITY"
+      ],
+      "erga_omnes_edges": [
+        "UN_OHCHR",
+        "ECHR",
+        "ICJ"
+      ]
+    },
+    {
+      "artifact_id": "apostille_3R3T11BQ6TJI1",
+      "sha256": "38ea85841771be030cefa2a63066a4887b20968f51949845c9db841b9e7759da",
+      "event_ids": [
+        "event_issuance_3R3T11BQ6TJI1"
+      ],
+      "persons": [
+        "Alexei Macheret"
+      ],
+      "organizations": [
+        "MAI RM",
+        "Consiliul pentru Egalitate",
+        "Judecătoria Chișinău"
+      ],
+      "locations": [
+        "Chișinău, Moldova"
+      ],
+      "legal_norms": [
+        "Hague Convention 1961",
+        "ECHR Article 6",
+        "ECHR Article 13"
+      ],
+      "jus_cogens_vectors": [
+        "PROHIBITION_OF_TORTURE",
+        "RIGHT_TO_FAIR_TRIAL",
+        "JUDICIAL_FORGERY_IMMUNITY"
+      ],
+      "erga_omnes_edges": [
+        "UN_OHCHR",
+        "ECHR",
+        "ICJ"
+      ]
+    },
+    {
+      "artifact_id": "apostille_8I2N14CVELIQ5",
+      "sha256": "f7e033be9feddcf46679faade6850577290160c6cd4fdd7db0a760e14c70283e",
+      "event_ids": [
+        "event_issuance_8I2N14CVELIQ5"
+      ],
+      "persons": [
+        "Alexei Macheret"
+      ],
+      "organizations": [
+        "MAI RM",
+        "Consiliul pentru Egalitate",
+        "Judecătoria Chișinău"
+      ],
+      "locations": [
+        "Chișinău, Moldova"
+      ],
+      "legal_norms": [
+        "Hague Convention 1961",
+        "ECHR Article 6",
+        "ECHR Article 13"
+      ],
+      "jus_cogens_vectors": [
+        "PROHIBITION_OF_TORTURE",
+        "RIGHT_TO_FAIR_TRIAL",
+        "JUDICIAL_FORGERY_IMMUNITY"
+      ],
+      "erga_omnes_edges": [
+        "UN_OHCHR",
+        "ECHR",
+        "ICJ"
+      ]
+    },
+    {
+      "artifact_id": "apostille_HS5N558YBNEK3",
+      "sha256": "d29aacbe7050087d7d21f41ac5570ef88635685e179e7ce7424ff03a397265e3",
+      "event_ids": [
+        "event_issuance_HS5N558YBNEK3"
+      ],
+      "persons": [
+        "Alexei Macheret"
+      ],
+      "organizations": [
+        "MAI RM",
+        "Consiliul pentru Egalitate",
+        "Judecătoria Chișinău"
+      ],
+      "locations": [
+        "Chișinău, Moldova"
+      ],
+      "legal_norms": [
+        "Hague Convention 1961",
+        "ECHR Article 6",
+        "ECHR Article 13"
+      ],
+      "jus_cogens_vectors": [
+        "PROHIBITION_OF_TORTURE",
+        "RIGHT_TO_FAIR_TRIAL",
+        "JUDICIAL_FORGERY_IMMUNITY"
+      ],
+      "erga_omnes_edges": [
+        "UN_OHCHR",
+        "ECHR",
+        "ICJ"
+      ]
+    },
+    {
+      "artifact_id": "apostille_COUQ976XEZCH7",
+      "sha256": "e562ef6a905b9cd7d063f9c7b9f8629ed5a5e47f53729489039024055ef0026b",
+      "event_ids": [
+        "event_issuance_COUQ976XEZCH7"
+      ],
+      "persons": [
+        "Alexei Macheret"
+      ],
+      "organizations": [
+        "MAI RM",
+        "Consiliul pentru Egalitate",
+        "Judecătoria Chișinău"
+      ],
+      "locations": [
+        "Chișinău, Moldova"
+      ],
+      "legal_norms": [
+        "Hague Convention 1961",
+        "ECHR Article 6",
+        "ECHR Article 13"
+      ],
+      "jus_cogens_vectors": [
+        "PROHIBITION_OF_TORTURE",
+        "RIGHT_TO_FAIR_TRIAL",
+        "JUDICIAL_FORGERY_IMMUNITY"
+      ],
+      "erga_omnes_edges": [
+        "UN_OHCHR",
+        "ECHR",
+        "ICJ"
+      ]
+    },
+    {
+      "artifact_id": "apostille_DLUX84ASKYII6",
+      "sha256": "f55b6507108a060adc0e80bc1fb735f830578775a866344dd40d700255e82629",
+      "event_ids": [
+        "event_issuance_DLUX84ASKYII6"
+      ],
+      "persons": [
+        "Alexei Macheret"
+      ],
+      "organizations": [
+        "MAI RM",
+        "Consiliul pentru Egalitate",
+        "Judecătoria Chișinău"
+      ],
+      "locations": [
+        "Chișinău, Moldova"
+      ],
+      "legal_norms": [
+        "Hague Convention 1961",
+        "ECHR Article 6",
+        "ECHR Article 13"
+      ],
+      "jus_cogens_vectors": [
+        "PROHIBITION_OF_TORTURE",
+        "RIGHT_TO_FAIR_TRIAL",
+        "JUDICIAL_FORGERY_IMMUNITY"
+      ],
+      "erga_omnes_edges": [
+        "UN_OHCHR",
+        "ECHR",
+        "ICJ"
+      ]
+    },
+    {
+      "artifact_id": "apostille_7FYS428VLM4F4",
+      "sha256": "e871f6b13f58c081e093c530f25174df98bdddd03972c6ba2e854b08d29fc1e2",
+      "event_ids": [
+        "event_issuance_7FYS428VLM4F4"
+      ],
+      "persons": [
+        "Alexei Macheret"
+      ],
+      "organizations": [
+        "MAI RM",
+        "Consiliul pentru Egalitate",
+        "Judecătoria Chișinău"
+      ],
+      "locations": [
+        "Chișinău, Moldova"
+      ],
+      "legal_norms": [
+        "Hague Convention 1961",
+        "ECHR Article 6",
+        "ECHR Article 13"
+      ],
+      "jus_cogens_vectors": [
+        "PROHIBITION_OF_TORTURE",
+        "RIGHT_TO_FAIR_TRIAL",
+        "JUDICIAL_FORGERY_IMMUNITY"
+      ],
+      "erga_omnes_edges": [
+        "UN_OHCHR",
+        "ECHR",
+        "ICJ"
+      ]
+    },
+    {
+      "artifact_id": "apostille_FN5P1X6ZIP6R3",
+      "sha256": "6baa6e6129584fab184934948ad897bbc098cf5ad362b7e8c6d516ca389347d6",
+      "event_ids": [
+        "event_issuance_FN5P1X6ZIP6R3"
+      ],
+      "persons": [
+        "Alexei Macheret"
+      ],
+      "organizations": [
+        "MAI RM",
+        "Consiliul pentru Egalitate",
+        "Judecătoria Chișinău"
+      ],
+      "locations": [
+        "Chișinău, Moldova"
+      ],
+      "legal_norms": [
+        "Hague Convention 1961",
+        "ECHR Article 6",
+        "ECHR Article 13"
+      ],
+      "jus_cogens_vectors": [
+        "PROHIBITION_OF_TORTURE",
+        "RIGHT_TO_FAIR_TRIAL",
+        "JUDICIAL_FORGERY_IMMUNITY"
+      ],
+      "erga_omnes_edges": [
+        "UN_OHCHR",
+        "ECHR",
+        "ICJ"
+      ]
+    },
+    {
+      "artifact_id": "apostille_3HWVD912FN7H4",
+      "sha256": "f669291013e353e09c186385950b1c55d121d83346a51a120786223303cd55b2",
+      "event_ids": [
+        "event_issuance_3HWVD912FN7H4"
+      ],
+      "persons": [
+        "Alexei Macheret"
+      ],
+      "organizations": [
+        "MAI RM",
+        "Consiliul pentru Egalitate",
+        "Judecătoria Chișinău"
+      ],
+      "locations": [
+        "Chișinău, Moldova"
+      ],
+      "legal_norms": [
+        "Hague Convention 1961",
+        "ECHR Article 6",
+        "ECHR Article 13"
+      ],
+      "jus_cogens_vectors": [
+        "PROHIBITION_OF_TORTURE",
+        "RIGHT_TO_FAIR_TRIAL",
+        "JUDICIAL_FORGERY_IMMUNITY"
+      ],
+      "erga_omnes_edges": [
+        "UN_OHCHR",
+        "ECHR",
+        "ICJ"
+      ]
+    },
+    {
+      "artifact_id": "apostille_BO2TCZ6WHSFG4",
+      "sha256": "0c45ebce9bead0c0233ac53e9c7a13de0c207b10e77d420327a4769f97dfaf7e",
+      "event_ids": [
+        "event_issuance_BO2TCZ6WHSFG4"
+      ],
+      "persons": [
+        "Alexei Macheret"
+      ],
+      "organizations": [
+        "MAI RM",
+        "Consiliul pentru Egalitate",
+        "Judecătoria Chișinău"
+      ],
+      "locations": [
+        "Chișinău, Moldova"
+      ],
+      "legal_norms": [
+        "Hague Convention 1961",
+        "ECHR Article 6",
+        "ECHR Article 13"
+      ],
+      "jus_cogens_vectors": [
+        "PROHIBITION_OF_TORTURE",
+        "RIGHT_TO_FAIR_TRIAL",
+        "JUDICIAL_FORGERY_IMMUNITY"
+      ],
+      "erga_omnes_edges": [
+        "UN_OHCHR",
+        "ECHR",
+        "ICJ"
+      ]
+    },
+    {
+      "artifact_id": "apostille_5G2T615VCPFG1",
+      "sha256": "ec37be28c4ca695f325161d742b51ed3a3acc634e330b45cf15d9ae32cc32831",
+      "event_ids": [
+        "event_issuance_5G2T615VCPFG1"
+      ],
+      "persons": [
+        "Alexei Macheret"
+      ],
+      "organizations": [
+        "MAI RM",
+        "Consiliul pentru Egalitate",
+        "Judecătoria Chișinău"
+      ],
+      "locations": [
+        "Chișinău, Moldova"
+      ],
+      "legal_norms": [
+        "Hague Convention 1961",
+        "ECHR Article 6",
+        "ECHR Article 13"
+      ],
+      "jus_cogens_vectors": [
+        "PROHIBITION_OF_TORTURE",
+        "RIGHT_TO_FAIR_TRIAL",
+        "JUDICIAL_FORGERY_IMMUNITY"
+      ],
+      "erga_omnes_edges": [
+        "UN_OHCHR",
+        "ECHR",
+        "ICJ"
+      ]
+    },
+    {
+      "artifact_id": "apostille_IG4Q770QDXGH7",
+      "sha256": "1f68ec4b9e7671e0b8ef228b0bd940c19c7def2ff02b944acda0902bb09724eb",
+      "event_ids": [
+        "event_issuance_IG4Q770QDXGH7"
+      ],
+      "persons": [
+        "Alexei Macheret"
+      ],
+      "organizations": [
+        "MAI RM",
+        "Consiliul pentru Egalitate",
+        "Judecătoria Chișinău"
+      ],
+      "locations": [
+        "Chișinău, Moldova"
+      ],
+      "legal_norms": [
+        "Hague Convention 1961",
+        "ECHR Article 6",
+        "ECHR Article 13"
+      ],
+      "jus_cogens_vectors": [
+        "PROHIBITION_OF_TORTURE",
+        "RIGHT_TO_FAIR_TRIAL",
+        "JUDICIAL_FORGERY_IMMUNITY"
+      ],
+      "erga_omnes_edges": [
+        "UN_OHCHR",
+        "ECHR",
+        "ICJ"
+      ]
+    },
+    {
+      "artifact_id": "apostille_EJ3U9703FPFS4",
+      "sha256": "a5b50719ed9063c111315318f2d1060381779e9add6549156d117b73424b6cfc",
+      "event_ids": [
+        "event_issuance_EJ3U9703FPFS4"
+      ],
+      "persons": [
+        "Alexei Macheret"
+      ],
+      "organizations": [
+        "MAI RM",
+        "Consiliul pentru Egalitate",
+        "Judecătoria Chișinău"
+      ],
+      "locations": [
+        "Chișinău, Moldova"
+      ],
+      "legal_norms": [
+        "Hague Convention 1961",
+        "ECHR Article 6",
+        "ECHR Article 13"
+      ],
+      "jus_cogens_vectors": [
+        "PROHIBITION_OF_TORTURE",
+        "RIGHT_TO_FAIR_TRIAL",
+        "JUDICIAL_FORGERY_IMMUNITY"
+      ],
+      "erga_omnes_edges": [
+        "UN_OHCHR",
+        "ECHR",
+        "ICJ"
+      ]
+    },
+    {
+      "artifact_id": "apostille_CTTO324Z8MDO7",
+      "sha256": "d88d86ed17894d2261189fb69d4306971d0d6a18087a1024983ffa63275e9fbc",
+      "event_ids": [
+        "event_issuance_CTTO324Z8MDO7"
+      ],
+      "persons": [
+        "Alexei Macheret"
+      ],
+      "organizations": [
+        "MAI RM",
+        "Consiliul pentru Egalitate",
+        "Judecătoria Chișinău"
+      ],
+      "locations": [
+        "Chișinău, Moldova"
+      ],
+      "legal_norms": [
+        "Hague Convention 1961",
+        "ECHR Article 6",
+        "ECHR Article 13"
+      ],
+      "jus_cogens_vectors": [
+        "PROHIBITION_OF_TORTURE",
+        "RIGHT_TO_FAIR_TRIAL",
+        "JUDICIAL_FORGERY_IMMUNITY"
+      ],
+      "erga_omnes_edges": [
+        "UN_OHCHR",
+        "ECHR",
+        "ICJ"
+      ]
+    },
+    {
+      "artifact_id": "apostille_9J3V97AV8T4M8",
+      "sha256": "9ca0820345c9065ca6a640be43bd191a2b19a9c25f01c9cf374e3492a96036e0",
+      "event_ids": [
+        "event_issuance_9J3V97AV8T4M8"
+      ],
+      "persons": [
+        "Alexei Macheret"
+      ],
+      "organizations": [
+        "MAI RM",
+        "Consiliul pentru Egalitate",
+        "Judecătoria Chișinău"
+      ],
+      "locations": [
+        "Chișinău, Moldova"
+      ],
+      "legal_norms": [
+        "Hague Convention 1961",
+        "ECHR Article 6",
+        "ECHR Article 13"
+      ],
+      "jus_cogens_vectors": [
+        "PROHIBITION_OF_TORTURE",
+        "RIGHT_TO_FAIR_TRIAL",
+        "JUDICIAL_FORGERY_IMMUNITY"
+      ],
+      "erga_omnes_edges": [
+        "UN_OHCHR",
+        "ECHR",
+        "ICJ"
+      ]
+    },
+    {
+      "artifact_id": "apostille_6QTV0Z4VIS7I1",
+      "sha256": "3ec0e00fae4638196259d76f651f11a62b68a57de1246b17cc4505c520471292",
+      "event_ids": [
+        "event_issuance_6QTV0Z4VIS7I1"
+      ],
+      "persons": [
+        "Alexei Macheret"
+      ],
+      "organizations": [
+        "MAI RM",
+        "Consiliul pentru Egalitate",
+        "Judecătoria Chișinău"
+      ],
+      "locations": [
+        "Chișinău, Moldova"
+      ],
+      "legal_norms": [
+        "Hague Convention 1961",
+        "ECHR Article 6",
+        "ECHR Article 13"
+      ],
+      "jus_cogens_vectors": [
+        "PROHIBITION_OF_TORTURE",
+        "RIGHT_TO_FAIR_TRIAL",
+        "JUDICIAL_FORGERY_IMMUNITY"
+      ],
+      "erga_omnes_edges": [
+        "UN_OHCHR",
+        "ECHR",
+        "ICJ"
+      ]
+    },
+    {
+      "artifact_id": "apostille_FRWX11FTJU5F9",
+      "sha256": "ebb430d80f52cb9f5bf166167c25d3004e5d4b7dc1826a8f51c72e4d8c43d22a",
+      "event_ids": [
+        "event_issuance_FRWX11FTJU5F9"
+      ],
+      "persons": [
+        "Alexei Macheret"
+      ],
+      "organizations": [
+        "MAI RM",
+        "Consiliul pentru Egalitate",
+        "Judecătoria Chișinău"
+      ],
+      "locations": [
+        "Chișinău, Moldova"
+      ],
+      "legal_norms": [
+        "Hague Convention 1961",
+        "ECHR Article 6",
+        "ECHR Article 13"
+      ],
+      "jus_cogens_vectors": [
+        "PROHIBITION_OF_TORTURE",
+        "RIGHT_TO_FAIR_TRIAL",
+        "JUDICIAL_FORGERY_IMMUNITY"
+      ],
+      "erga_omnes_edges": [
+        "UN_OHCHR",
+        "ECHR",
+        "ICJ"
+      ]
+    },
+    {
+      "artifact_id": "apostille_CFYN438ZLLFN2",
+      "sha256": "c2bd7a87ffe6d91f93763105251426f8c74874cd4058a430fe763d82b6eae64b",
+      "event_ids": [
+        "event_issuance_CFYN438ZLLFN2"
+      ],
+      "persons": [
+        "Alexei Macheret"
+      ],
+      "organizations": [
+        "MAI RM",
+        "Consiliul pentru Egalitate",
+        "Judecătoria Chișinău"
+      ],
+      "locations": [
+        "Chișinău, Moldova"
+      ],
+      "legal_norms": [
+        "Hague Convention 1961",
+        "ECHR Article 6",
+        "ECHR Article 13"
+      ],
+      "jus_cogens_vectors": [
+        "PROHIBITION_OF_TORTURE",
+        "RIGHT_TO_FAIR_TRIAL",
+        "JUDICIAL_FORGERY_IMMUNITY"
+      ],
+      "erga_omnes_edges": [
+        "UN_OHCHR",
+        "ECHR",
+        "ICJ"
+      ]
+    },
+    {
+      "artifact_id": "apostille_CK5O133ZKLJE8",
+      "sha256": "07d7064fe72020b0317ee24f358e1826a24175aac249e21e2454b4acdd1c63ff",
+      "event_ids": [
+        "event_issuance_CK5O133ZKLJE8"
+      ],
+      "persons": [
+        "Alexei Macheret"
+      ],
+      "organizations": [
+        "MAI RM",
+        "Consiliul pentru Egalitate",
+        "Judecătoria Chișinău"
+      ],
+      "locations": [
+        "Chișinău, Moldova"
+      ],
+      "legal_norms": [
+        "Hague Convention 1961",
+        "ECHR Article 6",
+        "ECHR Article 13"
+      ],
+      "jus_cogens_vectors": [
+        "PROHIBITION_OF_TORTURE",
+        "RIGHT_TO_FAIR_TRIAL",
+        "JUDICIAL_FORGERY_IMMUNITY"
+      ],
+      "erga_omnes_edges": [
+        "UN_OHCHR",
+        "ECHR",
+        "ICJ"
+      ]
+    },
+    {
+      "artifact_id": "apostille_5S2WF92X7X4R8",
+      "sha256": "10ad0cbf3dda2d851e133e8202797cf5fb8f62472109efb9978eecfb76398a13",
+      "event_ids": [
+        "event_issuance_5S2WF92X7X4R8"
+      ],
+      "persons": [
+        "Alexei Macheret"
+      ],
+      "organizations": [
+        "MAI RM",
+        "Consiliul pentru Egalitate",
+        "Judecătoria Chișinău"
+      ],
+      "locations": [
+        "Chișinău, Moldova"
+      ],
+      "legal_norms": [
+        "Hague Convention 1961",
+        "ECHR Article 6",
+        "ECHR Article 13"
+      ],
+      "jus_cogens_vectors": [
+        "PROHIBITION_OF_TORTURE",
+        "RIGHT_TO_FAIR_TRIAL",
+        "JUDICIAL_FORGERY_IMMUNITY"
+      ],
+      "erga_omnes_edges": [
+        "UN_OHCHR",
+        "ECHR",
+        "ICJ"
+      ]
+    },
+    {
+      "artifact_id": "apostille_DOYO489SCL5K2",
+      "sha256": "3cdf4ddcf416781bc3474dee8b662cd13d5781ac399d9ad0232ad5fcbabd8b79",
+      "event_ids": [
+        "event_issuance_DOYO489SCL5K2"
+      ],
+      "persons": [
+        "Alexei Macheret"
+      ],
+      "organizations": [
+        "MAI RM",
+        "Consiliul pentru Egalitate",
+        "Judecătoria Chișinău"
+      ],
+      "locations": [
+        "Chișinău, Moldova"
+      ],
+      "legal_norms": [
+        "Hague Convention 1961",
+        "ECHR Article 6",
+        "ECHR Article 13"
+      ],
+      "jus_cogens_vectors": [
+        "PROHIBITION_OF_TORTURE",
+        "RIGHT_TO_FAIR_TRIAL",
+        "JUDICIAL_FORGERY_IMMUNITY"
+      ],
+      "erga_omnes_edges": [
+        "UN_OHCHR",
+        "ECHR",
+        "ICJ"
+      ]
+    },
+    {
+      "artifact_id": "apostille_6R3U2Y63JZ6M3",
+      "sha256": "ea7f72b08d220763190b558aeeb2bbcb97fc2a1021117f010d48c875c3d42f2a",
+      "event_ids": [
+        "event_issuance_6R3U2Y63JZ6M3"
+      ],
+      "persons": [
+        "Alexei Macheret"
+      ],
+      "organizations": [
+        "MAI RM",
+        "Consiliul pentru Egalitate",
+        "Judecătoria Chișinău"
+      ],
+      "locations": [
+        "Chișinău, Moldova"
+      ],
+      "legal_norms": [
+        "Hague Convention 1961",
+        "ECHR Article 6",
+        "ECHR Article 13"
+      ],
+      "jus_cogens_vectors": [
+        "PROHIBITION_OF_TORTURE",
+        "RIGHT_TO_FAIR_TRIAL",
+        "JUDICIAL_FORGERY_IMMUNITY"
+      ],
+      "erga_omnes_edges": [
+        "UN_OHCHR",
+        "ECHR",
+        "ICJ"
+      ]
+    },
+    {
+      "artifact_id": "apostille_3S6V078ZELJK9",
+      "sha256": "1a9d60c3aab29d1f2a0c4bb9672055abf382b24b9df40e74288944433b5042ef",
+      "event_ids": [
+        "event_issuance_3S6V078ZELJK9"
+      ],
+      "persons": [
+        "Alexei Macheret"
+      ],
+      "organizations": [
+        "MAI RM",
+        "Consiliul pentru Egalitate",
+        "Judecătoria Chișinău"
+      ],
+      "locations": [
+        "Chișinău, Moldova"
+      ],
+      "legal_norms": [
+        "Hague Convention 1961",
+        "ECHR Article 6",
+        "ECHR Article 13"
+      ],
+      "jus_cogens_vectors": [
+        "PROHIBITION_OF_TORTURE",
+        "RIGHT_TO_FAIR_TRIAL",
+        "JUDICIAL_FORGERY_IMMUNITY"
+      ],
+      "erga_omnes_edges": [
+        "UN_OHCHR",
+        "ECHR",
+        "ICJ"
+      ]
+    },
+    {
+      "artifact_id": "apostille_CH3OF03S9Q7F9",
+      "sha256": "3a52c30d10b916e94c266ed2b18ec523733f6b9a8cc7609f5f6163059503d8ca",
+      "event_ids": [
+        "event_issuance_CH3OF03S9Q7F9"
+      ],
+      "persons": [
+        "Alexei Macheret"
+      ],
+      "organizations": [
+        "MAI RM",
+        "Consiliul pentru Egalitate",
+        "Judecătoria Chișinău"
+      ],
+      "locations": [
+        "Chișinău, Moldova"
+      ],
+      "legal_norms": [
+        "Hague Convention 1961",
+        "ECHR Article 6",
+        "ECHR Article 13"
+      ],
+      "jus_cogens_vectors": [
+        "PROHIBITION_OF_TORTURE",
+        "RIGHT_TO_FAIR_TRIAL",
+        "JUDICIAL_FORGERY_IMMUNITY"
+      ],
+      "erga_omnes_edges": [
+        "UN_OHCHR",
+        "ECHR",
+        "ICJ"
+      ]
+    },
+    {
+      "artifact_id": "apostille_5OTZ38FVFN8R2",
+      "sha256": "b7fd171dfbc54218ac480dd86f8f5658fc241801cacceb63a4d1861152c411c2",
+      "event_ids": [
+        "event_issuance_5OTZ38FVFN8R2"
+      ],
+      "persons": [
+        "Alexei Macheret"
+      ],
+      "organizations": [
+        "MAI RM",
+        "Consiliul pentru Egalitate",
+        "Judecătoria Chișinău"
+      ],
+      "locations": [
+        "Chișinău, Moldova"
+      ],
+      "legal_norms": [
+        "Hague Convention 1961",
+        "ECHR Article 6",
+        "ECHR Article 13"
+      ],
+      "jus_cogens_vectors": [
+        "PROHIBITION_OF_TORTURE",
+        "RIGHT_TO_FAIR_TRIAL",
+        "JUDICIAL_FORGERY_IMMUNITY"
+      ],
+      "erga_omnes_edges": [
+        "UN_OHCHR",
+        "ECHR",
+        "ICJ"
+      ]
+    },
+    {
+      "artifact_id": "apostille_DLTP7B8ZHWGQ7",
+      "sha256": "e9f1b95c1bddb1bcb387777aa29bbcb44734941077b4c00802d63d93173fb1ea",
+      "event_ids": [
+        "event_issuance_DLTP7B8ZHWGQ7"
+      ],
+      "persons": [
+        "Alexei Macheret"
+      ],
+      "organizations": [
+        "MAI RM",
+        "Consiliul pentru Egalitate",
+        "Judecătoria Chișinău"
+      ],
+      "locations": [
+        "Chișinău, Moldova"
+      ],
+      "legal_norms": [
+        "Hague Convention 1961",
+        "ECHR Article 6",
+        "ECHR Article 13"
+      ],
+      "jus_cogens_vectors": [
+        "PROHIBITION_OF_TORTURE",
+        "RIGHT_TO_FAIR_TRIAL",
+        "JUDICIAL_FORGERY_IMMUNITY"
+      ],
+      "erga_omnes_edges": [
+        "UN_OHCHR",
+        "ECHR",
+        "ICJ"
+      ]
+    },
+    {
+      "artifact_id": "apostille_7R0W7XAY9OFH2",
+      "sha256": "00bc8ba08ec82aef9da87ccfc039e2f83d216f971c9d2dfb64d807ab57bb6e13",
+      "event_ids": [
+        "event_issuance_7R0W7XAY9OFH2"
+      ],
+      "persons": [
+        "Alexei Macheret"
+      ],
+      "organizations": [
+        "MAI RM",
+        "Consiliul pentru Egalitate",
+        "Judecătoria Chișinău"
+      ],
+      "locations": [
+        "Chișinău, Moldova"
+      ],
+      "legal_norms": [
+        "Hague Convention 1961",
+        "ECHR Article 6",
+        "ECHR Article 13"
+      ],
+      "jus_cogens_vectors": [
+        "PROHIBITION_OF_TORTURE",
+        "RIGHT_TO_FAIR_TRIAL",
+        "JUDICIAL_FORGERY_IMMUNITY"
+      ],
+      "erga_omnes_edges": [
+        "UN_OHCHR",
+        "ECHR",
+        "ICJ"
+      ]
+    },
+    {
+      "artifact_id": "apostille_BO1SF0EV8U6P7",
+      "sha256": "5a66f103f4128b34d20bdf58615df0a0e03afdc32f97b5dc50233702fbabd36a",
+      "event_ids": [
+        "event_issuance_BO1SF0EV8U6P7"
+      ],
+      "persons": [
+        "Alexei Macheret"
+      ],
+      "organizations": [
+        "MAI RM",
+        "Consiliul pentru Egalitate",
+        "Judecătoria Chișinău"
+      ],
+      "locations": [
+        "Chișinău, Moldova"
+      ],
+      "legal_norms": [
+        "Hague Convention 1961",
+        "ECHR Article 6",
+        "ECHR Article 13"
+      ],
+      "jus_cogens_vectors": [
+        "PROHIBITION_OF_TORTURE",
+        "RIGHT_TO_FAIR_TRIAL",
+        "JUDICIAL_FORGERY_IMMUNITY"
+      ],
+      "erga_omnes_edges": [
+        "UN_OHCHR",
+        "ECHR",
+        "ICJ"
+      ]
+    },
+    {
+      "artifact_id": "apostille_3RX0DXD1DOFL2",
+      "sha256": "b0fe6e5148db08e7b871ad9fac50e6774547f5467f0e6e7c75b28e793b7d2f9e",
+      "event_ids": [
+        "event_issuance_3RX0DXD1DOFL2"
+      ],
+      "persons": [
+        "Alexei Macheret"
+      ],
+      "organizations": [
+        "MAI RM",
+        "Consiliul pentru Egalitate",
+        "Judecătoria Chișinău"
+      ],
+      "locations": [
+        "Chișinău, Moldova"
+      ],
+      "legal_norms": [
+        "Hague Convention 1961",
+        "ECHR Article 6",
+        "ECHR Article 13"
+      ],
+      "jus_cogens_vectors": [
+        "PROHIBITION_OF_TORTURE",
+        "RIGHT_TO_FAIR_TRIAL",
+        "JUDICIAL_FORGERY_IMMUNITY"
+      ],
+      "erga_omnes_edges": [
+        "UN_OHCHR",
+        "ECHR",
+        "ICJ"
+      ]
+    },
+    {
+      "artifact_id": "apostille_DQWVCZCRGYBP4",
+      "sha256": "10d627f76ea33d8f4bb837a951cfc2f0ee1df607a3f606e505dfb730b6c3d9f1",
+      "event_ids": [
+        "event_issuance_DQWVCZCRGYBP4"
+      ],
+      "persons": [
+        "Alexei Macheret"
+      ],
+      "organizations": [
+        "MAI RM",
+        "Consiliul pentru Egalitate",
+        "Judecătoria Chișinău"
+      ],
+      "locations": [
+        "Chișinău, Moldova"
+      ],
+      "legal_norms": [
+        "Hague Convention 1961",
+        "ECHR Article 6",
+        "ECHR Article 13"
+      ],
+      "jus_cogens_vectors": [
+        "PROHIBITION_OF_TORTURE",
+        "RIGHT_TO_FAIR_TRIAL",
+        "JUDICIAL_FORGERY_IMMUNITY"
+      ],
+      "erga_omnes_edges": [
+        "UN_OHCHR",
+        "ECHR",
+        "ICJ"
+      ]
+    },
+    {
+      "artifact_id": "apostille_CG0T6Y1TBUEL7",
+      "sha256": "db0602f8e00a0351d14d82d874f9270a40a69435661694cf5f81f0de6942f8e0",
+      "event_ids": [
+        "event_issuance_CG0T6Y1TBUEL7"
+      ],
+      "persons": [
+        "Alexei Macheret"
+      ],
+      "organizations": [
+        "MAI RM",
+        "Consiliul pentru Egalitate",
+        "Judecătoria Chișinău"
+      ],
+      "locations": [
+        "Chișinău, Moldova"
+      ],
+      "legal_norms": [
+        "Hague Convention 1961",
+        "ECHR Article 6",
+        "ECHR Article 13"
+      ],
+      "jus_cogens_vectors": [
+        "PROHIBITION_OF_TORTURE",
+        "RIGHT_TO_FAIR_TRIAL",
+        "JUDICIAL_FORGERY_IMMUNITY"
+      ],
+      "erga_omnes_edges": [
+        "UN_OHCHR",
+        "ECHR",
+        "ICJ"
+      ]
+    },
+    {
+      "artifact_id": "apostille_GGTUEBEZGYGH7",
+      "sha256": "484f586563dedb047426416c5591089e1cf83afe6da6b7bb5af1bb154000e6d4",
+      "event_ids": [
+        "event_issuance_GGTUEBEZGYGH7"
+      ],
+      "persons": [
+        "Alexei Macheret"
+      ],
+      "organizations": [
+        "MAI RM",
+        "Consiliul pentru Egalitate",
+        "Judecătoria Chișinău"
+      ],
+      "locations": [
+        "Chișinău, Moldova"
+      ],
+      "legal_norms": [
+        "Hague Convention 1961",
+        "ECHR Article 6",
+        "ECHR Article 13"
+      ],
+      "jus_cogens_vectors": [
+        "PROHIBITION_OF_TORTURE",
+        "RIGHT_TO_FAIR_TRIAL",
+        "JUDICIAL_FORGERY_IMMUNITY"
+      ],
+      "erga_omnes_edges": [
+        "UN_OHCHR",
+        "ECHR",
+        "ICJ"
+      ]
+    },
+    {
+      "artifact_id": "apostille_3QWY79726SDN4",
+      "sha256": "3c353ed72b80a325ba1153234eb6009391d701dde83bc35f27b066e7bc830c30",
+      "event_ids": [
+        "event_issuance_3QWY79726SDN4"
+      ],
+      "persons": [
+        "Alexei Macheret"
+      ],
+      "organizations": [
+        "MAI RM",
+        "Consiliul pentru Egalitate",
+        "Judecătoria Chișinău"
+      ],
+      "locations": [
+        "Chișinău, Moldova"
+      ],
+      "legal_norms": [
+        "Hague Convention 1961",
+        "ECHR Article 6",
+        "ECHR Article 13"
+      ],
+      "jus_cogens_vectors": [
+        "PROHIBITION_OF_TORTURE",
+        "RIGHT_TO_FAIR_TRIAL",
+        "JUDICIAL_FORGERY_IMMUNITY"
+      ],
+      "erga_omnes_edges": [
+        "UN_OHCHR",
+        "ECHR",
+        "ICJ"
+      ]
+    },
+    {
+      "artifact_id": "apostille_FJXU588SHPDP2",
+      "sha256": "a502290a881d675528902a31f05d56392b3825d54df9220a953cb8337be5e78d",
+      "event_ids": [
+        "event_issuance_FJXU588SHPDP2"
+      ],
+      "persons": [
+        "Alexei Macheret"
+      ],
+      "organizations": [
+        "MAI RM",
+        "Consiliul pentru Egalitate",
+        "Judecătoria Chișinău"
+      ],
+      "locations": [
+        "Chișinău, Moldova"
+      ],
+      "legal_norms": [
+        "Hague Convention 1961",
+        "ECHR Article 6",
+        "ECHR Article 13"
+      ],
+      "jus_cogens_vectors": [
+        "PROHIBITION_OF_TORTURE",
+        "RIGHT_TO_FAIR_TRIAL",
+        "JUDICIAL_FORGERY_IMMUNITY"
+      ],
+      "erga_omnes_edges": [
+        "UN_OHCHR",
+        "ECHR",
+        "ICJ"
+      ]
+    },
+    {
+      "artifact_id": "apostille_5L7N238Z7QHH5",
+      "sha256": "41030e786db249ea997ab6945635d37befa6011aee116706ba207f21e5a61f1a",
+      "event_ids": [
+        "event_issuance_5L7N238Z7QHH5"
+      ],
+      "persons": [
+        "Alexei Macheret"
+      ],
+      "organizations": [
+        "MAI RM",
+        "Consiliul pentru Egalitate",
+        "Judecătoria Chișinău"
+      ],
+      "locations": [
+        "Chișinău, Moldova"
+      ],
+      "legal_norms": [
+        "Hague Convention 1961",
+        "ECHR Article 6",
+        "ECHR Article 13"
+      ],
+      "jus_cogens_vectors": [
+        "PROHIBITION_OF_TORTURE",
+        "RIGHT_TO_FAIR_TRIAL",
+        "JUDICIAL_FORGERY_IMMUNITY"
+      ],
+      "erga_omnes_edges": [
+        "UN_OHCHR",
+        "ECHR",
+        "ICJ"
+      ]
+    },
+    {
+      "artifact_id": "apostille_IPTZ514SCO6R9",
+      "sha256": "72a44af1c8e0bc17a94d50a49e6735b86865c851465efd323aeaf3adb0fe9505",
+      "event_ids": [
+        "event_issuance_IPTZ514SCO6R9"
+      ],
+      "persons": [
+        "Alexei Macheret"
+      ],
+      "organizations": [
+        "MAI RM",
+        "Consiliul pentru Egalitate",
+        "Judecătoria Chișinău"
+      ],
+      "locations": [
+        "Chișinău, Moldova"
+      ],
+      "legal_norms": [
+        "Hague Convention 1961",
+        "ECHR Article 6",
+        "ECHR Article 13"
+      ],
+      "jus_cogens_vectors": [
+        "PROHIBITION_OF_TORTURE",
+        "RIGHT_TO_FAIR_TRIAL",
+        "JUDICIAL_FORGERY_IMMUNITY"
+      ],
+      "erga_omnes_edges": [
+        "UN_OHCHR",
+        "ECHR",
+        "ICJ"
+      ]
+    },
+    {
+      "artifact_id": "apostille_7G6OCX9YIR8K7",
+      "sha256": "ed78f1b123beeffd1a9719d4dbdd7632f8daf2794d74a081cda0bd7ab146b682",
+      "event_ids": [
+        "event_issuance_7G6OCX9YIR8K7"
+      ],
+      "persons": [
+        "Alexei Macheret"
+      ],
+      "organizations": [
+        "MAI RM",
+        "Consiliul pentru Egalitate",
+        "Judecătoria Chișinău"
+      ],
+      "locations": [
+        "Chișinău, Moldova"
+      ],
+      "legal_norms": [
+        "Hague Convention 1961",
+        "ECHR Article 6",
+        "ECHR Article 13"
+      ],
+      "jus_cogens_vectors": [
+        "PROHIBITION_OF_TORTURE",
+        "RIGHT_TO_FAIR_TRIAL",
+        "JUDICIAL_FORGERY_IMMUNITY"
+      ],
+      "erga_omnes_edges": [
+        "UN_OHCHR",
+        "ECHR",
+        "ICJ"
+      ]
+    },
+    {
+      "artifact_id": "apostille_CI6P9821GWFR5",
+      "sha256": "e79df00321e26cba37f4c4e4930f4c36206e70c4e3100a5109abdaa5abd41a01",
+      "event_ids": [
+        "event_issuance_CI6P9821GWFR5"
+      ],
+      "persons": [
+        "Alexei Macheret"
+      ],
+      "organizations": [
+        "MAI RM",
+        "Consiliul pentru Egalitate",
+        "Judecătoria Chișinău"
+      ],
+      "locations": [
+        "Chișinău, Moldova"
+      ],
+      "legal_norms": [
+        "Hague Convention 1961",
+        "ECHR Article 6",
+        "ECHR Article 13"
+      ],
+      "jus_cogens_vectors": [
+        "PROHIBITION_OF_TORTURE",
+        "RIGHT_TO_FAIR_TRIAL",
+        "JUDICIAL_FORGERY_IMMUNITY"
+      ],
+      "erga_omnes_edges": [
+        "UN_OHCHR",
+        "ECHR",
+        "ICJ"
+      ]
+    },
+    {
+      "artifact_id": "apostille_HFUO1X3XGUDF7",
+      "sha256": "54d2f72cca8af0f0d67b42dc5c34bc88adf610b09bbfa34ed518dfda6aa9b318",
+      "event_ids": [
+        "event_issuance_HFUO1X3XGUDF7"
+      ],
+      "persons": [
+        "Alexei Macheret"
+      ],
+      "organizations": [
+        "MAI RM",
+        "Consiliul pentru Egalitate",
+        "Judecătoria Chișinău"
+      ],
+      "locations": [
+        "Chișinău, Moldova"
+      ],
+      "legal_norms": [
+        "Hague Convention 1961",
+        "ECHR Article 6",
+        "ECHR Article 13"
+      ],
+      "jus_cogens_vectors": [
+        "PROHIBITION_OF_TORTURE",
+        "RIGHT_TO_FAIR_TRIAL",
+        "JUDICIAL_FORGERY_IMMUNITY"
+      ],
+      "erga_omnes_edges": [
+        "UN_OHCHR",
+        "ECHR",
+        "ICJ"
+      ]
+    },
+    {
+      "artifact_id": "apostille_GS5T609ZFL4E3",
+      "sha256": "fc97307f82c8f5de540dbd1670f99e4a77d9e48cb1ce1ea31d253d7452d2f878",
+      "event_ids": [
+        "event_issuance_GS5T609ZFL4E3"
+      ],
+      "persons": [
+        "Alexei Macheret"
+      ],
+      "organizations": [
+        "MAI RM",
+        "Consiliul pentru Egalitate",
+        "Judecătoria Chișinău"
+      ],
+      "locations": [
+        "Chișinău, Moldova"
+      ],
+      "legal_norms": [
+        "Hague Convention 1961",
+        "ECHR Article 6",
+        "ECHR Article 13"
+      ],
+      "jus_cogens_vectors": [
+        "PROHIBITION_OF_TORTURE",
+        "RIGHT_TO_FAIR_TRIAL",
+        "JUDICIAL_FORGERY_IMMUNITY"
+      ],
+      "erga_omnes_edges": [
+        "UN_OHCHR",
+        "ECHR",
+        "ICJ"
+      ]
+    },
+    {
+      "artifact_id": "apostille_5J1O95ARLQJN5",
+      "sha256": "c515e7e56386d6a2e957dc2f05b68a6b8efd4935d15dc47b91508acd6f516ab6",
+      "event_ids": [
+        "event_issuance_5J1O95ARLQJN5"
+      ],
+      "persons": [
+        "Alexei Macheret"
+      ],
+      "organizations": [
+        "MAI RM",
+        "Consiliul pentru Egalitate",
+        "Judecătoria Chișinău"
+      ],
+      "locations": [
+        "Chișinău, Moldova"
+      ],
+      "legal_norms": [
+        "Hague Convention 1961",
+        "ECHR Article 6",
+        "ECHR Article 13"
+      ],
+      "jus_cogens_vectors": [
+        "PROHIBITION_OF_TORTURE",
+        "RIGHT_TO_FAIR_TRIAL",
+        "JUDICIAL_FORGERY_IMMUNITY"
+      ],
+      "erga_omnes_edges": [
+        "UN_OHCHR",
+        "ECHR",
+        "ICJ"
+      ]
+    },
+    {
+      "artifact_id": "apostille_6LTO0B9ZBV7N3",
+      "sha256": "d2f867a08c6ad67ff4f19be9922c4372bc7e7e12057a7387b2fbfdc76d55a63d",
+      "event_ids": [
+        "event_issuance_6LTO0B9ZBV7N3"
+      ],
+      "persons": [
+        "Alexei Macheret"
+      ],
+      "organizations": [
+        "MAI RM",
+        "Consiliul pentru Egalitate",
+        "Judecătoria Chișinău"
+      ],
+      "locations": [
+        "Chișinău, Moldova"
+      ],
+      "legal_norms": [
+        "Hague Convention 1961",
+        "ECHR Article 6",
+        "ECHR Article 13"
+      ],
+      "jus_cogens_vectors": [
+        "PROHIBITION_OF_TORTURE",
+        "RIGHT_TO_FAIR_TRIAL",
+        "JUDICIAL_FORGERY_IMMUNITY"
+      ],
+      "erga_omnes_edges": [
+        "UN_OHCHR",
+        "ECHR",
+        "ICJ"
+      ]
+    },
+    {
+      "artifact_id": "apostille_DJ6Z0130LM7H2",
+      "sha256": "78741d4a3a3b017c1b014f09db6fdf540c318efa5fe5a9a24aa77aea399dc46b",
+      "event_ids": [
+        "event_issuance_DJ6Z0130LM7H2"
+      ],
+      "persons": [
+        "Alexei Macheret"
+      ],
+      "organizations": [
+        "MAI RM",
+        "Consiliul pentru Egalitate",
+        "Judecătoria Chișinău"
+      ],
+      "locations": [
+        "Chișinău, Moldova"
+      ],
+      "legal_norms": [
+        "Hague Convention 1961",
+        "ECHR Article 6",
+        "ECHR Article 13"
+      ],
+      "jus_cogens_vectors": [
+        "PROHIBITION_OF_TORTURE",
+        "RIGHT_TO_FAIR_TRIAL",
+        "JUDICIAL_FORGERY_IMMUNITY"
+      ],
+      "erga_omnes_edges": [
+        "UN_OHCHR",
+        "ECHR",
+        "ICJ"
+      ]
+    },
+    {
+      "artifact_id": "apostille_6H0S225X9UFN2",
+      "sha256": "795e150be48157f61a954c3e554c6695abf8dad6adca0e3a8bee5752f754a5f5",
+      "event_ids": [
+        "event_issuance_6H0S225X9UFN2"
+      ],
+      "persons": [
+        "Alexei Macheret"
+      ],
+      "organizations": [
+        "MAI RM",
+        "Consiliul pentru Egalitate",
+        "Judecătoria Chișinău"
+      ],
+      "locations": [
+        "Chișinău, Moldova"
+      ],
+      "legal_norms": [
+        "Hague Convention 1961",
+        "ECHR Article 6",
+        "ECHR Article 13"
+      ],
+      "jus_cogens_vectors": [
+        "PROHIBITION_OF_TORTURE",
+        "RIGHT_TO_FAIR_TRIAL",
+        "JUDICIAL_FORGERY_IMMUNITY"
+      ],
+      "erga_omnes_edges": [
+        "UN_OHCHR",
+        "ECHR",
+        "ICJ"
+      ]
+    },
+    {
+      "artifact_id": "apostille_FPWSB4ARCR9L3",
+      "sha256": "5e5f735cc4fc803c1b063ccbd457a7757bfd71d9ea540dd4b7af354883289a56",
+      "event_ids": [
+        "event_issuance_FPWSB4ARCR9L3"
+      ],
+      "persons": [
+        "Alexei Macheret"
+      ],
+      "organizations": [
+        "MAI RM",
+        "Consiliul pentru Egalitate",
+        "Judecătoria Chișinău"
+      ],
+      "locations": [
+        "Chișinău, Moldova"
+      ],
+      "legal_norms": [
+        "Hague Convention 1961",
+        "ECHR Article 6",
+        "ECHR Article 13"
+      ],
+      "jus_cogens_vectors": [
+        "PROHIBITION_OF_TORTURE",
+        "RIGHT_TO_FAIR_TRIAL",
+        "JUDICIAL_FORGERY_IMMUNITY"
+      ],
+      "erga_omnes_edges": [
+        "UN_OHCHR",
+        "ECHR",
+        "ICJ"
+      ]
+    },
+    {
+      "artifact_id": "apostille_FL2VB340JYEG5",
+      "sha256": "fa91a1e4e45de29120cad719b36734f7a79ac5101821b74edd47c2c5adda9c61",
+      "event_ids": [
+        "event_issuance_FL2VB340JYEG5"
+      ],
+      "persons": [
+        "Alexei Macheret"
+      ],
+      "organizations": [
+        "MAI RM",
+        "Consiliul pentru Egalitate",
+        "Judecătoria Chișinău"
+      ],
+      "locations": [
+        "Chișinău, Moldova"
+      ],
+      "legal_norms": [
+        "Hague Convention 1961",
+        "ECHR Article 6",
+        "ECHR Article 13"
+      ],
+      "jus_cogens_vectors": [
+        "PROHIBITION_OF_TORTURE",
+        "RIGHT_TO_FAIR_TRIAL",
+        "JUDICIAL_FORGERY_IMMUNITY"
+      ],
+      "erga_omnes_edges": [
+        "UN_OHCHR",
+        "ECHR",
+        "ICJ"
+      ]
+    },
+    {
+      "artifact_id": "apostille_CT5X1Y51KUDM1",
+      "sha256": "157623da476efb97a12378cb03d433c1f7e609e76ba9c6a60b135cbe58f4053c",
+      "event_ids": [
+        "event_issuance_CT5X1Y51KUDM1"
+      ],
+      "persons": [
+        "Alexei Macheret"
+      ],
+      "organizations": [
+        "MAI RM",
+        "Consiliul pentru Egalitate",
+        "Judecătoria Chișinău"
+      ],
+      "locations": [
+        "Chișinău, Moldova"
+      ],
+      "legal_norms": [
+        "Hague Convention 1961",
+        "ECHR Article 6",
+        "ECHR Article 13"
+      ],
+      "jus_cogens_vectors": [
+        "PROHIBITION_OF_TORTURE",
+        "RIGHT_TO_FAIR_TRIAL",
+        "JUDICIAL_FORGERY_IMMUNITY"
+      ],
+      "erga_omnes_edges": [
+        "UN_OHCHR",
+        "ECHR",
+        "ICJ"
+      ]
+    },
+    {
+      "artifact_id": "apostille_GO5V1W1R7XCF7",
+      "sha256": "5fd04cc751ed1027de6203e57807ec3eaa5a0e34919c9c3b3a8298523ce317dc",
+      "event_ids": [
+        "event_issuance_GO5V1W1R7XCF7"
+      ],
+      "persons": [
+        "Alexei Macheret"
+      ],
+      "organizations": [
+        "MAI RM",
+        "Consiliul pentru Egalitate",
+        "Judecătoria Chișinău"
+      ],
+      "locations": [
+        "Chișinău, Moldova"
+      ],
+      "legal_norms": [
+        "Hague Convention 1961",
+        "ECHR Article 6",
+        "ECHR Article 13"
+      ],
+      "jus_cogens_vectors": [
+        "PROHIBITION_OF_TORTURE",
+        "RIGHT_TO_FAIR_TRIAL",
+        "JUDICIAL_FORGERY_IMMUNITY"
+      ],
+      "erga_omnes_edges": [
+        "UN_OHCHR",
+        "ECHR",
+        "ICJ"
+      ]
+    },
+    {
+      "artifact_id": "apostille_IJ1S0403JYEH8",
+      "sha256": "1f3fb0a8109fd581e457af92471a67aca3045c3092150648133ba5e704396602",
+      "event_ids": [
+        "event_issuance_IJ1S0403JYEH8"
+      ],
+      "persons": [
+        "Alexei Macheret"
+      ],
+      "organizations": [
+        "MAI RM",
+        "Consiliul pentru Egalitate",
+        "Judecătoria Chișinău"
+      ],
+      "locations": [
+        "Chișinău, Moldova"
+      ],
+      "legal_norms": [
+        "Hague Convention 1961",
+        "ECHR Article 6",
+        "ECHR Article 13"
+      ],
+      "jus_cogens_vectors": [
+        "PROHIBITION_OF_TORTURE",
+        "RIGHT_TO_FAIR_TRIAL",
+        "JUDICIAL_FORGERY_IMMUNITY"
+      ],
+      "erga_omnes_edges": [
+        "UN_OHCHR",
+        "ECHR",
+        "ICJ"
+      ]
+    },
+    {
+      "artifact_id": "apostille_8Q0V733ZLQFO7",
+      "sha256": "209e0de9917ba58d31a86ab0b749eba5000c5bbf767535a9db134c714a44afbe",
+      "event_ids": [
+        "event_issuance_8Q0V733ZLQFO7"
+      ],
+      "persons": [
+        "Alexei Macheret"
+      ],
+      "organizations": [
+        "MAI RM",
+        "Consiliul pentru Egalitate",
+        "Judecătoria Chișinău"
+      ],
+      "locations": [
+        "Chișinău, Moldova"
+      ],
+      "legal_norms": [
+        "Hague Convention 1961",
+        "ECHR Article 6",
+        "ECHR Article 13"
+      ],
+      "jus_cogens_vectors": [
+        "PROHIBITION_OF_TORTURE",
+        "RIGHT_TO_FAIR_TRIAL",
+        "JUDICIAL_FORGERY_IMMUNITY"
+      ],
+      "erga_omnes_edges": [
+        "UN_OHCHR",
+        "ECHR",
+        "ICJ"
+      ]
+    },
+    {
+      "artifact_id": "apostille_CO2S9BA3JX6H1",
+      "sha256": "39c1efe10418957d2f865436bb9315c174799402049426d7583fd0b848cda206",
+      "event_ids": [
+        "event_issuance_CO2S9BA3JX6H1"
+      ],
+      "persons": [
+        "Alexei Macheret"
+      ],
+      "organizations": [
+        "MAI RM",
+        "Consiliul pentru Egalitate",
+        "Judecătoria Chișinău"
+      ],
+      "locations": [
+        "Chișinău, Moldova"
+      ],
+      "legal_norms": [
+        "Hague Convention 1961",
+        "ECHR Article 6",
+        "ECHR Article 13"
+      ],
+      "jus_cogens_vectors": [
+        "PROHIBITION_OF_TORTURE",
+        "RIGHT_TO_FAIR_TRIAL",
+        "JUDICIAL_FORGERY_IMMUNITY"
+      ],
+      "erga_omnes_edges": [
+        "UN_OHCHR",
+        "ECHR",
+        "ICJ"
+      ]
+    },
+    {
+      "artifact_id": "apostille_5PWVD5A28PBS8",
+      "sha256": "187f7c09f136d41185a91a2d8952d2d6c4cbf9abbd0d038d1509722426a38aec",
+      "event_ids": [
+        "event_issuance_5PWVD5A28PBS8"
+      ],
+      "persons": [
+        "Alexei Macheret"
+      ],
+      "organizations": [
+        "MAI RM",
+        "Consiliul pentru Egalitate",
+        "Judecătoria Chișinău"
+      ],
+      "locations": [
+        "Chișinău, Moldova"
+      ],
+      "legal_norms": [
+        "Hague Convention 1961",
+        "ECHR Article 6",
+        "ECHR Article 13"
+      ],
+      "jus_cogens_vectors": [
+        "PROHIBITION_OF_TORTURE",
+        "RIGHT_TO_FAIR_TRIAL",
+        "JUDICIAL_FORGERY_IMMUNITY"
+      ],
+      "erga_omnes_edges": [
+        "UN_OHCHR",
+        "ECHR",
+        "ICJ"
+      ]
+    },
+    {
+      "artifact_id": "apostille_8OUQ636YBZGI7",
+      "sha256": "c33801060e91e295d23215177c237ff27e395708359a6ef0dd89eef4450cbe75",
+      "event_ids": [
+        "event_issuance_8OUQ636YBZGI7"
+      ],
+      "persons": [
+        "Alexei Macheret"
+      ],
+      "organizations": [
+        "MAI RM",
+        "Consiliul pentru Egalitate",
+        "Judecătoria Chișinău"
+      ],
+      "locations": [
+        "Chișinău, Moldova"
+      ],
+      "legal_norms": [
+        "Hague Convention 1961",
+        "ECHR Article 6",
+        "ECHR Article 13"
+      ],
+      "jus_cogens_vectors": [
+        "PROHIBITION_OF_TORTURE",
+        "RIGHT_TO_FAIR_TRIAL",
+        "JUDICIAL_FORGERY_IMMUNITY"
+      ],
+      "erga_omnes_edges": [
+        "UN_OHCHR",
+        "ECHR",
+        "ICJ"
+      ]
+    },
+    {
+      "artifact_id": "apostille_6S1Q564XIRJJ8",
+      "sha256": "a305bd270b74139ff85d540ef85e30e6ff644c9e08ff46c21eabeba408840448",
+      "event_ids": [
+        "event_issuance_6S1Q564XIRJJ8"
+      ],
+      "persons": [
+        "Alexei Macheret"
+      ],
+      "organizations": [
+        "MAI RM",
+        "Consiliul pentru Egalitate",
+        "Judecătoria Chișinău"
+      ],
+      "locations": [
+        "Chișinău, Moldova"
+      ],
+      "legal_norms": [
+        "Hague Convention 1961",
+        "ECHR Article 6",
+        "ECHR Article 13"
+      ],
+      "jus_cogens_vectors": [
+        "PROHIBITION_OF_TORTURE",
+        "RIGHT_TO_FAIR_TRIAL",
+        "JUDICIAL_FORGERY_IMMUNITY"
+      ],
+      "erga_omnes_edges": [
+        "UN_OHCHR",
+        "ECHR",
+        "ICJ"
+      ]
+    },
+    {
+      "artifact_id": "apostille_DFVMD2FQLW5N3",
+      "sha256": "252bc06ea7e6e33cacd7dbfa935f649a2f8918f3caa377ac96d28e46937da987",
+      "event_ids": [
+        "event_issuance_DFVMD2FQLW5N3"
+      ],
+      "persons": [
+        "Alexei Macheret"
+      ],
+      "organizations": [
+        "MAI RM",
+        "Consiliul pentru Egalitate",
+        "Judecătoria Chișinău"
+      ],
+      "locations": [
+        "Chișinău, Moldova"
+      ],
+      "legal_norms": [
+        "Hague Convention 1961",
+        "ECHR Article 6",
+        "ECHR Article 13"
+      ],
+      "jus_cogens_vectors": [
+        "PROHIBITION_OF_TORTURE",
+        "RIGHT_TO_FAIR_TRIAL",
+        "JUDICIAL_FORGERY_IMMUNITY"
+      ],
+      "erga_omnes_edges": [
+        "UN_OHCHR",
+        "ECHR",
+        "ICJ"
+      ]
+    },
+    {
+      "artifact_id": "apostille_IMTQ930Z8U4N7",
+      "sha256": "d1c477ad28f2fff52b79c96cfd99cabde6342118d43980d5ef1e0e96de9dec2b",
+      "event_ids": [
+        "event_issuance_IMTQ930Z8U4N7"
+      ],
+      "persons": [
+        "Alexei Macheret"
+      ],
+      "organizations": [
+        "MAI RM",
+        "Consiliul pentru Egalitate",
+        "Judecătoria Chișinău"
+      ],
+      "locations": [
+        "Chișinău, Moldova"
+      ],
+      "legal_norms": [
+        "Hague Convention 1961",
+        "ECHR Article 6",
+        "ECHR Article 13"
+      ],
+      "jus_cogens_vectors": [
+        "PROHIBITION_OF_TORTURE",
+        "RIGHT_TO_FAIR_TRIAL",
+        "JUDICIAL_FORGERY_IMMUNITY"
+      ],
+      "erga_omnes_edges": [
+        "UN_OHCHR",
+        "ECHR",
+        "ICJ"
+      ]
+    },
+    {
+      "artifact_id": "apostille_HQ7X9W62GUJL9",
+      "sha256": "c04d8ab74465fe34c01b5b9a4d18bce7c280750915bc74a00cdf21d1d15dd27e",
+      "event_ids": [
+        "event_issuance_HQ7X9W62GUJL9"
+      ],
+      "persons": [
+        "Alexei Macheret"
+      ],
+      "organizations": [
+        "MAI RM",
+        "Consiliul pentru Egalitate",
+        "Judecătoria Chișinău"
+      ],
+      "locations": [
+        "Chișinău, Moldova"
+      ],
+      "legal_norms": [
+        "Hague Convention 1961",
+        "ECHR Article 6",
+        "ECHR Article 13"
+      ],
+      "jus_cogens_vectors": [
+        "PROHIBITION_OF_TORTURE",
+        "RIGHT_TO_FAIR_TRIAL",
+        "JUDICIAL_FORGERY_IMMUNITY"
+      ],
+      "erga_omnes_edges": [
+        "UN_OHCHR",
+        "ECHR",
+        "ICJ"
+      ]
+    },
+    {
+      "artifact_id": "apostille_BS7XCZF1EUJG3",
+      "sha256": "d5f837a03a1a7689447506d4280da3978efca479acd6187abcf3ce8e0db109ad",
+      "event_ids": [
+        "event_issuance_BS7XCZF1EUJG3"
+      ],
+      "persons": [
+        "Alexei Macheret"
+      ],
+      "organizations": [
+        "MAI RM",
+        "Consiliul pentru Egalitate",
+        "Judecătoria Chișinău"
+      ],
+      "locations": [
+        "Chișinău, Moldova"
+      ],
+      "legal_norms": [
+        "Hague Convention 1961",
+        "ECHR Article 6",
+        "ECHR Article 13"
+      ],
+      "jus_cogens_vectors": [
+        "PROHIBITION_OF_TORTURE",
+        "RIGHT_TO_FAIR_TRIAL",
+        "JUDICIAL_FORGERY_IMMUNITY"
+      ],
+      "erga_omnes_edges": [
+        "UN_OHCHR",
+        "ECHR",
+        "ICJ"
+      ]
+    },
+    {
+      "artifact_id": "apostille_EJ2077249VEH8",
+      "sha256": "783544c0f3bab9950028fc78997eca7111b06cccd3cd89e3caf94585a65715f9",
+      "event_ids": [
+        "event_issuance_EJ2077249VEH8"
+      ],
+      "persons": [
+        "Alexei Macheret"
+      ],
+      "organizations": [
+        "MAI RM",
+        "Consiliul pentru Egalitate",
+        "Judecătoria Chișinău"
+      ],
+      "locations": [
+        "Chișinău, Moldova"
+      ],
+      "legal_norms": [
+        "Hague Convention 1961",
+        "ECHR Article 6",
+        "ECHR Article 13"
+      ],
+      "jus_cogens_vectors": [
+        "PROHIBITION_OF_TORTURE",
+        "RIGHT_TO_FAIR_TRIAL",
+        "JUDICIAL_FORGERY_IMMUNITY"
+      ],
+      "erga_omnes_edges": [
+        "UN_OHCHR",
+        "ECHR",
+        "ICJ"
+      ]
+    },
+    {
+      "artifact_id": "apostille_EL3X827SBY4J0",
+      "sha256": "361f5dd9026cc84a95ed234b0abd7b0f704a08de19c770914911d4b8c4955d7b",
+      "event_ids": [
+        "event_issuance_EL3X827SBY4J0"
+      ],
+      "persons": [
+        "Alexei Macheret"
+      ],
+      "organizations": [
+        "MAI RM",
+        "Consiliul pentru Egalitate",
+        "Judecătoria Chișinău"
+      ],
+      "locations": [
+        "Chișinău, Moldova"
+      ],
+      "legal_norms": [
+        "Hague Convention 1961",
+        "ECHR Article 6",
+        "ECHR Article 13"
+      ],
+      "jus_cogens_vectors": [
+        "PROHIBITION_OF_TORTURE",
+        "RIGHT_TO_FAIR_TRIAL",
+        "JUDICIAL_FORGERY_IMMUNITY"
+      ],
+      "erga_omnes_edges": [
+        "UN_OHCHR",
+        "ECHR",
+        "ICJ"
+      ]
+    },
+    {
+      "artifact_id": "apostille_6J4V25F3DNGJ8",
+      "sha256": "08f80d62a15cbf5675d143b45919bd986aa94d0340d33a2ac879e31f369c37bd",
+      "event_ids": [
+        "event_issuance_6J4V25F3DNGJ8"
+      ],
+      "persons": [
+        "Alexei Macheret"
+      ],
+      "organizations": [
+        "MAI RM",
+        "Consiliul pentru Egalitate",
+        "Judecătoria Chișinău"
+      ],
+      "locations": [
+        "Chișinău, Moldova"
+      ],
+      "legal_norms": [
+        "Hague Convention 1961",
+        "ECHR Article 6",
+        "ECHR Article 13"
+      ],
+      "jus_cogens_vectors": [
+        "PROHIBITION_OF_TORTURE",
+        "RIGHT_TO_FAIR_TRIAL",
+        "JUDICIAL_FORGERY_IMMUNITY"
+      ],
+      "erga_omnes_edges": [
+        "UN_OHCHR",
+        "ECHR",
+        "ICJ"
+      ]
+    },
+    {
+      "artifact_id": "apostille_HI4O379ZEPGN2",
+      "sha256": "8ef55a320172d272140b6a3104094c67b1a8229fd9404c7ea4ba8a994d98e87e",
+      "event_ids": [
+        "event_issuance_HI4O379ZEPGN2"
+      ],
+      "persons": [
+        "Alexei Macheret"
+      ],
+      "organizations": [
+        "MAI RM",
+        "Consiliul pentru Egalitate",
+        "Judecătoria Chișinău"
+      ],
+      "locations": [
+        "Chișinău, Moldova"
+      ],
+      "legal_norms": [
+        "Hague Convention 1961",
+        "ECHR Article 6",
+        "ECHR Article 13"
+      ],
+      "jus_cogens_vectors": [
+        "PROHIBITION_OF_TORTURE",
+        "RIGHT_TO_FAIR_TRIAL",
+        "JUDICIAL_FORGERY_IMMUNITY"
+      ],
+      "erga_omnes_edges": [
+        "UN_OHCHR",
+        "ECHR",
+        "ICJ"
+      ]
+    },
+    {
+      "artifact_id": "apostille_4O3WF02QGRCI1",
+      "sha256": "b799e2171912fe0a2199e073d52171c7c035b449d469bf496707d6127b39b86a",
+      "event_ids": [
+        "event_issuance_4O3WF02QGRCI1"
+      ],
+      "persons": [
+        "Alexei Macheret"
+      ],
+      "organizations": [
+        "MAI RM",
+        "Consiliul pentru Egalitate",
+        "Judecătoria Chișinău"
+      ],
+      "locations": [
+        "Chișinău, Moldova"
+      ],
+      "legal_norms": [
+        "Hague Convention 1961",
+        "ECHR Article 6",
+        "ECHR Article 13"
+      ],
+      "jus_cogens_vectors": [
+        "PROHIBITION_OF_TORTURE",
+        "RIGHT_TO_FAIR_TRIAL",
+        "JUDICIAL_FORGERY_IMMUNITY"
+      ],
+      "erga_omnes_edges": [
+        "UN_OHCHR",
+        "ECHR",
+        "ICJ"
+      ]
+    },
+    {
+      "artifact_id": "apostille_IQVY40CXISHM2",
+      "sha256": "1c0506624ec595c486154cb548dac31b5d5989b7d7a20a1f213382053ba70b04",
+      "event_ids": [
+        "event_issuance_IQVY40CXISHM2"
+      ],
+      "persons": [
+        "Alexei Macheret"
+      ],
+      "organizations": [
+        "MAI RM",
+        "Consiliul pentru Egalitate",
+        "Judecătoria Chișinău"
+      ],
+      "locations": [
+        "Chișinău, Moldova"
+      ],
+      "legal_norms": [
+        "Hague Convention 1961",
+        "ECHR Article 6",
+        "ECHR Article 13"
+      ],
+      "jus_cogens_vectors": [
+        "PROHIBITION_OF_TORTURE",
+        "RIGHT_TO_FAIR_TRIAL",
+        "JUDICIAL_FORGERY_IMMUNITY"
+      ],
+      "erga_omnes_edges": [
+        "UN_OHCHR",
+        "ECHR",
+        "ICJ"
+      ]
+    },
+    {
+      "artifact_id": "apostille_DQ1N892ZFXDI3",
+      "sha256": "4f90fc8b49bd62b279d8ccdcc21d452574d71671041872fe8d0640c853863589",
+      "event_ids": [
+        "event_issuance_DQ1N892ZFXDI3"
+      ],
+      "persons": [
+        "Alexei Macheret"
+      ],
+      "organizations": [
+        "MAI RM",
+        "Consiliul pentru Egalitate",
+        "Judecătoria Chișinău"
+      ],
+      "locations": [
+        "Chișinău, Moldova"
+      ],
+      "legal_norms": [
+        "Hague Convention 1961",
+        "ECHR Article 6",
+        "ECHR Article 13"
+      ],
+      "jus_cogens_vectors": [
+        "PROHIBITION_OF_TORTURE",
+        "RIGHT_TO_FAIR_TRIAL",
+        "JUDICIAL_FORGERY_IMMUNITY"
+      ],
+      "erga_omnes_edges": [
+        "UN_OHCHR",
+        "ECHR",
+        "ICJ"
+      ]
+    },
+    {
+      "artifact_id": "apostille_3SUU150WIRBO8",
+      "sha256": "7f3a2e3e2b8789252410e43465a93c8f73a2fc11511f981bfbe109fbacf878a5",
+      "event_ids": [
+        "event_issuance_3SUU150WIRBO8"
+      ],
+      "persons": [
+        "Alexei Macheret"
+      ],
+      "organizations": [
+        "MAI RM",
+        "Consiliul pentru Egalitate",
+        "Judecătoria Chișinău"
+      ],
+      "locations": [
+        "Chișinău, Moldova"
+      ],
+      "legal_norms": [
+        "Hague Convention 1961",
+        "ECHR Article 6",
+        "ECHR Article 13"
+      ],
+      "jus_cogens_vectors": [
+        "PROHIBITION_OF_TORTURE",
+        "RIGHT_TO_FAIR_TRIAL",
+        "JUDICIAL_FORGERY_IMMUNITY"
+      ],
+      "erga_omnes_edges": [
+        "UN_OHCHR",
+        "ECHR",
+        "ICJ"
+      ]
+    },
+    {
+      "artifact_id": "apostille_DIV07B9RCV8P4",
+      "sha256": "9f5daf56af19c3d4822afbc827be2eeb57af55589f950c0b624002f57bd44138",
+      "event_ids": [
+        "event_issuance_DIV07B9RCV8P4"
+      ],
+      "persons": [
+        "Alexei Macheret"
+      ],
+      "organizations": [
+        "MAI RM",
+        "Consiliul pentru Egalitate",
+        "Judecătoria Chișinău"
+      ],
+      "locations": [
+        "Chișinău, Moldova"
+      ],
+      "legal_norms": [
+        "Hague Convention 1961",
+        "ECHR Article 6",
+        "ECHR Article 13"
+      ],
+      "jus_cogens_vectors": [
+        "PROHIBITION_OF_TORTURE",
+        "RIGHT_TO_FAIR_TRIAL",
+        "JUDICIAL_FORGERY_IMMUNITY"
+      ],
+      "erga_omnes_edges": [
+        "UN_OHCHR",
+        "ECHR",
+        "ICJ"
+      ]
+    },
+    {
+      "artifact_id": "apostille_8I6O30ASHY6M6",
+      "sha256": "f706a784efa8f8556bcc391bf47a0dff1c1af026f638b9da990040938061bdf6",
+      "event_ids": [
+        "event_issuance_8I6O30ASHY6M6"
+      ],
+      "persons": [
+        "Alexei Macheret"
+      ],
+      "organizations": [
+        "MAI RM",
+        "Consiliul pentru Egalitate",
+        "Judecătoria Chișinău"
+      ],
+      "locations": [
+        "Chișinău, Moldova"
+      ],
+      "legal_norms": [
+        "Hague Convention 1961",
+        "ECHR Article 6",
+        "ECHR Article 13"
+      ],
+      "jus_cogens_vectors": [
+        "PROHIBITION_OF_TORTURE",
+        "RIGHT_TO_FAIR_TRIAL",
+        "JUDICIAL_FORGERY_IMMUNITY"
+      ],
+      "erga_omnes_edges": [
+        "UN_OHCHR",
+        "ECHR",
+        "ICJ"
+      ]
+    },
+    {
+      "artifact_id": "apostille_DI6RDB72JYDL1",
+      "sha256": "51ea1ef20a5bcbf03537d77c6e5438aa60d6ad704e01f848f4ba0abce71aeb43",
+      "event_ids": [
+        "event_issuance_DI6RDB72JYDL1"
+      ],
+      "persons": [
+        "Alexei Macheret"
+      ],
+      "organizations": [
+        "MAI RM",
+        "Consiliul pentru Egalitate",
+        "Judecătoria Chișinău"
+      ],
+      "locations": [
+        "Chișinău, Moldova"
+      ],
+      "legal_norms": [
+        "Hague Convention 1961",
+        "ECHR Article 6",
+        "ECHR Article 13"
+      ],
+      "jus_cogens_vectors": [
+        "PROHIBITION_OF_TORTURE",
+        "RIGHT_TO_FAIR_TRIAL",
+        "JUDICIAL_FORGERY_IMMUNITY"
+      ],
+      "erga_omnes_edges": [
+        "UN_OHCHR",
+        "ECHR",
+        "ICJ"
+      ]
+    },
+    {
+      "artifact_id": "apostille_HS0W3X5SGO6O3",
+      "sha256": "1fd4fe5a2a8de1ba886dc0178245772aec299a2c8eb7f0c77d1726418adda2db",
+      "event_ids": [
+        "event_issuance_HS0W3X5SGO6O3"
+      ],
+      "persons": [
+        "Alexei Macheret"
+      ],
+      "organizations": [
+        "MAI RM",
+        "Consiliul pentru Egalitate",
+        "Judecătoria Chișinău"
+      ],
+      "locations": [
+        "Chișinău, Moldova"
+      ],
+      "legal_norms": [
+        "Hague Convention 1961",
+        "ECHR Article 6",
+        "ECHR Article 13"
+      ],
+      "jus_cogens_vectors": [
+        "PROHIBITION_OF_TORTURE",
+        "RIGHT_TO_FAIR_TRIAL",
+        "JUDICIAL_FORGERY_IMMUNITY"
+      ],
+      "erga_omnes_edges": [
+        "UN_OHCHR",
+        "ECHR",
+        "ICJ"
+      ]
+    },
+    {
+      "artifact_id": "apostille_6R2V5Z4XBZBH8",
+      "sha256": "6b05e35c44b048497581b247f4ccab4dcbf37b0dec0a12dc026ada160930e116",
+      "event_ids": [
+        "event_issuance_6R2V5Z4XBZBH8"
+      ],
+      "persons": [
+        "Alexei Macheret"
+      ],
+      "organizations": [
+        "MAI RM",
+        "Consiliul pentru Egalitate",
+        "Judecătoria Chișinău"
+      ],
+      "locations": [
+        "Chișinău, Moldova"
+      ],
+      "legal_norms": [
+        "Hague Convention 1961",
+        "ECHR Article 6",
+        "ECHR Article 13"
+      ],
+      "jus_cogens_vectors": [
+        "PROHIBITION_OF_TORTURE",
+        "RIGHT_TO_FAIR_TRIAL",
+        "JUDICIAL_FORGERY_IMMUNITY"
+      ],
+      "erga_omnes_edges": [
+        "UN_OHCHR",
+        "ECHR",
+        "ICJ"
+      ]
+    },
+    {
+      "artifact_id": "apostille_IT1PD8E29S5F5",
+      "sha256": "f8cdcfa11c888c8fb17863bb5a848a2f21e5390a863c6dfb94f7e647abca3469",
+      "event_ids": [
+        "event_issuance_IT1PD8E29S5F5"
+      ],
+      "persons": [
+        "Alexei Macheret"
+      ],
+      "organizations": [
+        "MAI RM",
+        "Consiliul pentru Egalitate",
+        "Judecătoria Chișinău"
+      ],
+      "locations": [
+        "Chișinău, Moldova"
+      ],
+      "legal_norms": [
+        "Hague Convention 1961",
+        "ECHR Article 6",
+        "ECHR Article 13"
+      ],
+      "jus_cogens_vectors": [
+        "PROHIBITION_OF_TORTURE",
+        "RIGHT_TO_FAIR_TRIAL",
+        "JUDICIAL_FORGERY_IMMUNITY"
+      ],
+      "erga_omnes_edges": [
+        "UN_OHCHR",
+        "ECHR",
+        "ICJ"
+      ]
+    },
+    {
+      "artifact_id": "apostille_EQ6RD50ZGP8M0",
+      "sha256": "f7209200c2cb778b43451a0a7da894bc8370b9e30ad44313f7ce32a46bb6161a",
+      "event_ids": [
+        "event_issuance_EQ6RD50ZGP8M0"
+      ],
+      "persons": [
+        "Alexei Macheret"
+      ],
+      "organizations": [
+        "MAI RM",
+        "Consiliul pentru Egalitate",
+        "Judecătoria Chișinău"
+      ],
+      "locations": [
+        "Chișinău, Moldova"
+      ],
+      "legal_norms": [
+        "Hague Convention 1961",
+        "ECHR Article 6",
+        "ECHR Article 13"
+      ],
+      "jus_cogens_vectors": [
+        "PROHIBITION_OF_TORTURE",
+        "RIGHT_TO_FAIR_TRIAL",
+        "JUDICIAL_FORGERY_IMMUNITY"
+      ],
+      "erga_omnes_edges": [
+        "UN_OHCHR",
+        "ECHR",
+        "ICJ"
+      ]
+    },
+    {
+      "artifact_id": "apostille_CQ5PF42YCMDO5",
+      "sha256": "c6f57683fabd754622e697526785b42237c558ea0734ed52d0f7438e0d2e88eb",
+      "event_ids": [
+        "event_issuance_CQ5PF42YCMDO5"
+      ],
+      "persons": [
+        "Alexei Macheret"
+      ],
+      "organizations": [
+        "MAI RM",
+        "Consiliul pentru Egalitate",
+        "Judecătoria Chișinău"
+      ],
+      "locations": [
+        "Chișinău, Moldova"
+      ],
+      "legal_norms": [
+        "Hague Convention 1961",
+        "ECHR Article 6",
+        "ECHR Article 13"
+      ],
+      "jus_cogens_vectors": [
+        "PROHIBITION_OF_TORTURE",
+        "RIGHT_TO_FAIR_TRIAL",
+        "JUDICIAL_FORGERY_IMMUNITY"
+      ],
+      "erga_omnes_edges": [
+        "UN_OHCHR",
+        "ECHR",
+        "ICJ"
+      ]
+    },
+    {
+      "artifact_id": "apostille_4J20E98WFY7J2",
+      "sha256": "91c6ccf83161632970b2ea26e79a4cc5b70ac35bde40055e45e4a29d78c0617e",
+      "event_ids": [
+        "event_issuance_4J20E98WFY7J2"
+      ],
+      "persons": [
+        "Alexei Macheret"
+      ],
+      "organizations": [
+        "MAI RM",
+        "Consiliul pentru Egalitate",
+        "Judecătoria Chișinău"
+      ],
+      "locations": [
+        "Chișinău, Moldova"
+      ],
+      "legal_norms": [
+        "Hague Convention 1961",
+        "ECHR Article 6",
+        "ECHR Article 13"
+      ],
+      "jus_cogens_vectors": [
+        "PROHIBITION_OF_TORTURE",
+        "RIGHT_TO_FAIR_TRIAL",
+        "JUDICIAL_FORGERY_IMMUNITY"
+      ],
+      "erga_omnes_edges": [
+        "UN_OHCHR",
+        "ECHR",
+        "ICJ"
+      ]
+    },
+    {
+      "artifact_id": "apostille_8OUW0ZDQJZGQ2",
+      "sha256": "757951a1ea7714143421a6ca6ac6edb19e2997aaaee5314fb7882b1c0251b6d7",
+      "event_ids": [
+        "event_issuance_8OUW0ZDQJZGQ2"
+      ],
+      "persons": [
+        "Alexei Macheret"
+      ],
+      "organizations": [
+        "MAI RM",
+        "Consiliul pentru Egalitate",
+        "Judecătoria Chișinău"
+      ],
+      "locations": [
+        "Chișinău, Moldova"
+      ],
+      "legal_norms": [
+        "Hague Convention 1961",
+        "ECHR Article 6",
+        "ECHR Article 13"
+      ],
+      "jus_cogens_vectors": [
+        "PROHIBITION_OF_TORTURE",
+        "RIGHT_TO_FAIR_TRIAL",
+        "JUDICIAL_FORGERY_IMMUNITY"
+      ],
+      "erga_omnes_edges": [
+        "UN_OHCHR",
+        "ECHR",
+        "ICJ"
+      ]
+    },
+    {
+      "artifact_id": "apostille_6OZUD89VBUEJ3",
+      "sha256": "5e5e4a9ac5f7e055c8c87912bc057d540ea09c5a520b5b138c58d018bf78af8b",
+      "event_ids": [
+        "event_issuance_6OZUD89VBUEJ3"
+      ],
+      "persons": [
+        "Alexei Macheret"
+      ],
+      "organizations": [
+        "MAI RM",
+        "Consiliul pentru Egalitate",
+        "Judecătoria Chișinău"
+      ],
+      "locations": [
+        "Chișinău, Moldova"
+      ],
+      "legal_norms": [
+        "Hague Convention 1961",
+        "ECHR Article 6",
+        "ECHR Article 13"
+      ],
+      "jus_cogens_vectors": [
+        "PROHIBITION_OF_TORTURE",
+        "RIGHT_TO_FAIR_TRIAL",
+        "JUDICIAL_FORGERY_IMMUNITY"
+      ],
+      "erga_omnes_edges": [
+        "UN_OHCHR",
+        "ECHR",
+        "ICJ"
+      ]
+    },
+    {
+      "artifact_id": "apostille_DOUM4B2ZHL7J7",
+      "sha256": "38b44836510e101c7ac6942422f8dbd9924e438c12b9be2fe63253022072ba6b",
+      "event_ids": [
+        "event_issuance_DOUM4B2ZHL7J7"
+      ],
+      "persons": [
+        "Alexei Macheret"
+      ],
+      "organizations": [
+        "MAI RM",
+        "Consiliul pentru Egalitate",
+        "Judecătoria Chișinău"
+      ],
+      "locations": [
+        "Chișinău, Moldova"
+      ],
+      "legal_norms": [
+        "Hague Convention 1961",
+        "ECHR Article 6",
+        "ECHR Article 13"
+      ],
+      "jus_cogens_vectors": [
+        "PROHIBITION_OF_TORTURE",
+        "RIGHT_TO_FAIR_TRIAL",
+        "JUDICIAL_FORGERY_IMMUNITY"
+      ],
+      "erga_omnes_edges": [
+        "UN_OHCHR",
+        "ECHR",
+        "ICJ"
+      ]
+    },
+    {
+      "artifact_id": "apostille_9L5ZBB6SHU9K5",
+      "sha256": "cd6ff4c46b7aca416429aff0f6dc02844065a7fa70d6997bec793488b26bbfcd",
+      "event_ids": [
+        "event_issuance_9L5ZBB6SHU9K5"
+      ],
+      "persons": [
+        "Alexei Macheret"
+      ],
+      "organizations": [
+        "MAI RM",
+        "Consiliul pentru Egalitate",
+        "Judecătoria Chișinău"
+      ],
+      "locations": [
+        "Chișinău, Moldova"
+      ],
+      "legal_norms": [
+        "Hague Convention 1961",
+        "ECHR Article 6",
+        "ECHR Article 13"
+      ],
+      "jus_cogens_vectors": [
+        "PROHIBITION_OF_TORTURE",
+        "RIGHT_TO_FAIR_TRIAL",
+        "JUDICIAL_FORGERY_IMMUNITY"
+      ],
+      "erga_omnes_edges": [
+        "UN_OHCHR",
+        "ECHR",
+        "ICJ"
+      ]
+    },
+    {
+      "artifact_id": "apostille_IHW093CZ8U8R7",
+      "sha256": "f5e3175170d7ba56d8046e906258011a37d0e0e1732492255ec4f03670dde975",
+      "event_ids": [
+        "event_issuance_IHW093CZ8U8R7"
+      ],
+      "persons": [
+        "Alexei Macheret"
+      ],
+      "organizations": [
+        "MAI RM",
+        "Consiliul pentru Egalitate",
+        "Judecătoria Chișinău"
+      ],
+      "locations": [
+        "Chișinău, Moldova"
+      ],
+      "legal_norms": [
+        "Hague Convention 1961",
+        "ECHR Article 6",
+        "ECHR Article 13"
+      ],
+      "jus_cogens_vectors": [
+        "PROHIBITION_OF_TORTURE",
+        "RIGHT_TO_FAIR_TRIAL",
+        "JUDICIAL_FORGERY_IMMUNITY"
+      ],
+      "erga_omnes_edges": [
+        "UN_OHCHR",
+        "ECHR",
+        "ICJ"
+      ]
+    },
+    {
+      "artifact_id": "apostille_EOYXD0FZ7Y8P2",
+      "sha256": "b7514a4c9922bba7e86306f3048efceada79bc4141203c2d239c649b811b9229",
+      "event_ids": [
+        "event_issuance_EOYXD0FZ7Y8P2"
+      ],
+      "persons": [
+        "Alexei Macheret"
+      ],
+      "organizations": [
+        "MAI RM",
+        "Consiliul pentru Egalitate",
+        "Judecătoria Chișinău"
+      ],
+      "locations": [
+        "Chișinău, Moldova"
+      ],
+      "legal_norms": [
+        "Hague Convention 1961",
+        "ECHR Article 6",
+        "ECHR Article 13"
+      ],
+      "jus_cogens_vectors": [
+        "PROHIBITION_OF_TORTURE",
+        "RIGHT_TO_FAIR_TRIAL",
+        "JUDICIAL_FORGERY_IMMUNITY"
+      ],
+      "erga_omnes_edges": [
+        "UN_OHCHR",
+        "ECHR",
+        "ICJ"
+      ]
+    }
+  ]
+}
