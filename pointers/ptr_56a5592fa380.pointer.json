@@ -1,0 +1,14 @@
+{
+  "sha256": "56a5592fa3805f9fb1ba174af073aa0642cb337badf68bf6fa3c004a791c881d",
+  "filename": "Обзорный Меморандум.подписан.pdf",
+  "relative_path_on_drive": "Обзорный Меморандум.подписан.pdf",
+  "mime_type": "application/pdf",
+  "size_bytes": 749397,
+  "jus_cogens_vector": "JUS_COGENS_GENERAL",
+  "erga_omnes_edges": [
+    "UN_OHCHR",
+    "ECHR_ARTICLE_6_13",
+    "UDHR_1948_ARTICLE_8"
+  ],
+  "witness_status": "verified"
+}

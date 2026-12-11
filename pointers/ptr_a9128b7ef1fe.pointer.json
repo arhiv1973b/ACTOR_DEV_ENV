@@ -1,0 +1,14 @@
+{
+  "sha256": "a9128b7ef1fe162cc66b3cf4be2ff65578838cbc7ada485bb698e8f4f7ea410e",
+  "filename": "EU Torturie.pdf",
+  "relative_path_on_drive": "EvidenceVault\\EU Torturie.pdf",
+  "mime_type": "application/pdf",
+  "size_bytes": 176876,
+  "jus_cogens_vector": "JUS_COGENS_GENERAL",
+  "erga_omnes_edges": [
+    "UN_OHCHR",
+    "ECHR_ARTICLE_6_13",
+    "UDHR_1948_ARTICLE_8"
+  ],
+  "witness_status": "verified"
+}

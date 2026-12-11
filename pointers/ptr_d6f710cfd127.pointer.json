@@ -1,0 +1,14 @@
+{
+  "sha256": "d6f710cfd127db79efdc4eed3ceecc94be7078185a5302be334a069fde2b9646",
+  "filename": "Forma.pdf",
+  "relative_path_on_drive": "EvidenceVault\\Forma.pdf",
+  "mime_type": "application/pdf",
+  "size_bytes": 3559111,
+  "jus_cogens_vector": "JUS_COGENS_GENERAL",
+  "erga_omnes_edges": [
+    "UN_OHCHR",
+    "ECHR_ARTICLE_6_13",
+    "UDHR_1948_ARTICLE_8"
+  ],
+  "witness_status": "verified"
+}

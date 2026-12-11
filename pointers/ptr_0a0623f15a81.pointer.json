@@ -1,0 +1,14 @@
+{
+  "sha256": "0a0623f15a814be5a260ce212afa68c9b63a3a017bc16a6d9375fe86d8504dcd",
+  "filename": "răspuns Maceret.semnat.pdf",
+  "relative_path_on_drive": "răspuns Maceret.semnat.pdf",
+  "mime_type": "application/pdf",
+  "size_bytes": 495002,
+  "jus_cogens_vector": "JUS_COGENS_GENERAL",
+  "erga_omnes_edges": [
+    "UN_OHCHR",
+    "ECHR_ARTICLE_6_13",
+    "UDHR_1948_ARTICLE_8"
+  ],
+  "witness_status": "verified"
+}

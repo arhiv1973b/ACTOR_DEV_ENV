@@ -1,0 +1,14 @@
+{
+  "sha256": "4f9325f38bcb0fb2f1704d5099dc96263f4d706e3f6ef1422ebe24625d1870c3",
+  "filename": "Дело № 1-658 ,1-72 - 1--137,1ра-834 и 1-28.pdf",
+  "relative_path_on_drive": "Дело № 1-658 ,1-72 - 1--137,1ра-834 и 1-28.pdf",
+  "mime_type": "application/pdf",
+  "size_bytes": 63743361,
+  "jus_cogens_vector": "JUS_COGENS_GENERAL",
+  "erga_omnes_edges": [
+    "UN_OHCHR",
+    "ECHR_ARTICLE_6_13",
+    "UDHR_1948_ARTICLE_8"
+  ],
+  "witness_status": "verified"
+}

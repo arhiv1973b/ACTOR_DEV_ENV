@@ -1,0 +1,14 @@
+{
+  "sha256": "af535e3fc2c54660f9fefc38324d823b8f37233a4932912796ba46d60f21b3db",
+  "filename": "We Have Received Your Message.подписан.pdf",
+  "relative_path_on_drive": "We Have Received Your Message.подписан.pdf",
+  "mime_type": "application/pdf",
+  "size_bytes": 414457,
+  "jus_cogens_vector": "JUS_COGENS_GENERAL",
+  "erga_omnes_edges": [
+    "UN_OHCHR",
+    "ECHR_ARTICLE_6_13",
+    "UDHR_1948_ARTICLE_8"
+  ],
+  "witness_status": "verified"
+}

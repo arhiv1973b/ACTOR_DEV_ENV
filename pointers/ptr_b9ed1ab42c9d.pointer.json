@@ -1,0 +1,14 @@
+{
+  "sha256": "b9ed1ab42c9d29859b401f9a36ef3e8bab60ab370c1f2cd6a82c3c0be298f324",
+  "filename": "21.07.2009.pdf",
+  "relative_path_on_drive": "21.07.2009.pdf",
+  "mime_type": "application/pdf",
+  "size_bytes": 4868100,
+  "jus_cogens_vector": "JUS_COGENS_GENERAL",
+  "erga_omnes_edges": [
+    "UN_OHCHR",
+    "ECHR_ARTICLE_6_13",
+    "UDHR_1948_ARTICLE_8"
+  ],
+  "witness_status": "verified"
+}

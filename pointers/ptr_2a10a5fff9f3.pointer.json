@@ -1,0 +1,14 @@
+{
+  "sha256": "2a10a5fff9f3492a9d13f30f4fd56f64ff8c755acbd653501d5977ded2faccab",
+  "filename": "D E C I D E дулча.pdf",
+  "relative_path_on_drive": "D E C I D E дулча.pdf",
+  "mime_type": "application/pdf",
+  "size_bytes": 536990,
+  "jus_cogens_vector": "JUS_COGENS_GENERAL",
+  "erga_omnes_edges": [
+    "UN_OHCHR",
+    "ECHR_ARTICLE_6_13",
+    "UDHR_1948_ARTICLE_8"
+  ],
+  "witness_status": "verified"
+}

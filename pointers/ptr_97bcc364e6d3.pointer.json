@@ -1,0 +1,14 @@
+{
+  "sha256": "97bcc364e6d3544c693c5a809df5c1c3fbef16cc806f67fb7631aaf2cc9fa6c7",
+  "filename": "un_jus.cogens.подписан (2).pdf",
+  "relative_path_on_drive": "un_jus.cogens.подписан (2).pdf",
+  "mime_type": "application/pdf",
+  "size_bytes": 1096614,
+  "jus_cogens_vector": "JUS_COGENS_GENERAL",
+  "erga_omnes_edges": [
+    "UN_OHCHR",
+    "ECHR_ARTICLE_6_13",
+    "UDHR_1948_ARTICLE_8"
+  ],
+  "witness_status": "verified"
+}

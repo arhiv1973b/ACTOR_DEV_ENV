@@ -1,0 +1,14 @@
+{
+  "sha256": "b50f08e618850001830d66857566aaf445949d1faccfafda12ab155d019aa4c4",
+  "filename": "A©t0r_ClosedProtocol_Commission.pdf",
+  "relative_path_on_drive": "EvidenceVault\\A©t0r_ClosedProtocol_Commission.pdf",
+  "mime_type": "application/pdf",
+  "size_bytes": 110713,
+  "jus_cogens_vector": "JUS_COGENS_GENERAL",
+  "erga_omnes_edges": [
+    "UN_OHCHR",
+    "ECHR_ARTICLE_6_13",
+    "UDHR_1948_ARTICLE_8"
+  ],
+  "witness_status": "verified"
+}

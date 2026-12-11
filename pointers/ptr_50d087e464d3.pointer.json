@@ -1,0 +1,14 @@
+{
+  "sha256": "50d087e464d3b9060b28d7bf41a44e11266c41ae76fb7ff83aba53d45ed11b0e",
+  "filename": "MEMORANDUM_SEMNATURA_INDESCIFRABILA_UN_HRC.md",
+  "relative_path_on_drive": "apostille-archive-english\\MEMORANDUM_SEMNATURA_INDESCIFRABILA_UN_HRC.md",
+  "mime_type": "text/markdown",
+  "size_bytes": 7143,
+  "jus_cogens_vector": "APOSTILLE_VERIFICATION_CLUSTER",
+  "erga_omnes_edges": [
+    "UN_OHCHR",
+    "ECHR_ARTICLE_6_13",
+    "UDHR_1948_ARTICLE_8"
+  ],
+  "witness_status": "verified"
+}

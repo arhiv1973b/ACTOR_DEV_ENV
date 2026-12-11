@@ -1,0 +1,14 @@
+{
+  "sha256": "1cf79a80b937774646181ed768dce3cf70682bcc72e070f85c07286a8c5fd97f",
+  "filename": "Memorandum_JUS_COGENS_PRIORITY_PROTOCOL (копия).подписан 2 (1).pdf",
+  "relative_path_on_drive": "Memorandum_JUS_COGENS_PRIORITY_PROTOCOL (копия).подписан 2 (1).pdf",
+  "mime_type": "application/pdf",
+  "size_bytes": 1006277,
+  "jus_cogens_vector": "JUS_COGENS_GENERAL",
+  "erga_omnes_edges": [
+    "UN_OHCHR",
+    "ECHR_ARTICLE_6_13",
+    "UDHR_1948_ARTICLE_8"
+  ],
+  "witness_status": "verified"
+}

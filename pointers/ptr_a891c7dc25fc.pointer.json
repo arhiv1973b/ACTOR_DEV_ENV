@@ -1,0 +1,14 @@
+{
+  "sha256": "a891c7dc25fc203ee77c07966e51379b430e1f43882d3e580601643a82d2967d",
+  "filename": "Открытое обращение к компании Moldcell.semnat.pdf",
+  "relative_path_on_drive": "Открытое обращение к компании Moldcell.semnat.pdf",
+  "mime_type": "application/pdf",
+  "size_bytes": 3209420,
+  "jus_cogens_vector": "JUS_COGENS_GENERAL",
+  "erga_omnes_edges": [
+    "UN_OHCHR",
+    "ECHR_ARTICLE_6_13",
+    "UDHR_1948_ARTICLE_8"
+  ],
+  "witness_status": "verified"
+}

@@ -1,0 +1,14 @@
+{
+  "sha256": "3237cff317c0957ddb8a0419bc9aae365faffeee34d23d32a1c03aa10003234b",
+  "filename": "apostille_EQ6RD50ZGP8MO_2013073967178.pdf",
+  "relative_path_on_drive": "apostille-archive-english\\apostille_EQ6RD50ZGP8MO_2013073967178.pdf",
+  "mime_type": "application/pdf",
+  "size_bytes": 709895,
+  "jus_cogens_vector": "APOSTILLE_VERIFICATION_CLUSTER",
+  "erga_omnes_edges": [
+    "UN_OHCHR",
+    "ECHR_ARTICLE_6_13",
+    "UDHR_1948_ARTICLE_8"
+  ],
+  "witness_status": "verified"
+}

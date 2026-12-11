@@ -1,0 +1,14 @@
+{
+  "sha256": "72a44af1c8e0bc17a94d50a49e6735b86865c851465efd323aeaf3adb0fe9505",
+  "filename": "apostille_IPTZ514SCO6R9_2013074007644.pdf",
+  "relative_path_on_drive": "apostille-archive-english\\apostille_IPTZ514SCO6R9_2013074007644.pdf",
+  "mime_type": "application/pdf",
+  "size_bytes": 819136,
+  "jus_cogens_vector": "APOSTILLE_VERIFICATION_CLUSTER",
+  "erga_omnes_edges": [
+    "UN_OHCHR",
+    "ECHR_ARTICLE_6_13",
+    "UDHR_1948_ARTICLE_8"
+  ],
+  "witness_status": "verified"
+}

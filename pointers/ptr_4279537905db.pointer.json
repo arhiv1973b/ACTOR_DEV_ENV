@@ -1,0 +1,14 @@
+{
+  "sha256": "4279537905dbfc004b35aef5cd85059b6dd4d317294d19bdf39850337e5fd644",
+  "filename": "Дело. о ненаследуемом наследстве.pdf",
+  "relative_path_on_drive": "Дело. о ненаследуемом наследстве.pdf",
+  "mime_type": "application/pdf",
+  "size_bytes": 17406033,
+  "jus_cogens_vector": "JUS_COGENS_GENERAL",
+  "erga_omnes_edges": [
+    "UN_OHCHR",
+    "ECHR_ARTICLE_6_13",
+    "UDHR_1948_ARTICLE_8"
+  ],
+  "witness_status": "verified"
+}

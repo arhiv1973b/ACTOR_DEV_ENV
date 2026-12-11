@@ -1,0 +1,14 @@
+{
+  "sha256": "74c98a7250fd564fb2f46dcc2d32c19209d3224255c15ab2b659cea29f6910bb",
+  "filename": "Ордер.pdf",
+  "relative_path_on_drive": "Ордер.pdf",
+  "mime_type": "application/pdf",
+  "size_bytes": 874786,
+  "jus_cogens_vector": "JUS_COGENS_GENERAL",
+  "erga_omnes_edges": [
+    "UN_OHCHR",
+    "ECHR_ARTICLE_6_13",
+    "UDHR_1948_ARTICLE_8"
+  ],
+  "witness_status": "verified"
+}

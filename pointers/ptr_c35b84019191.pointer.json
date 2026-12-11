@@ -1,0 +1,14 @@
+{
+  "sha256": "c35b840191917a59d99f200a513777bfde3c73c55ccfaee1b6b4b6b1eeb634ff",
+  "filename": "att.w1uEAZGRelnZnyAKUTd3v948c8Vcz67htrS2se62NP8.pdf",
+  "relative_path_on_drive": "EvidenceVault\\att.w1uEAZGRelnZnyAKUTd3v948c8Vcz67htrS2se62NP8.pdf",
+  "mime_type": "application/pdf",
+  "size_bytes": 3825774,
+  "jus_cogens_vector": "JUS_COGENS_GENERAL",
+  "erga_omnes_edges": [
+    "UN_OHCHR",
+    "ECHR_ARTICLE_6_13",
+    "UDHR_1948_ARTICLE_8"
+  ],
+  "witness_status": "verified"
+}

@@ -1,0 +1,14 @@
+{
+  "sha256": "78cb1317e4f61084e1958a242b92a982816b11947f7d2d546f85f15c855c50c5",
+  "filename": "Dosarul nr. 21-40_2021.или как дело о пытках превратили в вертеп.pdf",
+  "relative_path_on_drive": "EvidenceVault\\Dosarul nr. 21-40_2021.или как дело о пытках превратили в вертеп.pdf",
+  "mime_type": "application/pdf",
+  "size_bytes": 33242917,
+  "jus_cogens_vector": "JUS_COGENS_GENERAL",
+  "erga_omnes_edges": [
+    "UN_OHCHR",
+    "ECHR_ARTICLE_6_13",
+    "UDHR_1948_ARTICLE_8"
+  ],
+  "witness_status": "verified"
+}

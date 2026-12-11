@@ -1,0 +1,14 @@
+{
+  "sha256": "9da9670e28043d88d14d7dbeae953e834fe58255bb477eed6ad0f1fa68c6c81d",
+  "filename": "Отвод Судье Виктор Рацой_2023-11-07_15-28-21-736.pdf",
+  "relative_path_on_drive": "Отвод Судье Виктор Рацой_2023-11-07_15-28-21-736.pdf",
+  "mime_type": "application/pdf",
+  "size_bytes": 2306640,
+  "jus_cogens_vector": "JUS_COGENS_GENERAL",
+  "erga_omnes_edges": [
+    "UN_OHCHR",
+    "ECHR_ARTICLE_6_13",
+    "UDHR_1948_ARTICLE_8"
+  ],
+  "witness_status": "verified"
+}

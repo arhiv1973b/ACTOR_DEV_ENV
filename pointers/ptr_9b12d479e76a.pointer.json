@@ -1,0 +1,14 @@
+{
+  "sha256": "9b12d479e76a3818b5d6232a0e0bd19d8c7f460c98fe96f77f6f070b997e193f",
+  "filename": "PETITION_UN_HRC_SEMNATURA_INDESCIFRABILA.md",
+  "relative_path_on_drive": "apostille-archive-english\\PETITION_UN_HRC_SEMNATURA_INDESCIFRABILA.md",
+  "mime_type": "text/markdown",
+  "size_bytes": 6808,
+  "jus_cogens_vector": "APOSTILLE_VERIFICATION_CLUSTER",
+  "erga_omnes_edges": [
+    "UN_OHCHR",
+    "ECHR_ARTICLE_6_13",
+    "UDHR_1948_ARTICLE_8"
+  ],
+  "witness_status": "verified"
+}

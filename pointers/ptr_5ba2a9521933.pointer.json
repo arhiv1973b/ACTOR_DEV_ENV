@@ -1,0 +1,14 @@
+{
+  "sha256": "5ba2a952193328918756c3c8a13175b9819f9f71f90b6f2dcba4a641d03a91bd",
+  "filename": "-A©tor для других Комитетов -.pdf",
+  "relative_path_on_drive": "-A©tor для других Комитетов -.pdf",
+  "mime_type": "application/pdf",
+  "size_bytes": 19878782,
+  "jus_cogens_vector": "JUS_COGENS_GENERAL",
+  "erga_omnes_edges": [
+    "UN_OHCHR",
+    "ECHR_ARTICLE_6_13",
+    "UDHR_1948_ARTICLE_8"
+  ],
+  "witness_status": "verified"
+}

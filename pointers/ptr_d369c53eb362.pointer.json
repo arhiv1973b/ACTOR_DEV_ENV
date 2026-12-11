@@ -1,0 +1,14 @@
+{
+  "sha256": "d369c53eb362951757fe10ba7de666fdb512cc3e34af4565c0efd7a86dbded15",
+  "filename": "apostila Сертификат ПУ-15 на рус..pdf",
+  "relative_path_on_drive": "apostila Сертификат ПУ-15 на рус..pdf",
+  "mime_type": "application/pdf",
+  "size_bytes": 776534,
+  "jus_cogens_vector": "JUS_COGENS_GENERAL",
+  "erga_omnes_edges": [
+    "UN_OHCHR",
+    "ECHR_ARTICLE_6_13",
+    "UDHR_1948_ARTICLE_8"
+  ],
+  "witness_status": "verified"
+}

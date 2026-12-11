@@ -1,0 +1,14 @@
+{
+  "sha256": "3c341bd963bc498e01d5d98efc76bd6baf5747f91483fda270fd8c1f96535ee6",
+  "filename": "Cererre din Policia.pdf",
+  "relative_path_on_drive": "EvidenceVault\\Cererre din Policia.pdf",
+  "mime_type": "application/pdf",
+  "size_bytes": 4238143,
+  "jus_cogens_vector": "JUS_COGENS_GENERAL",
+  "erga_omnes_edges": [
+    "UN_OHCHR",
+    "ECHR_ARTICLE_6_13",
+    "UDHR_1948_ARTICLE_8"
+  ],
+  "witness_status": "verified"
+}

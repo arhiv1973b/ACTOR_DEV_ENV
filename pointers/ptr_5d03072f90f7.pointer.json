@@ -1,0 +1,14 @@
+{
+  "sha256": "5d03072f90f756d954f23a6dfd576028f24e178f34cf9d20e11fdb4cbe964be3",
+  "filename": "apostile 1961.pdf",
+  "relative_path_on_drive": "apostile 1961.pdf",
+  "mime_type": "application/pdf",
+  "size_bytes": 1234480,
+  "jus_cogens_vector": "JUS_COGENS_GENERAL",
+  "erga_omnes_edges": [
+    "UN_OHCHR",
+    "ECHR_ARTICLE_6_13",
+    "UDHR_1948_ARTICLE_8"
+  ],
+  "witness_status": "verified"
+}

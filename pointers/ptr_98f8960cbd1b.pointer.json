@@ -1,0 +1,14 @@
+{
+  "sha256": "98f8960cbd1bb391851cbb1dee9397d5be0bea69f07baf75fa60178f46fa857f",
+  "filename": "ViewStateConfiguration.txt",
+  "relative_path_on_drive": "ViewStateConfiguration.txt",
+  "mime_type": "text/plain",
+  "size_bytes": 14447,
+  "jus_cogens_vector": "JUS_COGENS_GENERAL",
+  "erga_omnes_edges": [
+    "UN_OHCHR",
+    "ECHR_ARTICLE_6_13",
+    "UDHR_1948_ARTICLE_8"
+  ],
+  "witness_status": "verified"
+}

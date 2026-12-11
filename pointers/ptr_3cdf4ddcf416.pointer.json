@@ -1,0 +1,14 @@
+{
+  "sha256": "3cdf4ddcf416781bc3474dee8b662cd13d5781ac399d9ad0232ad5fcbabd8b79",
+  "filename": "apostille_DOYO489SCL5K2_2013074137051.pdf",
+  "relative_path_on_drive": "apostille-archive-english\\apostille_DOYO489SCL5K2_2013074137051.pdf",
+  "mime_type": "application/pdf",
+  "size_bytes": 1318677,
+  "jus_cogens_vector": "APOSTILLE_VERIFICATION_CLUSTER",
+  "erga_omnes_edges": [
+    "UN_OHCHR",
+    "ECHR_ARTICLE_6_13",
+    "UDHR_1948_ARTICLE_8"
+  ],
+  "witness_status": "verified"
+}

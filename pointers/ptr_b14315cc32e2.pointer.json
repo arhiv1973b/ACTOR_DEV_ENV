@@ -1,0 +1,14 @@
+{
+  "sha256": "b14315cc32e221159ea72b4899d335717900a9faafa1c4fe889419cc853a750d",
+  "filename": "apostila.11.02.2021.pdf",
+  "relative_path_on_drive": "apostila.11.02.2021.pdf",
+  "mime_type": "application/pdf",
+  "size_bytes": 1623316,
+  "jus_cogens_vector": "JUS_COGENS_GENERAL",
+  "erga_omnes_edges": [
+    "UN_OHCHR",
+    "ECHR_ARTICLE_6_13",
+    "UDHR_1948_ARTICLE_8"
+  ],
+  "witness_status": "verified"
+}

@@ -1,0 +1,14 @@
+{
+  "sha256": "0fcb402c9827a5d490b712d5244cb7e23589738a08d09344df956d240d3eae3a",
+  "filename": "Absolut.pdf",
+  "relative_path_on_drive": "EvidenceVault\\Absolut.pdf",
+  "mime_type": "application/pdf",
+  "size_bytes": 4101689,
+  "jus_cogens_vector": "JUS_COGENS_GENERAL",
+  "erga_omnes_edges": [
+    "UN_OHCHR",
+    "ECHR_ARTICLE_6_13",
+    "UDHR_1948_ARTICLE_8"
+  ],
+  "witness_status": "verified"
+}

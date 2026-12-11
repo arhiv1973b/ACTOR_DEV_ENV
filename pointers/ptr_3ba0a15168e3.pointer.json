@@ -1,0 +1,14 @@
+{
+  "sha256": "3ba0a15168e3e5a9068228acca79079c8e2be62be15786ed8582a877ffa27c0a",
+  "filename": "дело Олейник 1-983 от 2007 года.semnat.pdf",
+  "relative_path_on_drive": "дело Олейник 1-983 от 2007 года.semnat.pdf",
+  "mime_type": "application/pdf",
+  "size_bytes": 11161697,
+  "jus_cogens_vector": "JUS_COGENS_GENERAL",
+  "erga_omnes_edges": [
+    "UN_OHCHR",
+    "ECHR_ARTICLE_6_13",
+    "UDHR_1948_ARTICLE_8"
+  ],
+  "witness_status": "verified"
+}

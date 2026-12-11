@@ -1,0 +1,14 @@
+{
+  "sha256": "cd74d8e45801edaa22ce25b7fb53575c0fe2c6301a9ade1fdb088dfe36885d9a",
+  "filename": "chat 2.html",
+  "relative_path_on_drive": "chat 2.html",
+  "mime_type": "text/html",
+  "size_bytes": 47408480,
+  "jus_cogens_vector": "JUS_COGENS_GENERAL",
+  "erga_omnes_edges": [
+    "UN_OHCHR",
+    "ECHR_ARTICLE_6_13",
+    "UDHR_1948_ARTICLE_8"
+  ],
+  "witness_status": "verified"
+}

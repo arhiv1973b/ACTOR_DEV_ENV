@@ -1,0 +1,14 @@
+{
+  "sha256": "04ac79c9c08893a050f9e116a72501ac29ad7332e2507263836e431a316b7376",
+  "filename": "Исковое Заявление в отношении Венецианской Комиссиии 2.pdf",
+  "relative_path_on_drive": "Исковое Заявление в отношении Венецианской Комиссиии 2.pdf",
+  "mime_type": "application/pdf",
+  "size_bytes": 2269714,
+  "jus_cogens_vector": "JUS_COGENS_GENERAL",
+  "erga_omnes_edges": [
+    "UN_OHCHR",
+    "ECHR_ARTICLE_6_13",
+    "UDHR_1948_ARTICLE_8"
+  ],
+  "witness_status": "verified"
+}

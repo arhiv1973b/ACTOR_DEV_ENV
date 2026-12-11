@@ -1,0 +1,14 @@
+{
+  "sha256": "54d2f72cca8af0f0d67b42dc5c34bc88adf610b09bbfa34ed518dfda6aa9b318",
+  "filename": "apostille_HFUO1X3XGUDF7_2013074538582.pdf",
+  "relative_path_on_drive": "apostille-archive-english\\apostille_HFUO1X3XGUDF7_2013074538582.pdf",
+  "mime_type": "application/pdf",
+  "size_bytes": 1311203,
+  "jus_cogens_vector": "APOSTILLE_VERIFICATION_CLUSTER",
+  "erga_omnes_edges": [
+    "UN_OHCHR",
+    "ECHR_ARTICLE_6_13",
+    "UDHR_1948_ARTICLE_8"
+  ],
+  "witness_status": "verified"
+}

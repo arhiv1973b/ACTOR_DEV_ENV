@@ -1,0 +1,14 @@
+{
+  "sha256": "d333fa71c24e60956eadb171a88d6ff89538aa2fbfd464e5ebd5de7b062d06d8",
+  "filename": "Posta.подписан.pdf",
+  "relative_path_on_drive": "Posta.подписан.pdf",
+  "mime_type": "application/pdf",
+  "size_bytes": 5225980,
+  "jus_cogens_vector": "JUS_COGENS_GENERAL",
+  "erga_omnes_edges": [
+    "UN_OHCHR",
+    "ECHR_ARTICLE_6_13",
+    "UDHR_1948_ARTICLE_8"
+  ],
+  "witness_status": "verified"
+}

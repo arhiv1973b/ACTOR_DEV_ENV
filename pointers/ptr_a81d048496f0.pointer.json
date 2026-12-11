@@ -1,0 +1,14 @@
+{
+  "sha256": "a81d048496f0685ae4bc5f55e8c6edccb8f165f04f8a6bf77eb70689ff3f6913",
+  "filename": "memorandum_ch6.md",
+  "relative_path_on_drive": "apostille-archive-english\\legal_sealed\\memorandum_ch6.md",
+  "mime_type": "text/markdown",
+  "size_bytes": 1378,
+  "jus_cogens_vector": "APOSTILLE_VERIFICATION_CLUSTER",
+  "erga_omnes_edges": [
+    "UN_OHCHR",
+    "ECHR_ARTICLE_6_13",
+    "UDHR_1948_ARTICLE_8"
+  ],
+  "witness_status": "verified"
+}

@@ -1,0 +1,14 @@
+{
+  "sha256": "15a8be4d09aeb67c66bc623edabede1a08b2fec188cdb0e980ab59524ad42f9a",
+  "filename": "Запрос в ПУ- 15 был сделан от руки касался ИДНП).pdf",
+  "relative_path_on_drive": "Запрос в ПУ- 15 был сделан от руки касался ИДНП).pdf",
+  "mime_type": "application/pdf",
+  "size_bytes": 701420,
+  "jus_cogens_vector": "JUS_COGENS_GENERAL",
+  "erga_omnes_edges": [
+    "UN_OHCHR",
+    "ECHR_ARTICLE_6_13",
+    "UDHR_1948_ARTICLE_8"
+  ],
+  "witness_status": "verified"
+}

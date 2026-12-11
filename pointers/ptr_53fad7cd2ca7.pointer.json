@@ -1,0 +1,14 @@
+{
+  "sha256": "53fad7cd2ca7b9740510923477d01c4a8c022a9c2f9ec3834367e1a201eb536a",
+  "filename": "UN - ICJ.pdf",
+  "relative_path_on_drive": "UN - ICJ.pdf",
+  "mime_type": "application/pdf",
+  "size_bytes": 48719082,
+  "jus_cogens_vector": "JUS_COGENS_GENERAL",
+  "erga_omnes_edges": [
+    "UN_OHCHR",
+    "ECHR_ARTICLE_6_13",
+    "UDHR_1948_ARTICLE_8"
+  ],
+  "witness_status": "verified"
+}

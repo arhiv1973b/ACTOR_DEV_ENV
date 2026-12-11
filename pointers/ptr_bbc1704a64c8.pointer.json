@@ -1,0 +1,14 @@
+{
+  "sha256": "bbc1704a64c8d55d4868a412e53a7c99e0027edce2a7c07b7ace6638196cd72e",
+  "filename": "Полный текст по Гушану - Прецендент_распознан (1).pdf",
+  "relative_path_on_drive": "Полный текст по Гушану - Прецендент_распознан (1).pdf",
+  "mime_type": "application/pdf",
+  "size_bytes": 20110754,
+  "jus_cogens_vector": "JUS_COGENS_GENERAL",
+  "erga_omnes_edges": [
+    "UN_OHCHR",
+    "ECHR_ARTICLE_6_13",
+    "UDHR_1948_ARTICLE_8"
+  ],
+  "witness_status": "verified"
+}

@@ -1,0 +1,14 @@
+{
+  "sha256": "a3bb1501ad0a92e050aa8f36ed893b4b3847de0a1599cce25a9f39611768daef",
+  "filename": "evidence-registry-2009-2018.html",
+  "relative_path_on_drive": "apostille-archive-english\\docs\\evidence-registry-2009-2018.html",
+  "mime_type": "text/html",
+  "size_bytes": 455,
+  "jus_cogens_vector": "APOSTILLE_VERIFICATION_CLUSTER",
+  "erga_omnes_edges": [
+    "UN_OHCHR",
+    "ECHR_ARTICLE_6_13",
+    "UDHR_1948_ARTICLE_8"
+  ],
+  "witness_status": "verified"
+}

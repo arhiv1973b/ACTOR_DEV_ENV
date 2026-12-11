@@ -1,0 +1,14 @@
+{
+  "sha256": "737559348e2842ce36c6ae85242d6ac2e37f52adbe9199d83e62c10ea1ca0543",
+  "filename": "Экзамен на Юс Когенс .pdf",
+  "relative_path_on_drive": "Экзамен на Юс Когенс .pdf",
+  "mime_type": "application/pdf",
+  "size_bytes": 4453686,
+  "jus_cogens_vector": "JUS_COGENS_GENERAL",
+  "erga_omnes_edges": [
+    "UN_OHCHR",
+    "ECHR_ARTICLE_6_13",
+    "UDHR_1948_ARTICLE_8"
+  ],
+  "witness_status": "verified"
+}

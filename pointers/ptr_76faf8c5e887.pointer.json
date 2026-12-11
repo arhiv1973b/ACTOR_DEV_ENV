@@ -1,0 +1,14 @@
+{
+  "sha256": "76faf8c5e887ba1698e122abe9ed0f0ceb1090ed2a2f4500e667c525a8336266",
+  "filename": "Открытое обращение к компании Moldcell.подписан.pdf",
+  "relative_path_on_drive": "Открытое обращение к компании Moldcell.подписан.pdf",
+  "mime_type": "application/pdf",
+  "size_bytes": 2135650,
+  "jus_cogens_vector": "JUS_COGENS_GENERAL",
+  "erga_omnes_edges": [
+    "UN_OHCHR",
+    "ECHR_ARTICLE_6_13",
+    "UDHR_1948_ARTICLE_8"
+  ],
+  "witness_status": "verified"
+}

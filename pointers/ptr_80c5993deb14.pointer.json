@@ -1,0 +1,14 @@
+{
+  "sha256": "80c5993deb1437a40c96391176fc8df495b440564803b20b96f87b21c10eee0d",
+  "filename": "20251112151930106.подписан.pdf",
+  "relative_path_on_drive": "EvidenceVault\\20251112151930106.подписан.pdf",
+  "mime_type": "application/pdf",
+  "size_bytes": 1186944,
+  "jus_cogens_vector": "JUS_COGENS_GENERAL",
+  "erga_omnes_edges": [
+    "UN_OHCHR",
+    "ECHR_ARTICLE_6_13",
+    "UDHR_1948_ARTICLE_8"
+  ],
+  "witness_status": "verified"
+}

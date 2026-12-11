@@ -1,0 +1,14 @@
+{
+  "sha256": "47450e556ff34cc9defd3ddac1a8096992e420061a4cda97d98758e0eaf136d2",
+  "filename": "Копия Сертификат городской Маркова.pdf",
+  "relative_path_on_drive": "Копия Сертификат городской Маркова.pdf",
+  "mime_type": "application/pdf",
+  "size_bytes": 1572185,
+  "jus_cogens_vector": "JUS_COGENS_GENERAL",
+  "erga_omnes_edges": [
+    "UN_OHCHR",
+    "ECHR_ARTICLE_6_13",
+    "UDHR_1948_ARTICLE_8"
+  ],
+  "witness_status": "verified"
+}

@@ -1,0 +1,14 @@
+{
+  "sha256": "b5ae1d235373c3922bdb9368dede84425f7c065df8442d8d0eeba90838a66e95",
+  "filename": "Копия (UE, Euro atom și Moldova.pdf).pdf",
+  "relative_path_on_drive": "Копия (UE, Euro atom și Moldova.pdf).pdf",
+  "mime_type": "application/pdf",
+  "size_bytes": 1762547,
+  "jus_cogens_vector": "JUS_COGENS_GENERAL",
+  "erga_omnes_edges": [
+    "UN_OHCHR",
+    "ECHR_ARTICLE_6_13",
+    "UDHR_1948_ARTICLE_8"
+  ],
+  "witness_status": "verified"
+}

@@ -1,0 +1,14 @@
+{
+  "sha256": "15786086e6a8004971f18dce7190b26f9a2c8e86ae7bc23eb5aca08dd80f8e80",
+  "filename": "Ambrassador of USA II.pdf",
+  "relative_path_on_drive": "EvidenceVault\\Ambrassador of USA II.pdf",
+  "mime_type": "application/pdf",
+  "size_bytes": 1147520,
+  "jus_cogens_vector": "JUS_COGENS_GENERAL",
+  "erga_omnes_edges": [
+    "UN_OHCHR",
+    "ECHR_ARTICLE_6_13",
+    "UDHR_1948_ARTICLE_8"
+  ],
+  "witness_status": "verified"
+}

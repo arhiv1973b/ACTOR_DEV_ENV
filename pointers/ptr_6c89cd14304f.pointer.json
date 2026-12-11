@@ -1,0 +1,14 @@
+{
+  "sha256": "6c89cd14304f98b27b410ac08e4dce71608d175bc29cb8dc56927819a04c3b6c",
+  "filename": "Abrassador of USA.pdf",
+  "relative_path_on_drive": "EvidenceVault\\Abrassador of USA.pdf",
+  "mime_type": "application/pdf",
+  "size_bytes": 103864830,
+  "jus_cogens_vector": "JUS_COGENS_GENERAL",
+  "erga_omnes_edges": [
+    "UN_OHCHR",
+    "ECHR_ARTICLE_6_13",
+    "UDHR_1948_ARTICLE_8"
+  ],
+  "witness_status": "verified"
+}

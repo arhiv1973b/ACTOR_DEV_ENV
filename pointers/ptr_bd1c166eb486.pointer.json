@@ -1,0 +1,14 @@
+{
+  "sha256": "bd1c166eb48689abcd4e1bae58121aa3fed622b8e06842966b5660cd7d37d674",
+  "filename": "Cererii%20de%20reabilitare%20depus%C4%83%20de%20judecator%20Pastulaci%20cab.%20403%20art.%20250-251%20CPC%20RM%20inform.%20Judecator%20D.%20Stambol%20si%20Grigoras.pdf",
+  "relative_path_on_drive": "Cererii%20de%20reabilitare%20depus%C4%83%20de%20judecator%20Pastulaci%20cab.%20403%20art.%20250-251%20CPC%20RM%20inform.%20Judecator%20D.%20Stambol%20si%20Grigoras.pdf",
+  "mime_type": "application/pdf",
+  "size_bytes": 4413380,
+  "jus_cogens_vector": "JUS_COGENS_GENERAL",
+  "erga_omnes_edges": [
+    "UN_OHCHR",
+    "ECHR_ARTICLE_6_13",
+    "UDHR_1948_ARTICLE_8"
+  ],
+  "witness_status": "verified"
+}

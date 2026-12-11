@@ -1,0 +1,14 @@
+{
+  "sha256": "7b89e890a38469909aecfcaaec24ed7371fa816888d2a15c1f240f9b34c5a9ea",
+  "filename": "Încheiere Maceret Alexei.pdf",
+  "relative_path_on_drive": "Încheiere Maceret Alexei.pdf",
+  "mime_type": "application/pdf",
+  "size_bytes": 1128393,
+  "jus_cogens_vector": "JUS_COGENS_GENERAL",
+  "erga_omnes_edges": [
+    "UN_OHCHR",
+    "ECHR_ARTICLE_6_13",
+    "UDHR_1948_ARTICLE_8"
+  ],
+  "witness_status": "verified"
+}

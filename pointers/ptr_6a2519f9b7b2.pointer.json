@@ -1,0 +1,14 @@
+{
+  "sha256": "6a2519f9b7b26ec5c1757dd754c589bc0ee808195162a7ba99925e8102d2ade9",
+  "filename": "apostila  Суд мед. экспертиза последствие решения Г. Морозан санкционировавший рабой.pdf",
+  "relative_path_on_drive": "apostila  Суд мед. экспертиза последствие решения Г. Морозан санкционировавший рабой.pdf",
+  "mime_type": "application/pdf",
+  "size_bytes": 2862908,
+  "jus_cogens_vector": "JUS_COGENS_GENERAL",
+  "erga_omnes_edges": [
+    "UN_OHCHR",
+    "ECHR_ARTICLE_6_13",
+    "UDHR_1948_ARTICLE_8"
+  ],
+  "witness_status": "verified"
+}

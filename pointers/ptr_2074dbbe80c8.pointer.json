@@ -1,0 +1,14 @@
+{
+  "sha256": "2074dbbe80c8c54ea8dbc2674f544464d97d387fb85b5d0a82b1dfa3946655a7",
+  "filename": "Recurs%20Maceret%20Alexei.pdf",
+  "relative_path_on_drive": "Recurs%20Maceret%20Alexei.pdf",
+  "mime_type": "application/pdf",
+  "size_bytes": 11711313,
+  "jus_cogens_vector": "JUS_COGENS_GENERAL",
+  "erga_omnes_edges": [
+    "UN_OHCHR",
+    "ECHR_ARTICLE_6_13",
+    "UDHR_1948_ARTICLE_8"
+  ],
+  "witness_status": "verified"
+}

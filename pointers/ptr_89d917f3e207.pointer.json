@@ -1,0 +1,14 @@
+{
+  "sha256": "89d917f3e207b15953cf731b6c87a412151330b2b2e97b2f2a3612138fc797f6",
+  "filename": "Директору Валентине Пислару.подписан.pdf",
+  "relative_path_on_drive": "Директору Валентине Пислару.подписан.pdf",
+  "mime_type": "application/pdf",
+  "size_bytes": 7392020,
+  "jus_cogens_vector": "JUS_COGENS_GENERAL",
+  "erga_omnes_edges": [
+    "UN_OHCHR",
+    "ECHR_ARTICLE_6_13",
+    "UDHR_1948_ARTICLE_8"
+  ],
+  "witness_status": "verified"
+}

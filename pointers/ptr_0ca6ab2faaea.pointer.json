@@ -1,0 +1,14 @@
+{
+  "sha256": "0ca6ab2faaead082886ad74a99f8f8aa0018ba3dc2d0c4e4a8e4448a9856e139",
+  "filename": "jus-cogens-extension.html",
+  "relative_path_on_drive": "apostille-archive-english\\docs\\jus-cogens-extension.html",
+  "mime_type": "text/html",
+  "size_bytes": 4283,
+  "jus_cogens_vector": "APOSTILLE_VERIFICATION_CLUSTER",
+  "erga_omnes_edges": [
+    "UN_OHCHR",
+    "ECHR_ARTICLE_6_13",
+    "UDHR_1948_ARTICLE_8"
+  ],
+  "witness_status": "verified"
+}

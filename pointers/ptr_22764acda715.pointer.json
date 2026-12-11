@@ -1,0 +1,14 @@
+{
+  "sha256": "22764acda715306aadfbf96feffee51d51c30bc093050947ea22e98770cfa564",
+  "filename": "Донос.pdf",
+  "relative_path_on_drive": "Донос.pdf",
+  "mime_type": "application/pdf",
+  "size_bytes": 50234743,
+  "jus_cogens_vector": "JUS_COGENS_GENERAL",
+  "erga_omnes_edges": [
+    "UN_OHCHR",
+    "ECHR_ARTICLE_6_13",
+    "UDHR_1948_ARTICLE_8"
+  ],
+  "witness_status": "verified"
+}

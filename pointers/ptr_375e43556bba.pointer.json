@@ -1,0 +1,14 @@
+{
+  "sha256": "375e43556bba8320bfce2a799d1a01038edc987b40143ff9f1975fd38f85d388",
+  "filename": "Confirmare_de_plata_00370008697981 (1).pdf",
+  "relative_path_on_drive": "Confirmare_de_plata_00370008697981 (1).pdf",
+  "mime_type": "application/pdf",
+  "size_bytes": 4362002,
+  "jus_cogens_vector": "JUS_COGENS_GENERAL",
+  "erga_omnes_edges": [
+    "UN_OHCHR",
+    "ECHR_ARTICLE_6_13",
+    "UDHR_1948_ARTICLE_8"
+  ],
+  "witness_status": "verified"
+}

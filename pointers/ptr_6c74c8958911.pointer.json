@@ -1,0 +1,14 @@
+{
+  "sha256": "6c74c89589119e912e8ecd04e10dff42d3a9c651307a749baf05df7cf3afb3de",
+  "filename": "Отсканированный документ.pdf",
+  "relative_path_on_drive": "Отсканированный документ.pdf",
+  "mime_type": "application/pdf",
+  "size_bytes": 14247050,
+  "jus_cogens_vector": "JUS_COGENS_GENERAL",
+  "erga_omnes_edges": [
+    "UN_OHCHR",
+    "ECHR_ARTICLE_6_13",
+    "UDHR_1948_ARTICLE_8"
+  ],
+  "witness_status": "verified"
+}

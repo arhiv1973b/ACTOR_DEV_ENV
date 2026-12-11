@@ -1,0 +1,14 @@
+{
+  "sha256": "b1d76f6be53d526304257f11bf1b1b486b38f46096f14d036f257ddfa47fd236",
+  "filename": "Casatia of Holban.pdf",
+  "relative_path_on_drive": "EvidenceVault\\Casatia of Holban.pdf",
+  "mime_type": "application/pdf",
+  "size_bytes": 581772,
+  "jus_cogens_vector": "JUS_COGENS_GENERAL",
+  "erga_omnes_edges": [
+    "UN_OHCHR",
+    "ECHR_ARTICLE_6_13",
+    "UDHR_1948_ARTICLE_8"
+  ],
+  "witness_status": "verified"
+}

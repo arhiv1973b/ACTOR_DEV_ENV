@@ -1,0 +1,14 @@
+{
+  "sha256": "b15d5c4af9c522dd7d83dab38737b04e0dd455fa192c8aad5ce9a5b3f0d1b449",
+  "filename": "Мачерет Александр Вениамигович.pdf",
+  "relative_path_on_drive": "Мачерет Александр Вениамигович.pdf",
+  "mime_type": "application/pdf",
+  "size_bytes": 309102,
+  "jus_cogens_vector": "JUS_COGENS_GENERAL",
+  "erga_omnes_edges": [
+    "UN_OHCHR",
+    "ECHR_ARTICLE_6_13",
+    "UDHR_1948_ARTICLE_8"
+  ],
+  "witness_status": "verified"
+}

@@ -1,0 +1,14 @@
+{
+  "sha256": "870e676f2e93107b8b9be71f4774f67cf993b50e3193f67e2b6100be28593655",
+  "filename": "Exlip.pdf",
+  "relative_path_on_drive": "EvidenceVault\\Exlip.pdf",
+  "mime_type": "application/pdf",
+  "size_bytes": 92112,
+  "jus_cogens_vector": "JUS_COGENS_GENERAL",
+  "erga_omnes_edges": [
+    "UN_OHCHR",
+    "ECHR_ARTICLE_6_13",
+    "UDHR_1948_ARTICLE_8"
+  ],
+  "witness_status": "verified"
+}

@@ -1,0 +1,14 @@
+{
+  "sha256": "3b54ac4052d487f232c10fb7e639326a78ef37fb597b1f2195c166829ff375b7",
+  "filename": "Не достиг лимита (1).pdf",
+  "relative_path_on_drive": "Не достиг лимита (1).pdf",
+  "mime_type": "application/pdf",
+  "size_bytes": 7942597,
+  "jus_cogens_vector": "JUS_COGENS_GENERAL",
+  "erga_omnes_edges": [
+    "UN_OHCHR",
+    "ECHR_ARTICLE_6_13",
+    "UDHR_1948_ARTICLE_8"
+  ],
+  "witness_status": "verified"
+}

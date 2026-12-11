@@ -1,0 +1,14 @@
+{
+  "sha256": "92bbd4e0e6fd0fdae7875aae502250f0028d06e37e303637e260f03f67d81d78",
+  "filename": "Дело № 1-568_98.апостилированное (7).pdf",
+  "relative_path_on_drive": "Дело № 1-568_98.апостилированное (7).pdf",
+  "mime_type": "application/pdf",
+  "size_bytes": 16132760,
+  "jus_cogens_vector": "UNLAWFUL_DETENTION_1_568_98",
+  "erga_omnes_edges": [
+    "UN_OHCHR",
+    "ECHR_ARTICLE_6_13",
+    "UDHR_1948_ARTICLE_8"
+  ],
+  "witness_status": "verified"
+}

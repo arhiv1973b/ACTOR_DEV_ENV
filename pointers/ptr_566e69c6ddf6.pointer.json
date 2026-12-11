@@ -1,0 +1,14 @@
+{
+  "sha256": "566e69c6ddf633503a85679c7691cfb759fdd7675fcac4118fd12ec04202df8b",
+  "filename": "ЗАКОН Nr. 112 от 02.07.2014 f.pdf",
+  "relative_path_on_drive": "ЗАКОН Nr. 112 от 02.07.2014 f.pdf",
+  "mime_type": "application/pdf",
+  "size_bytes": 13656926,
+  "jus_cogens_vector": "JUS_COGENS_GENERAL",
+  "erga_omnes_edges": [
+    "UN_OHCHR",
+    "ECHR_ARTICLE_6_13",
+    "UDHR_1948_ARTICLE_8"
+  ],
+  "witness_status": "verified"
+}

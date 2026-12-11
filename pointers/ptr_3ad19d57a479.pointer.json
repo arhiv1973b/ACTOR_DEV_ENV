@@ -1,0 +1,14 @@
+{
+  "sha256": "3ad19d57a4793cf3046ce90938d6cd3088121aadef1fc20af2892673fc0ab90f",
+  "filename": "apostila  10r- 1009 (4).pdf",
+  "relative_path_on_drive": "apostila  10r- 1009 (4).pdf",
+  "mime_type": "application/pdf",
+  "size_bytes": 4813352,
+  "jus_cogens_vector": "JUS_COGENS_GENERAL",
+  "erga_omnes_edges": [
+    "UN_OHCHR",
+    "ECHR_ARTICLE_6_13",
+    "UDHR_1948_ARTICLE_8"
+  ],
+  "witness_status": "verified"
+}

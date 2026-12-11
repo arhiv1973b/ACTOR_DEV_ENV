@@ -1,0 +1,14 @@
+{
+  "sha256": "beff8c486caa6967615b3ff3859f6fd0202b5466aa659709672fefdf4c66a7bb",
+  "filename": "UN - Actor 2.jpg",
+  "relative_path_on_drive": "UN - Actor 2.jpg",
+  "mime_type": "image/jpeg",
+  "size_bytes": 245349,
+  "jus_cogens_vector": "JUS_COGENS_GENERAL",
+  "erga_omnes_edges": [
+    "UN_OHCHR",
+    "ECHR_ARTICLE_6_13",
+    "UDHR_1948_ARTICLE_8"
+  ],
+  "witness_status": "verified"
+}

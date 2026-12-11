@@ -1,0 +1,14 @@
+{
+  "sha256": "087532e3886279513ef667c0346699106a0b990151cf015028f7182f446e48b5",
+  "filename": "A©t0r_NeuroProtocol_TIU-ULA.pdf",
+  "relative_path_on_drive": "EvidenceVault\\A©t0r_NeuroProtocol_TIU-ULA.pdf",
+  "mime_type": "application/pdf",
+  "size_bytes": 114317,
+  "jus_cogens_vector": "JUS_COGENS_GENERAL",
+  "erga_omnes_edges": [
+    "UN_OHCHR",
+    "ECHR_ARTICLE_6_13",
+    "UDHR_1948_ARTICLE_8"
+  ],
+  "witness_status": "verified"
+}

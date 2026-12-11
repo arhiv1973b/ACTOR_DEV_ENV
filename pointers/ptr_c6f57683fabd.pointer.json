@@ -1,0 +1,14 @@
+{
+  "sha256": "c6f57683fabd754622e697526785b42237c558ea0734ed52d0f7438e0d2e88eb",
+  "filename": "apostille_CQ5PF42YCMDO5_2013073913601.pdf",
+  "relative_path_on_drive": "apostille-archive-english\\apostille_CQ5PF42YCMDO5_2013073913601.pdf",
+  "mime_type": "application/pdf",
+  "size_bytes": 1193986,
+  "jus_cogens_vector": "APOSTILLE_VERIFICATION_CLUSTER",
+  "erga_omnes_edges": [
+    "UN_OHCHR",
+    "ECHR_ARTICLE_6_13",
+    "UDHR_1948_ARTICLE_8"
+  ],
+  "witness_status": "verified"
+}

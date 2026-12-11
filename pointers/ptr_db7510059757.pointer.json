@@ -1,0 +1,14 @@
+{
+  "sha256": "db7510059757668bf20a5c0610813b28a6e40c8b605a052df80a0b74c15aedc0",
+  "filename": "CLEAN_TEST_Registry.pdf",
+  "relative_path_on_drive": "apostille-archive-english\\docs\\apostilles\\CLEAN_TEST_Registry.pdf",
+  "mime_type": "application/pdf",
+  "size_bytes": 164105,
+  "jus_cogens_vector": "APOSTILLE_VERIFICATION_CLUSTER",
+  "erga_omnes_edges": [
+    "UN_OHCHR",
+    "ECHR_ARTICLE_6_13",
+    "UDHR_1948_ARTICLE_8"
+  ],
+  "witness_status": "verified"
+}

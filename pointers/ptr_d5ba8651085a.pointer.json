@@ -1,0 +1,14 @@
+{
+  "sha256": "d5ba8651085a0d058ba384b38ca82eeef6ac367d8c34c823c72f77a855c8f0d6",
+  "filename": "790 Zimbra.pdf",
+  "relative_path_on_drive": "790 Zimbra.pdf",
+  "mime_type": "application/pdf",
+  "size_bytes": 197759,
+  "jus_cogens_vector": "JUS_COGENS_GENERAL",
+  "erga_omnes_edges": [
+    "UN_OHCHR",
+    "ECHR_ARTICLE_6_13",
+    "UDHR_1948_ARTICLE_8"
+  ],
+  "witness_status": "verified"
+}

@@ -1,0 +1,14 @@
+{
+  "sha256": "05e11c95192bc90901b8965d2ee3ecb0df2d91344d4f358dfef0f8f154a8d62d",
+  "filename": "Фото.pdf",
+  "relative_path_on_drive": "Фото.pdf",
+  "mime_type": "application/pdf",
+  "size_bytes": 90520879,
+  "jus_cogens_vector": "JUS_COGENS_GENERAL",
+  "erga_omnes_edges": [
+    "UN_OHCHR",
+    "ECHR_ARTICLE_6_13",
+    "UDHR_1948_ARTICLE_8"
+  ],
+  "witness_status": "verified"
+}

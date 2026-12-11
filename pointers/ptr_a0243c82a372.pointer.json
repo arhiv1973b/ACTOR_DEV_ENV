@@ -1,0 +1,14 @@
+{
+  "sha256": "a0243c82a3722b47d663f9b0bcc58c227a72ac8b53dd64b1912395430a7e7d96",
+  "filename": "Быстрицкая - Cota 2 вместо Cota 3.jpg",
+  "relative_path_on_drive": "Быстрицкая - Cota 2 вместо Cota 3.jpg",
+  "mime_type": "image/jpeg",
+  "size_bytes": 539829,
+  "jus_cogens_vector": "JUS_COGENS_GENERAL",
+  "erga_omnes_edges": [
+    "UN_OHCHR",
+    "ECHR_ARTICLE_6_13",
+    "UDHR_1948_ARTICLE_8"
+  ],
+  "witness_status": "verified"
+}

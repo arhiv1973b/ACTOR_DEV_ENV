@@ -1,0 +1,14 @@
+{
+  "sha256": "652fc4048b2b9a6661b5cf54af987ec542546f0c4f88a9808f5de3fb7a57ee94",
+  "filename": "Image-1.png",
+  "relative_path_on_drive": "Image-1.png",
+  "mime_type": "image/png",
+  "size_bytes": 112104,
+  "jus_cogens_vector": "JUS_COGENS_GENERAL",
+  "erga_omnes_edges": [
+    "UN_OHCHR",
+    "ECHR_ARTICLE_6_13",
+    "UDHR_1948_ARTICLE_8"
+  ],
+  "witness_status": "verified"
+}
