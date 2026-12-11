@@ -1,13 +1,15 @@
 {
-  "provenance_version": "2.0.0",
+  "provenance_version": "3.0.0",
   "source_document": "UN_OHCHR_Manifest_tw571ryb_JUS_COGENS_SECURED.pdf",
-  "local_path": "F:\\Мой диск\\UN_OHCHR_Manifest_tw571ryb_JUS_COGENS_SECURED.pdf",
+  "local_path": "registry\\UN_OHCHR_Manifest_tw571ryb_JUS_COGENS_SECURED.pdf",
+  "sha256": "5466beb7380984d3a7116a21c101cfee3c2645a6e4cd1f6e383fad862970c2da",
   "provenance_status": "documented_from_opened_document",
   "nodes": [
     {
       "node_id": "node_ohchr_manifest_01",
+      "sha256": "5466beb7380984d3a7116a21c101cfee3c2645a6e4cd1f6e383fad862970c2da",
       "source": "UN_OHCHR_Manifest_tw571ryb_JUS_COGENS_SECURED.pdf",
-      "provenance_status": "documented"
+      "provenance_status": "documented_from_opened_document"
     }
   ]
 }
