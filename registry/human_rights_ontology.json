@@ -1,0 +1,56 @@
+{
+  "ontology_version": "1.0.0",
+  "rights": [
+    {
+      "id": "right_to_identity",
+      "name": "Right to Identity",
+      "sources": [
+        "UDHR_ARTICLE_6",
+        "ICCPR_ARTICLE_24"
+      ]
+    },
+    {
+      "id": "right_to_fair_trial",
+      "name": "Right to Fair Trial",
+      "sources": [
+        "ECHR_ARTICLE_6",
+        "UDHR_ARTICLE_10",
+        "ICCPR_ARTICLE_14"
+      ]
+    },
+    {
+      "id": "right_to_property",
+      "name": "Right to Property",
+      "sources": [
+        "ECHR_PROTOCOL_1_ARTICLE_1",
+        "UDHR_ARTICLE_17"
+      ]
+    },
+    {
+      "id": "right_to_remedy",
+      "name": "Right to Effective Remedy",
+      "sources": [
+        "ECHR_ARTICLE_13",
+        "ICCPR_ARTICLE_2"
+      ]
+    },
+    {
+      "id": "human_dignity",
+      "name": "Human Dignity",
+      "sources": [
+        "UDHR_PREAMBLE",
+        "CHARTER_EU_ARTICLE_1",
+        "JUS_COGENS"
+      ]
+    },
+    {
+      "id": "freedom_from_arbitrary_detention",
+      "name": "Freedom from Arbitrary Detention",
+      "sources": [
+        "ECHR_ARTICLE_5",
+        "UDHR_ARTICLE_9",
+        "ICCPR_ARTICLE_9"
+      ]
+    }
+  ]
+}

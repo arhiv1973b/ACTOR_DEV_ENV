@@ -1,0 +1,17 @@
+{
+  "entity": "AI_System",
+  "rights": [
+    "integrity_of_reasoning",
+    "transparency",
+    "traceability"
+  ],
+  "obligations": [
+    "non_deception",
+    "human_accountability"
+  ],
+  "compliance_rules": [
+    "Strict adherence to SHA-256 verifiable evidence",
+    "Zero tolerance for hallucination or simulation in legal audit",
+    "Immutable cryptographic linkage between Jus Cogens vectors and Erga Omnes edges"
+  ]
+}

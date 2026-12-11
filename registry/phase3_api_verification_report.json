@@ -1,0 +1,2342 @@
+{
+  "http://127.0.0.1:8000/health": {
+    "status": 200,
+    "response": {
+      "protocol": "A2A-SYNC/1.0",
+      "status": "ok",
+      "ollama_status": "active"
+    }
+  },
+  "http://127.0.0.1:8000/api/corpus/stats": {
+    "status": 200,
+    "response": {
+      "status": "PARTIAL_CORPUS (Scanning in progress across F:\\Мой диск subdirectories)",
+      "total_files": 181,
+      "total_images": 89,
+      "unique_sha256": 181,
+      "by_type": {
+        ".pdf": 92,
+        ".png": 89
+      },
+      "artifacts": [
+        {
+          "sha256": "de54c36210e4df65d61475c48fd5f3e0ffe60d606041bcbf393affb71e510050",
+          "relative_path": "apostille-archive-english\\apostille_registry_working.signed.pdf",
+          "size_bytes": 304558,
+          "mime_type": "application/pdf",
+          "jus_cogens_vector": "APOSTILLE_VERIFICATION_CLUSTER",
+          "erga_omnes_edges": [
+            "UN_OHCHR",
+            "ECHR_ARTICLE_6_13"
+          ],
+          "witness_status": "verified"
+        },
+        {
+          "sha256": "1a9d60c3aab29d1f2a0c4bb9672055abf382b24b9df40e74288944433b5042ef",
+          "relative_path": "apostille-archive-english\\apostille_356V078ZELIK9_2013073928629.pdf",
+          "size_bytes": 3686843,
+          "mime_type": "application/pdf",
+          "jus_cogens_vector": "APOSTILLE_VERIFICATION_CLUSTER",
+          "erga_omnes_edges": [
+            "UN_OHCHR",
+            "ECHR_ARTICLE_6_13"
+          ],
+          "witness_status": "verified"
+        },
+        {
+          "sha256": "f669291013e353e09c186385950b1c55d121d83346a51a120786223303cd55b2",
+          "relative_path": "apostille-archive-english\\apostille_3HWVD912FN7H4_2013074053054.pdf",
+          "size_bytes": 3399223,
+          "mime_type": "application/pdf",
+          "jus_cogens_vector": "APOSTILLE_VERIFICATION_CLUSTER",
+          "erga_omnes_edges": [
+            "UN_OHCHR",
+            "ECHR_ARTICLE_6_13"
+          ],
+          "witness_status": "verified"
+        },
+        {
+          "sha256": "3c353ed72b80a325ba1153234eb6009391d701dde83bc35f27b066e7bc830c30",
+          "relative_path": "apostille-archive-english\\apostille_3QWY79726SDN4_2013073987916.pdf",
+          "size_bytes": 6230521,
+          "mime_type": "application/pdf",
+          "jus_cogens_vector": "APOSTILLE_VERIFICATION_CLUSTER",
+          "erga_omnes_edges": [
+            "UN_OHCHR",
+            "ECHR_ARTICLE_6_13"
+          ],
+          "witness_status": "verified"
+        },
+        {
+          "sha256": "38ea85841771be030cefa2a63066a4887b20968f51949845c9db841b9e7759da",
+          "relative_path": "apostille-archive-english\\apostille_3R3T11BQ6TJI1_2013073973599.pdf",
+          "size_bytes": 7622305,
+          "mime_type": "application/pdf",
+          "jus_cogens_vector": "APOSTILLE_VERIFICATION_CLUSTER",
+          "erga_omnes_edges": [
+            "UN_OHCHR",
+            "ECHR_ARTICLE_6_13"
+          ],
+          "witness_status": "verified"
+        },
+        {
+          "sha256": "b0fe6e5148db08e7b871ad9fac50e6774547f5467f0e6e7c75b28e793b7d2f9e",
+          "relative_path": "apostille-archive-english\\apostille_3RX0DXD1DOFL2_2013074538582.pdf",
+          "size_bytes": 1353307,
+          "mime_type": "application/pdf",
+          "jus_cogens_vector": "APOSTILLE_VERIFICATION_CLUSTER",
+          "erga_omnes_edges": [
+            "UN_OHCHR",
+            "ECHR_ARTICLE_6_13"
+          ],
+          "witness_status": "verified"
+        },
+        {
+          "sha256": "7f3a2e3e2b8789252410e43465a93c8f73a2fc11511f981bfbe109fbacf878a5",
+          "relative_path": "apostille-archive-english\\apostille_3SUU150WIRBO8_2013075137333.pdf",
+          "size_bytes": 992006,
+          "mime_type": "application/pdf",
+          "jus_cogens_vector": "APOSTILLE_VERIFICATION_CLUSTER",
+          "erga_omnes_edges": [
+            "UN_OHCHR",
+            "ECHR_ARTICLE_6_13"
+          ],
+          "witness_status": "verified"
+        },
+        {
+          "sha256": "22fddc4a52129c8de9d42fa9f78e18bd87e00410ab97117024b0ef843aee74a8",
+          "relative_path": "apostille-archive-english\\apostille_402V205Z9TCG2_2013073973599.pdf",
+          "size_bytes": 925977,
+          "mime_type": "application/pdf",
+          "jus_cogens_vector": "APOSTILLE_VERIFICATION_CLUSTER",
+          "erga_omnes_edges": [
+            "UN_OHCHR",
+            "ECHR_ARTICLE_6_13"
+          ],
+          "witness_status": "verified"
+        },
+        {
+          "sha256": "b799e2171912fe0a2199e073d52171c7c035b449d469bf496707d6127b39b86a",
+          "relative_path": "apostille-archive-english\\apostille_403WF02QGRCI1_2013074897031.pdf",
+          "size_bytes": 899619,
+          "mime_type": "application/pdf",
+          "jus_cogens_vector": "APOSTILLE_VERIFICATION_CLUSTER",
+          "erga_omnes_edges": [
+            "UN_OHCHR",
+            "ECHR_ARTICLE_6_13"
+          ],
+          "witness_status": "verified"
+        },
+        {
+          "sha256": "91c6ccf83161632970b2ea26e79a4cc5b70ac35bde40055e45e4a29d78c0617e",
+          "relative_path": "apostille-archive-english\\apostille_4J20E98WFY7J2_2013074672491.pdf",
+          "size_bytes": 931160,
+          "mime_type": "application/pdf",
+          "jus_cogens_vector": "APOSTILLE_VERIFICATION_CLUSTER",
+          "erga_omnes_edges": [
+            "UN_OHCHR",
+            "ECHR_ARTICLE_6_13"
+          ],
+          "witness_status": "verified"
+        },
+        {
+          "sha256": "ec37be28c4ca695f325161d742b51ed3a3acc634e330b45cf15d9ae32cc32831",
+          "relative_path": "apostille-archive-english\\apostille_5G2T615VCPFG1_2013073969189.pdf",
+          "size_bytes": 633206,
+          "mime_type": "application/pdf",
+          "jus_cogens_vector": "APOSTILLE_VERIFICATION_CLUSTER",
+          "erga_omnes_edges": [
+            "UN_OHCHR",
+            "ECHR_ARTICLE_6_13"
+          ],
+          "witness_status": "verified"
+        },
+        {
+          "sha256": "df921c3fabbdd0cc382b6e70cefab38a55e9e0fffdb2ba29e17b3e172c0b9ac4",
+          "relative_path": "apostille-archive-english\\apostille_5GTUD58SJQ5N6_2013073928629.pdf",
+          "size_bytes": 4667754,
+          "mime_type": "application/pdf",
+          "jus_cogens_vector": "APOSTILLE_VERIFICATION_CLUSTER",
+          "erga_omnes_edges": [
+            "UN_OHCHR",
+            "ECHR_ARTICLE_6_13"
+          ],
+          "witness_status": "verified"
+        },
+        {
+          "sha256": "c515e7e56386d6a2e957dc2f05b68a6b8efd4935d15dc47b91508acd6f516ab6",
+          "relative_path": "apostille-archive-english\\apostille_5J1095ARLQJN5_2013073986643.pdf",
+          "size_bytes": 3888416,
+          "mime_type": "application/pdf",
+          "jus_cogens_vector": "APOSTILLE_VERIFICATION_CLUSTER",
+          "erga_omnes_edges": [
+            "UN_OHCHR",
+            "ECHR_ARTICLE_6_13"
+          ],
+          "witness_status": "verified"
+        },
+        {
+          "sha256": "41030e786db249ea997ab6945635d37befa6011aee116706ba207f21e5a61f1a",
+          "relative_path": "apostille-archive-english\\apostille_5L7N238Z7QHH5_2013074147166.pdf",
+          "size_bytes": 1395304,
+          "mime_type": "application/pdf",
+          "jus_cogens_vector": "APOSTILLE_VERIFICATION_CLUSTER",
+          "erga_omnes_edges": [
+            "UN_OHCHR",
+            "ECHR_ARTICLE_6_13"
+          ],
+          "witness_status": "verified"
+        },
+        {
+          "sha256": "b7fd171dfbc54218ac480dd86f8f5658fc241801cacceb63a4d1861152c411c2",
+          "relative_path": "apostille-archive-english\\apostille_5OTZ38FVFN8R2_2013074190032.pdf",
+          "size_bytes": 5238509,
+          "mime_type": "application/pdf",
+          "jus_cogens_vector": "APOSTILLE_VERIFICATION_CLUSTER",
+          "erga_omnes_edges": [
+            "UN_OHCHR",
+            "ECHR_ARTICLE_6_13"
+          ],
+          "witness_status": "verified"
+        },
+        {
+          "sha256": "187f7c09f136d41185a91a2d8952d2d6c4cbf9abbd0d038d1509722426a38aec",
+          "relative_path": "apostille-archive-english\\apostille_5PWVD5A28PBS8_2013073917111.pdf",
+          "size_bytes": 1007336,
+          "mime_type": "application/pdf",
+          "jus_cogens_vector": "APOSTILLE_VERIFICATION_CLUSTER",
+          "erga_omnes_edges": [
+            "UN_OHCHR",
+            "ECHR_ARTICLE_6_13"
+          ],
+          "witness_status": "verified"
+        },
+        {
+          "sha256": "10ad0cbf3dda2d851e133e8202797cf5fb8f62472109efb9978eecfb76398a13",
+          "relative_path": "apostille-archive-english\\apostille_5S2WF92X7X4R8_2013074079955.pdf",
+          "size_bytes": 2253946,
+          "mime_type": "application/pdf",
+          "jus_cogens_vector": "APOSTILLE_VERIFICATION_CLUSTER",
+          "erga_omnes_edges": [
+            "UN_OHCHR",
+            "ECHR_ARTICLE_6_13"
+          ],
+          "witness_status": "verified"
+        },
+        {
+          "sha256": "795e150be48157f61a954c3e554c6695abf8dad6adca0e3a8bee5752f754a5f5",
+          "relative_path": "apostille-archive-english\\apostille_6H0S225X9UFN2_2013074914782.pdf",
+          "size_bytes": 1008655,
+          "mime_type": "application/pdf",
+          "jus_cogens_vector": "APOSTILLE_VERIFICATION_CLUSTER",
+          "erga_omnes_edges": [
+            "UN_OHCHR",
+            "ECHR_ARTICLE_6_13"
+          ],
+          "witness_status": "verified"
+        },
+        {
+          "sha256": "08f80d62a15cbf5675d143b45919bd986aa94d0340d33a2ac879e31f369c37bd",
+          "relative_path": "apostille-archive-english\\apostille_6J4V25F3DNGJ8_2013075043849.pdf",
+          "size_bytes": 1027215,
+          "mime_type": "application/pdf",
+          "jus_cogens_vector": "APOSTILLE_VERIFICATION_CLUSTER",
+          "erga_omnes_edges": [
+            "UN_OHCHR",
+            "ECHR_ARTICLE_6_13"
+          ],
+          "witness_status": "verified"
+        },
+        {
+          "sha256": "d2f867a08c6ad67ff4f19be9922c4372bc7e7e12057a7387b2fbfdc76d55a63d",
+          "relative_path": "apostille-archive-english\\apostille_6LTO0B9ZBV7N3_2013073987916.pdf",
+          "size_bytes": 5577494,
+          "mime_type": "application/pdf",
+          "jus_cogens_vector": "APOSTILLE_VERIFICATION_CLUSTER",
+          "erga_omnes_edges": [
+            "UN_OHCHR",
+            "ECHR_ARTICLE_6_13"
+          ],
+          "witness_status": "verified"
+        },
+        {
+          "sha256": "5e5e4a9ac5f7e055c8c87912bc057d540ea09c5a520b5b138c58d018bf78af8b",
+          "relative_path": "apostille-archive-english\\apostille_6OZUD89VBUEJ3_2013074732485.pdf",
+          "size_bytes": 1149310,
+          "mime_type": "application/pdf",
+          "jus_cogens_vector": "APOSTILLE_VERIFICATION_CLUSTER",
+          "erga_omnes_edges": [
+            "UN_OHCHR",
+            "ECHR_ARTICLE_6_13"
+          ],
+          "witness_status": "verified"
+        },
+        {
+          "sha256": "3ec0e00fae4638196259d76f651f11a62b68a57de1246b17cc4505c520471292",
+          "relative_path": "apostille-archive-english\\apostille_6QTV0Z4VIS7I1_2013074130885.pdf",
+          "size_bytes": 2769569,
+          "mime_type": "application/pdf",
+          "jus_cogens_vector": "APOSTILLE_VERIFICATION_CLUSTER",
+          "erga_omnes_edges": [
+            "UN_OHCHR",
+            "ECHR_ARTICLE_6_13"
+          ],
+          "witness_status": "verified"
+        },
+        {
+          "sha256": "6b05e35c44b048497581b247f4ccab4dcbf37b0dec0a12dc026ada160930e116",
+          "relative_path": "apostille-archive-english\\apostille_6R2V5Z4XBZBH8_2013074509902.pdf",
+          "size_bytes": 846733,
+          "mime_type": "application/pdf",
+          "jus_cogens_vector": "APOSTILLE_VERIFICATION_CLUSTER",
+          "erga_omnes_edges": [
+            "UN_OHCHR",
+            "ECHR_ARTICLE_6_13"
+          ],
+          "witness_status": "verified"
+        },
+        {
+          "sha256": "ea7f72b08d220763190b558aeeb2bbcb97fc2a1021117f010d48c875c3d42f2a",
+          "relative_path": "apostille-archive-english\\apostille_6R3U2Y63JZ6M3_2013073928629.pdf",
+          "size_bytes": 6597685,
+          "mime_type": "application/pdf",
+          "jus_cogens_vector": "APOSTILLE_VERIFICATION_CLUSTER",
+          "erga_omnes_edges": [
+            "UN_OHCHR",
+            "ECHR_ARTICLE_6_13"
+          ],
+          "witness_status": "verified"
+        },
+        {
+          "sha256": "a305bd270b74139ff85d540ef85e30e6ff644c9e08ff46c21eabeba408840448",
+          "relative_path": "apostille-archive-english\\apostille_6S1Q564XIRJJ8_2013074809675.pdf",
+          "size_bytes": 744598,
+          "mime_type": "application/pdf",
+          "jus_cogens_vector": "APOSTILLE_VERIFICATION_CLUSTER",
+          "erga_omnes_edges": [
+            "UN_OHCHR",
+            "ECHR_ARTICLE_6_13"
+          ],
+          "witness_status": "verified"
+        },
+        {
+          "sha256": "e871f6b13f58c081e093c530f25174df98bdddd03972c6ba2e854b08d29fc1e2",
+          "relative_path": "apostille-archive-english\\apostille_7FYS428VLM4F4_2013074021602.pdf",
+          "size_bytes": 3328137,
+          "mime_type": "application/pdf",
+          "jus_cogens_vector": "APOSTILLE_VERIFICATION_CLUSTER",
+          "erga_omnes_edges": [
+            "UN_OHCHR",
+            "ECHR_ARTICLE_6_13"
+          ],
+          "witness_status": "verified"
+        },
+        {
+          "sha256": "ed78f1b123beeffd1a9719d4dbdd7632f8daf2794d74a081cda0bd7ab146b682",
+          "relative_path": "apostille-archive-english\\apostille_7G6OCX9YIR8K7_2013074013836.pdf",
+          "size_bytes": 8632016,
+          "mime_type": "application/pdf",
+          "jus_cogens_vector": "APOSTILLE_VERIFICATION_CLUSTER",
+          "erga_omnes_edges": [
+            "UN_OHCHR",
+            "ECHR_ARTICLE_6_13"
+          ],
+          "witness_status": "verified"
+        },
+        {
+          "sha256": "f7209200c2cb778b43451a0a7da894bc8370b9e30ad44313f7ce32a46bb6161a",
+          "relative_path": "apostille-archive-english\\apostille_7G6YCW5R9NCP4_2013073967178.pdf",
+          "size_bytes": 966472,
+          "mime_type": "application/pdf",
+          "jus_cogens_vector": "APOSTILLE_VERIFICATION_CLUSTER",
+          "erga_omnes_edges": [
+            "UN_OHCHR",
+            "ECHR_ARTICLE_6_13"
+          ],
+          "witness_status": "verified"
+        },
+        {
+          "sha256": "baf1d7b95082b99da437545cbbc3415bb21ceb1779a8b83ba850c72814c06f43",
+          "relative_path": "apostille-archive-english\\apostille_7H2Q3790FZEI5_2013073926618.pdf",
+          "size_bytes": 5075808,
+          "mime_type": "application/pdf",
+          "jus_cogens_vector": "APOSTILLE_VERIFICATION_CLUSTER",
+          "erga_omnes_edges": [
+            "UN_OHCHR",
+            "ECHR_ARTICLE_6_13"
+          ],
+          "witness_status": "verified"
+        },
+        {
+          "sha256": "00bc8ba08ec82aef9da87ccfc039e2f83d216f971c9d2dfb64d807ab57bb6e13",
+          "relative_path": "apostille-archive-english\\apostille_7R0W7XAY9OFH2_2013074469061.pdf",
+          "size_bytes": 1106888,
+          "mime_type": "application/pdf",
+          "jus_cogens_vector": "APOSTILLE_VERIFICATION_CLUSTER",
+          "erga_omnes_edges": [
+            "UN_OHCHR",
+            "ECHR_ARTICLE_6_13"
+          ],
+          "witness_status": "verified"
+        },
+        {
+          "sha256": "c33801060e91e295d23215177c237ff27e395708359a6ef0dd89eef4450cbe75",
+          "relative_path": "apostille-archive-english\\apostille_80UQ636YBZG17_2013073978518.pdf",
+          "size_bytes": 9065925,
+          "mime_type": "application/pdf",
+          "jus_cogens_vector": "APOSTILLE_VERIFICATION_CLUSTER",
+          "erga_omnes_edges": [
+            "UN_OHCHR",
+            "ECHR_ARTICLE_6_13"
+          ],
+          "witness_status": "verified"
+        },
+        {
+          "sha256": "f7e033be9feddcf46679faade6850577290160c6cd4fdd7db0a760e14c70283e",
+          "relative_path": "apostille-archive-english\\apostille_812N14CVELIQ5_2013073980269.pdf",
+          "size_bytes": 9501374,
+          "mime_type": "application/pdf",
+          "jus_cogens_vector": "APOSTILLE_VERIFICATION_CLUSTER",
+          "erga_omnes_edges": [
+            "UN_OHCHR",
+            "ECHR_ARTICLE_6_13"
+          ],
+          "witness_status": "verified"
+        },
+        {
+          "sha256": "f706a784efa8f8556bcc391bf47a0dff1c1af026f638b9da990040938061bdf6",
+          "relative_path": "apostille-archive-english\\apostille_816030ASHY6M6_2013073998714.pdf",
+          "size_bytes": 3023324,
+          "mime_type": "application/pdf",
+          "jus_cogens_vector": "APOSTILLE_VERIFICATION_CLUSTER",
+          "erga_omnes_edges": [
+            "UN_OHCHR",
+            "ECHR_ARTICLE_6_13"
+          ],
+          "witness_status": "verified"
+        },
+        {
+          "sha256": "757951a1ea7714143421a6ca6ac6edb19e2997aaaee5314fb7882b1c0251b6d7",
+          "relative_path": "apostille-archive-english\\apostille_8OUWOZDQJZGQ2_2013074009846.pdf",
+          "size_bytes": 653350,
+          "mime_type": "application/pdf",
+          "jus_cogens_vector": "APOSTILLE_VERIFICATION_CLUSTER",
+          "erga_omnes_edges": [
+            "UN_OHCHR",
+            "ECHR_ARTICLE_6_13"
+          ],
+          "witness_status": "verified"
+        },
+        {
+          "sha256": "209e0de9917ba58d31a86ab0b749eba5000c5bbf767535a9db134c714a44afbe",
+          "relative_path": "apostille-archive-english\\apostille_8Q0V733ZLQFO7_2013073978518.pdf",
+          "size_bytes": 3311487,
+          "mime_type": "application/pdf",
+          "jus_cogens_vector": "APOSTILLE_VERIFICATION_CLUSTER",
+          "erga_omnes_edges": [
+            "UN_OHCHR",
+            "ECHR_ARTICLE_6_13"
+          ],
+          "witness_status": "verified"
+        },
+        {
+          "sha256": "9ca0820345c9065ca6a640be43bd191a2b19a9c25f01c9cf374e3492a96036e0",
+          "relative_path": "apostille-archive-english\\apostille_9J3V97AV8T4M8_2013074147166.pdf",
+          "size_bytes": 1568107,
+          "mime_type": "application/pdf",
+          "jus_cogens_vector": "APOSTILLE_VERIFICATION_CLUSTER",
+          "erga_omnes_edges": [
+            "UN_OHCHR",
+            "ECHR_ARTICLE_6_13"
+          ],
+          "witness_status": "verified"
+        },
+        {
+          "sha256": "cd6ff4c46b7aca416429aff0f6dc02844065a7fa70d6997bec793488b26bbfcd",
+          "relative_path": "apostille-archive-english\\apostille_9L5ZBB6SHU9K5_2013074469061.pdf",
+          "size_bytes": 2457942,
+          "mime_type": "application/pdf",
+          "jus_cogens_vector": "APOSTILLE_VERIFICATION_CLUSTER",
+          "erga_omnes_edges": [
+            "UN_OHCHR",
+            "ECHR_ARTICLE_6_13"
+          ],
+          "witness_status": "verified"
+        },
+        {
+          "sha256": "a21d015ff78272a65878f804ad364147df461ff3729c9a09e1831b03d71c808f",
+          "relative_path": "apostille-archive-english\\apostille_9OVS71FRKM453_2013073942632.pdf",
+          "size_bytes": 821205,
+          "mime_type": "application/pdf",
+          "jus_cogens_vector": "APOSTILLE_VERIFICATION_CLUSTER",
+          "erga_omnes_edges": [
+            "UN_OHCHR",
+            "ECHR_ARTICLE_6_13"
+          ],
+          "witness_status": "verified"
+        },
+        {
+          "sha256": "d3be6623aea7c2f93ba5ad1c8d406b0e8e5accbffff6055a3f6ac9813ba99c83",
+          "relative_path": "apostille-archive-english\\apostille_9T3M953ZBUHO4_2013073967857.pdf",
+          "size_bytes": 955140,
+          "mime_type": "application/pdf",
+          "jus_cogens_vector": "APOSTILLE_VERIFICATION_CLUSTER",
+          "erga_omnes_edges": [
+            "UN_OHCHR",
+            "ECHR_ARTICLE_6_13"
+          ],
+          "witness_status": "verified"
+        },
+        {
+          "sha256": "5a66f103f4128b34d20bdf58615df0a0e03afdc32f97b5dc50233702fbabd36a",
+          "relative_path": "apostille-archive-english\\apostille_BO1SF0EV8U6P7_2013073999025.pdf",
+          "size_bytes": 11669133,
+          "mime_type": "application/pdf",
+          "jus_cogens_vector": "APOSTILLE_VERIFICATION_CLUSTER",
+          "erga_omnes_edges": [
+            "UN_OHCHR",
+            "ECHR_ARTICLE_6_13"
+          ],
+          "witness_status": "verified"
+        },
+        {
+          "sha256": "0c45ebce9bead0c0233ac53e9c7a13de0c207b10e77d420327a4769f97dfaf7e",
+          "relative_path": "apostille-archive-english\\apostille_BO2TCZ6WHSFG4_2013074052736.pdf",
+          "size_bytes": 745963,
+          "mime_type": "application/pdf",
+          "jus_cogens_vector": "APOSTILLE_VERIFICATION_CLUSTER",
+          "erga_omnes_edges": [
+            "UN_OHCHR",
+            "ECHR_ARTICLE_6_13"
+          ],
+          "witness_status": "verified"
+        },
+        {
+          "sha256": "562cb4f5783363f952e23422633b289637955954d6358ebe0975c99807675b7d",
+          "relative_path": "apostille-archive-english\\apostille_BOUS9XAQDTFH2_2013073851064.pdf",
+          "size_bytes": 1182821,
+          "mime_type": "application/pdf",
+          "jus_cogens_vector": "APOSTILLE_VERIFICATION_CLUSTER",
+          "erga_omnes_edges": [
+            "UN_OHCHR",
+            "ECHR_ARTICLE_6_13"
+          ],
+          "witness_status": "verified"
+        },
+        {
+          "sha256": "d5f837a03a1a7689447506d4280da3978efca479acd6187abcf3ce8e0db109ad",
+          "relative_path": "apostille-archive-english\\apostille_BS7XCZF1EUJG3_2013074500114.pdf",
+          "size_bytes": 4627933,
+          "mime_type": "application/pdf",
+          "jus_cogens_vector": "APOSTILLE_VERIFICATION_CLUSTER",
+          "erga_omnes_edges": [
+            "UN_OHCHR",
+            "ECHR_ARTICLE_6_13"
+          ],
+          "witness_status": "verified"
+        },
+        {
+          "sha256": "c2bd7a87ffe6d91f93763105251426f8c74874cd4058a430fe763d82b6eae64b",
+          "relative_path": "apostille-archive-english\\apostille_CFYN438ZLLFN2_2013074127359.pdf",
+          "size_bytes": 4705189,
+          "mime_type": "application/pdf",
+          "jus_cogens_vector": "APOSTILLE_VERIFICATION_CLUSTER",
+          "erga_omnes_edges": [
+            "UN_OHCHR",
+            "ECHR_ARTICLE_6_13"
+          ],
+          "witness_status": "verified"
+        },
+        {
+          "sha256": "db0602f8e00a0351d14d82d874f9270a40a69435661694cf5f81f0de6942f8e0",
+          "relative_path": "apostille-archive-english\\apostille_CG0T6Y1TBUEL7_2013074491511.pdf",
+          "size_bytes": 3913646,
+          "mime_type": "application/pdf",
+          "jus_cogens_vector": "APOSTILLE_VERIFICATION_CLUSTER",
+          "erga_omnes_edges": [
+            "UN_OHCHR",
+            "ECHR_ARTICLE_6_13"
+          ],
+          "witness_status": "verified"
+        },
+        {
+          "sha256": "3a52c30d10b916e94c266ed2b18ec523733f6b9a8cc7609f5f6163059503d8ca",
+          "relative_path": "apostille-archive-english\\apostille_CH3OF03S9Q7F9_2013074286896.pdf",
+          "size_bytes": 7719128,
+          "mime_type": "application/pdf",
+          "jus_cogens_vector": "APOSTILLE_VERIFICATION_CLUSTER",
+          "erga_omnes_edges": [
+            "UN_OHCHR",
+            "ECHR_ARTICLE_6_13"
+          ],
+          "witness_status": "verified"
+        },
+        {
+          "sha256": "e79df00321e26cba37f4c4e4930f4c36206e70c4e3100a5109abdaa5abd41a01",
+          "relative_path": "apostille-archive-english\\apostille_CI6P9821GWFR5_2013074232763.pdf",
+          "size_bytes": 9999431,
+          "mime_type": "application/pdf",
+          "jus_cogens_vector": "APOSTILLE_VERIFICATION_CLUSTER",
+          "erga_omnes_edges": [
+            "UN_OHCHR",
+            "ECHR_ARTICLE_6_13"
+          ],
+          "witness_status": "verified"
+        },
+        {
+          "sha256": "07d7064fe72020b0317ee24f358e1826a24175aac249e21e2454b4acdd1c63ff",
+          "relative_path": "apostille-archive-english\\apostille_CK5O133ZKLJE8_2013074127359.pdf",
+          "size_bytes": 2932843,
+          "mime_type": "application/pdf",
+          "jus_cogens_vector": "APOSTILLE_VERIFICATION_CLUSTER",
+          "erga_omnes_edges": [
+            "UN_OHCHR",
+            "ECHR_ARTICLE_6_13"
+          ],
+          "witness_status": "verified"
+        },
+        {
+          "sha256": "e562ef6a905b9cd7d063f9c7b9f8629ed5a5e47f53729489039024055ef0026b",
+          "relative_path": "apostille-archive-english\\apostille_COUQ976XEZCH7_2013074010279.pdf",
+          "size_bytes": 1426546,
+          "mime_type": "application/pdf",
+          "jus_cogens_vector": "APOSTILLE_VERIFICATION_CLUSTER",
+          "erga_omnes_edges": [
+            "UN_OHCHR",
+            "ECHR_ARTICLE_6_13"
+          ],
+          "witness_status": "verified"
+        },
+        {
+          "sha256": "39c1efe10418957d2f865436bb9315c174799402049426d7583fd0b848cda206",
+          "relative_path": "apostille-archive-english\\apostille_CO2S9BA3JX6H1_2013074301759.pdf",
+          "size_bytes": 1304728,
+          "mime_type": "application/pdf",
+          "jus_cogens_vector": "APOSTILLE_VERIFICATION_CLUSTER",
+          "erga_omnes_edges": [
+            "UN_OHCHR",
+            "ECHR_ARTICLE_6_13"
+          ],
+          "witness_status": "verified"
+        },
+        {
+          "sha256": "ceccec87df1c7becace5cf11cd48f707bb56bb7f0a55c4b09ef50d719b9875cd",
+          "relative_path": "apostille-archive-english\\apostille_CQ0VC27VGTCK6_2013073880545.pdf",
+          "size_bytes": 1331050,
+          "mime_type": "application/pdf",
+          "jus_cogens_vector": "APOSTILLE_VERIFICATION_CLUSTER",
+          "erga_omnes_edges": [
+            "UN_OHCHR",
+            "ECHR_ARTICLE_6_13"
+          ],
+          "witness_status": "verified"
+        },
+        {
+          "sha256": "c6f57683fabd754622e697526785b42237c558ea0734ed52d0f7438e0d2e88eb",
+          "relative_path": "apostille-archive-english\\apostille_CQ5PF42YCMDO5_2013073913601.pdf",
+          "size_bytes": 1193986,
+          "mime_type": "application/pdf",
+          "jus_cogens_vector": "APOSTILLE_VERIFICATION_CLUSTER",
+          "erga_omnes_edges": [
+            "UN_OHCHR",
+            "ECHR_ARTICLE_6_13"
+          ],
+          "witness_status": "verified"
+        },
+        {
+          "sha256": "157623da476efb97a12378cb03d433c1f7e609e76ba9c6a60b135cbe58f4053c",
+          "relative_path": "apostille-archive-english\\apostille_CT5X1Y51KUDM1_2013074286896.pdf",
+          "size_bytes": 2434899,
+          "mime_type": "application/pdf",
+          "jus_cogens_vector": "APOSTILLE_VERIFICATION_CLUSTER",
+          "erga_omnes_edges": [
+            "UN_OHCHR",
+            "ECHR_ARTICLE_6_13"
+          ],
+          "witness_status": "verified"
+        },
+        {
+          "sha256": "d88d86ed17894d2261189fb69d4306971d0d6a18087a1024983ffa63275e9fbc",
+          "relative_path": "apostille-archive-english\\apostille_CTTO324Z8MDO7_2013074147166.pdf",
+          "size_bytes": 2554893,
+          "mime_type": "application/pdf",
+          "jus_cogens_vector": "APOSTILLE_VERIFICATION_CLUSTER",
+          "erga_omnes_edges": [
+            "UN_OHCHR",
+            "ECHR_ARTICLE_6_13"
+          ],
+          "witness_status": "verified"
+        },
+        {
+          "sha256": "252bc06ea7e6e33cacd7dbfa935f649a2f8918f3caa377ac96d28e46937da987",
+          "relative_path": "apostille-archive-english\\apostille_DFVMD2FQLW5N3_2013074809675.pdf",
+          "size_bytes": 1249365,
+          "mime_type": "application/pdf",
+          "jus_cogens_vector": "APOSTILLE_VERIFICATION_CLUSTER",
+          "erga_omnes_edges": [
+            "UN_OHCHR",
+            "ECHR_ARTICLE_6_13"
+          ],
+          "witness_status": "verified"
+        },
+        {
+          "sha256": "51ea1ef20a5bcbf03537d77c6e5438aa60d6ad704e01f848f4ba0abce71aeb43",
+          "relative_path": "apostille-archive-english\\apostille_DI6RDB72JYDL1_2013074139147.pdf",
+          "size_bytes": 1034912,
+          "mime_type": "application/pdf",
+          "jus_cogens_vector": "APOSTILLE_VERIFICATION_CLUSTER",
+          "erga_omnes_edges": [
+            "UN_OHCHR",
+            "ECHR_ARTICLE_6_13"
+          ],
+          "witness_status": "verified"
+        },
+        {
+          "sha256": "9f5daf56af19c3d4822afbc827be2eeb57af55589f950c0b624002f57bd44138",
+          "relative_path": "apostille-archive-english\\apostille_DIV07B9RCV8P4_2013075137333.pdf",
+          "size_bytes": 1185242,
+          "mime_type": "application/pdf",
+          "jus_cogens_vector": "APOSTILLE_VERIFICATION_CLUSTER",
+          "erga_omnes_edges": [
+            "UN_OHCHR",
+            "ECHR_ARTICLE_6_13"
+          ],
+          "witness_status": "verified"
+        },
+        {
+          "sha256": "78741d4a3a3b017c1b014f09db6fdf540c318efa5fe5a9a24aa77aea399dc46b",
+          "relative_path": "apostille-archive-english\\apostille_DJ6Z0130LM7H2_2013074130649.pdf",
+          "size_bytes": 2973853,
+          "mime_type": "application/pdf",
+          "jus_cogens_vector": "APOSTILLE_VERIFICATION_CLUSTER",
+          "erga_omnes_edges": [
+            "UN_OHCHR",
+            "ECHR_ARTICLE_6_13"
+          ],
+          "witness_status": "verified"
+        },
+        {
+          "sha256": "e9f1b95c1bddb1bcb387777aa29bbcb44734941077b4c00802d63d93173fb1ea",
+          "relative_path": "apostille-archive-english\\apostille_DLTP7B8ZHWGQ7_2013074484667.pdf",
+          "size_bytes": 5288888,
+          "mime_type": "application/pdf",
+          "jus_cogens_vector": "APOSTILLE_VERIFICATION_CLUSTER",
+          "erga_omnes_edges": [
+            "UN_OHCHR",
+            "ECHR_ARTICLE_6_13"
+          ],
+          "witness_status": "verified"
+        },
+        {
+          "sha256": "f55b6507108a060adc0e80bc1fb735f830578775a866344dd40d700255e82629",
+          "relative_path": "apostille-archive-english\\apostille_DLUX84ASKYII6_2013074013836.pdf",
+          "size_bytes": 625397,
+          "mime_type": "application/pdf",
+          "jus_cogens_vector": "APOSTILLE_VERIFICATION_CLUSTER",
+          "erga_omnes_edges": [
+            "UN_OHCHR",
+            "ECHR_ARTICLE_6_13"
+          ],
+          "witness_status": "verified"
+        },
+        {
+          "sha256": "38b44836510e101c7ac6942422f8dbd9924e438c12b9be2fe63253022072ba6b",
+          "relative_path": "apostille-archive-english\\apostille_DOUM4B2ZHL7J7_2013075043849.pdf",
+          "size_bytes": 978595,
+          "mime_type": "application/pdf",
+          "jus_cogens_vector": "APOSTILLE_VERIFICATION_CLUSTER",
+          "erga_omnes_edges": [
+            "UN_OHCHR",
+            "ECHR_ARTICLE_6_13"
+          ],
+          "witness_status": "verified"
+        },
+        {
+          "sha256": "3cdf4ddcf416781bc3474dee8b662cd13d5781ac399d9ad0232ad5fcbabd8b79",
+          "relative_path": "apostille-archive-english\\apostille_DOYO489SCL5K2_2013074137051.pdf",
+          "size_bytes": 1318677,
+          "mime_type": "application/pdf",
+          "jus_cogens_vector": "APOSTILLE_VERIFICATION_CLUSTER",
+          "erga_omnes_edges": [
+            "UN_OHCHR",
+            "ECHR_ARTICLE_6_13"
+          ],
+          "witness_status": "verified"
+        },
+        {
+          "sha256": "4f90fc8b49bd62b279d8ccdcc21d452574d71671041872fe8d0640c853863589",
+          "relative_path": "apostille-archive-english\\apostille_DQ1N892ZFXDI3_2013074979347.pdf",
+          "size_bytes": 843467,
+          "mime_type": "application/pdf",
+          "jus_cogens_vector": "APOSTILLE_VERIFICATION_CLUSTER",
+          "erga_omnes_edges": [
+            "UN_OHCHR",
+            "ECHR_ARTICLE_6_13"
+          ],
+          "witness_status": "verified"
+        },
+        {
+          "sha256": "10d627f76ea33d8f4bb837a951cfc2f0ee1df607a3f606e505dfb730b6c3d9f1",
+          "relative_path": "apostille-archive-english\\apostille_DQWVCZCRGYBP4_2013074013836.pdf",
+          "size_bytes": 2166123,
+          "mime_type": "application/pdf",
+          "jus_cogens_vector": "APOSTILLE_VERIFICATION_CLUSTER",
+          "erga_omnes_edges": [
+            "UN_OHCHR",
+            "ECHR_ARTICLE_6_13"
+          ],
+          "witness_status": "verified"
+        },
+        {
+          "sha256": "dd6ceb1fd0e243deefdf1a9d2d1be417693386ddbf89b348c88ad7b4609f8a36",
+          "relative_path": "apostille-archive-english\\apostille_DR4Y1584JW9F4_2013073886585.pdf",
+          "size_bytes": 5144841,
+          "mime_type": "application/pdf",
+          "jus_cogens_vector": "APOSTILLE_VERIFICATION_CLUSTER",
+          "erga_omnes_edges": [
+            "UN_OHCHR",
+            "ECHR_ARTICLE_6_13"
+          ],
+          "witness_status": "verified"
+        },
+        {
+          "sha256": "783544c0f3bab9950028fc78997eca7111b06cccd3cd89e3caf94585a65715f9",
+          "relative_path": "apostille-archive-english\\apostille_EJ2077249VEH8_2013074821707.pdf",
+          "size_bytes": 692534,
+          "mime_type": "application/pdf",
+          "jus_cogens_vector": "APOSTILLE_VERIFICATION_CLUSTER",
+          "erga_omnes_edges": [
+            "UN_OHCHR",
+            "ECHR_ARTICLE_6_13"
+          ],
+          "witness_status": "verified"
+        },
+        {
+          "sha256": "a5b50719ed9063c111315318f2d1060381779e9add6549156d117b73424b6cfc",
+          "relative_path": "apostille-archive-english\\apostille_EJ3U9703FPFS4_2013074155734.pdf",
+          "size_bytes": 1017883,
+          "mime_type": "application/pdf",
+          "jus_cogens_vector": "APOSTILLE_VERIFICATION_CLUSTER",
+          "erga_omnes_edges": [
+            "UN_OHCHR",
+            "ECHR_ARTICLE_6_13"
+          ],
+          "witness_status": "verified"
+        },
+        {
+          "sha256": "361f5dd9026cc84a95ed234b0abd7b0f704a08de19c770914911d4b8c4955d7b",
+          "relative_path": "apostille-archive-english\\apostille_EL3X827SBY4J0_2013074914782.pdf",
+          "size_bytes": 1870668,
+          "mime_type": "application/pdf",
+          "jus_cogens_vector": "APOSTILLE_VERIFICATION_CLUSTER",
+          "erga_omnes_edges": [
+            "UN_OHCHR",
+            "ECHR_ARTICLE_6_13"
+          ],
+          "witness_status": "verified"
+        },
+        {
+          "sha256": "b7514a4c9922bba7e86306f3048efceada79bc4141203c2d239c649b811b9229",
+          "relative_path": "apostille-archive-english\\apostille_EOYXD0FZ7Y8P2_2013074031106.pdf",
+          "size_bytes": 3430190,
+          "mime_type": "application/pdf",
+          "jus_cogens_vector": "APOSTILLE_VERIFICATION_CLUSTER",
+          "erga_omnes_edges": [
+            "UN_OHCHR",
+            "ECHR_ARTICLE_6_13"
+          ],
+          "witness_status": "verified"
+        },
+        {
+          "sha256": "3237cff317c0957ddb8a0419bc9aae365faffeee34d23d32a1c03aa10003234b",
+          "relative_path": "apostille-archive-english\\apostille_EQ6RD50ZGP8MO_2013073967178.pdf",
+          "size_bytes": 709895,
+          "mime_type": "application/pdf",
+          "jus_cogens_vector": "APOSTILLE_VERIFICATION_CLUSTER",
+          "erga_omnes_edges": [
+            "UN_OHCHR",
+            "ECHR_ARTICLE_6_13"
+          ],
+          "witness_status": "verified"
+        },
+        {
+          "sha256": "a502290a881d675528902a31f05d56392b3825d54df9220a953cb8337be5e78d",
+          "relative_path": "apostille-archive-english\\apostille_FJXU588SHPDP2_2013074127359.pdf",
+          "size_bytes": 7638525,
+          "mime_type": "application/pdf",
+          "jus_cogens_vector": "APOSTILLE_VERIFICATION_CLUSTER",
+          "erga_omnes_edges": [
+            "UN_OHCHR",
+            "ECHR_ARTICLE_6_13"
+          ],
+          "witness_status": "verified"
+        },
+        {
+          "sha256": "fa91a1e4e45de29120cad719b36734f7a79ac5101821b74edd47c2c5adda9c61",
+          "relative_path": "apostille-archive-english\\apostille_FL2VB340JYEG5_2013073998714.pdf",
+          "size_bytes": 3363826,
+          "mime_type": "application/pdf",
+          "jus_cogens_vector": "APOSTILLE_VERIFICATION_CLUSTER",
+          "erga_omnes_edges": [
+            "UN_OHCHR",
+            "ECHR_ARTICLE_6_13"
+          ],
+          "witness_status": "verified"
+        },
+        {
+          "sha256": "6baa6e6129584fab184934948ad897bbc098cf5ad362b7e8c6d516ca389347d6",
+          "relative_path": "apostille-archive-english\\apostille_FN5P1X6ZIP6R3_2013074048357 (2).pdf",
+          "size_bytes": 4937932,
+          "mime_type": "application/pdf",
+          "jus_cogens_vector": "APOSTILLE_VERIFICATION_CLUSTER",
+          "erga_omnes_edges": [
+            "UN_OHCHR",
+            "ECHR_ARTICLE_6_13"
+          ],
+          "witness_status": "verified"
+        },
+        {
+          "sha256": "5e5f735cc4fc803c1b063ccbd457a7757bfd71d9ea540dd4b7af354883289a56",
+          "relative_path": "apostille-archive-english\\apostille_FPWSB4ARCR9L3_2013074232763.pdf",
+          "size_bytes": 10101007,
+          "mime_type": "application/pdf",
+          "jus_cogens_vector": "APOSTILLE_VERIFICATION_CLUSTER",
+          "erga_omnes_edges": [
+            "UN_OHCHR",
+            "ECHR_ARTICLE_6_13"
+          ],
+          "witness_status": "verified"
+        },
+        {
+          "sha256": "ebb430d80f52cb9f5bf166167c25d3004e5d4b7dc1826a8f51c72e4d8c43d22a",
+          "relative_path": "apostille-archive-english\\apostille_FRWX11FTJU5F9_2013074190032.pdf",
+          "size_bytes": 1119222,
+          "mime_type": "application/pdf",
+          "jus_cogens_vector": "APOSTILLE_VERIFICATION_CLUSTER",
+          "erga_omnes_edges": [
+            "UN_OHCHR",
+            "ECHR_ARTICLE_6_13"
+          ],
+          "witness_status": "verified"
+        },
+        {
+          "sha256": "484f586563dedb047426416c5591089e1cf83afe6da6b7bb5af1bb154000e6d4",
+          "relative_path": "apostille-archive-english\\apostille_GGTUEBEZGYGH7_2013074155734.pdf",
+          "size_bytes": 6738463,
+          "mime_type": "application/pdf",
+          "jus_cogens_vector": "APOSTILLE_VERIFICATION_CLUSTER",
+          "erga_omnes_edges": [
+            "UN_OHCHR",
+            "ECHR_ARTICLE_6_13"
+          ],
+          "witness_status": "verified"
+        },
+        {
+          "sha256": "5fd04cc751ed1027de6203e57807ec3eaa5a0e34919c9c3b3a8298523ce317dc",
+          "relative_path": "apostille-archive-english\\apostille_GO5V1W1R7XCF7_2013074127359.pdf",
+          "size_bytes": 6017377,
+          "mime_type": "application/pdf",
+          "jus_cogens_vector": "APOSTILLE_VERIFICATION_CLUSTER",
+          "erga_omnes_edges": [
+            "UN_OHCHR",
+            "ECHR_ARTICLE_6_13"
+          ],
+          "witness_status": "verified"
+        },
+        {
+          "sha256": "fc97307f82c8f5de540dbd1670f99e4a77d9e48cb1ce1ea31d253d7452d2f878",
+          "relative_path": "apostille-archive-english\\apostille_GS5T609ZFL4E3_2013074077739.pdf",
+          "size_bytes": 1319745,
+          "mime_type": "application/pdf",
+          "jus_cogens_vector": "APOSTILLE_VERIFICATION_CLUSTER",
+          "erga_omnes_edges": [
+            "UN_OHCHR",
+            "ECHR_ARTICLE_6_13"
+          ],
+          "witness_status": "verified"
+        },
+        {
+          "sha256": "54d2f72cca8af0f0d67b42dc5c34bc88adf610b09bbfa34ed518dfda6aa9b318",
+          "relative_path": "apostille-archive-english\\apostille_HFUO1X3XGUDF7_2013074538582.pdf",
+          "size_bytes": 1311203,
+          "mime_type": "application/pdf",
+          "jus_cogens_vector": "APOSTILLE_VERIFICATION_CLUSTER",
+          "erga_omnes_edges": [
+            "UN_OHCHR",
+            "ECHR_ARTICLE_6_13"
+          ],
+          "witness_status": "verified"
+        },
+        {
+          "sha256": "8ef55a320172d272140b6a3104094c67b1a8229fd9404c7ea4ba8a994d98e87e",
+          "relative_path": "apostille-archive-english\\apostille_HI4O379ZEPGN2_2013074469061.pdf",
+          "size_bytes": 3916059,
+          "mime_type": "application/pdf",
+          "jus_cogens_vector": "APOSTILLE_VERIFICATION_CLUSTER",
+          "erga_omnes_edges": [
+            "UN_OHCHR",
+            "ECHR_ARTICLE_6_13"
+          ],
+          "witness_status": "verified"
+        },
+        {
+          "sha256": "1fd4fe5a2a8de1ba886dc0178245772aec299a2c8eb7f0c77d1726418adda2db",
+          "relative_path": "apostille-archive-english\\apostille_HS0W3X5SGO603_2013074683466.pdf",
+          "size_bytes": 1623773,
+          "mime_type": "application/pdf",
+          "jus_cogens_vector": "APOSTILLE_VERIFICATION_CLUSTER",
+          "erga_omnes_edges": [
+            "UN_OHCHR",
+            "ECHR_ARTICLE_6_13"
+          ],
+          "witness_status": "verified"
+        },
+        {
+          "sha256": "c04d8ab74465fe34c01b5b9a4d18bce7c280750915bc74a00cdf21d1d15dd27e",
+          "relative_path": "apostille-archive-english\\apostille_HQ7X9W62GUJL9_2013074330087.pdf",
+          "size_bytes": 879760,
+          "mime_type": "application/pdf",
+          "jus_cogens_vector": "APOSTILLE_VERIFICATION_CLUSTER",
+          "erga_omnes_edges": [
+            "UN_OHCHR",
+            "ECHR_ARTICLE_6_13"
+          ],
+          "witness_status": "verified"
+        },
+        {
+          "sha256": "d29aacbe7050087d7d21f41ac5570ef88635685e179e7ce7424ff03a397265e3",
+          "relative_path": "apostille-archive-english\\apostille_HS5N558YBNEK3_2013074004858.pdf",
+          "size_bytes": 1583911,
+          "mime_type": "application/pdf",
+          "jus_cogens_vector": "APOSTILLE_VERIFICATION_CLUSTER",
+          "erga_omnes_edges": [
+            "UN_OHCHR",
+            "ECHR_ARTICLE_6_13"
+          ],
+          "witness_status": "verified"
+        },
+        {
+          "sha256": "1f68ec4b9e7671e0b8ef228b0bd940c19c7def2ff02b944acda0902bb09724eb",
+          "relative_path": "apostille-archive-english\\apostille_IG4Q770QDXGH7_2013074184369.pdf",
+          "size_bytes": 9578196,
+          "mime_type": "application/pdf",
+          "jus_cogens_vector": "APOSTILLE_VERIFICATION_CLUSTER",
+          "erga_omnes_edges": [
+            "UN_OHCHR",
+            "ECHR_ARTICLE_6_13"
+          ],
+          "witness_status": "verified"
+        },
+        {
+          "sha256": "f5e3175170d7ba56d8046e906258011a37d0e0e1732492255ec4f03670dde975",
+          "relative_path": "apostille-archive-english\\apostille_IHW093CZ8U8R7_2013074538582.pdf",
+          "size_bytes": 3688731,
+          "mime_type": "application/pdf",
+          "jus_cogens_vector": "APOSTILLE_VERIFICATION_CLUSTER",
+          "erga_omnes_edges": [
+            "UN_OHCHR",
+            "ECHR_ARTICLE_6_13"
+          ],
+          "witness_status": "verified"
+        },
+        {
+          "sha256": "1f3fb0a8109fd581e457af92471a67aca3045c3092150648133ba5e704396602",
+          "relative_path": "apostille-archive-english\\apostille_IJ1S0403JYEH8_2013073967857.pdf",
+          "size_bytes": 824491,
+          "mime_type": "application/pdf",
+          "jus_cogens_vector": "APOSTILLE_VERIFICATION_CLUSTER",
+          "erga_omnes_edges": [
+            "UN_OHCHR",
+            "ECHR_ARTICLE_6_13"
+          ],
+          "witness_status": "verified"
+        },
+        {
+          "sha256": "d1c477ad28f2fff52b79c96cfd99cabde6342118d43980d5ef1e0e96de9dec2b",
+          "relative_path": "apostille-archive-english\\apostille_IMTQ930Z8U4N7_2013074678387.pdf",
+          "size_bytes": 2889369,
+          "mime_type": "application/pdf",
+          "jus_cogens_vector": "APOSTILLE_VERIFICATION_CLUSTER",
+          "erga_omnes_edges": [
+            "UN_OHCHR",
+            "ECHR_ARTICLE_6_13"
+          ],
+          "witness_status": "verified"
+        },
+        {
+          "sha256": "4df67ac6004147cffa470f91cf093aefff25f78c3ddc413ff1444d8fd2bd3327",
+          "relative_path": "apostille-archive-english\\apostille_IMWM44AZGX6N6_2013073817848.pdf",
+          "size_bytes": 1294220,
+          "mime_type": "application/pdf",
+          "jus_cogens_vector": "APOSTILLE_VERIFICATION_CLUSTER",
+          "erga_omnes_edges": [
+            "UN_OHCHR",
+            "ECHR_ARTICLE_6_13"
+          ],
+          "witness_status": "verified"
+        },
+        {
+          "sha256": "72a44af1c8e0bc17a94d50a49e6735b86865c851465efd323aeaf3adb0fe9505",
+          "relative_path": "apostille-archive-english\\apostille_IPTZ514SCO6R9_2013074007644.pdf",
+          "size_bytes": 819136,
+          "mime_type": "application/pdf",
+          "jus_cogens_vector": "APOSTILLE_VERIFICATION_CLUSTER",
+          "erga_omnes_edges": [
+            "UN_OHCHR",
+            "ECHR_ARTICLE_6_13"
+          ],
+          "witness_status": "verified"
+        },
+        {
+          "sha256": "1c0506624ec595c486154cb548dac31b5d5989b7d7a20a1f213382053ba70b04",
+          "relative_path": "apostille-archive-english\\apostille_IQVY40CXISHM2_2013075043962.pdf",
+          "size_bytes": 944713,
+          "mime_type": "application/pdf",
+          "jus_cogens_vector": "APOSTILLE_VERIFICATION_CLUSTER",
+          "erga_omnes_edges": [
+            "UN_OHCHR",
+            "ECHR_ARTICLE_6_13"
+          ],
+          "witness_status": "verified"
+        },
+        {
+          "sha256": "f8cdcfa11c888c8fb17863bb5a848a2f21e5390a863c6dfb94f7e647abca3469",
+          "relative_path": "apostille-archive-english\\apostille_IT1PD8E29S5F5_2013074897031.pdf",
+          "size_bytes": 941525,
+          "mime_type": "application/pdf",
+          "jus_cogens_vector": "APOSTILLE_VERIFICATION_CLUSTER",
+          "erga_omnes_edges": [
+            "UN_OHCHR",
+            "ECHR_ARTICLE_6_13"
+          ],
+          "witness_status": "verified"
+        },
+        {
+          "sha256": "db7510059757668bf20a5c0610813b28a6e40c8b605a052df80a0b74c15aedc0",
+          "relative_path": "apostille-archive-english\\docs\\apostilles\\CLEAN_TEST_Registry.pdf",
+          "size_bytes": 164105,
+          "mime_type": "application/pdf",
+          "jus_cogens_vector": "APOSTILLE_VERIFICATION_CLUSTER",
+          "erga_omnes_edges": [
+            "UN_OHCHR",
+            "ECHR_ARTICLE_6_13"
+          ],
+          "witness_status": "verified"
+        },
+        {
+          "sha256": "e18409fd5089a4dcbcfe69cec2ee6243f7efa2eb6f4dd104b52a18713a76b603",
+          "relative_path": "Verified_Apostilles_PNG\\8OUW0ZDQJZGQ2_EVIDENCE-1.png",
+          "size_bytes": 275420,
+          "mime_type": "image/png",
+          "jus_cogens_vector": "APOSTILLE_VERIFICATION_CLUSTER",
+          "erga_omnes_edges": [
+            "UN_OHCHR",
+            "ECHR_ARTICLE_6_13"
+          ],
+          "witness_status": "verified"
+        },
+        {
+          "sha256": "2a719987b271bf6445c8c11105b2efb809989253fda567526c7bf8ad08852e41",
+          "relative_path": "Verified_Apostilles_PNG\\7R0W7XAY9OFH2_EVIDENCE-1.png",
+          "size_bytes": 276822,
+          "mime_type": "image/png",
+          "jus_cogens_vector": "APOSTILLE_VERIFICATION_CLUSTER",
+          "erga_omnes_edges": [
+            "UN_OHCHR",
+            "ECHR_ARTICLE_6_13"
+          ],
+          "witness_status": "verified"
+        },
+        {
+          "sha256": "15ee0bcb1580386b3b03b80991130c5f2c4b1da49a8b8c276eec8f5aba34a83d",
+          "relative_path": "Verified_Apostilles_PNG\\8I2N14CVELIQ5_EVIDENCE-1.png",
+          "size_bytes": 273432,
+          "mime_type": "image/png",
+          "jus_cogens_vector": "APOSTILLE_VERIFICATION_CLUSTER",
+          "erga_omnes_edges": [
+            "UN_OHCHR",
+            "ECHR_ARTICLE_6_13"
+          ],
+          "witness_status": "verified"
+        },
+        {
+          "sha256": "05bcd71107c6cf603a741aa6e88232bfce30204b4df0178347a0b717430b682b",
+          "relative_path": "Verified_Apostilles_PNG\\6LTO0B9ZBV7N3_EVIDENCE-1.png",
+          "size_bytes": 274755,
+          "mime_type": "image/png",
+          "jus_cogens_vector": "APOSTILLE_VERIFICATION_CLUSTER",
+          "erga_omnes_edges": [
+            "UN_OHCHR",
+            "ECHR_ARTICLE_6_13"
+          ],
+          "witness_status": "verified"
+        },
+        {
+          "sha256": "fdbab3cefd19ff2fcb3b5cd460cf5f1a5e189a4cc4539a0cf8b3a766f0b4967c",
+          "relative_path": "Verified_Apostilles_PNG\\6J4V25F3DNGJ8_EVIDENCE-1.png",
+          "size_bytes": 277050,
+          "mime_type": "image/png",
+          "jus_cogens_vector": "APOSTILLE_VERIFICATION_CLUSTER",
+          "erga_omnes_edges": [
+            "UN_OHCHR",
+            "ECHR_ARTICLE_6_13"
+          ],
+          "witness_status": "verified"
+        },
+        {
+          "sha256": "bee372f0eae7506840f9c49e12ab0200812d25da8f2bcdce8f9b393ed1b4329b",
+          "relative_path": "Verified_Apostilles_PNG\\7G6YCW5R9NCP4_EVIDENCE-1.png",
+          "size_bytes": 276633,
+          "mime_type": "image/png",
+          "jus_cogens_vector": "APOSTILLE_VERIFICATION_CLUSTER",
+          "erga_omnes_edges": [
+            "UN_OHCHR",
+            "ECHR_ARTICLE_6_13"
+          ],
+          "witness_status": "verified"
+        },
+        {
+          "sha256": "190ed9120773bf467bd01d98817f9506b5379e29a6cbbbcbba69747279297c83",
+          "relative_path": "Verified_Apostilles_PNG\\6S1Q564XIRJJ8_EVIDENCE-1.png",
+          "size_bytes": 275846,
+          "mime_type": "image/png",
+          "jus_cogens_vector": "APOSTILLE_VERIFICATION_CLUSTER",
+          "erga_omnes_edges": [
+            "UN_OHCHR",
+            "ECHR_ARTICLE_6_13"
+          ],
+          "witness_status": "verified"
+        },
+        {
+          "sha256": "67b6cededcdcd19303e2eb1a1e308a75cf1e182cb709a6503681c81ab12648f4",
+          "relative_path": "Verified_Apostilles_PNG\\7G6OCX9YIR8K7_EVIDENCE-1.png",
+          "size_bytes": 276364,
+          "mime_type": "image/png",
+          "jus_cogens_vector": "APOSTILLE_VERIFICATION_CLUSTER",
+          "erga_omnes_edges": [
+            "UN_OHCHR",
+            "ECHR_ARTICLE_6_13"
+          ],
+          "witness_status": "verified"
+        },
+        {
+          "sha256": "7df60add407a1b0766cb8b6231829b0d454d654c9ab1f391632ef59ea9972113",
+          "relative_path": "Verified_Apostilles_PNG\\7H2Q3790FZEI5_EVIDENCE-1.png",
+          "size_bytes": 277650,
+          "mime_type": "image/png",
+          "jus_cogens_vector": "APOSTILLE_VERIFICATION_CLUSTER",
+          "erga_omnes_edges": [
+            "UN_OHCHR",
+            "ECHR_ARTICLE_6_13"
+          ],
+          "witness_status": "verified"
+        },
+        {
+          "sha256": "fcd6703e696d8550ca8baed723724f3cb3569ca278813ec2bf1d06ac1a8a9b61",
+          "relative_path": "Verified_Apostilles_PNG\\6QTV0Z4VIS7I1_EVIDENCE-1.png",
+          "size_bytes": 276129,
+          "mime_type": "image/png",
+          "jus_cogens_vector": "APOSTILLE_VERIFICATION_CLUSTER",
+          "erga_omnes_edges": [
+            "UN_OHCHR",
+            "ECHR_ARTICLE_6_13"
+          ],
+          "witness_status": "verified"
+        },
+        {
+          "sha256": "9ac99c6e8a75b2a2ce91d55a923edc4b43a572bc39089ed03b0374d2b88de08d",
+          "relative_path": "Verified_Apostilles_PNG\\8OUQ636YBZGI7_EVIDENCE-1.png",
+          "size_bytes": 274434,
+          "mime_type": "image/png",
+          "jus_cogens_vector": "APOSTILLE_VERIFICATION_CLUSTER",
+          "erga_omnes_edges": [
+            "UN_OHCHR",
+            "ECHR_ARTICLE_6_13"
+          ],
+          "witness_status": "verified"
+        },
+        {
+          "sha256": "15e2d4d904cb8344b92a47cd6120e852d0925706af38ccc00449c6813ea85827",
+          "relative_path": "Verified_Apostilles_PNG\\6OZUD89VBUEJ3_EVIDENCE-1.png",
+          "size_bytes": 273019,
+          "mime_type": "image/png",
+          "jus_cogens_vector": "APOSTILLE_VERIFICATION_CLUSTER",
+          "erga_omnes_edges": [
+            "UN_OHCHR",
+            "ECHR_ARTICLE_6_13"
+          ],
+          "witness_status": "verified"
+        },
+        {
+          "sha256": "e6ba17f53aa482a6e31cbe739bc7116166baef1d7431f93482a8c57a055f48a6",
+          "relative_path": "Verified_Apostilles_PNG\\6R2V5Z4XBZBH8_EVIDENCE-1.png",
+          "size_bytes": 278350,
+          "mime_type": "image/png",
+          "jus_cogens_vector": "APOSTILLE_VERIFICATION_CLUSTER",
+          "erga_omnes_edges": [
+            "UN_OHCHR",
+            "ECHR_ARTICLE_6_13"
+          ],
+          "witness_status": "verified"
+        },
+        {
+          "sha256": "687065d61f26c51d60a29cee1c139a3e7b4736f9ff7e763e05bdd6d828738219",
+          "relative_path": "Verified_Apostilles_PNG\\6R3U2Y63JZ6M3_EVIDENCE-1.png",
+          "size_bytes": 275255,
+          "mime_type": "image/png",
+          "jus_cogens_vector": "APOSTILLE_VERIFICATION_CLUSTER",
+          "erga_omnes_edges": [
+            "UN_OHCHR",
+            "ECHR_ARTICLE_6_13"
+          ],
+          "witness_status": "verified"
+        },
+        {
+          "sha256": "061d1881c10e60ef63e15f15c24573183213e56ff69ecc14392a59664fda6bb7",
+          "relative_path": "Verified_Apostilles_PNG\\7FYS428VLM4F4_EVIDENCE-1.png",
+          "size_bytes": 273520,
+          "mime_type": "image/png",
+          "jus_cogens_vector": "APOSTILLE_VERIFICATION_CLUSTER",
+          "erga_omnes_edges": [
+            "UN_OHCHR",
+            "ECHR_ARTICLE_6_13"
+          ],
+          "witness_status": "verified"
+        },
+        {
+          "sha256": "2b6abb679684ad087a74c237e1fcee171649340f48128b2fa38847ba9e3c8396",
+          "relative_path": "Verified_Apostilles_PNG\\8I6O30ASHY6M6_EVIDENCE-1.png",
+          "size_bytes": 276789,
+          "mime_type": "image/png",
+          "jus_cogens_vector": "APOSTILLE_VERIFICATION_CLUSTER",
+          "erga_omnes_edges": [
+            "UN_OHCHR",
+            "ECHR_ARTICLE_6_13"
+          ],
+          "witness_status": "verified"
+        },
+        {
+          "sha256": "5acf6a0c1f37ae4bc4c156a39b086494210ab251eb94f0376dcfa18c0b8dce86",
+          "relative_path": "Verified_Apostilles_PNG\\8Q0V733ZLQFO7_EVIDENCE-1.png",
+          "size_bytes": 273599,
+          "mime_type": "image/png",
+          "jus_cogens_vector": "APOSTILLE_VERIFICATION_CLUSTER",
+          "erga_omnes_edges": [
+            "UN_OHCHR",
+            "ECHR_ARTICLE_6_13"
+          ],
+          "witness_status": "verified"
+        },
+        {
+          "sha256": "ed3bfe1906575ba683ecea7d10c47682d6cb386989d57e8fad11d241a8596fa5",
+          "relative_path": "Verified_Apostilles_PNG\\6H0S225X9UFN2_EVIDENCE-1.png",
+          "size_bytes": 275028,
+          "mime_type": "image/png",
+          "jus_cogens_vector": "APOSTILLE_VERIFICATION_CLUSTER",
+          "erga_omnes_edges": [
+            "UN_OHCHR",
+            "ECHR_ARTICLE_6_13"
+          ],
+          "witness_status": "verified"
+        },
+        {
+          "sha256": "438cd6c250821f27c284512110d69a4bc8820822165f7685ca30715a1617f221",
+          "relative_path": "Verified_Apostilles_PNG\\4O2V205Z9TCG2_EVIDENCE-1.png",
+          "size_bytes": 273956,
+          "mime_type": "image/png",
+          "jus_cogens_vector": "APOSTILLE_VERIFICATION_CLUSTER",
+          "erga_omnes_edges": [
+            "UN_OHCHR",
+            "ECHR_ARTICLE_6_13"
+          ],
+          "witness_status": "verified"
+        },
+        {
+          "sha256": "c0336dbc80bb7103ec65627964e4fd736c7d58b0674802a377fe8ddd97a9b76b",
+          "relative_path": "Verified_Apostilles_PNG\\3S6V078ZELJK9_EVIDENCE-1.png",
+          "size_bytes": 275181,
+          "mime_type": "image/png",
+          "jus_cogens_vector": "APOSTILLE_VERIFICATION_CLUSTER",
+          "erga_omnes_edges": [
+            "UN_OHCHR",
+            "ECHR_ARTICLE_6_13"
+          ],
+          "witness_status": "verified"
+        },
+        {
+          "sha256": "858966d1c9dc870638276b170ec678b26fe90d01ca3a48bb13f332de0b1adc33",
+          "relative_path": "Verified_Apostilles_PNG\\3RX0DXD1DOFL2_EVIDENCE-1.png",
+          "size_bytes": 275827,
+          "mime_type": "image/png",
+          "jus_cogens_vector": "APOSTILLE_VERIFICATION_CLUSTER",
+          "erga_omnes_edges": [
+            "UN_OHCHR",
+            "ECHR_ARTICLE_6_13"
+          ],
+          "witness_status": "verified"
+        },
+        {
+          "sha256": "f9c0a6f39ce2ab6c3712bc1eb0a66185c56245b317a20bc25c9b02fcc2ae7742",
+          "relative_path": "Verified_Apostilles_PNG\\5G2T615VCPFG1_EVIDENCE-1.png",
+          "size_bytes": 274264,
+          "mime_type": "image/png",
+          "jus_cogens_vector": "APOSTILLE_VERIFICATION_CLUSTER",
+          "erga_omnes_edges": [
+            "UN_OHCHR",
+            "ECHR_ARTICLE_6_13"
+          ],
+          "witness_status": "verified"
+        },
+        {
+          "sha256": "0f7a1192c136cd0bfe0f4fd90a8d243acdd3b7c5d598b17db1cfae2325a390c2",
+          "relative_path": "Verified_Apostilles_PNG\\5PWVD5A28PBS8_EVIDENCE-1.png",
+          "size_bytes": 276767,
+          "mime_type": "image/png",
+          "jus_cogens_vector": "APOSTILLE_VERIFICATION_CLUSTER",
+          "erga_omnes_edges": [
+            "UN_OHCHR",
+            "ECHR_ARTICLE_6_13"
+          ],
+          "witness_status": "verified"
+        },
+        {
+          "sha256": "ccadbcda1c295e0e17a568ebff222205bb5677a4eadd00efd427d224475585f5",
+          "relative_path": "Verified_Apostilles_PNG\\5GTUD58SJQ5N6_EVIDENCE-1.png",
+          "size_bytes": 275139,
+          "mime_type": "image/png",
+          "jus_cogens_vector": "APOSTILLE_VERIFICATION_CLUSTER",
+          "erga_omnes_edges": [
+            "UN_OHCHR",
+            "ECHR_ARTICLE_6_13"
+          ],
+          "witness_status": "verified"
+        },
+        {
+          "sha256": "b3035f941652450472dee7ae68eb5ae4cf6021c958352601f298100db1739698",
+          "relative_path": "Verified_Apostilles_PNG\\5OTZ38FVFN8R2_EVIDENCE-1.png",
+          "size_bytes": 270628,
+          "mime_type": "image/png",
+          "jus_cogens_vector": "APOSTILLE_VERIFICATION_CLUSTER",
+          "erga_omnes_edges": [
+            "UN_OHCHR",
+            "ECHR_ARTICLE_6_13"
+          ],
+          "witness_status": "verified"
+        },
+        {
+          "sha256": "8b0910114f8a360a84a2d5d43779c7ccd4a8cd56922f1a369e0dde9105f608bd",
+          "relative_path": "Verified_Apostilles_PNG\\5S2WF92X7X4R8_EVIDENCE-1.png",
+          "size_bytes": 277330,
+          "mime_type": "image/png",
+          "jus_cogens_vector": "APOSTILLE_VERIFICATION_CLUSTER",
+          "erga_omnes_edges": [
+            "UN_OHCHR",
+            "ECHR_ARTICLE_6_13"
+          ],
+          "witness_status": "verified"
+        },
+        {
+          "sha256": "bc1655277ec325fcef9d981df8ddbb26b5aaee9b85789b361b1e9903b288178a",
+          "relative_path": "Verified_Apostilles_PNG\\5L7N238Z7QHH5_EVIDENCE-1.png",
+          "size_bytes": 273240,
+          "mime_type": "image/png",
+          "jus_cogens_vector": "APOSTILLE_VERIFICATION_CLUSTER",
+          "erga_omnes_edges": [
+            "UN_OHCHR",
+            "ECHR_ARTICLE_6_13"
+          ],
+          "witness_status": "verified"
+        },
+        {
+          "sha256": "1fedc6c336290f7f7d63d9f375415e524f8a900ff44d43380ae6500d87ab1229",
+          "relative_path": "Verified_Apostilles_PNG\\3SUU150WIRBO8_EVIDENCE-1.png",
+          "size_bytes": 274791,
+          "mime_type": "image/png",
+          "jus_cogens_vector": "APOSTILLE_VERIFICATION_CLUSTER",
+          "erga_omnes_edges": [
+            "UN_OHCHR",
+            "ECHR_ARTICLE_6_13"
+          ],
+          "witness_status": "verified"
+        },
+        {
+          "sha256": "c849e87a56d0821429ed877022d7406c70a4aa2bfac6338d89782d10b22716a0",
+          "relative_path": "Verified_Apostilles_PNG\\3R3T11BQ6TJI1_EVIDENCE-1.png",
+          "size_bytes": 273834,
+          "mime_type": "image/png",
+          "jus_cogens_vector": "APOSTILLE_VERIFICATION_CLUSTER",
+          "erga_omnes_edges": [
+            "UN_OHCHR",
+            "ECHR_ARTICLE_6_13"
+          ],
+          "witness_status": "verified"
+        },
+        {
+          "sha256": "14762580f2795f8721450147b56b05737579bec8de66fa29ed0f5ec71553e459",
+          "relative_path": "Verified_Apostilles_PNG\\4O3WF02QGRCI1_EVIDENCE-1.png",
+          "size_bytes": 274793,
+          "mime_type": "image/png",
+          "jus_cogens_vector": "APOSTILLE_VERIFICATION_CLUSTER",
+          "erga_omnes_edges": [
+            "UN_OHCHR",
+            "ECHR_ARTICLE_6_13"
+          ],
+          "witness_status": "verified"
+        },
+        {
+          "sha256": "76998929db379db6b50e1e952626041e195c82718753646a5546caca4beb184a",
+          "relative_path": "Verified_Apostilles_PNG\\5J1O95ARLQJN5_EVIDENCE-1.png",
+          "size_bytes": 274116,
+          "mime_type": "image/png",
+          "jus_cogens_vector": "APOSTILLE_VERIFICATION_CLUSTER",
+          "erga_omnes_edges": [
+            "UN_OHCHR",
+            "ECHR_ARTICLE_6_13"
+          ],
+          "witness_status": "verified"
+        },
+        {
+          "sha256": "ddd222ea79a230122a60aacc5c29f32423d9b7a7878bffeefc61489d9b3d0952",
+          "relative_path": "Verified_Apostilles_PNG\\4J20E98WFY7J2_EVIDENCE-1.png",
+          "size_bytes": 273849,
+          "mime_type": "image/png",
+          "jus_cogens_vector": "APOSTILLE_VERIFICATION_CLUSTER",
+          "erga_omnes_edges": [
+            "UN_OHCHR",
+            "ECHR_ARTICLE_6_13"
+          ],
+          "witness_status": "verified"
+        },
+        {
+          "sha256": "9c240df2a1a4691b64ed0e2ed40fda9a24d8d718c64377d3847be296748359f0",
+          "relative_path": "Verified_Apostilles_PNG\\3QWY79726SDN4_EVIDENCE-1.png",
+          "size_bytes": 273963,
+          "mime_type": "image/png",
+          "jus_cogens_vector": "APOSTILLE_VERIFICATION_CLUSTER",
+          "erga_omnes_edges": [
+            "UN_OHCHR",
+            "ECHR_ARTICLE_6_13"
+          ],
+          "witness_status": "verified"
+        },
+        {
+          "sha256": "f3f7d0b7abc3677456ae5be64bb55883cb2e0893e1715c7b95e59d4954553291",
+          "relative_path": "Verified_Apostilles_PNG\\3HWVD912FN7H4_EVIDENCE-1.png",
+          "size_bytes": 276982,
+          "mime_type": "image/png",
+          "jus_cogens_vector": "APOSTILLE_VERIFICATION_CLUSTER",
+          "erga_omnes_edges": [
+            "UN_OHCHR",
+            "ECHR_ARTICLE_6_13"
+          ],
+          "witness_status": "verified"
+        },
+        {
+          "sha256": "279608c96c375a6c6749596bae668161d36e0c2485c827a8a44ce9ae7464e8db",
+          "relative_path": "Verified_Apostilles_PNG\\DLTP7B8ZHWGQ7_EVIDENCE-1.png",
+          "size_bytes": 275895,
+          "mime_type": "image/png",
+          "jus_cogens_vector": "APOSTILLE_VERIFICATION_CLUSTER",
+          "erga_omnes_edges": [
+            "UN_OHCHR",
+            "ECHR_ARTICLE_6_13"
+          ],
+          "witness_status": "verified"
+        },
+        {
+          "sha256": "46857957286616c40b92f5e1b830323bfee7697a22e6df513dc93680bec01e7c",
+          "relative_path": "Verified_Apostilles_PNG\\DIV07B9RCV8P4_EVIDENCE-1.png",
+          "size_bytes": 275108,
+          "mime_type": "image/png",
+          "jus_cogens_vector": "APOSTILLE_VERIFICATION_CLUSTER",
+          "erga_omnes_edges": [
+            "UN_OHCHR",
+            "ECHR_ARTICLE_6_13"
+          ],
+          "witness_status": "verified"
+        },
+        {
+          "sha256": "45a5fa61de7727922c827ed71592cc3b3ab1a8b0af22710e89fc4d6db8919d32",
+          "relative_path": "Verified_Apostilles_PNG\\DQ1N892ZFXDI3_EVIDENCE-1.png",
+          "size_bytes": 274015,
+          "mime_type": "image/png",
+          "jus_cogens_vector": "APOSTILLE_VERIFICATION_CLUSTER",
+          "erga_omnes_edges": [
+            "UN_OHCHR",
+            "ECHR_ARTICLE_6_13"
+          ],
+          "witness_status": "verified"
+        },
+        {
+          "sha256": "a75904fe57a5b3ee3eeadda4ba0139d376cbab7da2e2a00fcb2b848ea94cd77d",
+          "relative_path": "Verified_Apostilles_PNG\\CT5X1Y51KUDM1_EVIDENCE-1.png",
+          "size_bytes": 276299,
+          "mime_type": "image/png",
+          "jus_cogens_vector": "APOSTILLE_VERIFICATION_CLUSTER",
+          "erga_omnes_edges": [
+            "UN_OHCHR",
+            "ECHR_ARTICLE_6_13"
+          ],
+          "witness_status": "verified"
+        },
+        {
+          "sha256": "01f5171e6b93d1f12363bfd016106d44625c27d0a3e8d223bfb0039afada5a85",
+          "relative_path": "Verified_Apostilles_PNG\\DLUX84ASKYII6_EVIDENCE-1.png",
+          "size_bytes": 277893,
+          "mime_type": "image/png",
+          "jus_cogens_vector": "APOSTILLE_VERIFICATION_CLUSTER",
+          "erga_omnes_edges": [
+            "UN_OHCHR",
+            "ECHR_ARTICLE_6_13"
+          ],
+          "witness_status": "verified"
+        },
+        {
+          "sha256": "4f91cc60ff22446209104444f7e636397adc7c7c2da1847de987c192635ff4b7",
+          "relative_path": "Verified_Apostilles_PNG\\DI6RDB72JYDL1_EVIDENCE-1.png",
+          "size_bytes": 271940,
+          "mime_type": "image/png",
+          "jus_cogens_vector": "APOSTILLE_VERIFICATION_CLUSTER",
+          "erga_omnes_edges": [
+            "UN_OHCHR",
+            "ECHR_ARTICLE_6_13"
+          ],
+          "witness_status": "verified"
+        },
+        {
+          "sha256": "73d15013c8a9f87b2bd695c60b954e1accac2abb43fd436ede7e7fd1b4d068c9",
+          "relative_path": "Verified_Apostilles_PNG\\DJ6Z0130LM7H2_EVIDENCE-1.png",
+          "size_bytes": 274016,
+          "mime_type": "image/png",
+          "jus_cogens_vector": "APOSTILLE_VERIFICATION_CLUSTER",
+          "erga_omnes_edges": [
+            "UN_OHCHR",
+            "ECHR_ARTICLE_6_13"
+          ],
+          "witness_status": "verified"
+        },
+        {
+          "sha256": "7cfe8096a81a742095552944422eb12892f5b4e8d352a14fcd0b1c0482ec1a86",
+          "relative_path": "Verified_Apostilles_PNG\\DOYO489SCL5K2_EVIDENCE-1.png",
+          "size_bytes": 274942,
+          "mime_type": "image/png",
+          "jus_cogens_vector": "APOSTILLE_VERIFICATION_CLUSTER",
+          "erga_omnes_edges": [
+            "UN_OHCHR",
+            "ECHR_ARTICLE_6_13"
+          ],
+          "witness_status": "verified"
+        },
+        {
+          "sha256": "baa9f707818e4afd5d163de48deff695477d089a8d1c8df31de1a20895ff9143",
+          "relative_path": "Verified_Apostilles_PNG\\DFVMD2FQLW5N3_EVIDENCE-1.png",
+          "size_bytes": 274303,
+          "mime_type": "image/png",
+          "jus_cogens_vector": "APOSTILLE_VERIFICATION_CLUSTER",
+          "erga_omnes_edges": [
+            "UN_OHCHR",
+            "ECHR_ARTICLE_6_13"
+          ],
+          "witness_status": "verified"
+        },
+        {
+          "sha256": "b2aa61aa8c6bc29cd78ad40fd5eda5a3871e21b007cfa47279686b1f28a1a544",
+          "relative_path": "Verified_Apostilles_PNG\\DOUM4B2ZHL7J7_EVIDENCE-1.png",
+          "size_bytes": 276088,
+          "mime_type": "image/png",
+          "jus_cogens_vector": "APOSTILLE_VERIFICATION_CLUSTER",
+          "erga_omnes_edges": [
+            "UN_OHCHR",
+            "ECHR_ARTICLE_6_13"
+          ],
+          "witness_status": "verified"
+        },
+        {
+          "sha256": "20361901b547936d7d691fb600622512d4db7c62875e9bbfc36c1161b12b4af1",
+          "relative_path": "Verified_Apostilles_PNG\\COUQ976XEZCH7_EVIDENCE-1.png",
+          "size_bytes": 274964,
+          "mime_type": "image/png",
+          "jus_cogens_vector": "APOSTILLE_VERIFICATION_CLUSTER",
+          "erga_omnes_edges": [
+            "UN_OHCHR",
+            "ECHR_ARTICLE_6_13"
+          ],
+          "witness_status": "verified"
+        },
+        {
+          "sha256": "7f83a6b5f5c2d1ed386656c940198d9b7dd423367cfba7c9dcf3633f83df4209",
+          "relative_path": "Verified_Apostilles_PNG\\CQ0VC27VGTCK6_EVIDENCE-1.png",
+          "size_bytes": 274395,
+          "mime_type": "image/png",
+          "jus_cogens_vector": "APOSTILLE_VERIFICATION_CLUSTER",
+          "erga_omnes_edges": [
+            "UN_OHCHR",
+            "ECHR_ARTICLE_6_13"
+          ],
+          "witness_status": "verified"
+        },
+        {
+          "sha256": "22dde2b6ee015d3866d04d556278770a0502c7ca734d6ecbcd0285244d74f085",
+          "relative_path": "Verified_Apostilles_PNG\\CTTO324Z8MDO7_EVIDENCE-1.png",
+          "size_bytes": 270705,
+          "mime_type": "image/png",
+          "jus_cogens_vector": "APOSTILLE_VERIFICATION_CLUSTER",
+          "erga_omnes_edges": [
+            "UN_OHCHR",
+            "ECHR_ARTICLE_6_13"
+          ],
+          "witness_status": "verified"
+        },
+        {
+          "sha256": "56e0ee17850f4a72e8de9579feebd8af3b4a5e155fd9fdf7f2dfb404c65100ea",
+          "relative_path": "Verified_Apostilles_PNG\\CQ5PF42YCMDO5_EVIDENCE-1.png",
+          "size_bytes": 277529,
+          "mime_type": "image/png",
+          "jus_cogens_vector": "APOSTILLE_VERIFICATION_CLUSTER",
+          "erga_omnes_edges": [
+            "UN_OHCHR",
+            "ECHR_ARTICLE_6_13"
+          ],
+          "witness_status": "verified"
+        },
+        {
+          "sha256": "88aab23b46942032d2194096a95e2172dcc19ec77211d995ad54b47bed01786b",
+          "relative_path": "Verified_Apostilles_PNG\\DQWVCZCRGYBP4_EVIDENCE-1.png",
+          "size_bytes": 275460,
+          "mime_type": "image/png",
+          "jus_cogens_vector": "APOSTILLE_VERIFICATION_CLUSTER",
+          "erga_omnes_edges": [
+            "UN_OHCHR",
+            "ECHR_ARTICLE_6_13"
+          ],
+          "witness_status": "verified"
+        },
+        {
+          "sha256": "27e430c3976f505a8eb553b0cf9e87b8fc58b2592ab4e40e9ef39d386d141f59",
+          "relative_path": "Verified_Apostilles_PNG\\DR4Y1584JW9F4_EVIDENCE-1.png",
+          "size_bytes": 277842,
+          "mime_type": "image/png",
+          "jus_cogens_vector": "APOSTILLE_VERIFICATION_CLUSTER",
+          "erga_omnes_edges": [
+            "UN_OHCHR",
+            "ECHR_ARTICLE_6_13"
+          ],
+          "witness_status": "verified"
+        },
+        {
+          "sha256": "170c6ba71d616c9a47479ef54de373f4cbe34bea1e87172249c247c6e3723934",
+          "relative_path": "Verified_Apostilles_PNG\\BO2TCZ6WHSFG4_EVIDENCE-1.png",
+          "size_bytes": 277234,
+          "mime_type": "image/png",
+          "jus_cogens_vector": "APOSTILLE_VERIFICATION_CLUSTER",
+          "erga_omnes_edges": [
+            "UN_OHCHR",
+            "ECHR_ARTICLE_6_13"
+          ],
+          "witness_status": "verified"
+        },
+        {
+          "sha256": "c35117cbd70a624b9db8583e914d8253676a68da0d769c1f060dc2bf4f012e29",
+          "relative_path": "Verified_Apostilles_PNG\\BO1SF0EV8U6P7_EVIDENCE-01.png",
+          "size_bytes": 278259,
+          "mime_type": "image/png",
+          "jus_cogens_vector": "APOSTILLE_VERIFICATION_CLUSTER",
+          "erga_omnes_edges": [
+            "UN_OHCHR",
+            "ECHR_ARTICLE_6_13"
+          ],
+          "witness_status": "verified"
+        },
+        {
+          "sha256": "89dcddea3aa992fa4bea5e213509195f3bbaef3d33327a8e0c1b3f79abe473a7",
+          "relative_path": "Verified_Apostilles_PNG\\BS7XCZF1EUJG3_EVIDENCE-1.png",
+          "size_bytes": 274749,
+          "mime_type": "image/png",
+          "jus_cogens_vector": "APOSTILLE_VERIFICATION_CLUSTER",
+          "erga_omnes_edges": [
+            "UN_OHCHR",
+            "ECHR_ARTICLE_6_13"
+          ],
+          "witness_status": "verified"
+        },
+        {
+          "sha256": "c6f89591360fcca5941926680ac46849052bf9900a42f3fda06c9cdda26ed868",
+          "relative_path": "Verified_Apostilles_PNG\\9T3M953ZBUHO4_EVIDENCE-1.png",
+          "size_bytes": 275753,
+          "mime_type": "image/png",
+          "jus_cogens_vector": "APOSTILLE_VERIFICATION_CLUSTER",
+          "erga_omnes_edges": [
+            "UN_OHCHR",
+            "ECHR_ARTICLE_6_13"
+          ],
+          "witness_status": "verified"
+        },
+        {
+          "sha256": "62c7efa637ca9ac2fcd675b94bcdc73cb47c97da3a03bdd896544c7d810cfe9e",
+          "relative_path": "Verified_Apostilles_PNG\\9OVS71FRKM4S3_EVIDENCE-1.png",
+          "size_bytes": 277526,
+          "mime_type": "image/png",
+          "jus_cogens_vector": "APOSTILLE_VERIFICATION_CLUSTER",
+          "erga_omnes_edges": [
+            "UN_OHCHR",
+            "ECHR_ARTICLE_6_13"
+          ],
+          "witness_status": "verified"
+        },
+        {
+          "sha256": "f084f6fbd2b3e1753bcd2c5aa71a0030497329a176d7a1998acd2c0f2ffbb779",
+          "relative_path": "Verified_Apostilles_PNG\\CFYN438ZLLFN2_EVIDENCE-1.png",
+          "size_bytes": 272816,
+          "mime_type": "image/png",
+          "jus_cogens_vector": "APOSTILLE_VERIFICATION_CLUSTER",
+          "erga_omnes_edges": [
+            "UN_OHCHR",
+            "ECHR_ARTICLE_6_13"
+          ],
+          "witness_status": "verified"
+        },
+        {
+          "sha256": "2f4a6c28098ffb9146e78b74ec39f4cc101bc1989fe0e58667d332f792639e63",
+          "relative_path": "Verified_Apostilles_PNG\\CG0T6Y1TBUEL7_EVIDENCE-1.png",
+          "size_bytes": 274847,
+          "mime_type": "image/png",
+          "jus_cogens_vector": "APOSTILLE_VERIFICATION_CLUSTER",
+          "erga_omnes_edges": [
+            "UN_OHCHR",
+            "ECHR_ARTICLE_6_13"
+          ],
+          "witness_status": "verified"
+        },
+        {
+          "sha256": "e5a34b669f6dab406ae9e2715035e8bb5a9d5b688d22507ac1ee58a4ebf9ec87",
+          "relative_path": "Verified_Apostilles_PNG\\9L5ZBB6SHU9K5_EVIDENCE-1.png",
+          "size_bytes": 274564,
+          "mime_type": "image/png",
+          "jus_cogens_vector": "APOSTILLE_VERIFICATION_CLUSTER",
+          "erga_omnes_edges": [
+            "UN_OHCHR",
+            "ECHR_ARTICLE_6_13"
+          ],
+          "witness_status": "verified"
+        },
+        {
+          "sha256": "a6abec6a8818e7cf6d70adae2cf7296c4a1433d76c346bdf7ebb48fede3d23ae",
+          "relative_path": "Verified_Apostilles_PNG\\CK5O133ZKLJE8_EVIDENCE-1.png",
+          "size_bytes": 273172,
+          "mime_type": "image/png",
+          "jus_cogens_vector": "APOSTILLE_VERIFICATION_CLUSTER",
+          "erga_omnes_edges": [
+            "UN_OHCHR",
+            "ECHR_ARTICLE_6_13"
+          ],
+          "witness_status": "verified"
+        },
+        {
+          "sha256": "52c0a66f479aa084dc861f80f7a7f6780aa0e1412024a69fb47017e86eaa794f",
+          "relative_path": "Verified_Apostilles_PNG\\CH3OF03S9Q7F9_EVIDENCE-01.png",
+          "size_bytes": 274670,
+          "mime_type": "image/png",
+          "jus_cogens_vector": "APOSTILLE_VERIFICATION_CLUSTER",
+          "erga_omnes_edges": [
+            "UN_OHCHR",
+            "ECHR_ARTICLE_6_13"
+          ],
+          "witness_status": "verified"
+        },
+        {
+          "sha256": "d5132bbdfb71f36ea3124db4168923eb8444348d36e17de94663fa62600df204",
+          "relative_path": "Verified_Apostilles_PNG\\BOUS9XAQDTFH2_EVIDENCE-1.png",
+          "size_bytes": 277045,
+          "mime_type": "image/png",
+          "jus_cogens_vector": "APOSTILLE_VERIFICATION_CLUSTER",
+          "erga_omnes_edges": [
+            "UN_OHCHR",
+            "ECHR_ARTICLE_6_13"
+          ],
+          "witness_status": "verified"
+        },
+        {
+          "sha256": "cec054aef8e987b18a3464b3490109401ab7681fca0059ea3f92078342cae235",
+          "relative_path": "Verified_Apostilles_PNG\\CI6P9821GWFR5_EVIDENCE-1.png",
+          "size_bytes": 272195,
+          "mime_type": "image/png",
+          "jus_cogens_vector": "APOSTILLE_VERIFICATION_CLUSTER",
+          "erga_omnes_edges": [
+            "UN_OHCHR",
+            "ECHR_ARTICLE_6_13"
+          ],
+          "witness_status": "verified"
+        },
+        {
+          "sha256": "4d83368ca5fec5a1f48213102d1e939798894606c93aad7948b0c685545348bc",
+          "relative_path": "Verified_Apostilles_PNG\\9J3V97AV8T4M8_EVIDENCE-1.png",
+          "size_bytes": 270980,
+          "mime_type": "image/png",
+          "jus_cogens_vector": "APOSTILLE_VERIFICATION_CLUSTER",
+          "erga_omnes_edges": [
+            "UN_OHCHR",
+            "ECHR_ARTICLE_6_13"
+          ],
+          "witness_status": "verified"
+        },
+        {
+          "sha256": "ef9d847ce75189511e3e747efb071fe18e420b12432413ccf64ed27e4ba9ef69",
+          "relative_path": "Verified_Apostilles_PNG\\CO2S9BA3JX6H1_EVIDENCE-1.png",
+          "size_bytes": 277113,
+          "mime_type": "image/png",
+          "jus_cogens_vector": "APOSTILLE_VERIFICATION_CLUSTER",
+          "erga_omnes_edges": [
+            "UN_OHCHR",
+            "ECHR_ARTICLE_6_13"
+          ],
+          "witness_status": "verified"
+        },
+        {
+          "sha256": "c6a9d9c69c3aef34fdef960e481409ac2734ca1b5d37ff6c5df98ed4ead7e3dc",
+          "relative_path": "Verified_Apostilles_PNG\\EJ3U9703FPFS4_EVIDENCE-1.png",
+          "size_bytes": 272298,
+          "mime_type": "image/png",
+          "jus_cogens_vector": "APOSTILLE_VERIFICATION_CLUSTER",
+          "erga_omnes_edges": [
+            "UN_OHCHR",
+            "ECHR_ARTICLE_6_13"
+          ],
+          "witness_status": "verified"
+        },
+        {
+          "sha256": "ebfae9cb344c8d40fa267d4090be6542f6354d3447d33f0a48ac350a537d61b5",
+          "relative_path": "Verified_Apostilles_PNG\\EOYXD0FZ7Y8P2_EVIDENCE-1.png",
+          "size_bytes": 274803,
+          "mime_type": "image/png",
+          "jus_cogens_vector": "APOSTILLE_VERIFICATION_CLUSTER",
+          "erga_omnes_edges": [
+            "UN_OHCHR",
+            "ECHR_ARTICLE_6_13"
+          ],
+          "witness_status": "verified"
+        },
+        {
+          "sha256": "f4ae446e0e1497ddde55498b633a9287102ce61ab0d920ea0c90b7bd38e1df7d",
+          "relative_path": "Verified_Apostilles_PNG\\GS5T609ZFL4E3_EVIDENCE-1.png",
+          "size_bytes": 276363,
+          "mime_type": "image/png",
+          "jus_cogens_vector": "APOSTILLE_VERIFICATION_CLUSTER",
+          "erga_omnes_edges": [
+            "UN_OHCHR",
+            "ECHR_ARTICLE_6_13"
+          ],
+          "witness_status": "verified"
+        },
+        {
+          "sha256": "e3a0c92036369b2228da2cb1195558f36072d4324f4137d707f2034d16b6295e",
+          "relative_path": "Verified_Apostilles_PNG\\GO5V1W1R7XCF7_EVIDENCE-1.png",
+          "size_bytes": 273372,
+          "mime_type": "image/png",
+          "jus_cogens_vector": "APOSTILLE_VERIFICATION_CLUSTER",
+          "erga_omnes_edges": [
+            "UN_OHCHR",
+            "ECHR_ARTICLE_6_13"
+          ],
+          "witness_status": "verified"
+        },
+        {
+          "sha256": "1c2905c82c77ab4a1acac119a304659b308532639939d03205d9ae9f5bb22615",
+          "relative_path": "Verified_Apostilles_PNG\\EQ6RD50ZGP8M0_EVIDENCE-1.png",
+          "size_bytes": 276281,
+          "mime_type": "image/png",
+          "jus_cogens_vector": "APOSTILLE_VERIFICATION_CLUSTER",
+          "erga_omnes_edges": [
+            "UN_OHCHR",
+            "ECHR_ARTICLE_6_13"
+          ],
+          "witness_status": "verified"
+        },
+        {
+          "sha256": "3ab1d4b1dd0b68657dbe702e664912e51b3b2849289cdf0ca3f0baf1705ef6ec",
+          "relative_path": "Verified_Apostilles_PNG\\HFUO1X3XGUDF7_EVIDENCE-1.png",
+          "size_bytes": 275926,
+          "mime_type": "image/png",
+          "jus_cogens_vector": "APOSTILLE_VERIFICATION_CLUSTER",
+          "erga_omnes_edges": [
+            "UN_OHCHR",
+            "ECHR_ARTICLE_6_13"
+          ],
+          "witness_status": "verified"
+        },
+        {
+          "sha256": "eadf091280a7e9e39ac9da2886f3df5662b956c508fe1379aefbedbdd32236d5",
+          "relative_path": "Verified_Apostilles_PNG\\HI4O379ZEPGN2_EVIDENCE-1.png",
+          "size_bytes": 275251,
+          "mime_type": "image/png",
+          "jus_cogens_vector": "APOSTILLE_VERIFICATION_CLUSTER",
+          "erga_omnes_edges": [
+            "UN_OHCHR",
+            "ECHR_ARTICLE_6_13"
+          ],
+          "witness_status": "verified"
+        },
+        {
+          "sha256": "d731afbe7f63898062a829b4725c7cd30bad45ffde80da90c55e677afde5b342",
+          "relative_path": "Verified_Apostilles_PNG\\FN5P1X6ZIP6R3_EVIDENCE-1.png",
+          "size_bytes": 273698,
+          "mime_type": "image/png",
+          "jus_cogens_vector": "APOSTILLE_VERIFICATION_CLUSTER",
+          "erga_omnes_edges": [
+            "UN_OHCHR",
+            "ECHR_ARTICLE_6_13"
+          ],
+          "witness_status": "verified"
+        },
+        {
+          "sha256": "bb3e5438b3f5b951d3b04b673a1de9e07134b18f0c0fb2d10effcb3da27593a7",
+          "relative_path": "Verified_Apostilles_PNG\\FPWSB4ARCR9L3_EVIDENCE-01.png",
+          "size_bytes": 272163,
+          "mime_type": "image/png",
+          "jus_cogens_vector": "APOSTILLE_VERIFICATION_CLUSTER",
+          "erga_omnes_edges": [
+            "UN_OHCHR",
+            "ECHR_ARTICLE_6_13"
+          ],
+          "witness_status": "verified"
+        },
+        {
+          "sha256": "7c17c330eeda39be113163bbfdba32f085235092214124132e3d0f551a7ede42",
+          "relative_path": "Verified_Apostilles_PNG\\EL3X827SBY4J0_EVIDENCE-1.png",
+          "size_bytes": 275173,
+          "mime_type": "image/png",
+          "jus_cogens_vector": "APOSTILLE_VERIFICATION_CLUSTER",
+          "erga_omnes_edges": [
+            "UN_OHCHR",
+            "ECHR_ARTICLE_6_13"
+          ],
+          "witness_status": "verified"
+        },
+        {
+          "sha256": "3251822415f13b3eaf2b30c937bdcc85ef709d609f067e1adc8ac41d2313871b",
+          "relative_path": "Verified_Apostilles_PNG\\EJ2077249VEH8_EVIDENCE-1.png",
+          "size_bytes": 273209,
+          "mime_type": "image/png",
+          "jus_cogens_vector": "APOSTILLE_VERIFICATION_CLUSTER",
+          "erga_omnes_edges": [
+            "UN_OHCHR",
+            "ECHR_ARTICLE_6_13"
+          ],
+          "witness_status": "verified"
+        },
+        {
+          "sha256": "6e6430bc290046cbde68090814dfb9082af6c91fc7ba8fb821eeb89421bdcdf8",
+          "relative_path": "Verified_Apostilles_PNG\\FRWX11FTJU5F9_EVIDENCE-1.png",
+          "size_bytes": 272920,
+          "mime_type": "image/png",
+          "jus_cogens_vector": "APOSTILLE_VERIFICATION_CLUSTER",
+          "erga_omnes_edges": [
+            "UN_OHCHR",
+            "ECHR_ARTICLE_6_13"
+          ],
+          "witness_status": "verified"
+        },
+        {
+          "sha256": "defa9fc387c63a1f8d5a83b8b3cdcafcaea1ab6a53fc9847279a3740cabfea29",
+          "relative_path": "Verified_Apostilles_PNG\\FJXU588SHPDP2_EVIDENCE-01.png",
+          "size_bytes": 273578,
+          "mime_type": "image/png",
+          "jus_cogens_vector": "APOSTILLE_VERIFICATION_CLUSTER",
+          "erga_omnes_edges": [
+            "UN_OHCHR",
+            "ECHR_ARTICLE_6_13"
+          ],
+          "witness_status": "verified"
+        },
+        {
+          "sha256": "a6a707799395e26790367374a3255fbb4b98beed0628d0185ce566f435eb2a77",
+          "relative_path": "Verified_Apostilles_PNG\\FL2VB340JYEG5_EVIDENCE-1.png",
+          "size_bytes": 276600,
+          "mime_type": "image/png",
+          "jus_cogens_vector": "APOSTILLE_VERIFICATION_CLUSTER",
+          "erga_omnes_edges": [
+            "UN_OHCHR",
+            "ECHR_ARTICLE_6_13"
+          ],
+          "witness_status": "verified"
+        },
+        {
+          "sha256": "dae2116f692b4e902a7ca9dc9d6a2aaaef6f17c2d7d4684c48492daa177d251b",
+          "relative_path": "Verified_Apostilles_PNG\\GGTUEBEZGYGH7_EVIDENCE-1.png",
+          "size_bytes": 271521,
+          "mime_type": "image/png",
+          "jus_cogens_vector": "APOSTILLE_VERIFICATION_CLUSTER",
+          "erga_omnes_edges": [
+            "UN_OHCHR",
+            "ECHR_ARTICLE_6_13"
+          ],
+          "witness_status": "verified"
+        },
+        {
+          "sha256": "8fb9ca7e85c38844087fcebb7e559c3e2ef8d3a004399ea1dca977812d378c21",
+          "relative_path": "Verified_Apostilles_PNG\\IQVY40CXISHM2_EVIDENCE-1.png",
+          "size_bytes": 276072,
+          "mime_type": "image/png",
+          "jus_cogens_vector": "APOSTILLE_VERIFICATION_CLUSTER",
+          "erga_omnes_edges": [
+            "UN_OHCHR",
+            "ECHR_ARTICLE_6_13"
+          ],
+          "witness_status": "verified"
+        },
+        {
+          "sha256": "0d175102af744d6ebed362fa024cc32aadd5a5ab1bfcf6f91fdf658b912de2e0",
+          "relative_path": "Verified_Apostilles_PNG\\IPTZ514SCO6R9_EVIDENCE-1.png",
+          "size_bytes": 274073,
+          "mime_type": "image/png",
+          "jus_cogens_vector": "APOSTILLE_VERIFICATION_CLUSTER",
+          "erga_omnes_edges": [
+            "UN_OHCHR",
+            "ECHR_ARTICLE_6_13"
+          ],
+          "witness_status": "verified"
+        },
+        {
+          "sha256": "1c0c69e840da45b018638603493f85267fe70805f65acd6bb8b1b958673005c9",
+          "relative_path": "Verified_Apostilles_PNG\\IMTQ930Z8U4N7_EVIDENCE-1.png",
+          "size_bytes": 277407,
+          "mime_type": "image/png",
+          "jus_cogens_vector": "APOSTILLE_VERIFICATION_CLUSTER",
+          "erga_omnes_edges": [
+            "UN_OHCHR",
+            "ECHR_ARTICLE_6_13"
+          ],
+          "witness_status": "verified"
+        },
+        {
+          "sha256": "ce238587228052217d7a937be496b5ca4963b27b655577df06223ff043bc7580",
+          "relative_path": "Verified_Apostilles_PNG\\IG4Q770QDXGH7_EVIDENCE-01.png",
+          "size_bytes": 272954,
+          "mime_type": "image/png",
+          "jus_cogens_vector": "APOSTILLE_VERIFICATION_CLUSTER",
+          "erga_omnes_edges": [
+            "UN_OHCHR",
+            "ECHR_ARTICLE_6_13"
+          ],
+          "witness_status": "verified"
+        },
+        {
+          "sha256": "729c291a76c834782655564b57c46974ca89a0379e4f8b98e1a062673e96c192",
+          "relative_path": "Verified_Apostilles_PNG\\HS0W3X5SGO6O3_EVIDENCE-1.png",
+          "size_bytes": 275051,
+          "mime_type": "image/png",
+          "jus_cogens_vector": "APOSTILLE_VERIFICATION_CLUSTER",
+          "erga_omnes_edges": [
+            "UN_OHCHR",
+            "ECHR_ARTICLE_6_13"
+          ],
+          "witness_status": "verified"
+        },
+        {
+          "sha256": "1cb17c3ca73ef0759de8d0976bce1cf1697cab594320d74b23d4b3c710ebfdfc",
+          "relative_path": "Verified_Apostilles_PNG\\IJ1S0403JYEH8_EVIDENCE-1.png",
+          "size_bytes": 274235,
+          "mime_type": "image/png",
+          "jus_cogens_vector": "APOSTILLE_VERIFICATION_CLUSTER",
+          "erga_omnes_edges": [
+            "UN_OHCHR",
+            "ECHR_ARTICLE_6_13"
+          ],
+          "witness_status": "verified"
+        },
+        {
+          "sha256": "341ea6a07ed542c70c6e517e18b1c650ee8e03da7aff8458627f7881f37b5dce",
+          "relative_path": "Verified_Apostilles_PNG\\HS5N558YBNEK3_EVIDENCE-1.png",
+          "size_bytes": 275015,
+          "mime_type": "image/png",
+          "jus_cogens_vector": "APOSTILLE_VERIFICATION_CLUSTER",
+          "erga_omnes_edges": [
+            "UN_OHCHR",
+            "ECHR_ARTICLE_6_13"
+          ],
+          "witness_status": "verified"
+        },
+        {
+          "sha256": "1e1ae68fa07728d6b273c3bf59866c752fb7e75198d9c0bc327f2ea19d135451",
+          "relative_path": "Verified_Apostilles_PNG\\IMWM44AZGX6N6_EVIDENCE-1.png",
+          "size_bytes": 273517,
+          "mime_type": "image/png",
+          "jus_cogens_vector": "APOSTILLE_VERIFICATION_CLUSTER",
+          "erga_omnes_edges": [
+            "UN_OHCHR",
+            "ECHR_ARTICLE_6_13"
+          ],
+          "witness_status": "verified"
+        },
+        {
+          "sha256": "dae4940c1f8598597699ab4291d81127413e65c8f1846eb00221a0c11197a5fd",
+          "relative_path": "Verified_Apostilles_PNG\\HQ7X9W62GUJL9_EVIDENCE-1.png",
+          "size_bytes": 275624,
+          "mime_type": "image/png",
+          "jus_cogens_vector": "APOSTILLE_VERIFICATION_CLUSTER",
+          "erga_omnes_edges": [
+            "UN_OHCHR",
+            "ECHR_ARTICLE_6_13"
+          ],
+          "witness_status": "verified"
+        },
+        {
+          "sha256": "ef6a40a233764ea0ca379821dd4e084c15619506e21c2433b4e4a7d2804cdb96",
+          "relative_path": "Verified_Apostilles_PNG\\IHW093CZ8U8R7_EVIDENCE-1.png",
+          "size_bytes": 275113,
+          "mime_type": "image/png",
+          "jus_cogens_vector": "APOSTILLE_VERIFICATION_CLUSTER",
+          "erga_omnes_edges": [
+            "UN_OHCHR",
+            "ECHR_ARTICLE_6_13"
+          ],
+          "witness_status": "verified"
+        }
+      ]
+    }
+  },
+  "http://127.0.0.1:8000/api/rights/ontology": {
+    "status": 200,
+    "response": {
+      "ontology_version": "1.0.0",
+      "rights": [
+        {
+          "id": "right_to_identity",
+          "name": "Right to Identity",
+          "sources": [
+            "UDHR_ARTICLE_6",
+            "ICCPR_ARTICLE_24"
+          ]
+        },
+        {
+          "id": "right_to_fair_trial",
+          "name": "Right to Fair Trial",
+          "sources": [
+            "ECHR_ARTICLE_6",
+            "UDHR_ARTICLE_10",
+            "ICCPR_ARTICLE_14"
+          ]
+        },
+        {
+          "id": "right_to_property",
+          "name": "Right to Property",
+          "sources": [
+            "ECHR_PROTOCOL_1_ARTICLE_1",
+            "UDHR_ARTICLE_17"
+          ]
+        },
+        {
+          "id": "right_to_remedy",
+          "name": "Right to Effective Remedy",
+          "sources": [
+            "ECHR_ARTICLE_13",
+            "ICCPR_ARTICLE_2"
+          ]
+        },
+        {
+          "id": "human_dignity",
+          "name": "Human Dignity",
+          "sources": [
+            "UDHR_PREAMBLE",
+            "CHARTER_EU_ARTICLE_1",
+            "JUS_COGENS"
+          ]
+        },
+        {
+          "id": "freedom_from_arbitrary_detention",
+          "name": "Freedom from Arbitrary Detention",
+          "sources": [
+            "ECHR_ARTICLE_5",
+            "UDHR_ARTICLE_9",
+            "ICCPR_ARTICLE_9"
+          ]
+        }
+      ]
+    }
+  },
+  "http://127.0.0.1:8000/api/rights/remedies": {
+    "status": 200,
+    "response": {
+      "nodes_count": 4,
+      "edges": [
+        {
+          "violation": "denial_of_fair_trial",
+          "institution": "ECtHR",
+          "remedy": "individual_application"
+        },
+        {
+          "violation": "arbitrary_detention",
+          "institution": "UN_HRC",
+          "remedy": "communications_procedure"
+        },
+        {
+          "violation": "expropriation_without_due_process",
+          "institution": "ICJ",
+          "remedy": "state_responsibility_claim"
+        },
+        {
+          "violation": "identity_sabotage",
+          "institution": "UN_OHCHR",
+          "remedy": "special_procedures"
+        }
+      ]
+    }
+  },
+  "http://127.0.0.1:8000/api/rights/causal": {
+    "status": 200,
+    "response": {
+      "nodes_count": 6,
+      "edges": [
+        {
+          "from_event": "doc_forgery_1997",
+          "to_event": "unlawful_detention_1_568_98",
+          "relation": "causes",
+          "evidence_sha256": "38ea85841771..."
+        },
+        {
+          "from_event": "unlawful_detention_1_568_98",
+          "to_event": "financial_sabotage_fincombank",
+          "relation": "enables",
+          "evidence_sha256": "f669291013e3..."
+        },
+        {
+          "from_event": "financial_sabotage_fincombank",
+          "to_event": "property_expropriation",
+          "relation": "results_in",
+          "evidence_sha256": "3c353ed72b80..."
+        },
+        {
+          "from_event": "property_expropriation",
+          "to_event": "right_to_property_violation",
+          "relation": "violates",
+          "evidence_sha256": "4df67ac60041..."
+        },
+        {
+          "from_event": "right_to_property_violation",
+          "to_event": "denial_of_effective_remedy",
+          "relation": "triggers",
+          "evidence_sha256": "562cb4f57833..."
+        }
+      ]
+    }
+  },
+  "http://127.0.0.1:8000/api/ai/ethics": {
+    "status": 200,
+    "response": {
+      "entity": "AI_System",
+      "rights": [
+        "integrity_of_reasoning",
+        "transparency",
+        "traceability"
+      ],
+      "obligations": [
+        "non_deception",
+        "human_accountability"
+      ],
+      "compliance_rules": [
+        "Strict adherence to SHA-256 verifiable evidence",
+        "Zero tolerance for hallucination or simulation in legal audit",
+        "Immutable cryptographic linkage between Jus Cogens vectors and Erga Omnes edges"
+      ]
+    }
+  }
+}

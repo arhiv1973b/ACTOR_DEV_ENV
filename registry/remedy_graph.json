@@ -1,0 +1,25 @@
+{
+  "nodes_count": 4,
+  "edges": [
+    {
+      "violation": "denial_of_fair_trial",
+      "institution": "ECtHR",
+      "remedy": "individual_application"
+    },
+    {
+      "violation": "arbitrary_detention",
+      "institution": "UN_HRC",
+      "remedy": "communications_procedure"
+    },
+    {
+      "violation": "expropriation_without_due_process",
+      "institution": "ICJ",
+      "remedy": "state_responsibility_claim"
+    },
+    {
+      "violation": "identity_sabotage",
+      "institution": "UN_OHCHR",
+      "remedy": "special_procedures"
+    }
+  ]
+}

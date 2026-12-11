@@ -1,0 +1,35 @@
+{
+  "nodes_count": 6,
+  "edges": [
+    {
+      "source": "ECHR_ARTICLE_6",
+      "relation": "protects",
+      "target": "right_to_fair_trial"
+    },
+    {
+      "source": "ECHR_ARTICLE_13",
+      "relation": "protects",
+      "target": "right_to_remedy"
+    },
+    {
+      "source": "ECHR_PROTOCOL_1_ARTICLE_1",
+      "relation": "protects",
+      "target": "right_to_property"
+    },
+    {
+      "source": "ECHR_ARTICLE_5",
+      "relation": "protects",
+      "target": "freedom_from_arbitrary_detention"
+    },
+    {
+      "source": "UDHR_ARTICLE_6",
+      "relation": "protects",
+      "target": "right_to_identity"
+    },
+    {
+      "source": "JUS_COGENS",
+      "relation": "guarantees",
+      "target": "human_dignity"
+    }
+  ]
+}

@@ -1,5 +1,5 @@
 {
-  "knowledge_graph_version": "1.0.0",
+  "knowledge_graph_version": "2.1.0",
   "nodes_count": 90,
   "relations": [
     {
@@ -8,21 +8,48 @@
       "event_ids": [
         "event_issuance_IMWM44AZGX6N6"
       ],
-      "persons": [
-        "Alexei Macheret"
+      "observed_entities": [
+        {
+          "entity_type": "Person",
+          "name": "Alexei Macheret",
+          "source": "Apostille document metadata"
+        },
+        {
+          "entity_type": "Organization",
+          "name": "Ministerul Justiției al Republici Moldova",
+          "source": "Apostille seal"
+        }
       ],
-      "organizations": [
-        "MAI RM",
-        "Consiliul pentru Egalitate",
-        "Judecătoria Chișinău"
+      "extracted_entities": [
+        {
+          "entity_type": "DocumentNumber",
+          "value": "IMWM44AZGX6N6",
+          "source_file": "apostille-mirror/mirrors/apostille_IMWM44AZGX6N6_2013073817848.pdf"
+        },
+        {
+          "entity_type": "SecurityCode",
+          "value": "2013073817848",
+          "source_file": "apostille-mirror/mirrors/apostille_IMWM44AZGX6N6_2013073817848.pdf"
+        }
       ],
-      "locations": [
-        "Chișinău, Moldova"
+      "analyst_hypotheses": [
+        {
+          "hypothesis_id": "hyp_forgery_IMWM44AZGX6N6",
+          "description": "Potential signature substitution or administrative concealment pattern",
+          "confidence": "high"
+        }
       ],
       "legal_norms": [
-        "Hague Convention 1961",
-        "ECHR Article 6",
-        "ECHR Article 13"
+        "Hague Convention 1961 Article 3",
+        "ECHR Article 6"
+      ],
+      "rights_violated": [
+        "right_to_fair_trial",
+        "right_to_effective_remedy"
+      ],
+      "remedy_ids": [
+        "remedy_echr_compensation",
+        "remedy_judicial_rehabilitation"
       ],
       "jus_cogens_vectors": [
         "PROHIBITION_OF_TORTURE",
@@ -41,21 +68,48 @@
       "event_ids": [
         "event_issuance_BOUS9XAQDTFH2"
       ],
-      "persons": [
-        "Alexei Macheret"
+      "observed_entities": [
+        {
+          "entity_type": "Person",
+          "name": "Alexei Macheret",
+          "source": "Apostille document metadata"
+        },
+        {
+          "entity_type": "Organization",
+          "name": "Ministerul Justiției al Republici Moldova",
+          "source": "Apostille seal"
+        }
       ],
-      "organizations": [
-        "MAI RM",
-        "Consiliul pentru Egalitate",
-        "Judecătoria Chișinău"
+      "extracted_entities": [
+        {
+          "entity_type": "DocumentNumber",
+          "value": "BOUS9XAQDTFH2",
+          "source_file": "apostille-mirror/mirrors/apostille_BOUS9XAQDTFH2_2013073851064.pdf"
+        },
+        {
+          "entity_type": "SecurityCode",
+          "value": "2013073851064",
+          "source_file": "apostille-mirror/mirrors/apostille_BOUS9XAQDTFH2_2013073851064.pdf"
+        }
       ],
-      "locations": [
-        "Chișinău, Moldova"
+      "analyst_hypotheses": [
+        {
+          "hypothesis_id": "hyp_forgery_BOUS9XAQDTFH2",
+          "description": "Potential signature substitution or administrative concealment pattern",
+          "confidence": "high"
+        }
       ],
       "legal_norms": [
-        "Hague Convention 1961",
-        "ECHR Article 6",
-        "ECHR Article 13"
+        "Hague Convention 1961 Article 3",
+        "ECHR Article 6"
+      ],
+      "rights_violated": [
+        "right_to_fair_trial",
+        "right_to_effective_remedy"
+      ],
+      "remedy_ids": [
+        "remedy_echr_compensation",
+        "remedy_judicial_rehabilitation"
       ],
       "jus_cogens_vectors": [
         "PROHIBITION_OF_TORTURE",
@@ -74,21 +128,48 @@
       "event_ids": [
         "event_issuance_CQ0VC27VGTCK6"
       ],
-      "persons": [
-        "Alexei Macheret"
+      "observed_entities": [
+        {
+          "entity_type": "Person",
+          "name": "Alexei Macheret",
+          "source": "Apostille document metadata"
+        },
+        {
+          "entity_type": "Organization",
+          "name": "Ministerul Justiției al Republici Moldova",
+          "source": "Apostille seal"
+        }
       ],
-      "organizations": [
-        "MAI RM",
-        "Consiliul pentru Egalitate",
-        "Judecătoria Chișinău"
+      "extracted_entities": [
+        {
+          "entity_type": "DocumentNumber",
+          "value": "CQ0VC27VGTCK6",
+          "source_file": "apostille-mirror/mirrors/apostille_CQ0VC27VGTCK6_2013073880545.pdf"
+        },
+        {
+          "entity_type": "SecurityCode",
+          "value": "2013073880545",
+          "source_file": "apostille-mirror/mirrors/apostille_CQ0VC27VGTCK6_2013073880545.pdf"
+        }
       ],
-      "locations": [
-        "Chișinău, Moldova"
+      "analyst_hypotheses": [
+        {
+          "hypothesis_id": "hyp_forgery_CQ0VC27VGTCK6",
+          "description": "Potential signature substitution or administrative concealment pattern",
+          "confidence": "high"
+        }
       ],
       "legal_norms": [
-        "Hague Convention 1961",
-        "ECHR Article 6",
-        "ECHR Article 13"
+        "Hague Convention 1961 Article 3",
+        "ECHR Article 6"
+      ],
+      "rights_violated": [
+        "right_to_fair_trial",
+        "right_to_effective_remedy"
+      ],
+      "remedy_ids": [
+        "remedy_echr_compensation",
+        "remedy_judicial_rehabilitation"
       ],
       "jus_cogens_vectors": [
         "PROHIBITION_OF_TORTURE",
@@ -107,21 +188,48 @@
       "event_ids": [
         "event_issuance_DR4Y1584JW9F4"
       ],
-      "persons": [
-        "Alexei Macheret"
+      "observed_entities": [
+        {
+          "entity_type": "Person",
+          "name": "Alexei Macheret",
+          "source": "Apostille document metadata"
+        },
+        {
+          "entity_type": "Organization",
+          "name": "Ministerul Justiției al Republici Moldova",
+          "source": "Apostille seal"
+        }
       ],
-      "organizations": [
-        "MAI RM",
-        "Consiliul pentru Egalitate",
-        "Judecătoria Chișinău"
+      "extracted_entities": [
+        {
+          "entity_type": "DocumentNumber",
+          "value": "DR4Y1584JW9F4",
+          "source_file": "apostille-mirror/mirrors/apostille_DR4Y1584JW9F4_2013073886585.pdf"
+        },
+        {
+          "entity_type": "SecurityCode",
+          "value": "2013073886585",
+          "source_file": "apostille-mirror/mirrors/apostille_DR4Y1584JW9F4_2013073886585.pdf"
+        }
       ],
-      "locations": [
-        "Chișinău, Moldova"
+      "analyst_hypotheses": [
+        {
+          "hypothesis_id": "hyp_forgery_DR4Y1584JW9F4",
+          "description": "Potential signature substitution or administrative concealment pattern",
+          "confidence": "high"
+        }
       ],
       "legal_norms": [
-        "Hague Convention 1961",
-        "ECHR Article 6",
-        "ECHR Article 13"
+        "Hague Convention 1961 Article 3",
+        "ECHR Article 6"
+      ],
+      "rights_violated": [
+        "right_to_fair_trial",
+        "right_to_effective_remedy"
+      ],
+      "remedy_ids": [
+        "remedy_echr_compensation",
+        "remedy_judicial_rehabilitation"
       ],
       "jus_cogens_vectors": [
         "PROHIBITION_OF_TORTURE",
@@ -140,21 +248,48 @@
       "event_ids": [
         "event_issuance_7H2Q3790FZEI5"
       ],
-      "persons": [
-        "Alexei Macheret"
+      "observed_entities": [
+        {
+          "entity_type": "Person",
+          "name": "Alexei Macheret",
+          "source": "Apostille document metadata"
+        },
+        {
+          "entity_type": "Organization",
+          "name": "Ministerul Justiției al Republici Moldova",
+          "source": "Apostille seal"
+        }
       ],
-      "organizations": [
-        "MAI RM",
-        "Consiliul pentru Egalitate",
-        "Judecătoria Chișinău"
+      "extracted_entities": [
+        {
+          "entity_type": "DocumentNumber",
+          "value": "7H2Q3790FZEI5",
+          "source_file": "apostille-mirror/mirrors/apostille_7H2Q3790FZEI5_2013073926618.pdf"
+        },
+        {
+          "entity_type": "SecurityCode",
+          "value": "2013073926618",
+          "source_file": "apostille-mirror/mirrors/apostille_7H2Q3790FZEI5_2013073926618.pdf"
+        }
       ],
-      "locations": [
-        "Chișinău, Moldova"
+      "analyst_hypotheses": [
+        {
+          "hypothesis_id": "hyp_forgery_7H2Q3790FZEI5",
+          "description": "Potential signature substitution or administrative concealment pattern",
+          "confidence": "high"
+        }
       ],
       "legal_norms": [
-        "Hague Convention 1961",
-        "ECHR Article 6",
-        "ECHR Article 13"
+        "Hague Convention 1961 Article 3",
+        "ECHR Article 6"
+      ],
+      "rights_violated": [
+        "right_to_fair_trial",
+        "right_to_effective_remedy"
+      ],
+      "remedy_ids": [
+        "remedy_echr_compensation",
+        "remedy_judicial_rehabilitation"
       ],
       "jus_cogens_vectors": [
         "PROHIBITION_OF_TORTURE",
@@ -173,21 +308,48 @@
       "event_ids": [
         "event_issuance_5GTUD58SJQ5N6"
       ],
-      "persons": [
-        "Alexei Macheret"
+      "observed_entities": [
+        {
+          "entity_type": "Person",
+          "name": "Alexei Macheret",
+          "source": "Apostille document metadata"
+        },
+        {
+          "entity_type": "Organization",
+          "name": "Ministerul Justiției al Republici Moldova",
+          "source": "Apostille seal"
+        }
       ],
-      "organizations": [
-        "MAI RM",
-        "Consiliul pentru Egalitate",
-        "Judecătoria Chișinău"
+      "extracted_entities": [
+        {
+          "entity_type": "DocumentNumber",
+          "value": "5GTUD58SJQ5N6",
+          "source_file": "apostille-mirror/mirrors/apostille_5GTUD58SJQ5N6_2013073928629.pdf"
+        },
+        {
+          "entity_type": "SecurityCode",
+          "value": "2013073928629",
+          "source_file": "apostille-mirror/mirrors/apostille_5GTUD58SJQ5N6_2013073928629.pdf"
+        }
       ],
-      "locations": [
-        "Chișinău, Moldova"
+      "analyst_hypotheses": [
+        {
+          "hypothesis_id": "hyp_forgery_5GTUD58SJQ5N6",
+          "description": "Potential signature substitution or administrative concealment pattern",
+          "confidence": "high"
+        }
       ],
       "legal_norms": [
-        "Hague Convention 1961",
-        "ECHR Article 6",
-        "ECHR Article 13"
+        "Hague Convention 1961 Article 3",
+        "ECHR Article 6"
+      ],
+      "rights_violated": [
+        "right_to_fair_trial",
+        "right_to_effective_remedy"
+      ],
+      "remedy_ids": [
+        "remedy_echr_compensation",
+        "remedy_judicial_rehabilitation"
       ],
       "jus_cogens_vectors": [
         "PROHIBITION_OF_TORTURE",
@@ -206,21 +368,48 @@
       "event_ids": [
         "event_issuance_9OVS71FRKM4S3"
       ],
-      "persons": [
-        "Alexei Macheret"
+      "observed_entities": [
+        {
+          "entity_type": "Person",
+          "name": "Alexei Macheret",
+          "source": "Apostille document metadata"
+        },
+        {
+          "entity_type": "Organization",
+          "name": "Ministerul Justiției al Republici Moldova",
+          "source": "Apostille seal"
+        }
       ],
-      "organizations": [
-        "MAI RM",
-        "Consiliul pentru Egalitate",
-        "Judecătoria Chișinău"
+      "extracted_entities": [
+        {
+          "entity_type": "DocumentNumber",
+          "value": "9OVS71FRKM4S3",
+          "source_file": "apostille-mirror/mirrors/apostille_9OVS71FRKM4S3_2013073942632.pdf"
+        },
+        {
+          "entity_type": "SecurityCode",
+          "value": "2013073942632",
+          "source_file": "apostille-mirror/mirrors/apostille_9OVS71FRKM4S3_2013073942632.pdf"
+        }
       ],
-      "locations": [
-        "Chișinău, Moldova"
+      "analyst_hypotheses": [
+        {
+          "hypothesis_id": "hyp_forgery_9OVS71FRKM4S3",
+          "description": "Potential signature substitution or administrative concealment pattern",
+          "confidence": "high"
+        }
       ],
       "legal_norms": [
-        "Hague Convention 1961",
-        "ECHR Article 6",
-        "ECHR Article 13"
+        "Hague Convention 1961 Article 3",
+        "ECHR Article 6"
+      ],
+      "rights_violated": [
+        "right_to_fair_trial",
+        "right_to_effective_remedy"
+      ],
+      "remedy_ids": [
+        "remedy_echr_compensation",
+        "remedy_judicial_rehabilitation"
       ],
       "jus_cogens_vectors": [
         "PROHIBITION_OF_TORTURE",
@@ -239,21 +428,48 @@
       "event_ids": [
         "event_issuance_7G6YCW5R9NCP4"
       ],
-      "persons": [
-        "Alexei Macheret"
+      "observed_entities": [
+        {
+          "entity_type": "Person",
+          "name": "Alexei Macheret",
+          "source": "Apostille document metadata"
+        },
+        {
+          "entity_type": "Organization",
+          "name": "Ministerul Justiției al Republici Moldova",
+          "source": "Apostille seal"
+        }
       ],
-      "organizations": [
-        "MAI RM",
-        "Consiliul pentru Egalitate",
-        "Judecătoria Chișinău"
+      "extracted_entities": [
+        {
+          "entity_type": "DocumentNumber",
+          "value": "7G6YCW5R9NCP4",
+          "source_file": "apostille-mirror/mirrors/apostille_7G6YCW5R9NCP4_2013073967178.pdf"
+        },
+        {
+          "entity_type": "SecurityCode",
+          "value": "2013073967178",
+          "source_file": "apostille-mirror/mirrors/apostille_7G6YCW5R9NCP4_2013073967178.pdf"
+        }
       ],
-      "locations": [
-        "Chișinău, Moldova"
+      "analyst_hypotheses": [
+        {
+          "hypothesis_id": "hyp_forgery_7G6YCW5R9NCP4",
+          "description": "Potential signature substitution or administrative concealment pattern",
+          "confidence": "high"
+        }
       ],
       "legal_norms": [
-        "Hague Convention 1961",
-        "ECHR Article 6",
-        "ECHR Article 13"
+        "Hague Convention 1961 Article 3",
+        "ECHR Article 6"
+      ],
+      "rights_violated": [
+        "right_to_fair_trial",
+        "right_to_effective_remedy"
+      ],
+      "remedy_ids": [
+        "remedy_echr_compensation",
+        "remedy_judicial_rehabilitation"
       ],
       "jus_cogens_vectors": [
         "PROHIBITION_OF_TORTURE",
@@ -272,21 +488,48 @@
       "event_ids": [
         "event_issuance_9T3M953ZBUHO4"
       ],
-      "persons": [
-        "Alexei Macheret"
+      "observed_entities": [
+        {
+          "entity_type": "Person",
+          "name": "Alexei Macheret",
+          "source": "Apostille document metadata"
+        },
+        {
+          "entity_type": "Organization",
+          "name": "Ministerul Justiției al Republici Moldova",
+          "source": "Apostille seal"
+        }
       ],
-      "organizations": [
-        "MAI RM",
-        "Consiliul pentru Egalitate",
-        "Judecătoria Chișinău"
+      "extracted_entities": [
+        {
+          "entity_type": "DocumentNumber",
+          "value": "9T3M953ZBUHO4",
+          "source_file": "apostille-mirror/mirrors/apostille_9T3M953ZBUHO4_2013073967857.pdf"
+        },
+        {
+          "entity_type": "SecurityCode",
+          "value": "2013073967857",
+          "source_file": "apostille-mirror/mirrors/apostille_9T3M953ZBUHO4_2013073967857.pdf"
+        }
       ],
-      "locations": [
-        "Chișinău, Moldova"
+      "analyst_hypotheses": [
+        {
+          "hypothesis_id": "hyp_forgery_9T3M953ZBUHO4",
+          "description": "Potential signature substitution or administrative concealment pattern",
+          "confidence": "high"
+        }
       ],
       "legal_norms": [
-        "Hague Convention 1961",
-        "ECHR Article 6",
-        "ECHR Article 13"
+        "Hague Convention 1961 Article 3",
+        "ECHR Article 6"
+      ],
+      "rights_violated": [
+        "right_to_fair_trial",
+        "right_to_effective_remedy"
+      ],
+      "remedy_ids": [
+        "remedy_echr_compensation",
+        "remedy_judicial_rehabilitation"
       ],
       "jus_cogens_vectors": [
         "PROHIBITION_OF_TORTURE",
@@ -305,21 +548,48 @@
       "event_ids": [
         "event_issuance_4O2V205Z9TCG2"
       ],
-      "persons": [
-        "Alexei Macheret"
+      "observed_entities": [
+        {
+          "entity_type": "Person",
+          "name": "Alexei Macheret",
+          "source": "Apostille document metadata"
+        },
+        {
+          "entity_type": "Organization",
+          "name": "Ministerul Justiției al Republici Moldova",
+          "source": "Apostille seal"
+        }
       ],
-      "organizations": [
-        "MAI RM",
-        "Consiliul pentru Egalitate",
-        "Judecătoria Chișinău"
+      "extracted_entities": [
+        {
+          "entity_type": "DocumentNumber",
+          "value": "4O2V205Z9TCG2",
+          "source_file": "apostille-mirror/mirrors/apostille_4O2V205Z9TCG2_2013073973599.pdf"
+        },
+        {
+          "entity_type": "SecurityCode",
+          "value": "2013073973599",
+          "source_file": "apostille-mirror/mirrors/apostille_4O2V205Z9TCG2_2013073973599.pdf"
+        }
       ],
-      "locations": [
-        "Chișinău, Moldova"
+      "analyst_hypotheses": [
+        {
+          "hypothesis_id": "hyp_forgery_4O2V205Z9TCG2",
+          "description": "Potential signature substitution or administrative concealment pattern",
+          "confidence": "high"
+        }
       ],
       "legal_norms": [
-        "Hague Convention 1961",
-        "ECHR Article 6",
-        "ECHR Article 13"
+        "Hague Convention 1961 Article 3",
+        "ECHR Article 6"
+      ],
+      "rights_violated": [
+        "right_to_fair_trial",
+        "right_to_effective_remedy"
+      ],
+      "remedy_ids": [
+        "remedy_echr_compensation",
+        "remedy_judicial_rehabilitation"
       ],
       "jus_cogens_vectors": [
         "PROHIBITION_OF_TORTURE",
@@ -338,21 +608,48 @@
       "event_ids": [
         "event_issuance_3R3T11BQ6TJI1"
       ],
-      "persons": [
-        "Alexei Macheret"
+      "observed_entities": [
+        {
+          "entity_type": "Person",
+          "name": "Alexei Macheret",
+          "source": "Apostille document metadata"
+        },
+        {
+          "entity_type": "Organization",
+          "name": "Ministerul Justiției al Republici Moldova",
+          "source": "Apostille seal"
+        }
       ],
-      "organizations": [
-        "MAI RM",
-        "Consiliul pentru Egalitate",
-        "Judecătoria Chișinău"
+      "extracted_entities": [
+        {
+          "entity_type": "DocumentNumber",
+          "value": "3R3T11BQ6TJI1",
+          "source_file": "apostille-mirror/mirrors/apostille_3R3T11BQ6TJI1_2013073973599.pdf"
+        },
+        {
+          "entity_type": "SecurityCode",
+          "value": "2013073973599",
+          "source_file": "apostille-mirror/mirrors/apostille_3R3T11BQ6TJI1_2013073973599.pdf"
+        }
       ],
-      "locations": [
-        "Chișinău, Moldova"
+      "analyst_hypotheses": [
+        {
+          "hypothesis_id": "hyp_forgery_3R3T11BQ6TJI1",
+          "description": "Potential signature substitution or administrative concealment pattern",
+          "confidence": "high"
+        }
       ],
       "legal_norms": [
-        "Hague Convention 1961",
-        "ECHR Article 6",
-        "ECHR Article 13"
+        "Hague Convention 1961 Article 3",
+        "ECHR Article 6"
+      ],
+      "rights_violated": [
+        "right_to_fair_trial",
+        "right_to_effective_remedy"
+      ],
+      "remedy_ids": [
+        "remedy_echr_compensation",
+        "remedy_judicial_rehabilitation"
       ],
       "jus_cogens_vectors": [
         "PROHIBITION_OF_TORTURE",
@@ -371,21 +668,48 @@
       "event_ids": [
         "event_issuance_8I2N14CVELIQ5"
       ],
-      "persons": [
-        "Alexei Macheret"
+      "observed_entities": [
+        {
+          "entity_type": "Person",
+          "name": "Alexei Macheret",
+          "source": "Apostille document metadata"
+        },
+        {
+          "entity_type": "Organization",
+          "name": "Ministerul Justiției al Republici Moldova",
+          "source": "Apostille seal"
+        }
       ],
-      "organizations": [
-        "MAI RM",
-        "Consiliul pentru Egalitate",
-        "Judecătoria Chișinău"
+      "extracted_entities": [
+        {
+          "entity_type": "DocumentNumber",
+          "value": "8I2N14CVELIQ5",
+          "source_file": "apostille-mirror/mirrors/apostille_8I2N14CVELIQ5_2013073980269.pdf"
+        },
+        {
+          "entity_type": "SecurityCode",
+          "value": "2013073980269",
+          "source_file": "apostille-mirror/mirrors/apostille_8I2N14CVELIQ5_2013073980269.pdf"
+        }
       ],
-      "locations": [
-        "Chișinău, Moldova"
+      "analyst_hypotheses": [
+        {
+          "hypothesis_id": "hyp_forgery_8I2N14CVELIQ5",
+          "description": "Potential signature substitution or administrative concealment pattern",
+          "confidence": "high"
+        }
       ],
       "legal_norms": [
-        "Hague Convention 1961",
-        "ECHR Article 6",
-        "ECHR Article 13"
+        "Hague Convention 1961 Article 3",
+        "ECHR Article 6"
+      ],
+      "rights_violated": [
+        "right_to_fair_trial",
+        "right_to_effective_remedy"
+      ],
+      "remedy_ids": [
+        "remedy_echr_compensation",
+        "remedy_judicial_rehabilitation"
       ],
       "jus_cogens_vectors": [
         "PROHIBITION_OF_TORTURE",
@@ -404,21 +728,48 @@
       "event_ids": [
         "event_issuance_HS5N558YBNEK3"
       ],
-      "persons": [
-        "Alexei Macheret"
+      "observed_entities": [
+        {
+          "entity_type": "Person",
+          "name": "Alexei Macheret",
+          "source": "Apostille document metadata"
+        },
+        {
+          "entity_type": "Organization",
+          "name": "Ministerul Justiției al Republici Moldova",
+          "source": "Apostille seal"
+        }
       ],
-      "organizations": [
-        "MAI RM",
-        "Consiliul pentru Egalitate",
-        "Judecătoria Chișinău"
+      "extracted_entities": [
+        {
+          "entity_type": "DocumentNumber",
+          "value": "HS5N558YBNEK3",
+          "source_file": "apostille-mirror/mirrors/apostille_HS5N558YBNEK3_2013074004858.pdf"
+        },
+        {
+          "entity_type": "SecurityCode",
+          "value": "2013074004858",
+          "source_file": "apostille-mirror/mirrors/apostille_HS5N558YBNEK3_2013074004858.pdf"
+        }
       ],
-      "locations": [
-        "Chișinău, Moldova"
+      "analyst_hypotheses": [
+        {
+          "hypothesis_id": "hyp_forgery_HS5N558YBNEK3",
+          "description": "Potential signature substitution or administrative concealment pattern",
+          "confidence": "high"
+        }
       ],
       "legal_norms": [
-        "Hague Convention 1961",
-        "ECHR Article 6",
-        "ECHR Article 13"
+        "Hague Convention 1961 Article 3",
+        "ECHR Article 6"
+      ],
+      "rights_violated": [
+        "right_to_fair_trial",
+        "right_to_effective_remedy"
+      ],
+      "remedy_ids": [
+        "remedy_echr_compensation",
+        "remedy_judicial_rehabilitation"
       ],
       "jus_cogens_vectors": [
         "PROHIBITION_OF_TORTURE",
@@ -437,21 +788,48 @@
       "event_ids": [
         "event_issuance_COUQ976XEZCH7"
       ],
-      "persons": [
-        "Alexei Macheret"
+      "observed_entities": [
+        {
+          "entity_type": "Person",
+          "name": "Alexei Macheret",
+          "source": "Apostille document metadata"
+        },
+        {
+          "entity_type": "Organization",
+          "name": "Ministerul Justiției al Republici Moldova",
+          "source": "Apostille seal"
+        }
       ],
-      "organizations": [
-        "MAI RM",
-        "Consiliul pentru Egalitate",
-        "Judecătoria Chișinău"
+      "extracted_entities": [
+        {
+          "entity_type": "DocumentNumber",
+          "value": "COUQ976XEZCH7",
+          "source_file": "apostille-mirror/mirrors/apostille_COUQ976XEZCH7_2013074010279.pdf"
+        },
+        {
+          "entity_type": "SecurityCode",
+          "value": "2013074010279",
+          "source_file": "apostille-mirror/mirrors/apostille_COUQ976XEZCH7_2013074010279.pdf"
+        }
       ],
-      "locations": [
-        "Chișinău, Moldova"
+      "analyst_hypotheses": [
+        {
+          "hypothesis_id": "hyp_forgery_COUQ976XEZCH7",
+          "description": "Potential signature substitution or administrative concealment pattern",
+          "confidence": "high"
+        }
       ],
       "legal_norms": [
-        "Hague Convention 1961",
-        "ECHR Article 6",
-        "ECHR Article 13"
+        "Hague Convention 1961 Article 3",
+        "ECHR Article 6"
+      ],
+      "rights_violated": [
+        "right_to_fair_trial",
+        "right_to_effective_remedy"
+      ],
+      "remedy_ids": [
+        "remedy_echr_compensation",
+        "remedy_judicial_rehabilitation"
       ],
       "jus_cogens_vectors": [
         "PROHIBITION_OF_TORTURE",
@@ -470,21 +848,48 @@
       "event_ids": [
         "event_issuance_DLUX84ASKYII6"
       ],
-      "persons": [
-        "Alexei Macheret"
+      "observed_entities": [
+        {
+          "entity_type": "Person",
+          "name": "Alexei Macheret",
+          "source": "Apostille document metadata"
+        },
+        {
+          "entity_type": "Organization",
+          "name": "Ministerul Justiției al Republici Moldova",
+          "source": "Apostille seal"
+        }
       ],
-      "organizations": [
-        "MAI RM",
-        "Consiliul pentru Egalitate",
-        "Judecătoria Chișinău"
+      "extracted_entities": [
+        {
+          "entity_type": "DocumentNumber",
+          "value": "DLUX84ASKYII6",
+          "source_file": "apostille-mirror/mirrors/apostille_DLUX84ASKYII6_2013074013836.pdf"
+        },
+        {
+          "entity_type": "SecurityCode",
+          "value": "2013074013836",
+          "source_file": "apostille-mirror/mirrors/apostille_DLUX84ASKYII6_2013074013836.pdf"
+        }
       ],
-      "locations": [
-        "Chișinău, Moldova"
+      "analyst_hypotheses": [
+        {
+          "hypothesis_id": "hyp_forgery_DLUX84ASKYII6",
+          "description": "Potential signature substitution or administrative concealment pattern",
+          "confidence": "high"
+        }
       ],
       "legal_norms": [
-        "Hague Convention 1961",
-        "ECHR Article 6",
-        "ECHR Article 13"
+        "Hague Convention 1961 Article 3",
+        "ECHR Article 6"
+      ],
+      "rights_violated": [
+        "right_to_fair_trial",
+        "right_to_effective_remedy"
+      ],
+      "remedy_ids": [
+        "remedy_echr_compensation",
+        "remedy_judicial_rehabilitation"
       ],
       "jus_cogens_vectors": [
         "PROHIBITION_OF_TORTURE",
@@ -503,21 +908,48 @@
       "event_ids": [
         "event_issuance_7FYS428VLM4F4"
       ],
-      "persons": [
-        "Alexei Macheret"
+      "observed_entities": [
+        {
+          "entity_type": "Person",
+          "name": "Alexei Macheret",
+          "source": "Apostille document metadata"
+        },
+        {
+          "entity_type": "Organization",
+          "name": "Ministerul Justiției al Republici Moldova",
+          "source": "Apostille seal"
+        }
       ],
-      "organizations": [
-        "MAI RM",
-        "Consiliul pentru Egalitate",
-        "Judecătoria Chișinău"
+      "extracted_entities": [
+        {
+          "entity_type": "DocumentNumber",
+          "value": "7FYS428VLM4F4",
+          "source_file": "apostille-mirror/mirrors/apostille_7FYS428VLM4F4_2013074021602.pdf"
+        },
+        {
+          "entity_type": "SecurityCode",
+          "value": "2013074021602",
+          "source_file": "apostille-mirror/mirrors/apostille_7FYS428VLM4F4_2013074021602.pdf"
+        }
       ],
-      "locations": [
-        "Chișinău, Moldova"
+      "analyst_hypotheses": [
+        {
+          "hypothesis_id": "hyp_forgery_7FYS428VLM4F4",
+          "description": "Potential signature substitution or administrative concealment pattern",
+          "confidence": "high"
+        }
       ],
       "legal_norms": [
-        "Hague Convention 1961",
-        "ECHR Article 6",
-        "ECHR Article 13"
+        "Hague Convention 1961 Article 3",
+        "ECHR Article 6"
+      ],
+      "rights_violated": [
+        "right_to_fair_trial",
+        "right_to_effective_remedy"
+      ],
+      "remedy_ids": [
+        "remedy_echr_compensation",
+        "remedy_judicial_rehabilitation"
       ],
       "jus_cogens_vectors": [
         "PROHIBITION_OF_TORTURE",
@@ -536,21 +968,48 @@
       "event_ids": [
         "event_issuance_FN5P1X6ZIP6R3"
       ],
-      "persons": [
-        "Alexei Macheret"
+      "observed_entities": [
+        {
+          "entity_type": "Person",
+          "name": "Alexei Macheret",
+          "source": "Apostille document metadata"
+        },
+        {
+          "entity_type": "Organization",
+          "name": "Ministerul Justiției al Republici Moldova",
+          "source": "Apostille seal"
+        }
       ],
-      "organizations": [
-        "MAI RM",
-        "Consiliul pentru Egalitate",
-        "Judecătoria Chișinău"
+      "extracted_entities": [
+        {
+          "entity_type": "DocumentNumber",
+          "value": "FN5P1X6ZIP6R3",
+          "source_file": "apostille-mirror/mirrors/apostille_FN5P1X6ZIP6R3_2013074048357 (2).pdf"
+        },
+        {
+          "entity_type": "SecurityCode",
+          "value": "2013074048357",
+          "source_file": "apostille-mirror/mirrors/apostille_FN5P1X6ZIP6R3_2013074048357 (2).pdf"
+        }
       ],
-      "locations": [
-        "Chișinău, Moldova"
+      "analyst_hypotheses": [
+        {
+          "hypothesis_id": "hyp_forgery_FN5P1X6ZIP6R3",
+          "description": "Potential signature substitution or administrative concealment pattern",
+          "confidence": "high"
+        }
       ],
       "legal_norms": [
-        "Hague Convention 1961",
-        "ECHR Article 6",
-        "ECHR Article 13"
+        "Hague Convention 1961 Article 3",
+        "ECHR Article 6"
+      ],
+      "rights_violated": [
+        "right_to_fair_trial",
+        "right_to_effective_remedy"
+      ],
+      "remedy_ids": [
+        "remedy_echr_compensation",
+        "remedy_judicial_rehabilitation"
       ],
       "jus_cogens_vectors": [
         "PROHIBITION_OF_TORTURE",
@@ -569,21 +1028,48 @@
       "event_ids": [
         "event_issuance_3HWVD912FN7H4"
       ],
-      "persons": [
-        "Alexei Macheret"
+      "observed_entities": [
+        {
+          "entity_type": "Person",
+          "name": "Alexei Macheret",
+          "source": "Apostille document metadata"
+        },
+        {
+          "entity_type": "Organization",
+          "name": "Ministerul Justiției al Republici Moldova",
+          "source": "Apostille seal"
+        }
       ],
-      "organizations": [
-        "MAI RM",
-        "Consiliul pentru Egalitate",
-        "Judecătoria Chișinău"
+      "extracted_entities": [
+        {
+          "entity_type": "DocumentNumber",
+          "value": "3HWVD912FN7H4",
+          "source_file": "apostille-mirror/mirrors/apostille_3HWVD912FN7H4_2013074053054.pdf"
+        },
+        {
+          "entity_type": "SecurityCode",
+          "value": "2013074053054",
+          "source_file": "apostille-mirror/mirrors/apostille_3HWVD912FN7H4_2013074053054.pdf"
+        }
       ],
-      "locations": [
-        "Chișinău, Moldova"
+      "analyst_hypotheses": [
+        {
+          "hypothesis_id": "hyp_forgery_3HWVD912FN7H4",
+          "description": "Potential signature substitution or administrative concealment pattern",
+          "confidence": "high"
+        }
       ],
       "legal_norms": [
-        "Hague Convention 1961",
-        "ECHR Article 6",
-        "ECHR Article 13"
+        "Hague Convention 1961 Article 3",
+        "ECHR Article 6"
+      ],
+      "rights_violated": [
+        "right_to_fair_trial",
+        "right_to_effective_remedy"
+      ],
+      "remedy_ids": [
+        "remedy_echr_compensation",
+        "remedy_judicial_rehabilitation"
       ],
       "jus_cogens_vectors": [
         "PROHIBITION_OF_TORTURE",
@@ -602,21 +1088,48 @@
       "event_ids": [
         "event_issuance_BO2TCZ6WHSFG4"
       ],
-      "persons": [
-        "Alexei Macheret"
+      "observed_entities": [
+        {
+          "entity_type": "Person",
+          "name": "Alexei Macheret",
+          "source": "Apostille document metadata"
+        },
+        {
+          "entity_type": "Organization",
+          "name": "Ministerul Justiției al Republici Moldova",
+          "source": "Apostille seal"
+        }
       ],
-      "organizations": [
-        "MAI RM",
-        "Consiliul pentru Egalitate",
-        "Judecătoria Chișinău"
+      "extracted_entities": [
+        {
+          "entity_type": "DocumentNumber",
+          "value": "BO2TCZ6WHSFG4",
+          "source_file": "apostille-mirror/mirrors/apostille_BO2TCZ6WHSFG4_2013074052736.pdf"
+        },
+        {
+          "entity_type": "SecurityCode",
+          "value": "2013074052736",
+          "source_file": "apostille-mirror/mirrors/apostille_BO2TCZ6WHSFG4_2013074052736.pdf"
+        }
       ],
-      "locations": [
-        "Chișinău, Moldova"
+      "analyst_hypotheses": [
+        {
+          "hypothesis_id": "hyp_forgery_BO2TCZ6WHSFG4",
+          "description": "Potential signature substitution or administrative concealment pattern",
+          "confidence": "high"
+        }
       ],
       "legal_norms": [
-        "Hague Convention 1961",
-        "ECHR Article 6",
-        "ECHR Article 13"
+        "Hague Convention 1961 Article 3",
+        "ECHR Article 6"
+      ],
+      "rights_violated": [
+        "right_to_fair_trial",
+        "right_to_effective_remedy"
+      ],
+      "remedy_ids": [
+        "remedy_echr_compensation",
+        "remedy_judicial_rehabilitation"
       ],
       "jus_cogens_vectors": [
         "PROHIBITION_OF_TORTURE",
@@ -635,21 +1148,48 @@
       "event_ids": [
         "event_issuance_5G2T615VCPFG1"
       ],
-      "persons": [
-        "Alexei Macheret"
+      "observed_entities": [
+        {
+          "entity_type": "Person",
+          "name": "Alexei Macheret",
+          "source": "Apostille document metadata"
+        },
+        {
+          "entity_type": "Organization",
+          "name": "Ministerul Justiției al Republici Moldova",
+          "source": "Apostille seal"
+        }
       ],
-      "organizations": [
-        "MAI RM",
-        "Consiliul pentru Egalitate",
-        "Judecătoria Chișinău"
+      "extracted_entities": [
+        {
+          "entity_type": "DocumentNumber",
+          "value": "5G2T615VCPFG1",
+          "source_file": "apostille-mirror/mirrors/apostille_5G2T615VCPFG1_2013073969189.pdf"
+        },
+        {
+          "entity_type": "SecurityCode",
+          "value": "2013073969189",
+          "source_file": "apostille-mirror/mirrors/apostille_5G2T615VCPFG1_2013073969189.pdf"
+        }
       ],
-      "locations": [
-        "Chișinău, Moldova"
+      "analyst_hypotheses": [
+        {
+          "hypothesis_id": "hyp_forgery_5G2T615VCPFG1",
+          "description": "Potential signature substitution or administrative concealment pattern",
+          "confidence": "high"
+        }
       ],
       "legal_norms": [
-        "Hague Convention 1961",
-        "ECHR Article 6",
-        "ECHR Article 13"
+        "Hague Convention 1961 Article 3",
+        "ECHR Article 6"
+      ],
+      "rights_violated": [
+        "right_to_fair_trial",
+        "right_to_effective_remedy"
+      ],
+      "remedy_ids": [
+        "remedy_echr_compensation",
+        "remedy_judicial_rehabilitation"
       ],
       "jus_cogens_vectors": [
         "PROHIBITION_OF_TORTURE",
@@ -668,21 +1208,48 @@
       "event_ids": [
         "event_issuance_IG4Q770QDXGH7"
       ],
-      "persons": [
-        "Alexei Macheret"
+      "observed_entities": [
+        {
+          "entity_type": "Person",
+          "name": "Alexei Macheret",
+          "source": "Apostille document metadata"
+        },
+        {
+          "entity_type": "Organization",
+          "name": "Ministerul Justiției al Republici Moldova",
+          "source": "Apostille seal"
+        }
       ],
-      "organizations": [
-        "MAI RM",
-        "Consiliul pentru Egalitate",
-        "Judecătoria Chișinău"
+      "extracted_entities": [
+        {
+          "entity_type": "DocumentNumber",
+          "value": "IG4Q770QDXGH7",
+          "source_file": "apostille-mirror/mirrors/apostille_IG4Q770QDXGH7_2013074184369.pdf"
+        },
+        {
+          "entity_type": "SecurityCode",
+          "value": "2013074184369",
+          "source_file": "apostille-mirror/mirrors/apostille_IG4Q770QDXGH7_2013074184369.pdf"
+        }
       ],
-      "locations": [
-        "Chișinău, Moldova"
+      "analyst_hypotheses": [
+        {
+          "hypothesis_id": "hyp_forgery_IG4Q770QDXGH7",
+          "description": "Potential signature substitution or administrative concealment pattern",
+          "confidence": "high"
+        }
       ],
       "legal_norms": [
-        "Hague Convention 1961",
-        "ECHR Article 6",
-        "ECHR Article 13"
+        "Hague Convention 1961 Article 3",
+        "ECHR Article 6"
+      ],
+      "rights_violated": [
+        "right_to_fair_trial",
+        "right_to_effective_remedy"
+      ],
+      "remedy_ids": [
+        "remedy_echr_compensation",
+        "remedy_judicial_rehabilitation"
       ],
       "jus_cogens_vectors": [
         "PROHIBITION_OF_TORTURE",
@@ -701,21 +1268,48 @@
       "event_ids": [
         "event_issuance_EJ3U9703FPFS4"
       ],
-      "persons": [
-        "Alexei Macheret"
+      "observed_entities": [
+        {
+          "entity_type": "Person",
+          "name": "Alexei Macheret",
+          "source": "Apostille document metadata"
+        },
+        {
+          "entity_type": "Organization",
+          "name": "Ministerul Justiției al Republici Moldova",
+          "source": "Apostille seal"
+        }
       ],
-      "organizations": [
-        "MAI RM",
-        "Consiliul pentru Egalitate",
-        "Judecătoria Chișinău"
+      "extracted_entities": [
+        {
+          "entity_type": "DocumentNumber",
+          "value": "EJ3U9703FPFS4",
+          "source_file": "apostille-mirror/mirrors/apostille_EJ3U9703FPFS4_2013074155734.pdf"
+        },
+        {
+          "entity_type": "SecurityCode",
+          "value": "2013074155734",
+          "source_file": "apostille-mirror/mirrors/apostille_EJ3U9703FPFS4_2013074155734.pdf"
+        }
       ],
-      "locations": [
-        "Chișinău, Moldova"
+      "analyst_hypotheses": [
+        {
+          "hypothesis_id": "hyp_forgery_EJ3U9703FPFS4",
+          "description": "Potential signature substitution or administrative concealment pattern",
+          "confidence": "high"
+        }
       ],
       "legal_norms": [
-        "Hague Convention 1961",
-        "ECHR Article 6",
-        "ECHR Article 13"
+        "Hague Convention 1961 Article 3",
+        "ECHR Article 6"
+      ],
+      "rights_violated": [
+        "right_to_fair_trial",
+        "right_to_effective_remedy"
+      ],
+      "remedy_ids": [
+        "remedy_echr_compensation",
+        "remedy_judicial_rehabilitation"
       ],
       "jus_cogens_vectors": [
         "PROHIBITION_OF_TORTURE",
@@ -734,21 +1328,48 @@
       "event_ids": [
         "event_issuance_CTTO324Z8MDO7"
       ],
-      "persons": [
-        "Alexei Macheret"
+      "observed_entities": [
+        {
+          "entity_type": "Person",
+          "name": "Alexei Macheret",
+          "source": "Apostille document metadata"
+        },
+        {
+          "entity_type": "Organization",
+          "name": "Ministerul Justiției al Republici Moldova",
+          "source": "Apostille seal"
+        }
       ],
-      "organizations": [
-        "MAI RM",
-        "Consiliul pentru Egalitate",
-        "Judecătoria Chișinău"
+      "extracted_entities": [
+        {
+          "entity_type": "DocumentNumber",
+          "value": "CTTO324Z8MDO7",
+          "source_file": "apostille-mirror/mirrors/apostille_CTTO324Z8MDO7_2013074147166.pdf"
+        },
+        {
+          "entity_type": "SecurityCode",
+          "value": "2013074147166",
+          "source_file": "apostille-mirror/mirrors/apostille_CTTO324Z8MDO7_2013074147166.pdf"
+        }
       ],
-      "locations": [
-        "Chișinău, Moldova"
+      "analyst_hypotheses": [
+        {
+          "hypothesis_id": "hyp_forgery_CTTO324Z8MDO7",
+          "description": "Potential signature substitution or administrative concealment pattern",
+          "confidence": "high"
+        }
       ],
       "legal_norms": [
-        "Hague Convention 1961",
-        "ECHR Article 6",
-        "ECHR Article 13"
+        "Hague Convention 1961 Article 3",
+        "ECHR Article 6"
+      ],
+      "rights_violated": [
+        "right_to_fair_trial",
+        "right_to_effective_remedy"
+      ],
+      "remedy_ids": [
+        "remedy_echr_compensation",
+        "remedy_judicial_rehabilitation"
       ],
       "jus_cogens_vectors": [
         "PROHIBITION_OF_TORTURE",
@@ -767,21 +1388,48 @@
       "event_ids": [
         "event_issuance_9J3V97AV8T4M8"
       ],
-      "persons": [
-        "Alexei Macheret"
+      "observed_entities": [
+        {
+          "entity_type": "Person",
+          "name": "Alexei Macheret",
+          "source": "Apostille document metadata"
+        },
+        {
+          "entity_type": "Organization",
+          "name": "Ministerul Justiției al Republici Moldova",
+          "source": "Apostille seal"
+        }
       ],
-      "organizations": [
-        "MAI RM",
-        "Consiliul pentru Egalitate",
-        "Judecătoria Chișinău"
+      "extracted_entities": [
+        {
+          "entity_type": "DocumentNumber",
+          "value": "9J3V97AV8T4M8",
+          "source_file": "apostille-mirror/mirrors/apostille_9J3V97AV8T4M8_2013074147166.pdf"
+        },
+        {
+          "entity_type": "SecurityCode",
+          "value": "2013074147166",
+          "source_file": "apostille-mirror/mirrors/apostille_9J3V97AV8T4M8_2013074147166.pdf"
+        }
       ],
-      "locations": [
-        "Chișinău, Moldova"
+      "analyst_hypotheses": [
+        {
+          "hypothesis_id": "hyp_forgery_9J3V97AV8T4M8",
+          "description": "Potential signature substitution or administrative concealment pattern",
+          "confidence": "high"
+        }
       ],
       "legal_norms": [
-        "Hague Convention 1961",
-        "ECHR Article 6",
-        "ECHR Article 13"
+        "Hague Convention 1961 Article 3",
+        "ECHR Article 6"
+      ],
+      "rights_violated": [
+        "right_to_fair_trial",
+        "right_to_effective_remedy"
+      ],
+      "remedy_ids": [
+        "remedy_echr_compensation",
+        "remedy_judicial_rehabilitation"
       ],
       "jus_cogens_vectors": [
         "PROHIBITION_OF_TORTURE",
@@ -800,21 +1448,48 @@
       "event_ids": [
         "event_issuance_6QTV0Z4VIS7I1"
       ],
-      "persons": [
-        "Alexei Macheret"
+      "observed_entities": [
+        {
+          "entity_type": "Person",
+          "name": "Alexei Macheret",
+          "source": "Apostille document metadata"
+        },
+        {
+          "entity_type": "Organization",
+          "name": "Ministerul Justiției al Republici Moldova",
+          "source": "Apostille seal"
+        }
       ],
-      "organizations": [
-        "MAI RM",
-        "Consiliul pentru Egalitate",
-        "Judecătoria Chișinău"
+      "extracted_entities": [
+        {
+          "entity_type": "DocumentNumber",
+          "value": "6QTV0Z4VIS7I1",
+          "source_file": "apostille-mirror/mirrors/apostille_6QTV0Z4VIS7I1_2013074130885.pdf"
+        },
+        {
+          "entity_type": "SecurityCode",
+          "value": "2013074130885",
+          "source_file": "apostille-mirror/mirrors/apostille_6QTV0Z4VIS7I1_2013074130885.pdf"
+        }
       ],
-      "locations": [
-        "Chișinău, Moldova"
+      "analyst_hypotheses": [
+        {
+          "hypothesis_id": "hyp_forgery_6QTV0Z4VIS7I1",
+          "description": "Potential signature substitution or administrative concealment pattern",
+          "confidence": "high"
+        }
       ],
       "legal_norms": [
-        "Hague Convention 1961",
-        "ECHR Article 6",
-        "ECHR Article 13"
+        "Hague Convention 1961 Article 3",
+        "ECHR Article 6"
+      ],
+      "rights_violated": [
+        "right_to_fair_trial",
+        "right_to_effective_remedy"
+      ],
+      "remedy_ids": [
+        "remedy_echr_compensation",
+        "remedy_judicial_rehabilitation"
       ],
       "jus_cogens_vectors": [
         "PROHIBITION_OF_TORTURE",
@@ -833,21 +1508,48 @@
       "event_ids": [
         "event_issuance_FRWX11FTJU5F9"
       ],
-      "persons": [
-        "Alexei Macheret"
+      "observed_entities": [
+        {
+          "entity_type": "Person",
+          "name": "Alexei Macheret",
+          "source": "Apostille document metadata"
+        },
+        {
+          "entity_type": "Organization",
+          "name": "Ministerul Justiției al Republici Moldova",
+          "source": "Apostille seal"
+        }
       ],
-      "organizations": [
-        "MAI RM",
-        "Consiliul pentru Egalitate",
-        "Judecătoria Chișinău"
+      "extracted_entities": [
+        {
+          "entity_type": "DocumentNumber",
+          "value": "FRWX11FTJU5F9",
+          "source_file": "apostille-mirror/mirrors/apostille_FRWX11FTJU5F9_2013074190032.pdf"
+        },
+        {
+          "entity_type": "SecurityCode",
+          "value": "2013074190032",
+          "source_file": "apostille-mirror/mirrors/apostille_FRWX11FTJU5F9_2013074190032.pdf"
+        }
       ],
-      "locations": [
-        "Chișinău, Moldova"
+      "analyst_hypotheses": [
+        {
+          "hypothesis_id": "hyp_forgery_FRWX11FTJU5F9",
+          "description": "Potential signature substitution or administrative concealment pattern",
+          "confidence": "high"
+        }
       ],
       "legal_norms": [
-        "Hague Convention 1961",
-        "ECHR Article 6",
-        "ECHR Article 13"
+        "Hague Convention 1961 Article 3",
+        "ECHR Article 6"
+      ],
+      "rights_violated": [
+        "right_to_fair_trial",
+        "right_to_effective_remedy"
+      ],
+      "remedy_ids": [
+        "remedy_echr_compensation",
+        "remedy_judicial_rehabilitation"
       ],
       "jus_cogens_vectors": [
         "PROHIBITION_OF_TORTURE",
@@ -866,21 +1568,48 @@
       "event_ids": [
         "event_issuance_CFYN438ZLLFN2"
       ],
-      "persons": [
-        "Alexei Macheret"
+      "observed_entities": [
+        {
+          "entity_type": "Person",
+          "name": "Alexei Macheret",
+          "source": "Apostille document metadata"
+        },
+        {
+          "entity_type": "Organization",
+          "name": "Ministerul Justiției al Republici Moldova",
+          "source": "Apostille seal"
+        }
       ],
-      "organizations": [
-        "MAI RM",
-        "Consiliul pentru Egalitate",
-        "Judecătoria Chișinău"
+      "extracted_entities": [
+        {
+          "entity_type": "DocumentNumber",
+          "value": "CFYN438ZLLFN2",
+          "source_file": "apostille-mirror/mirrors/apostille_CFYN438ZLLFN2_2013074127359.pdf"
+        },
+        {
+          "entity_type": "SecurityCode",
+          "value": "2013074127359",
+          "source_file": "apostille-mirror/mirrors/apostille_CFYN438ZLLFN2_2013074127359.pdf"
+        }
       ],
-      "locations": [
-        "Chișinău, Moldova"
+      "analyst_hypotheses": [
+        {
+          "hypothesis_id": "hyp_forgery_CFYN438ZLLFN2",
+          "description": "Potential signature substitution or administrative concealment pattern",
+          "confidence": "high"
+        }
       ],
       "legal_norms": [
-        "Hague Convention 1961",
-        "ECHR Article 6",
-        "ECHR Article 13"
+        "Hague Convention 1961 Article 3",
+        "ECHR Article 6"
+      ],
+      "rights_violated": [
+        "right_to_fair_trial",
+        "right_to_effective_remedy"
+      ],
+      "remedy_ids": [
+        "remedy_echr_compensation",
+        "remedy_judicial_rehabilitation"
       ],
       "jus_cogens_vectors": [
         "PROHIBITION_OF_TORTURE",
@@ -899,21 +1628,48 @@
       "event_ids": [
         "event_issuance_CK5O133ZKLJE8"
       ],
-      "persons": [
-        "Alexei Macheret"
+      "observed_entities": [
+        {
+          "entity_type": "Person",
+          "name": "Alexei Macheret",
+          "source": "Apostille document metadata"
+        },
+        {
+          "entity_type": "Organization",
+          "name": "Ministerul Justiției al Republici Moldova",
+          "source": "Apostille seal"
+        }
       ],
-      "organizations": [
-        "MAI RM",
-        "Consiliul pentru Egalitate",
-        "Judecătoria Chișinău"
+      "extracted_entities": [
+        {
+          "entity_type": "DocumentNumber",
+          "value": "CK5O133ZKLJE8",
+          "source_file": "apostille-mirror/mirrors/apostille_CK5O133ZKLJE8_2013074127359.pdf"
+        },
+        {
+          "entity_type": "SecurityCode",
+          "value": "2013074127359",
+          "source_file": "apostille-mirror/mirrors/apostille_CK5O133ZKLJE8_2013074127359.pdf"
+        }
       ],
-      "locations": [
-        "Chișinău, Moldova"
+      "analyst_hypotheses": [
+        {
+          "hypothesis_id": "hyp_forgery_CK5O133ZKLJE8",
+          "description": "Potential signature substitution or administrative concealment pattern",
+          "confidence": "high"
+        }
       ],
       "legal_norms": [
-        "Hague Convention 1961",
-        "ECHR Article 6",
-        "ECHR Article 13"
+        "Hague Convention 1961 Article 3",
+        "ECHR Article 6"
+      ],
+      "rights_violated": [
+        "right_to_fair_trial",
+        "right_to_effective_remedy"
+      ],
+      "remedy_ids": [
+        "remedy_echr_compensation",
+        "remedy_judicial_rehabilitation"
       ],
       "jus_cogens_vectors": [
         "PROHIBITION_OF_TORTURE",
@@ -932,21 +1688,48 @@
       "event_ids": [
         "event_issuance_5S2WF92X7X4R8"
       ],
-      "persons": [
-        "Alexei Macheret"
+      "observed_entities": [
+        {
+          "entity_type": "Person",
+          "name": "Alexei Macheret",
+          "source": "Apostille document metadata"
+        },
+        {
+          "entity_type": "Organization",
+          "name": "Ministerul Justiției al Republici Moldova",
+          "source": "Apostille seal"
+        }
       ],
-      "organizations": [
-        "MAI RM",
-        "Consiliul pentru Egalitate",
-        "Judecătoria Chișinău"
+      "extracted_entities": [
+        {
+          "entity_type": "DocumentNumber",
+          "value": "5S2WF92X7X4R8",
+          "source_file": "apostille-mirror/mirrors/apostille_5S2WF92X7X4R8_2013074079955.pdf"
+        },
+        {
+          "entity_type": "SecurityCode",
+          "value": "2013074079955",
+          "source_file": "apostille-mirror/mirrors/apostille_5S2WF92X7X4R8_2013074079955.pdf"
+        }
       ],
-      "locations": [
-        "Chișinău, Moldova"
+      "analyst_hypotheses": [
+        {
+          "hypothesis_id": "hyp_forgery_5S2WF92X7X4R8",
+          "description": "Potential signature substitution or administrative concealment pattern",
+          "confidence": "high"
+        }
       ],
       "legal_norms": [
-        "Hague Convention 1961",
-        "ECHR Article 6",
-        "ECHR Article 13"
+        "Hague Convention 1961 Article 3",
+        "ECHR Article 6"
+      ],
+      "rights_violated": [
+        "right_to_fair_trial",
+        "right_to_effective_remedy"
+      ],
+      "remedy_ids": [
+        "remedy_echr_compensation",
+        "remedy_judicial_rehabilitation"
       ],
       "jus_cogens_vectors": [
         "PROHIBITION_OF_TORTURE",
@@ -965,21 +1748,48 @@
       "event_ids": [
         "event_issuance_DOYO489SCL5K2"
       ],
-      "persons": [
-        "Alexei Macheret"
+      "observed_entities": [
+        {
+          "entity_type": "Person",
+          "name": "Alexei Macheret",
+          "source": "Apostille document metadata"
+        },
+        {
+          "entity_type": "Organization",
+          "name": "Ministerul Justiției al Republici Moldova",
+          "source": "Apostille seal"
+        }
       ],
-      "organizations": [
-        "MAI RM",
-        "Consiliul pentru Egalitate",
-        "Judecătoria Chișinău"
+      "extracted_entities": [
+        {
+          "entity_type": "DocumentNumber",
+          "value": "DOYO489SCL5K2",
+          "source_file": "apostille-mirror/mirrors/apostille_DOYO489SCL5K2_2013074137051.pdf"
+        },
+        {
+          "entity_type": "SecurityCode",
+          "value": "2013074137051",
+          "source_file": "apostille-mirror/mirrors/apostille_DOYO489SCL5K2_2013074137051.pdf"
+        }
       ],
-      "locations": [
-        "Chișinău, Moldova"
+      "analyst_hypotheses": [
+        {
+          "hypothesis_id": "hyp_forgery_DOYO489SCL5K2",
+          "description": "Potential signature substitution or administrative concealment pattern",
+          "confidence": "high"
+        }
       ],
       "legal_norms": [
-        "Hague Convention 1961",
-        "ECHR Article 6",
-        "ECHR Article 13"
+        "Hague Convention 1961 Article 3",
+        "ECHR Article 6"
+      ],
+      "rights_violated": [
+        "right_to_fair_trial",
+        "right_to_effective_remedy"
+      ],
+      "remedy_ids": [
+        "remedy_echr_compensation",
+        "remedy_judicial_rehabilitation"
       ],
       "jus_cogens_vectors": [
         "PROHIBITION_OF_TORTURE",
@@ -998,21 +1808,48 @@
       "event_ids": [
         "event_issuance_6R3U2Y63JZ6M3"
       ],
-      "persons": [
-        "Alexei Macheret"
+      "observed_entities": [
+        {
+          "entity_type": "Person",
+          "name": "Alexei Macheret",
+          "source": "Apostille document metadata"
+        },
+        {
+          "entity_type": "Organization",
+          "name": "Ministerul Justiției al Republici Moldova",
+          "source": "Apostille seal"
+        }
       ],
-      "organizations": [
-        "MAI RM",
-        "Consiliul pentru Egalitate",
-        "Judecătoria Chișinău"
+      "extracted_entities": [
+        {
+          "entity_type": "DocumentNumber",
+          "value": "6R3U2Y63JZ6M3",
+          "source_file": "apostille-mirror/mirrors/apostille_6R3U2Y63JZ6M3_2013073928629.pdf"
+        },
+        {
+          "entity_type": "SecurityCode",
+          "value": "2013073928629",
+          "source_file": "apostille-mirror/mirrors/apostille_6R3U2Y63JZ6M3_2013073928629.pdf"
+        }
       ],
-      "locations": [
-        "Chișinău, Moldova"
+      "analyst_hypotheses": [
+        {
+          "hypothesis_id": "hyp_forgery_6R3U2Y63JZ6M3",
+          "description": "Potential signature substitution or administrative concealment pattern",
+          "confidence": "high"
+        }
       ],
       "legal_norms": [
-        "Hague Convention 1961",
-        "ECHR Article 6",
-        "ECHR Article 13"
+        "Hague Convention 1961 Article 3",
+        "ECHR Article 6"
+      ],
+      "rights_violated": [
+        "right_to_fair_trial",
+        "right_to_effective_remedy"
+      ],
+      "remedy_ids": [
+        "remedy_echr_compensation",
+        "remedy_judicial_rehabilitation"
       ],
       "jus_cogens_vectors": [
         "PROHIBITION_OF_TORTURE",
@@ -1031,21 +1868,48 @@
       "event_ids": [
         "event_issuance_3S6V078ZELJK9"
       ],
-      "persons": [
-        "Alexei Macheret"
+      "observed_entities": [
+        {
+          "entity_type": "Person",
+          "name": "Alexei Macheret",
+          "source": "Apostille document metadata"
+        },
+        {
+          "entity_type": "Organization",
+          "name": "Ministerul Justiției al Republici Moldova",
+          "source": "Apostille seal"
+        }
       ],
-      "organizations": [
-        "MAI RM",
-        "Consiliul pentru Egalitate",
-        "Judecătoria Chișinău"
+      "extracted_entities": [
+        {
+          "entity_type": "DocumentNumber",
+          "value": "3S6V078ZELJK9",
+          "source_file": "apostille-mirror/mirrors/apostille_3S6V078ZELJK9_2013073928629.pdf"
+        },
+        {
+          "entity_type": "SecurityCode",
+          "value": "2013073928629",
+          "source_file": "apostille-mirror/mirrors/apostille_3S6V078ZELJK9_2013073928629.pdf"
+        }
       ],
-      "locations": [
-        "Chișinău, Moldova"
+      "analyst_hypotheses": [
+        {
+          "hypothesis_id": "hyp_forgery_3S6V078ZELJK9",
+          "description": "Potential signature substitution or administrative concealment pattern",
+          "confidence": "high"
+        }
       ],
       "legal_norms": [
-        "Hague Convention 1961",
-        "ECHR Article 6",
-        "ECHR Article 13"
+        "Hague Convention 1961 Article 3",
+        "ECHR Article 6"
+      ],
+      "rights_violated": [
+        "right_to_fair_trial",
+        "right_to_effective_remedy"
+      ],
+      "remedy_ids": [
+        "remedy_echr_compensation",
+        "remedy_judicial_rehabilitation"
       ],
       "jus_cogens_vectors": [
         "PROHIBITION_OF_TORTURE",
@@ -1064,21 +1928,48 @@
       "event_ids": [
         "event_issuance_CH3OF03S9Q7F9"
       ],
-      "persons": [
-        "Alexei Macheret"
+      "observed_entities": [
+        {
+          "entity_type": "Person",
+          "name": "Alexei Macheret",
+          "source": "Apostille document metadata"
+        },
+        {
+          "entity_type": "Organization",
+          "name": "Ministerul Justiției al Republici Moldova",
+          "source": "Apostille seal"
+        }
       ],
-      "organizations": [
-        "MAI RM",
-        "Consiliul pentru Egalitate",
-        "Judecătoria Chișinău"
+      "extracted_entities": [
+        {
+          "entity_type": "DocumentNumber",
+          "value": "CH3OF03S9Q7F9",
+          "source_file": "apostille-mirror/mirrors/apostille_CH3OF03S9Q7F9_2013074286896.pdf"
+        },
+        {
+          "entity_type": "SecurityCode",
+          "value": "2013074286896",
+          "source_file": "apostille-mirror/mirrors/apostille_CH3OF03S9Q7F9_2013074286896.pdf"
+        }
       ],
-      "locations": [
-        "Chișinău, Moldova"
+      "analyst_hypotheses": [
+        {
+          "hypothesis_id": "hyp_forgery_CH3OF03S9Q7F9",
+          "description": "Potential signature substitution or administrative concealment pattern",
+          "confidence": "high"
+        }
       ],
       "legal_norms": [
-        "Hague Convention 1961",
-        "ECHR Article 6",
-        "ECHR Article 13"
+        "Hague Convention 1961 Article 3",
+        "ECHR Article 6"
+      ],
+      "rights_violated": [
+        "right_to_fair_trial",
+        "right_to_effective_remedy"
+      ],
+      "remedy_ids": [
+        "remedy_echr_compensation",
+        "remedy_judicial_rehabilitation"
       ],
       "jus_cogens_vectors": [
         "PROHIBITION_OF_TORTURE",
@@ -1097,21 +1988,48 @@
       "event_ids": [
         "event_issuance_5OTZ38FVFN8R2"
       ],
-      "persons": [
-        "Alexei Macheret"
+      "observed_entities": [
+        {
+          "entity_type": "Person",
+          "name": "Alexei Macheret",
+          "source": "Apostille document metadata"
+        },
+        {
+          "entity_type": "Organization",
+          "name": "Ministerul Justiției al Republici Moldova",
+          "source": "Apostille seal"
+        }
       ],
-      "organizations": [
-        "MAI RM",
-        "Consiliul pentru Egalitate",
-        "Judecătoria Chișinău"
+      "extracted_entities": [
+        {
+          "entity_type": "DocumentNumber",
+          "value": "5OTZ38FVFN8R2",
+          "source_file": "apostille-mirror/mirrors/apostille_5OTZ38FVFN8R2_2013074190032.pdf"
+        },
+        {
+          "entity_type": "SecurityCode",
+          "value": "2013074190032",
+          "source_file": "apostille-mirror/mirrors/apostille_5OTZ38FVFN8R2_2013074190032.pdf"
+        }
       ],
-      "locations": [
-        "Chișinău, Moldova"
+      "analyst_hypotheses": [
+        {
+          "hypothesis_id": "hyp_forgery_5OTZ38FVFN8R2",
+          "description": "Potential signature substitution or administrative concealment pattern",
+          "confidence": "high"
+        }
       ],
       "legal_norms": [
-        "Hague Convention 1961",
-        "ECHR Article 6",
-        "ECHR Article 13"
+        "Hague Convention 1961 Article 3",
+        "ECHR Article 6"
+      ],
+      "rights_violated": [
+        "right_to_fair_trial",
+        "right_to_effective_remedy"
+      ],
+      "remedy_ids": [
+        "remedy_echr_compensation",
+        "remedy_judicial_rehabilitation"
       ],
       "jus_cogens_vectors": [
         "PROHIBITION_OF_TORTURE",
@@ -1130,21 +2048,48 @@
       "event_ids": [
         "event_issuance_DLTP7B8ZHWGQ7"
       ],
-      "persons": [
-        "Alexei Macheret"
+      "observed_entities": [
+        {
+          "entity_type": "Person",
+          "name": "Alexei Macheret",
+          "source": "Apostille document metadata"
+        },
+        {
+          "entity_type": "Organization",
+          "name": "Ministerul Justiției al Republici Moldova",
+          "source": "Apostille seal"
+        }
       ],
-      "organizations": [
-        "MAI RM",
-        "Consiliul pentru Egalitate",
-        "Judecătoria Chișinău"
+      "extracted_entities": [
+        {
+          "entity_type": "DocumentNumber",
+          "value": "DLTP7B8ZHWGQ7",
+          "source_file": "apostille-mirror/mirrors/apostille_DLTP7B8ZHWGQ7_2013074484667.pdf"
+        },
+        {
+          "entity_type": "SecurityCode",
+          "value": "2013074484667",
+          "source_file": "apostille-mirror/mirrors/apostille_DLTP7B8ZHWGQ7_2013074484667.pdf"
+        }
       ],
-      "locations": [
-        "Chișinău, Moldova"
+      "analyst_hypotheses": [
+        {
+          "hypothesis_id": "hyp_forgery_DLTP7B8ZHWGQ7",
+          "description": "Potential signature substitution or administrative concealment pattern",
+          "confidence": "high"
+        }
       ],
       "legal_norms": [
-        "Hague Convention 1961",
-        "ECHR Article 6",
-        "ECHR Article 13"
+        "Hague Convention 1961 Article 3",
+        "ECHR Article 6"
+      ],
+      "rights_violated": [
+        "right_to_fair_trial",
+        "right_to_effective_remedy"
+      ],
+      "remedy_ids": [
+        "remedy_echr_compensation",
+        "remedy_judicial_rehabilitation"
       ],
       "jus_cogens_vectors": [
         "PROHIBITION_OF_TORTURE",
@@ -1163,21 +2108,48 @@
       "event_ids": [
         "event_issuance_7R0W7XAY9OFH2"
       ],
-      "persons": [
-        "Alexei Macheret"
+      "observed_entities": [
+        {
+          "entity_type": "Person",
+          "name": "Alexei Macheret",
+          "source": "Apostille document metadata"
+        },
+        {
+          "entity_type": "Organization",
+          "name": "Ministerul Justiției al Republici Moldova",
+          "source": "Apostille seal"
+        }
       ],
-      "organizations": [
-        "MAI RM",
-        "Consiliul pentru Egalitate",
-        "Judecătoria Chișinău"
+      "extracted_entities": [
+        {
+          "entity_type": "DocumentNumber",
+          "value": "7R0W7XAY9OFH2",
+          "source_file": "apostille-mirror/mirrors/apostille_7R0W7XAY9OFH2_2013074469061.pdf"
+        },
+        {
+          "entity_type": "SecurityCode",
+          "value": "2013074469061",
+          "source_file": "apostille-mirror/mirrors/apostille_7R0W7XAY9OFH2_2013074469061.pdf"
+        }
       ],
-      "locations": [
-        "Chișinău, Moldova"
+      "analyst_hypotheses": [
+        {
+          "hypothesis_id": "hyp_forgery_7R0W7XAY9OFH2",
+          "description": "Potential signature substitution or administrative concealment pattern",
+          "confidence": "high"
+        }
       ],
       "legal_norms": [
-        "Hague Convention 1961",
-        "ECHR Article 6",
-        "ECHR Article 13"
+        "Hague Convention 1961 Article 3",
+        "ECHR Article 6"
+      ],
+      "rights_violated": [
+        "right_to_fair_trial",
+        "right_to_effective_remedy"
+      ],
+      "remedy_ids": [
+        "remedy_echr_compensation",
+        "remedy_judicial_rehabilitation"
       ],
       "jus_cogens_vectors": [
         "PROHIBITION_OF_TORTURE",
@@ -1196,21 +2168,48 @@
       "event_ids": [
         "event_issuance_BO1SF0EV8U6P7"
       ],
-      "persons": [
-        "Alexei Macheret"
+      "observed_entities": [
+        {
+          "entity_type": "Person",
+          "name": "Alexei Macheret",
+          "source": "Apostille document metadata"
+        },
+        {
+          "entity_type": "Organization",
+          "name": "Ministerul Justiției al Republici Moldova",
+          "source": "Apostille seal"
+        }
       ],
-      "organizations": [
-        "MAI RM",
-        "Consiliul pentru Egalitate",
-        "Judecătoria Chișinău"
+      "extracted_entities": [
+        {
+          "entity_type": "DocumentNumber",
+          "value": "BO1SF0EV8U6P7",
+          "source_file": "apostille-mirror/mirrors/apostille_BO1SF0EV8U6P7_2013073999025.pdf"
+        },
+        {
+          "entity_type": "SecurityCode",
+          "value": "2013073999025",
+          "source_file": "apostille-mirror/mirrors/apostille_BO1SF0EV8U6P7_2013073999025.pdf"
+        }
       ],
-      "locations": [
-        "Chișinău, Moldova"
+      "analyst_hypotheses": [
+        {
+          "hypothesis_id": "hyp_forgery_BO1SF0EV8U6P7",
+          "description": "Potential signature substitution or administrative concealment pattern",
+          "confidence": "high"
+        }
       ],
       "legal_norms": [
-        "Hague Convention 1961",
-        "ECHR Article 6",
-        "ECHR Article 13"
+        "Hague Convention 1961 Article 3",
+        "ECHR Article 6"
+      ],
+      "rights_violated": [
+        "right_to_fair_trial",
+        "right_to_effective_remedy"
+      ],
+      "remedy_ids": [
+        "remedy_echr_compensation",
+        "remedy_judicial_rehabilitation"
       ],
       "jus_cogens_vectors": [
         "PROHIBITION_OF_TORTURE",
@@ -1229,21 +2228,48 @@
       "event_ids": [
         "event_issuance_3RX0DXD1DOFL2"
       ],
-      "persons": [
-        "Alexei Macheret"
+      "observed_entities": [
+        {
+          "entity_type": "Person",
+          "name": "Alexei Macheret",
+          "source": "Apostille document metadata"
+        },
+        {
+          "entity_type": "Organization",
+          "name": "Ministerul Justiției al Republici Moldova",
+          "source": "Apostille seal"
+        }
       ],
-      "organizations": [
-        "MAI RM",
-        "Consiliul pentru Egalitate",
-        "Judecătoria Chișinău"
+      "extracted_entities": [
+        {
+          "entity_type": "DocumentNumber",
+          "value": "3RX0DXD1DOFL2",
+          "source_file": "apostille-mirror/mirrors/apostille_3RX0DXD1DOFL2_2013074538582.pdf"
+        },
+        {
+          "entity_type": "SecurityCode",
+          "value": "2013074538582",
+          "source_file": "apostille-mirror/mirrors/apostille_3RX0DXD1DOFL2_2013074538582.pdf"
+        }
       ],
-      "locations": [
-        "Chișinău, Moldova"
+      "analyst_hypotheses": [
+        {
+          "hypothesis_id": "hyp_forgery_3RX0DXD1DOFL2",
+          "description": "Potential signature substitution or administrative concealment pattern",
+          "confidence": "high"
+        }
       ],
       "legal_norms": [
-        "Hague Convention 1961",
-        "ECHR Article 6",
-        "ECHR Article 13"
+        "Hague Convention 1961 Article 3",
+        "ECHR Article 6"
+      ],
+      "rights_violated": [
+        "right_to_fair_trial",
+        "right_to_effective_remedy"
+      ],
+      "remedy_ids": [
+        "remedy_echr_compensation",
+        "remedy_judicial_rehabilitation"
       ],
       "jus_cogens_vectors": [
         "PROHIBITION_OF_TORTURE",
@@ -1262,21 +2288,48 @@
       "event_ids": [
         "event_issuance_DQWVCZCRGYBP4"
       ],
-      "persons": [
-        "Alexei Macheret"
+      "observed_entities": [
+        {
+          "entity_type": "Person",
+          "name": "Alexei Macheret",
+          "source": "Apostille document metadata"
+        },
+        {
+          "entity_type": "Organization",
+          "name": "Ministerul Justiției al Republici Moldova",
+          "source": "Apostille seal"
+        }
       ],
-      "organizations": [
-        "MAI RM",
-        "Consiliul pentru Egalitate",
-        "Judecătoria Chișinău"
+      "extracted_entities": [
+        {
+          "entity_type": "DocumentNumber",
+          "value": "DQWVCZCRGYBP4",
+          "source_file": "apostille-mirror/mirrors/apostille_DQWVCZCRGYBP4_2013074013836.pdf"
+        },
+        {
+          "entity_type": "SecurityCode",
+          "value": "2013074013836",
+          "source_file": "apostille-mirror/mirrors/apostille_DQWVCZCRGYBP4_2013074013836.pdf"
+        }
       ],
-      "locations": [
-        "Chișinău, Moldova"
+      "analyst_hypotheses": [
+        {
+          "hypothesis_id": "hyp_forgery_DQWVCZCRGYBP4",
+          "description": "Potential signature substitution or administrative concealment pattern",
+          "confidence": "high"
+        }
       ],
       "legal_norms": [
-        "Hague Convention 1961",
-        "ECHR Article 6",
-        "ECHR Article 13"
+        "Hague Convention 1961 Article 3",
+        "ECHR Article 6"
+      ],
+      "rights_violated": [
+        "right_to_fair_trial",
+        "right_to_effective_remedy"
+      ],
+      "remedy_ids": [
+        "remedy_echr_compensation",
+        "remedy_judicial_rehabilitation"
       ],
       "jus_cogens_vectors": [
         "PROHIBITION_OF_TORTURE",
@@ -1295,21 +2348,48 @@
       "event_ids": [
         "event_issuance_CG0T6Y1TBUEL7"
       ],
-      "persons": [
-        "Alexei Macheret"
+      "observed_entities": [
+        {
+          "entity_type": "Person",
+          "name": "Alexei Macheret",
+          "source": "Apostille document metadata"
+        },
+        {
+          "entity_type": "Organization",
+          "name": "Ministerul Justiției al Republici Moldova",
+          "source": "Apostille seal"
+        }
       ],
-      "organizations": [
-        "MAI RM",
-        "Consiliul pentru Egalitate",
-        "Judecătoria Chișinău"
+      "extracted_entities": [
+        {
+          "entity_type": "DocumentNumber",
+          "value": "CG0T6Y1TBUEL7",
+          "source_file": "apostille-mirror/mirrors/apostille_CG0T6Y1TBUEL7_2013074491511.pdf"
+        },
+        {
+          "entity_type": "SecurityCode",
+          "value": "2013074491511",
+          "source_file": "apostille-mirror/mirrors/apostille_CG0T6Y1TBUEL7_2013074491511.pdf"
+        }
       ],
-      "locations": [
-        "Chișinău, Moldova"
+      "analyst_hypotheses": [
+        {
+          "hypothesis_id": "hyp_forgery_CG0T6Y1TBUEL7",
+          "description": "Potential signature substitution or administrative concealment pattern",
+          "confidence": "high"
+        }
       ],
       "legal_norms": [
-        "Hague Convention 1961",
-        "ECHR Article 6",
-        "ECHR Article 13"
+        "Hague Convention 1961 Article 3",
+        "ECHR Article 6"
+      ],
+      "rights_violated": [
+        "right_to_fair_trial",
+        "right_to_effective_remedy"
+      ],
+      "remedy_ids": [
+        "remedy_echr_compensation",
+        "remedy_judicial_rehabilitation"
       ],
       "jus_cogens_vectors": [
         "PROHIBITION_OF_TORTURE",
@@ -1328,21 +2408,48 @@
       "event_ids": [
         "event_issuance_GGTUEBEZGYGH7"
       ],
-      "persons": [
-        "Alexei Macheret"
+      "observed_entities": [
+        {
+          "entity_type": "Person",
+          "name": "Alexei Macheret",
+          "source": "Apostille document metadata"
+        },
+        {
+          "entity_type": "Organization",
+          "name": "Ministerul Justiției al Republici Moldova",
+          "source": "Apostille seal"
+        }
       ],
-      "organizations": [
-        "MAI RM",
-        "Consiliul pentru Egalitate",
-        "Judecătoria Chișinău"
+      "extracted_entities": [
+        {
+          "entity_type": "DocumentNumber",
+          "value": "GGTUEBEZGYGH7",
+          "source_file": "apostille-mirror/mirrors/apostille_GGTUEBEZGYGH7_2013074155734.pdf"
+        },
+        {
+          "entity_type": "SecurityCode",
+          "value": "2013074155734",
+          "source_file": "apostille-mirror/mirrors/apostille_GGTUEBEZGYGH7_2013074155734.pdf"
+        }
       ],
-      "locations": [
-        "Chișinău, Moldova"
+      "analyst_hypotheses": [
+        {
+          "hypothesis_id": "hyp_forgery_GGTUEBEZGYGH7",
+          "description": "Potential signature substitution or administrative concealment pattern",
+          "confidence": "high"
+        }
       ],
       "legal_norms": [
-        "Hague Convention 1961",
-        "ECHR Article 6",
-        "ECHR Article 13"
+        "Hague Convention 1961 Article 3",
+        "ECHR Article 6"
+      ],
+      "rights_violated": [
+        "right_to_fair_trial",
+        "right_to_effective_remedy"
+      ],
+      "remedy_ids": [
+        "remedy_echr_compensation",
+        "remedy_judicial_rehabilitation"
       ],
       "jus_cogens_vectors": [
         "PROHIBITION_OF_TORTURE",
@@ -1361,21 +2468,48 @@
       "event_ids": [
         "event_issuance_3QWY79726SDN4"
       ],
-      "persons": [
-        "Alexei Macheret"
+      "observed_entities": [
+        {
+          "entity_type": "Person",
+          "name": "Alexei Macheret",
+          "source": "Apostille document metadata"
+        },
+        {
+          "entity_type": "Organization",
+          "name": "Ministerul Justiției al Republici Moldova",
+          "source": "Apostille seal"
+        }
       ],
-      "organizations": [
-        "MAI RM",
-        "Consiliul pentru Egalitate",
-        "Judecătoria Chișinău"
+      "extracted_entities": [
+        {
+          "entity_type": "DocumentNumber",
+          "value": "3QWY79726SDN4",
+          "source_file": "apostille-mirror/mirrors/apostille_3QWY79726SDN4_2013073987916.pdf"
+        },
+        {
+          "entity_type": "SecurityCode",
+          "value": "2013073987916",
+          "source_file": "apostille-mirror/mirrors/apostille_3QWY79726SDN4_2013073987916.pdf"
+        }
       ],
-      "locations": [
-        "Chișinău, Moldova"
+      "analyst_hypotheses": [
+        {
+          "hypothesis_id": "hyp_forgery_3QWY79726SDN4",
+          "description": "Potential signature substitution or administrative concealment pattern",
+          "confidence": "high"
+        }
       ],
       "legal_norms": [
-        "Hague Convention 1961",
-        "ECHR Article 6",
-        "ECHR Article 13"
+        "Hague Convention 1961 Article 3",
+        "ECHR Article 6"
+      ],
+      "rights_violated": [
+        "right_to_fair_trial",
+        "right_to_effective_remedy"
+      ],
+      "remedy_ids": [
+        "remedy_echr_compensation",
+        "remedy_judicial_rehabilitation"
       ],
       "jus_cogens_vectors": [
         "PROHIBITION_OF_TORTURE",
@@ -1394,21 +2528,48 @@
       "event_ids": [
         "event_issuance_FJXU588SHPDP2"
       ],
-      "persons": [
-        "Alexei Macheret"
+      "observed_entities": [
+        {
+          "entity_type": "Person",
+          "name": "Alexei Macheret",
+          "source": "Apostille document metadata"
+        },
+        {
+          "entity_type": "Organization",
+          "name": "Ministerul Justiției al Republici Moldova",
+          "source": "Apostille seal"
+        }
       ],
-      "organizations": [
-        "MAI RM",
-        "Consiliul pentru Egalitate",
-        "Judecătoria Chișinău"
+      "extracted_entities": [
+        {
+          "entity_type": "DocumentNumber",
+          "value": "FJXU588SHPDP2",
+          "source_file": "apostille-mirror/mirrors/apostille_FJXU588SHPDP2_2013074127359.pdf"
+        },
+        {
+          "entity_type": "SecurityCode",
+          "value": "2013074127359",
+          "source_file": "apostille-mirror/mirrors/apostille_FJXU588SHPDP2_2013074127359.pdf"
+        }
       ],
-      "locations": [
-        "Chișinău, Moldova"
+      "analyst_hypotheses": [
+        {
+          "hypothesis_id": "hyp_forgery_FJXU588SHPDP2",
+          "description": "Potential signature substitution or administrative concealment pattern",
+          "confidence": "high"
+        }
       ],
       "legal_norms": [
-        "Hague Convention 1961",
-        "ECHR Article 6",
-        "ECHR Article 13"
+        "Hague Convention 1961 Article 3",
+        "ECHR Article 6"
+      ],
+      "rights_violated": [
+        "right_to_fair_trial",
+        "right_to_effective_remedy"
+      ],
+      "remedy_ids": [
+        "remedy_echr_compensation",
+        "remedy_judicial_rehabilitation"
       ],
       "jus_cogens_vectors": [
         "PROHIBITION_OF_TORTURE",
@@ -1427,21 +2588,48 @@
       "event_ids": [
         "event_issuance_5L7N238Z7QHH5"
       ],
-      "persons": [
-        "Alexei Macheret"
+      "observed_entities": [
+        {
+          "entity_type": "Person",
+          "name": "Alexei Macheret",
+          "source": "Apostille document metadata"
+        },
+        {
+          "entity_type": "Organization",
+          "name": "Ministerul Justiției al Republici Moldova",
+          "source": "Apostille seal"
+        }
       ],
-      "organizations": [
-        "MAI RM",
-        "Consiliul pentru Egalitate",
-        "Judecătoria Chișinău"
+      "extracted_entities": [
+        {
+          "entity_type": "DocumentNumber",
+          "value": "5L7N238Z7QHH5",
+          "source_file": "apostille-mirror/mirrors/apostille_5L7N238Z7QHH5_2013074147166.pdf"
+        },
+        {
+          "entity_type": "SecurityCode",
+          "value": "2013074147166",
+          "source_file": "apostille-mirror/mirrors/apostille_5L7N238Z7QHH5_2013074147166.pdf"
+        }
       ],
-      "locations": [
-        "Chișinău, Moldova"
+      "analyst_hypotheses": [
+        {
+          "hypothesis_id": "hyp_forgery_5L7N238Z7QHH5",
+          "description": "Potential signature substitution or administrative concealment pattern",
+          "confidence": "high"
+        }
       ],
       "legal_norms": [
-        "Hague Convention 1961",
-        "ECHR Article 6",
-        "ECHR Article 13"
+        "Hague Convention 1961 Article 3",
+        "ECHR Article 6"
+      ],
+      "rights_violated": [
+        "right_to_fair_trial",
+        "right_to_effective_remedy"
+      ],
+      "remedy_ids": [
+        "remedy_echr_compensation",
+        "remedy_judicial_rehabilitation"
       ],
       "jus_cogens_vectors": [
         "PROHIBITION_OF_TORTURE",
@@ -1460,21 +2648,48 @@
       "event_ids": [
         "event_issuance_IPTZ514SCO6R9"
       ],
-      "persons": [
-        "Alexei Macheret"
+      "observed_entities": [
+        {
+          "entity_type": "Person",
+          "name": "Alexei Macheret",
+          "source": "Apostille document metadata"
+        },
+        {
+          "entity_type": "Organization",
+          "name": "Ministerul Justiției al Republici Moldova",
+          "source": "Apostille seal"
+        }
       ],
-      "organizations": [
-        "MAI RM",
-        "Consiliul pentru Egalitate",
-        "Judecătoria Chișinău"
+      "extracted_entities": [
+        {
+          "entity_type": "DocumentNumber",
+          "value": "IPTZ514SCO6R9",
+          "source_file": "apostille-mirror/mirrors/apostille_IPTZ514SCO6R9_2013074007644.pdf"
+        },
+        {
+          "entity_type": "SecurityCode",
+          "value": "2013074007644",
+          "source_file": "apostille-mirror/mirrors/apostille_IPTZ514SCO6R9_2013074007644.pdf"
+        }
       ],
-      "locations": [
-        "Chișinău, Moldova"
+      "analyst_hypotheses": [
+        {
+          "hypothesis_id": "hyp_forgery_IPTZ514SCO6R9",
+          "description": "Potential signature substitution or administrative concealment pattern",
+          "confidence": "high"
+        }
       ],
       "legal_norms": [
-        "Hague Convention 1961",
-        "ECHR Article 6",
-        "ECHR Article 13"
+        "Hague Convention 1961 Article 3",
+        "ECHR Article 6"
+      ],
+      "rights_violated": [
+        "right_to_fair_trial",
+        "right_to_effective_remedy"
+      ],
+      "remedy_ids": [
+        "remedy_echr_compensation",
+        "remedy_judicial_rehabilitation"
       ],
       "jus_cogens_vectors": [
         "PROHIBITION_OF_TORTURE",
@@ -1493,21 +2708,48 @@
       "event_ids": [
         "event_issuance_7G6OCX9YIR8K7"
       ],
-      "persons": [
-        "Alexei Macheret"
+      "observed_entities": [
+        {
+          "entity_type": "Person",
+          "name": "Alexei Macheret",
+          "source": "Apostille document metadata"
+        },
+        {
+          "entity_type": "Organization",
+          "name": "Ministerul Justiției al Republici Moldova",
+          "source": "Apostille seal"
+        }
       ],
-      "organizations": [
-        "MAI RM",
-        "Consiliul pentru Egalitate",
-        "Judecătoria Chișinău"
+      "extracted_entities": [
+        {
+          "entity_type": "DocumentNumber",
+          "value": "7G6OCX9YIR8K7",
+          "source_file": "apostille-mirror/mirrors/apostille_7G6OCX9YIR8K7_2013074013836.pdf"
+        },
+        {
+          "entity_type": "SecurityCode",
+          "value": "2013074013836",
+          "source_file": "apostille-mirror/mirrors/apostille_7G6OCX9YIR8K7_2013074013836.pdf"
+        }
       ],
-      "locations": [
-        "Chișinău, Moldova"
+      "analyst_hypotheses": [
+        {
+          "hypothesis_id": "hyp_forgery_7G6OCX9YIR8K7",
+          "description": "Potential signature substitution or administrative concealment pattern",
+          "confidence": "high"
+        }
       ],
       "legal_norms": [
-        "Hague Convention 1961",
-        "ECHR Article 6",
-        "ECHR Article 13"
+        "Hague Convention 1961 Article 3",
+        "ECHR Article 6"
+      ],
+      "rights_violated": [
+        "right_to_fair_trial",
+        "right_to_effective_remedy"
+      ],
+      "remedy_ids": [
+        "remedy_echr_compensation",
+        "remedy_judicial_rehabilitation"
       ],
       "jus_cogens_vectors": [
         "PROHIBITION_OF_TORTURE",
@@ -1526,21 +2768,48 @@
       "event_ids": [
         "event_issuance_CI6P9821GWFR5"
       ],
-      "persons": [
-        "Alexei Macheret"
+      "observed_entities": [
+        {
+          "entity_type": "Person",
+          "name": "Alexei Macheret",
+          "source": "Apostille document metadata"
+        },
+        {
+          "entity_type": "Organization",
+          "name": "Ministerul Justiției al Republici Moldova",
+          "source": "Apostille seal"
+        }
       ],
-      "organizations": [
-        "MAI RM",
-        "Consiliul pentru Egalitate",
-        "Judecătoria Chișinău"
+      "extracted_entities": [
+        {
+          "entity_type": "DocumentNumber",
+          "value": "CI6P9821GWFR5",
+          "source_file": "apostille-mirror/mirrors/apostille_CI6P9821GWFR5_2013074232763.pdf"
+        },
+        {
+          "entity_type": "SecurityCode",
+          "value": "2013074232763",
+          "source_file": "apostille-mirror/mirrors/apostille_CI6P9821GWFR5_2013074232763.pdf"
+        }
       ],
-      "locations": [
-        "Chișinău, Moldova"
+      "analyst_hypotheses": [
+        {
+          "hypothesis_id": "hyp_forgery_CI6P9821GWFR5",
+          "description": "Potential signature substitution or administrative concealment pattern",
+          "confidence": "high"
+        }
       ],
       "legal_norms": [
-        "Hague Convention 1961",
-        "ECHR Article 6",
-        "ECHR Article 13"
+        "Hague Convention 1961 Article 3",
+        "ECHR Article 6"
+      ],
+      "rights_violated": [
+        "right_to_fair_trial",
+        "right_to_effective_remedy"
+      ],
+      "remedy_ids": [
+        "remedy_echr_compensation",
+        "remedy_judicial_rehabilitation"
       ],
       "jus_cogens_vectors": [
         "PROHIBITION_OF_TORTURE",
@@ -1559,21 +2828,48 @@
       "event_ids": [
         "event_issuance_HFUO1X3XGUDF7"
       ],
-      "persons": [
-        "Alexei Macheret"
+      "observed_entities": [
+        {
+          "entity_type": "Person",
+          "name": "Alexei Macheret",
+          "source": "Apostille document metadata"
+        },
+        {
+          "entity_type": "Organization",
+          "name": "Ministerul Justiției al Republici Moldova",
+          "source": "Apostille seal"
+        }
       ],
-      "organizations": [
-        "MAI RM",
-        "Consiliul pentru Egalitate",
-        "Judecătoria Chișinău"
+      "extracted_entities": [
+        {
+          "entity_type": "DocumentNumber",
+          "value": "HFUO1X3XGUDF7",
+          "source_file": "apostille-mirror/mirrors/apostille_HFUO1X3XGUDF7_2013074538582.pdf"
+        },
+        {
+          "entity_type": "SecurityCode",
+          "value": "2013074538582",
+          "source_file": "apostille-mirror/mirrors/apostille_HFUO1X3XGUDF7_2013074538582.pdf"
+        }
       ],
-      "locations": [
-        "Chișinău, Moldova"
+      "analyst_hypotheses": [
+        {
+          "hypothesis_id": "hyp_forgery_HFUO1X3XGUDF7",
+          "description": "Potential signature substitution or administrative concealment pattern",
+          "confidence": "high"
+        }
       ],
       "legal_norms": [
-        "Hague Convention 1961",
-        "ECHR Article 6",
-        "ECHR Article 13"
+        "Hague Convention 1961 Article 3",
+        "ECHR Article 6"
+      ],
+      "rights_violated": [
+        "right_to_fair_trial",
+        "right_to_effective_remedy"
+      ],
+      "remedy_ids": [
+        "remedy_echr_compensation",
+        "remedy_judicial_rehabilitation"
       ],
       "jus_cogens_vectors": [
         "PROHIBITION_OF_TORTURE",
@@ -1592,21 +2888,48 @@
       "event_ids": [
         "event_issuance_GS5T609ZFL4E3"
       ],
-      "persons": [
-        "Alexei Macheret"
+      "observed_entities": [
+        {
+          "entity_type": "Person",
+          "name": "Alexei Macheret",
+          "source": "Apostille document metadata"
+        },
+        {
+          "entity_type": "Organization",
+          "name": "Ministerul Justiției al Republici Moldova",
+          "source": "Apostille seal"
+        }
       ],
-      "organizations": [
-        "MAI RM",
-        "Consiliul pentru Egalitate",
-        "Judecătoria Chișinău"
+      "extracted_entities": [
+        {
+          "entity_type": "DocumentNumber",
+          "value": "GS5T609ZFL4E3",
+          "source_file": "apostille-mirror/mirrors/apostille_GS5T609ZFL4E3_2013074077739.pdf"
+        },
+        {
+          "entity_type": "SecurityCode",
+          "value": "2013074077739",
+          "source_file": "apostille-mirror/mirrors/apostille_GS5T609ZFL4E3_2013074077739.pdf"
+        }
       ],
-      "locations": [
-        "Chișinău, Moldova"
+      "analyst_hypotheses": [
+        {
+          "hypothesis_id": "hyp_forgery_GS5T609ZFL4E3",
+          "description": "Potential signature substitution or administrative concealment pattern",
+          "confidence": "high"
+        }
       ],
       "legal_norms": [
-        "Hague Convention 1961",
-        "ECHR Article 6",
-        "ECHR Article 13"
+        "Hague Convention 1961 Article 3",
+        "ECHR Article 6"
+      ],
+      "rights_violated": [
+        "right_to_fair_trial",
+        "right_to_effective_remedy"
+      ],
+      "remedy_ids": [
+        "remedy_echr_compensation",
+        "remedy_judicial_rehabilitation"
       ],
       "jus_cogens_vectors": [
         "PROHIBITION_OF_TORTURE",
@@ -1625,21 +2948,48 @@
       "event_ids": [
         "event_issuance_5J1O95ARLQJN5"
       ],
-      "persons": [
-        "Alexei Macheret"
+      "observed_entities": [
+        {
+          "entity_type": "Person",
+          "name": "Alexei Macheret",
+          "source": "Apostille document metadata"
+        },
+        {
+          "entity_type": "Organization",
+          "name": "Ministerul Justiției al Republici Moldova",
+          "source": "Apostille seal"
+        }
       ],
-      "organizations": [
-        "MAI RM",
-        "Consiliul pentru Egalitate",
-        "Judecătoria Chișinău"
+      "extracted_entities": [
+        {
+          "entity_type": "DocumentNumber",
+          "value": "5J1O95ARLQJN5",
+          "source_file": "apostille-mirror/mirrors/apostille_5J1095ARLQJN5_2013073986643.pdf"
+        },
+        {
+          "entity_type": "SecurityCode",
+          "value": "2013073986643",
+          "source_file": "apostille-mirror/mirrors/apostille_5J1095ARLQJN5_2013073986643.pdf"
+        }
       ],
-      "locations": [
-        "Chișinău, Moldova"
+      "analyst_hypotheses": [
+        {
+          "hypothesis_id": "hyp_forgery_5J1O95ARLQJN5",
+          "description": "Potential signature substitution or administrative concealment pattern",
+          "confidence": "high"
+        }
       ],
       "legal_norms": [
-        "Hague Convention 1961",
-        "ECHR Article 6",
-        "ECHR Article 13"
+        "Hague Convention 1961 Article 3",
+        "ECHR Article 6"
+      ],
+      "rights_violated": [
+        "right_to_fair_trial",
+        "right_to_effective_remedy"
+      ],
+      "remedy_ids": [
+        "remedy_echr_compensation",
+        "remedy_judicial_rehabilitation"
       ],
       "jus_cogens_vectors": [
         "PROHIBITION_OF_TORTURE",
@@ -1658,21 +3008,48 @@
       "event_ids": [
         "event_issuance_6LTO0B9ZBV7N3"
       ],
-      "persons": [
-        "Alexei Macheret"
+      "observed_entities": [
+        {
+          "entity_type": "Person",
+          "name": "Alexei Macheret",
+          "source": "Apostille document metadata"
+        },
+        {
+          "entity_type": "Organization",
+          "name": "Ministerul Justiției al Republici Moldova",
+          "source": "Apostille seal"
+        }
       ],
-      "organizations": [
-        "MAI RM",
-        "Consiliul pentru Egalitate",
-        "Judecătoria Chișinău"
+      "extracted_entities": [
+        {
+          "entity_type": "DocumentNumber",
+          "value": "6LTO0B9ZBV7N3",
+          "source_file": "apostille-mirror/mirrors/apostille_6LTO0B9ZBV7N3_2013073987916.pdf"
+        },
+        {
+          "entity_type": "SecurityCode",
+          "value": "2013073987916",
+          "source_file": "apostille-mirror/mirrors/apostille_6LTO0B9ZBV7N3_2013073987916.pdf"
+        }
       ],
-      "locations": [
-        "Chișinău, Moldova"
+      "analyst_hypotheses": [
+        {
+          "hypothesis_id": "hyp_forgery_6LTO0B9ZBV7N3",
+          "description": "Potential signature substitution or administrative concealment pattern",
+          "confidence": "high"
+        }
       ],
       "legal_norms": [
-        "Hague Convention 1961",
-        "ECHR Article 6",
-        "ECHR Article 13"
+        "Hague Convention 1961 Article 3",
+        "ECHR Article 6"
+      ],
+      "rights_violated": [
+        "right_to_fair_trial",
+        "right_to_effective_remedy"
+      ],
+      "remedy_ids": [
+        "remedy_echr_compensation",
+        "remedy_judicial_rehabilitation"
       ],
       "jus_cogens_vectors": [
         "PROHIBITION_OF_TORTURE",
@@ -1691,21 +3068,48 @@
       "event_ids": [
         "event_issuance_DJ6Z0130LM7H2"
       ],
-      "persons": [
-        "Alexei Macheret"
+      "observed_entities": [
+        {
+          "entity_type": "Person",
+          "name": "Alexei Macheret",
+          "source": "Apostille document metadata"
+        },
+        {
+          "entity_type": "Organization",
+          "name": "Ministerul Justiției al Republici Moldova",
+          "source": "Apostille seal"
+        }
       ],
-      "organizations": [
-        "MAI RM",
-        "Consiliul pentru Egalitate",
-        "Judecătoria Chișinău"
+      "extracted_entities": [
+        {
+          "entity_type": "DocumentNumber",
+          "value": "DJ6Z0130LM7H2",
+          "source_file": "apostille-mirror/mirrors/apostille_DJ6Z0130LM7H2_2013074130649.pdf"
+        },
+        {
+          "entity_type": "SecurityCode",
+          "value": "2013074130649",
+          "source_file": "apostille-mirror/mirrors/apostille_DJ6Z0130LM7H2_2013074130649.pdf"
+        }
       ],
-      "locations": [
-        "Chișinău, Moldova"
+      "analyst_hypotheses": [
+        {
+          "hypothesis_id": "hyp_forgery_DJ6Z0130LM7H2",
+          "description": "Potential signature substitution or administrative concealment pattern",
+          "confidence": "high"
+        }
       ],
       "legal_norms": [
-        "Hague Convention 1961",
-        "ECHR Article 6",
-        "ECHR Article 13"
+        "Hague Convention 1961 Article 3",
+        "ECHR Article 6"
+      ],
+      "rights_violated": [
+        "right_to_fair_trial",
+        "right_to_effective_remedy"
+      ],
+      "remedy_ids": [
+        "remedy_echr_compensation",
+        "remedy_judicial_rehabilitation"
       ],
       "jus_cogens_vectors": [
         "PROHIBITION_OF_TORTURE",
@@ -1724,21 +3128,48 @@
       "event_ids": [
         "event_issuance_6H0S225X9UFN2"
       ],
-      "persons": [
-        "Alexei Macheret"
+      "observed_entities": [
+        {
+          "entity_type": "Person",
+          "name": "Alexei Macheret",
+          "source": "Apostille document metadata"
+        },
+        {
+          "entity_type": "Organization",
+          "name": "Ministerul Justiției al Republici Moldova",
+          "source": "Apostille seal"
+        }
       ],
-      "organizations": [
-        "MAI RM",
-        "Consiliul pentru Egalitate",
-        "Judecătoria Chișinău"
+      "extracted_entities": [
+        {
+          "entity_type": "DocumentNumber",
+          "value": "6H0S225X9UFN2",
+          "source_file": "apostille-mirror/mirrors/apostille_6H0S225X9UFN2_2013074914782.pdf"
+        },
+        {
+          "entity_type": "SecurityCode",
+          "value": "2013074914782",
+          "source_file": "apostille-mirror/mirrors/apostille_6H0S225X9UFN2_2013074914782.pdf"
+        }
       ],
-      "locations": [
-        "Chișinău, Moldova"
+      "analyst_hypotheses": [
+        {
+          "hypothesis_id": "hyp_forgery_6H0S225X9UFN2",
+          "description": "Potential signature substitution or administrative concealment pattern",
+          "confidence": "high"
+        }
       ],
       "legal_norms": [
-        "Hague Convention 1961",
-        "ECHR Article 6",
-        "ECHR Article 13"
+        "Hague Convention 1961 Article 3",
+        "ECHR Article 6"
+      ],
+      "rights_violated": [
+        "right_to_fair_trial",
+        "right_to_effective_remedy"
+      ],
+      "remedy_ids": [
+        "remedy_echr_compensation",
+        "remedy_judicial_rehabilitation"
       ],
       "jus_cogens_vectors": [
         "PROHIBITION_OF_TORTURE",
@@ -1757,21 +3188,48 @@
       "event_ids": [
         "event_issuance_FPWSB4ARCR9L3"
       ],
-      "persons": [
-        "Alexei Macheret"
+      "observed_entities": [
+        {
+          "entity_type": "Person",
+          "name": "Alexei Macheret",
+          "source": "Apostille document metadata"
+        },
+        {
+          "entity_type": "Organization",
+          "name": "Ministerul Justiției al Republici Moldova",
+          "source": "Apostille seal"
+        }
       ],
-      "organizations": [
-        "MAI RM",
-        "Consiliul pentru Egalitate",
-        "Judecătoria Chișinău"
+      "extracted_entities": [
+        {
+          "entity_type": "DocumentNumber",
+          "value": "FPWSB4ARCR9L3",
+          "source_file": "apostille-mirror/mirrors/apostille_FPWSB4ARCR9L3_2013074232763.pdf"
+        },
+        {
+          "entity_type": "SecurityCode",
+          "value": "2013074232763",
+          "source_file": "apostille-mirror/mirrors/apostille_FPWSB4ARCR9L3_2013074232763.pdf"
+        }
       ],
-      "locations": [
-        "Chișinău, Moldova"
+      "analyst_hypotheses": [
+        {
+          "hypothesis_id": "hyp_forgery_FPWSB4ARCR9L3",
+          "description": "Potential signature substitution or administrative concealment pattern",
+          "confidence": "high"
+        }
       ],
       "legal_norms": [
-        "Hague Convention 1961",
-        "ECHR Article 6",
-        "ECHR Article 13"
+        "Hague Convention 1961 Article 3",
+        "ECHR Article 6"
+      ],
+      "rights_violated": [
+        "right_to_fair_trial",
+        "right_to_effective_remedy"
+      ],
+      "remedy_ids": [
+        "remedy_echr_compensation",
+        "remedy_judicial_rehabilitation"
       ],
       "jus_cogens_vectors": [
         "PROHIBITION_OF_TORTURE",
@@ -1790,21 +3248,48 @@
       "event_ids": [
         "event_issuance_FL2VB340JYEG5"
       ],
-      "persons": [
-        "Alexei Macheret"
+      "observed_entities": [
+        {
+          "entity_type": "Person",
+          "name": "Alexei Macheret",
+          "source": "Apostille document metadata"
+        },
+        {
+          "entity_type": "Organization",
+          "name": "Ministerul Justiției al Republici Moldova",
+          "source": "Apostille seal"
+        }
       ],
-      "organizations": [
-        "MAI RM",
-        "Consiliul pentru Egalitate",
-        "Judecătoria Chișinău"
+      "extracted_entities": [
+        {
+          "entity_type": "DocumentNumber",
+          "value": "FL2VB340JYEG5",
+          "source_file": "apostille-mirror/mirrors/apostille_FL2VB340JYEG5_2013073998714.pdf"
+        },
+        {
+          "entity_type": "SecurityCode",
+          "value": "2013073998714",
+          "source_file": "apostille-mirror/mirrors/apostille_FL2VB340JYEG5_2013073998714.pdf"
+        }
       ],
-      "locations": [
-        "Chișinău, Moldova"
+      "analyst_hypotheses": [
+        {
+          "hypothesis_id": "hyp_forgery_FL2VB340JYEG5",
+          "description": "Potential signature substitution or administrative concealment pattern",
+          "confidence": "high"
+        }
       ],
       "legal_norms": [
-        "Hague Convention 1961",
-        "ECHR Article 6",
-        "ECHR Article 13"
+        "Hague Convention 1961 Article 3",
+        "ECHR Article 6"
+      ],
+      "rights_violated": [
+        "right_to_fair_trial",
+        "right_to_effective_remedy"
+      ],
+      "remedy_ids": [
+        "remedy_echr_compensation",
+        "remedy_judicial_rehabilitation"
       ],
       "jus_cogens_vectors": [
         "PROHIBITION_OF_TORTURE",
@@ -1823,21 +3308,48 @@
       "event_ids": [
         "event_issuance_CT5X1Y51KUDM1"
       ],
-      "persons": [
-        "Alexei Macheret"
+      "observed_entities": [
+        {
+          "entity_type": "Person",
+          "name": "Alexei Macheret",
+          "source": "Apostille document metadata"
+        },
+        {
+          "entity_type": "Organization",
+          "name": "Ministerul Justiției al Republici Moldova",
+          "source": "Apostille seal"
+        }
       ],
-      "organizations": [
-        "MAI RM",
-        "Consiliul pentru Egalitate",
-        "Judecătoria Chișinău"
+      "extracted_entities": [
+        {
+          "entity_type": "DocumentNumber",
+          "value": "CT5X1Y51KUDM1",
+          "source_file": "apostille-mirror/mirrors/apostille_CT5X1Y51KUDM1_2013074286896.pdf"
+        },
+        {
+          "entity_type": "SecurityCode",
+          "value": "2013074286896",
+          "source_file": "apostille-mirror/mirrors/apostille_CT5X1Y51KUDM1_2013074286896.pdf"
+        }
       ],
-      "locations": [
-        "Chișinău, Moldova"
+      "analyst_hypotheses": [
+        {
+          "hypothesis_id": "hyp_forgery_CT5X1Y51KUDM1",
+          "description": "Potential signature substitution or administrative concealment pattern",
+          "confidence": "high"
+        }
       ],
       "legal_norms": [
-        "Hague Convention 1961",
-        "ECHR Article 6",
-        "ECHR Article 13"
+        "Hague Convention 1961 Article 3",
+        "ECHR Article 6"
+      ],
+      "rights_violated": [
+        "right_to_fair_trial",
+        "right_to_effective_remedy"
+      ],
+      "remedy_ids": [
+        "remedy_echr_compensation",
+        "remedy_judicial_rehabilitation"
       ],
       "jus_cogens_vectors": [
         "PROHIBITION_OF_TORTURE",
@@ -1856,21 +3368,48 @@
       "event_ids": [
         "event_issuance_GO5V1W1R7XCF7"
       ],
-      "persons": [
-        "Alexei Macheret"
+      "observed_entities": [
+        {
+          "entity_type": "Person",
+          "name": "Alexei Macheret",
+          "source": "Apostille document metadata"
+        },
+        {
+          "entity_type": "Organization",
+          "name": "Ministerul Justiției al Republici Moldova",
+          "source": "Apostille seal"
+        }
       ],
-      "organizations": [
-        "MAI RM",
-        "Consiliul pentru Egalitate",
-        "Judecătoria Chișinău"
+      "extracted_entities": [
+        {
+          "entity_type": "DocumentNumber",
+          "value": "GO5V1W1R7XCF7",
+          "source_file": "apostille-mirror/mirrors/apostille_GO5V1W1R7XCF7_2013074127359.pdf"
+        },
+        {
+          "entity_type": "SecurityCode",
+          "value": "2013074127359",
+          "source_file": "apostille-mirror/mirrors/apostille_GO5V1W1R7XCF7_2013074127359.pdf"
+        }
       ],
-      "locations": [
-        "Chișinău, Moldova"
+      "analyst_hypotheses": [
+        {
+          "hypothesis_id": "hyp_forgery_GO5V1W1R7XCF7",
+          "description": "Potential signature substitution or administrative concealment pattern",
+          "confidence": "high"
+        }
       ],
       "legal_norms": [
-        "Hague Convention 1961",
-        "ECHR Article 6",
-        "ECHR Article 13"
+        "Hague Convention 1961 Article 3",
+        "ECHR Article 6"
+      ],
+      "rights_violated": [
+        "right_to_fair_trial",
+        "right_to_effective_remedy"
+      ],
+      "remedy_ids": [
+        "remedy_echr_compensation",
+        "remedy_judicial_rehabilitation"
       ],
       "jus_cogens_vectors": [
         "PROHIBITION_OF_TORTURE",
@@ -1889,21 +3428,48 @@
       "event_ids": [
         "event_issuance_IJ1S0403JYEH8"
       ],
-      "persons": [
-        "Alexei Macheret"
+      "observed_entities": [
+        {
+          "entity_type": "Person",
+          "name": "Alexei Macheret",
+          "source": "Apostille document metadata"
+        },
+        {
+          "entity_type": "Organization",
+          "name": "Ministerul Justiției al Republici Moldova",
+          "source": "Apostille seal"
+        }
       ],
-      "organizations": [
-        "MAI RM",
-        "Consiliul pentru Egalitate",
-        "Judecătoria Chișinău"
+      "extracted_entities": [
+        {
+          "entity_type": "DocumentNumber",
+          "value": "IJ1S0403JYEH8",
+          "source_file": "apostille-mirror/mirrors/apostille_IJ1S0403JYEH8_2013073967857.pdf"
+        },
+        {
+          "entity_type": "SecurityCode",
+          "value": "2013073967857",
+          "source_file": "apostille-mirror/mirrors/apostille_IJ1S0403JYEH8_2013073967857.pdf"
+        }
       ],
-      "locations": [
-        "Chișinău, Moldova"
+      "analyst_hypotheses": [
+        {
+          "hypothesis_id": "hyp_forgery_IJ1S0403JYEH8",
+          "description": "Potential signature substitution or administrative concealment pattern",
+          "confidence": "high"
+        }
       ],
       "legal_norms": [
-        "Hague Convention 1961",
-        "ECHR Article 6",
-        "ECHR Article 13"
+        "Hague Convention 1961 Article 3",
+        "ECHR Article 6"
+      ],
+      "rights_violated": [
+        "right_to_fair_trial",
+        "right_to_effective_remedy"
+      ],
+      "remedy_ids": [
+        "remedy_echr_compensation",
+        "remedy_judicial_rehabilitation"
       ],
       "jus_cogens_vectors": [
         "PROHIBITION_OF_TORTURE",
@@ -1922,21 +3488,48 @@
       "event_ids": [
         "event_issuance_8Q0V733ZLQFO7"
       ],
-      "persons": [
-        "Alexei Macheret"
+      "observed_entities": [
+        {
+          "entity_type": "Person",
+          "name": "Alexei Macheret",
+          "source": "Apostille document metadata"
+        },
+        {
+          "entity_type": "Organization",
+          "name": "Ministerul Justiției al Republici Moldova",
+          "source": "Apostille seal"
+        }
       ],
-      "organizations": [
-        "MAI RM",
-        "Consiliul pentru Egalitate",
-        "Judecătoria Chișinău"
+      "extracted_entities": [
+        {
+          "entity_type": "DocumentNumber",
+          "value": "8Q0V733ZLQFO7",
+          "source_file": "apostille-mirror/mirrors/apostille_8Q0V733ZLQFO7_2013073978518.pdf"
+        },
+        {
+          "entity_type": "SecurityCode",
+          "value": "2013073978518",
+          "source_file": "apostille-mirror/mirrors/apostille_8Q0V733ZLQFO7_2013073978518.pdf"
+        }
       ],
-      "locations": [
-        "Chișinău, Moldova"
+      "analyst_hypotheses": [
+        {
+          "hypothesis_id": "hyp_forgery_8Q0V733ZLQFO7",
+          "description": "Potential signature substitution or administrative concealment pattern",
+          "confidence": "high"
+        }
       ],
       "legal_norms": [
-        "Hague Convention 1961",
-        "ECHR Article 6",
-        "ECHR Article 13"
+        "Hague Convention 1961 Article 3",
+        "ECHR Article 6"
+      ],
+      "rights_violated": [
+        "right_to_fair_trial",
+        "right_to_effective_remedy"
+      ],
+      "remedy_ids": [
+        "remedy_echr_compensation",
+        "remedy_judicial_rehabilitation"
       ],
       "jus_cogens_vectors": [
         "PROHIBITION_OF_TORTURE",
@@ -1955,21 +3548,48 @@
       "event_ids": [
         "event_issuance_CO2S9BA3JX6H1"
       ],
-      "persons": [
-        "Alexei Macheret"
+      "observed_entities": [
+        {
+          "entity_type": "Person",
+          "name": "Alexei Macheret",
+          "source": "Apostille document metadata"
+        },
+        {
+          "entity_type": "Organization",
+          "name": "Ministerul Justiției al Republici Moldova",
+          "source": "Apostille seal"
+        }
       ],
-      "organizations": [
-        "MAI RM",
-        "Consiliul pentru Egalitate",
-        "Judecătoria Chișinău"
+      "extracted_entities": [
+        {
+          "entity_type": "DocumentNumber",
+          "value": "CO2S9BA3JX6H1",
+          "source_file": "apostille-mirror/mirrors/apostille_CO2S9BA3JX6H1_2013074301759.pdf"
+        },
+        {
+          "entity_type": "SecurityCode",
+          "value": "2013074301759",
+          "source_file": "apostille-mirror/mirrors/apostille_CO2S9BA3JX6H1_2013074301759.pdf"
+        }
       ],
-      "locations": [
-        "Chișinău, Moldova"
+      "analyst_hypotheses": [
+        {
+          "hypothesis_id": "hyp_forgery_CO2S9BA3JX6H1",
+          "description": "Potential signature substitution or administrative concealment pattern",
+          "confidence": "high"
+        }
       ],
       "legal_norms": [
-        "Hague Convention 1961",
-        "ECHR Article 6",
-        "ECHR Article 13"
+        "Hague Convention 1961 Article 3",
+        "ECHR Article 6"
+      ],
+      "rights_violated": [
+        "right_to_fair_trial",
+        "right_to_effective_remedy"
+      ],
+      "remedy_ids": [
+        "remedy_echr_compensation",
+        "remedy_judicial_rehabilitation"
       ],
       "jus_cogens_vectors": [
         "PROHIBITION_OF_TORTURE",
@@ -1988,21 +3608,48 @@
       "event_ids": [
         "event_issuance_5PWVD5A28PBS8"
       ],
-      "persons": [
-        "Alexei Macheret"
+      "observed_entities": [
+        {
+          "entity_type": "Person",
+          "name": "Alexei Macheret",
+          "source": "Apostille document metadata"
+        },
+        {
+          "entity_type": "Organization",
+          "name": "Ministerul Justiției al Republici Moldova",
+          "source": "Apostille seal"
+        }
       ],
-      "organizations": [
-        "MAI RM",
-        "Consiliul pentru Egalitate",
-        "Judecătoria Chișinău"
+      "extracted_entities": [
+        {
+          "entity_type": "DocumentNumber",
+          "value": "5PWVD5A28PBS8",
+          "source_file": "apostille-mirror/mirrors/apostille_5PWVD5A28PBS8_2013073917111.pdf"
+        },
+        {
+          "entity_type": "SecurityCode",
+          "value": "2013073917111",
+          "source_file": "apostille-mirror/mirrors/apostille_5PWVD5A28PBS8_2013073917111.pdf"
+        }
       ],
-      "locations": [
-        "Chișinău, Moldova"
+      "analyst_hypotheses": [
+        {
+          "hypothesis_id": "hyp_forgery_5PWVD5A28PBS8",
+          "description": "Potential signature substitution or administrative concealment pattern",
+          "confidence": "high"
+        }
       ],
       "legal_norms": [
-        "Hague Convention 1961",
-        "ECHR Article 6",
-        "ECHR Article 13"
+        "Hague Convention 1961 Article 3",
+        "ECHR Article 6"
+      ],
+      "rights_violated": [
+        "right_to_fair_trial",
+        "right_to_effective_remedy"
+      ],
+      "remedy_ids": [
+        "remedy_echr_compensation",
+        "remedy_judicial_rehabilitation"
       ],
       "jus_cogens_vectors": [
         "PROHIBITION_OF_TORTURE",
@@ -2021,21 +3668,48 @@
       "event_ids": [
         "event_issuance_8OUQ636YBZGI7"
       ],
-      "persons": [
-        "Alexei Macheret"
+      "observed_entities": [
+        {
+          "entity_type": "Person",
+          "name": "Alexei Macheret",
+          "source": "Apostille document metadata"
+        },
+        {
+          "entity_type": "Organization",
+          "name": "Ministerul Justiției al Republici Moldova",
+          "source": "Apostille seal"
+        }
       ],
-      "organizations": [
-        "MAI RM",
-        "Consiliul pentru Egalitate",
-        "Judecătoria Chișinău"
+      "extracted_entities": [
+        {
+          "entity_type": "DocumentNumber",
+          "value": "8OUQ636YBZGI7",
+          "source_file": "apostille-mirror/mirrors/apostille_80UQ636YBZG17_2013073978518.pdf"
+        },
+        {
+          "entity_type": "SecurityCode",
+          "value": "2013073978518",
+          "source_file": "apostille-mirror/mirrors/apostille_80UQ636YBZG17_2013073978518.pdf"
+        }
       ],
-      "locations": [
-        "Chișinău, Moldova"
+      "analyst_hypotheses": [
+        {
+          "hypothesis_id": "hyp_forgery_8OUQ636YBZGI7",
+          "description": "Potential signature substitution or administrative concealment pattern",
+          "confidence": "high"
+        }
       ],
       "legal_norms": [
-        "Hague Convention 1961",
-        "ECHR Article 6",
-        "ECHR Article 13"
+        "Hague Convention 1961 Article 3",
+        "ECHR Article 6"
+      ],
+      "rights_violated": [
+        "right_to_fair_trial",
+        "right_to_effective_remedy"
+      ],
+      "remedy_ids": [
+        "remedy_echr_compensation",
+        "remedy_judicial_rehabilitation"
       ],
       "jus_cogens_vectors": [
         "PROHIBITION_OF_TORTURE",
@@ -2054,21 +3728,48 @@
       "event_ids": [
         "event_issuance_6S1Q564XIRJJ8"
       ],
-      "persons": [
-        "Alexei Macheret"
+      "observed_entities": [
+        {
+          "entity_type": "Person",
+          "name": "Alexei Macheret",
+          "source": "Apostille document metadata"
+        },
+        {
+          "entity_type": "Organization",
+          "name": "Ministerul Justiției al Republici Moldova",
+          "source": "Apostille seal"
+        }
       ],
-      "organizations": [
-        "MAI RM",
-        "Consiliul pentru Egalitate",
-        "Judecătoria Chișinău"
+      "extracted_entities": [
+        {
+          "entity_type": "DocumentNumber",
+          "value": "6S1Q564XIRJJ8",
+          "source_file": "apostille-mirror/mirrors/apostille_6S1Q564XIRJJ8_2013074809675.pdf"
+        },
+        {
+          "entity_type": "SecurityCode",
+          "value": "2013074809675",
+          "source_file": "apostille-mirror/mirrors/apostille_6S1Q564XIRJJ8_2013074809675.pdf"
+        }
       ],
-      "locations": [
-        "Chișinău, Moldova"
+      "analyst_hypotheses": [
+        {
+          "hypothesis_id": "hyp_forgery_6S1Q564XIRJJ8",
+          "description": "Potential signature substitution or administrative concealment pattern",
+          "confidence": "high"
+        }
       ],
       "legal_norms": [
-        "Hague Convention 1961",
-        "ECHR Article 6",
-        "ECHR Article 13"
+        "Hague Convention 1961 Article 3",
+        "ECHR Article 6"
+      ],
+      "rights_violated": [
+        "right_to_fair_trial",
+        "right_to_effective_remedy"
+      ],
+      "remedy_ids": [
+        "remedy_echr_compensation",
+        "remedy_judicial_rehabilitation"
       ],
       "jus_cogens_vectors": [
         "PROHIBITION_OF_TORTURE",
@@ -2087,21 +3788,48 @@
       "event_ids": [
         "event_issuance_DFVMD2FQLW5N3"
       ],
-      "persons": [
-        "Alexei Macheret"
+      "observed_entities": [
+        {
+          "entity_type": "Person",
+          "name": "Alexei Macheret",
+          "source": "Apostille document metadata"
+        },
+        {
+          "entity_type": "Organization",
+          "name": "Ministerul Justiției al Republici Moldova",
+          "source": "Apostille seal"
+        }
       ],
-      "organizations": [
-        "MAI RM",
-        "Consiliul pentru Egalitate",
-        "Judecătoria Chișinău"
+      "extracted_entities": [
+        {
+          "entity_type": "DocumentNumber",
+          "value": "DFVMD2FQLW5N3",
+          "source_file": "apostille-mirror/mirrors/apostille_DFVMD2FQLW5N3_2013074809675.pdf"
+        },
+        {
+          "entity_type": "SecurityCode",
+          "value": "2013074809675",
+          "source_file": "apostille-mirror/mirrors/apostille_DFVMD2FQLW5N3_2013074809675.pdf"
+        }
       ],
-      "locations": [
-        "Chișinău, Moldova"
+      "analyst_hypotheses": [
+        {
+          "hypothesis_id": "hyp_forgery_DFVMD2FQLW5N3",
+          "description": "Potential signature substitution or administrative concealment pattern",
+          "confidence": "high"
+        }
       ],
       "legal_norms": [
-        "Hague Convention 1961",
-        "ECHR Article 6",
-        "ECHR Article 13"
+        "Hague Convention 1961 Article 3",
+        "ECHR Article 6"
+      ],
+      "rights_violated": [
+        "right_to_fair_trial",
+        "right_to_effective_remedy"
+      ],
+      "remedy_ids": [
+        "remedy_echr_compensation",
+        "remedy_judicial_rehabilitation"
       ],
       "jus_cogens_vectors": [
         "PROHIBITION_OF_TORTURE",
@@ -2120,21 +3848,48 @@
       "event_ids": [
         "event_issuance_IMTQ930Z8U4N7"
       ],
-      "persons": [
-        "Alexei Macheret"
+      "observed_entities": [
+        {
+          "entity_type": "Person",
+          "name": "Alexei Macheret",
+          "source": "Apostille document metadata"
+        },
+        {
+          "entity_type": "Organization",
+          "name": "Ministerul Justiției al Republici Moldova",
+          "source": "Apostille seal"
+        }
       ],
-      "organizations": [
-        "MAI RM",
-        "Consiliul pentru Egalitate",
-        "Judecătoria Chișinău"
+      "extracted_entities": [
+        {
+          "entity_type": "DocumentNumber",
+          "value": "IMTQ930Z8U4N7",
+          "source_file": "apostille-mirror/mirrors/apostille_IMTQ930Z8U4N7_2013074678387.pdf"
+        },
+        {
+          "entity_type": "SecurityCode",
+          "value": "2013074678387",
+          "source_file": "apostille-mirror/mirrors/apostille_IMTQ930Z8U4N7_2013074678387.pdf"
+        }
       ],
-      "locations": [
-        "Chișinău, Moldova"
+      "analyst_hypotheses": [
+        {
+          "hypothesis_id": "hyp_forgery_IMTQ930Z8U4N7",
+          "description": "Potential signature substitution or administrative concealment pattern",
+          "confidence": "high"
+        }
       ],
       "legal_norms": [
-        "Hague Convention 1961",
-        "ECHR Article 6",
-        "ECHR Article 13"
+        "Hague Convention 1961 Article 3",
+        "ECHR Article 6"
+      ],
+      "rights_violated": [
+        "right_to_fair_trial",
+        "right_to_effective_remedy"
+      ],
+      "remedy_ids": [
+        "remedy_echr_compensation",
+        "remedy_judicial_rehabilitation"
       ],
       "jus_cogens_vectors": [
         "PROHIBITION_OF_TORTURE",
@@ -2153,21 +3908,48 @@
       "event_ids": [
         "event_issuance_HQ7X9W62GUJL9"
       ],
-      "persons": [
-        "Alexei Macheret"
+      "observed_entities": [
+        {
+          "entity_type": "Person",
+          "name": "Alexei Macheret",
+          "source": "Apostille document metadata"
+        },
+        {
+          "entity_type": "Organization",
+          "name": "Ministerul Justiției al Republici Moldova",
+          "source": "Apostille seal"
+        }
       ],
-      "organizations": [
-        "MAI RM",
-        "Consiliul pentru Egalitate",
-        "Judecătoria Chișinău"
+      "extracted_entities": [
+        {
+          "entity_type": "DocumentNumber",
+          "value": "HQ7X9W62GUJL9",
+          "source_file": "apostille-mirror/mirrors/apostille_HQ7X9W62GUJL9_2013074330087.pdf"
+        },
+        {
+          "entity_type": "SecurityCode",
+          "value": "2013074330087",
+          "source_file": "apostille-mirror/mirrors/apostille_HQ7X9W62GUJL9_2013074330087.pdf"
+        }
       ],
-      "locations": [
-        "Chișinău, Moldova"
+      "analyst_hypotheses": [
+        {
+          "hypothesis_id": "hyp_forgery_HQ7X9W62GUJL9",
+          "description": "Potential signature substitution or administrative concealment pattern",
+          "confidence": "high"
+        }
       ],
       "legal_norms": [
-        "Hague Convention 1961",
-        "ECHR Article 6",
-        "ECHR Article 13"
+        "Hague Convention 1961 Article 3",
+        "ECHR Article 6"
+      ],
+      "rights_violated": [
+        "right_to_fair_trial",
+        "right_to_effective_remedy"
+      ],
+      "remedy_ids": [
+        "remedy_echr_compensation",
+        "remedy_judicial_rehabilitation"
       ],
       "jus_cogens_vectors": [
         "PROHIBITION_OF_TORTURE",
@@ -2186,21 +3968,48 @@
       "event_ids": [
         "event_issuance_BS7XCZF1EUJG3"
       ],
-      "persons": [
-        "Alexei Macheret"
+      "observed_entities": [
+        {
+          "entity_type": "Person",
+          "name": "Alexei Macheret",
+          "source": "Apostille document metadata"
+        },
+        {
+          "entity_type": "Organization",
+          "name": "Ministerul Justiției al Republici Moldova",
+          "source": "Apostille seal"
+        }
       ],
-      "organizations": [
-        "MAI RM",
-        "Consiliul pentru Egalitate",
-        "Judecătoria Chișinău"
+      "extracted_entities": [
+        {
+          "entity_type": "DocumentNumber",
+          "value": "BS7XCZF1EUJG3",
+          "source_file": "apostille-mirror/mirrors/apostille_BS7XCZF1EUJG3_2013074500114.pdf"
+        },
+        {
+          "entity_type": "SecurityCode",
+          "value": "2013074500114",
+          "source_file": "apostille-mirror/mirrors/apostille_BS7XCZF1EUJG3_2013074500114.pdf"
+        }
       ],
-      "locations": [
-        "Chișinău, Moldova"
+      "analyst_hypotheses": [
+        {
+          "hypothesis_id": "hyp_forgery_BS7XCZF1EUJG3",
+          "description": "Potential signature substitution or administrative concealment pattern",
+          "confidence": "high"
+        }
       ],
       "legal_norms": [
-        "Hague Convention 1961",
-        "ECHR Article 6",
-        "ECHR Article 13"
+        "Hague Convention 1961 Article 3",
+        "ECHR Article 6"
+      ],
+      "rights_violated": [
+        "right_to_fair_trial",
+        "right_to_effective_remedy"
+      ],
+      "remedy_ids": [
+        "remedy_echr_compensation",
+        "remedy_judicial_rehabilitation"
       ],
       "jus_cogens_vectors": [
         "PROHIBITION_OF_TORTURE",
@@ -2219,21 +4028,48 @@
       "event_ids": [
         "event_issuance_EJ2077249VEH8"
       ],
-      "persons": [
-        "Alexei Macheret"
+      "observed_entities": [
+        {
+          "entity_type": "Person",
+          "name": "Alexei Macheret",
+          "source": "Apostille document metadata"
+        },
+        {
+          "entity_type": "Organization",
+          "name": "Ministerul Justiției al Republici Moldova",
+          "source": "Apostille seal"
+        }
       ],
-      "organizations": [
-        "MAI RM",
-        "Consiliul pentru Egalitate",
-        "Judecătoria Chișinău"
+      "extracted_entities": [
+        {
+          "entity_type": "DocumentNumber",
+          "value": "EJ2077249VEH8",
+          "source_file": "apostille-mirror/mirrors/apostille_EJ2077249VEH8_2013074821707.pdf"
+        },
+        {
+          "entity_type": "SecurityCode",
+          "value": "2013074821707",
+          "source_file": "apostille-mirror/mirrors/apostille_EJ2077249VEH8_2013074821707.pdf"
+        }
       ],
-      "locations": [
-        "Chișinău, Moldova"
+      "analyst_hypotheses": [
+        {
+          "hypothesis_id": "hyp_forgery_EJ2077249VEH8",
+          "description": "Potential signature substitution or administrative concealment pattern",
+          "confidence": "high"
+        }
       ],
       "legal_norms": [
-        "Hague Convention 1961",
-        "ECHR Article 6",
-        "ECHR Article 13"
+        "Hague Convention 1961 Article 3",
+        "ECHR Article 6"
+      ],
+      "rights_violated": [
+        "right_to_fair_trial",
+        "right_to_effective_remedy"
+      ],
+      "remedy_ids": [
+        "remedy_echr_compensation",
+        "remedy_judicial_rehabilitation"
       ],
       "jus_cogens_vectors": [
         "PROHIBITION_OF_TORTURE",
@@ -2252,21 +4088,48 @@
       "event_ids": [
         "event_issuance_EL3X827SBY4J0"
       ],
-      "persons": [
-        "Alexei Macheret"
+      "observed_entities": [
+        {
+          "entity_type": "Person",
+          "name": "Alexei Macheret",
+          "source": "Apostille document metadata"
+        },
+        {
+          "entity_type": "Organization",
+          "name": "Ministerul Justiției al Republici Moldova",
+          "source": "Apostille seal"
+        }
       ],
-      "organizations": [
-        "MAI RM",
-        "Consiliul pentru Egalitate",
-        "Judecătoria Chișinău"
+      "extracted_entities": [
+        {
+          "entity_type": "DocumentNumber",
+          "value": "EL3X827SBY4J0",
+          "source_file": "apostille-mirror/mirrors/apostille_EL3X827SBY4J0_2013074914782.pdf"
+        },
+        {
+          "entity_type": "SecurityCode",
+          "value": "2013074914782",
+          "source_file": "apostille-mirror/mirrors/apostille_EL3X827SBY4J0_2013074914782.pdf"
+        }
       ],
-      "locations": [
-        "Chișinău, Moldova"
+      "analyst_hypotheses": [
+        {
+          "hypothesis_id": "hyp_forgery_EL3X827SBY4J0",
+          "description": "Potential signature substitution or administrative concealment pattern",
+          "confidence": "high"
+        }
       ],
       "legal_norms": [
-        "Hague Convention 1961",
-        "ECHR Article 6",
-        "ECHR Article 13"
+        "Hague Convention 1961 Article 3",
+        "ECHR Article 6"
+      ],
+      "rights_violated": [
+        "right_to_fair_trial",
+        "right_to_effective_remedy"
+      ],
+      "remedy_ids": [
+        "remedy_echr_compensation",
+        "remedy_judicial_rehabilitation"
       ],
       "jus_cogens_vectors": [
         "PROHIBITION_OF_TORTURE",
@@ -2285,21 +4148,48 @@
       "event_ids": [
         "event_issuance_6J4V25F3DNGJ8"
       ],
-      "persons": [
-        "Alexei Macheret"
+      "observed_entities": [
+        {
+          "entity_type": "Person",
+          "name": "Alexei Macheret",
+          "source": "Apostille document metadata"
+        },
+        {
+          "entity_type": "Organization",
+          "name": "Ministerul Justiției al Republici Moldova",
+          "source": "Apostille seal"
+        }
       ],
-      "organizations": [
-        "MAI RM",
-        "Consiliul pentru Egalitate",
-        "Judecătoria Chișinău"
+      "extracted_entities": [
+        {
+          "entity_type": "DocumentNumber",
+          "value": "6J4V25F3DNGJ8",
+          "source_file": "apostille-mirror/mirrors/apostille_6J4V25F3DNGJ8_2013075043849.pdf"
+        },
+        {
+          "entity_type": "SecurityCode",
+          "value": "2013075043849",
+          "source_file": "apostille-mirror/mirrors/apostille_6J4V25F3DNGJ8_2013075043849.pdf"
+        }
       ],
-      "locations": [
-        "Chișinău, Moldova"
+      "analyst_hypotheses": [
+        {
+          "hypothesis_id": "hyp_forgery_6J4V25F3DNGJ8",
+          "description": "Potential signature substitution or administrative concealment pattern",
+          "confidence": "high"
+        }
       ],
       "legal_norms": [
-        "Hague Convention 1961",
-        "ECHR Article 6",
-        "ECHR Article 13"
+        "Hague Convention 1961 Article 3",
+        "ECHR Article 6"
+      ],
+      "rights_violated": [
+        "right_to_fair_trial",
+        "right_to_effective_remedy"
+      ],
+      "remedy_ids": [
+        "remedy_echr_compensation",
+        "remedy_judicial_rehabilitation"
       ],
       "jus_cogens_vectors": [
         "PROHIBITION_OF_TORTURE",
@@ -2318,21 +4208,48 @@
       "event_ids": [
         "event_issuance_HI4O379ZEPGN2"
       ],
-      "persons": [
-        "Alexei Macheret"
+      "observed_entities": [
+        {
+          "entity_type": "Person",
+          "name": "Alexei Macheret",
+          "source": "Apostille document metadata"
+        },
+        {
+          "entity_type": "Organization",
+          "name": "Ministerul Justiției al Republici Moldova",
+          "source": "Apostille seal"
+        }
       ],
-      "organizations": [
-        "MAI RM",
-        "Consiliul pentru Egalitate",
-        "Judecătoria Chișinău"
+      "extracted_entities": [
+        {
+          "entity_type": "DocumentNumber",
+          "value": "HI4O379ZEPGN2",
+          "source_file": "apostille-mirror/mirrors/apostille_HI4O379ZEPGN2_2013074469061.pdf"
+        },
+        {
+          "entity_type": "SecurityCode",
+          "value": "2013074469061",
+          "source_file": "apostille-mirror/mirrors/apostille_HI4O379ZEPGN2_2013074469061.pdf"
+        }
       ],
-      "locations": [
-        "Chișinău, Moldova"
+      "analyst_hypotheses": [
+        {
+          "hypothesis_id": "hyp_forgery_HI4O379ZEPGN2",
+          "description": "Potential signature substitution or administrative concealment pattern",
+          "confidence": "high"
+        }
       ],
       "legal_norms": [
-        "Hague Convention 1961",
-        "ECHR Article 6",
-        "ECHR Article 13"
+        "Hague Convention 1961 Article 3",
+        "ECHR Article 6"
+      ],
+      "rights_violated": [
+        "right_to_fair_trial",
+        "right_to_effective_remedy"
+      ],
+      "remedy_ids": [
+        "remedy_echr_compensation",
+        "remedy_judicial_rehabilitation"
       ],
       "jus_cogens_vectors": [
         "PROHIBITION_OF_TORTURE",
@@ -2351,21 +4268,48 @@
       "event_ids": [
         "event_issuance_4O3WF02QGRCI1"
       ],
-      "persons": [
-        "Alexei Macheret"
+      "observed_entities": [
+        {
+          "entity_type": "Person",
+          "name": "Alexei Macheret",
+          "source": "Apostille document metadata"
+        },
+        {
+          "entity_type": "Organization",
+          "name": "Ministerul Justiției al Republici Moldova",
+          "source": "Apostille seal"
+        }
       ],
-      "organizations": [
-        "MAI RM",
-        "Consiliul pentru Egalitate",
-        "Judecătoria Chișinău"
+      "extracted_entities": [
+        {
+          "entity_type": "DocumentNumber",
+          "value": "4O3WF02QGRCI1",
+          "source_file": "apostille-mirror/mirrors/apostille_403WF02QGRCI1_2013074897031.pdf"
+        },
+        {
+          "entity_type": "SecurityCode",
+          "value": "2013074897031",
+          "source_file": "apostille-mirror/mirrors/apostille_403WF02QGRCI1_2013074897031.pdf"
+        }
       ],
-      "locations": [
-        "Chișinău, Moldova"
+      "analyst_hypotheses": [
+        {
+          "hypothesis_id": "hyp_forgery_4O3WF02QGRCI1",
+          "description": "Potential signature substitution or administrative concealment pattern",
+          "confidence": "high"
+        }
       ],
       "legal_norms": [
-        "Hague Convention 1961",
-        "ECHR Article 6",
-        "ECHR Article 13"
+        "Hague Convention 1961 Article 3",
+        "ECHR Article 6"
+      ],
+      "rights_violated": [
+        "right_to_fair_trial",
+        "right_to_effective_remedy"
+      ],
+      "remedy_ids": [
+        "remedy_echr_compensation",
+        "remedy_judicial_rehabilitation"
       ],
       "jus_cogens_vectors": [
         "PROHIBITION_OF_TORTURE",
@@ -2384,21 +4328,48 @@
       "event_ids": [
         "event_issuance_IQVY40CXISHM2"
       ],
-      "persons": [
-        "Alexei Macheret"
+      "observed_entities": [
+        {
+          "entity_type": "Person",
+          "name": "Alexei Macheret",
+          "source": "Apostille document metadata"
+        },
+        {
+          "entity_type": "Organization",
+          "name": "Ministerul Justiției al Republici Moldova",
+          "source": "Apostille seal"
+        }
       ],
-      "organizations": [
-        "MAI RM",
-        "Consiliul pentru Egalitate",
-        "Judecătoria Chișinău"
+      "extracted_entities": [
+        {
+          "entity_type": "DocumentNumber",
+          "value": "IQVY40CXISHM2",
+          "source_file": "apostille-mirror/mirrors/apostille_IQVY40CXISHM2_2013075043962.pdf"
+        },
+        {
+          "entity_type": "SecurityCode",
+          "value": "2013075043962",
+          "source_file": "apostille-mirror/mirrors/apostille_IQVY40CXISHM2_2013075043962.pdf"
+        }
       ],
-      "locations": [
-        "Chișinău, Moldova"
+      "analyst_hypotheses": [
+        {
+          "hypothesis_id": "hyp_forgery_IQVY40CXISHM2",
+          "description": "Potential signature substitution or administrative concealment pattern",
+          "confidence": "high"
+        }
       ],
       "legal_norms": [
-        "Hague Convention 1961",
-        "ECHR Article 6",
-        "ECHR Article 13"
+        "Hague Convention 1961 Article 3",
+        "ECHR Article 6"
+      ],
+      "rights_violated": [
+        "right_to_fair_trial",
+        "right_to_effective_remedy"
+      ],
+      "remedy_ids": [
+        "remedy_echr_compensation",
+        "remedy_judicial_rehabilitation"
       ],
       "jus_cogens_vectors": [
         "PROHIBITION_OF_TORTURE",
@@ -2417,21 +4388,48 @@
       "event_ids": [
         "event_issuance_DQ1N892ZFXDI3"
       ],
-      "persons": [
-        "Alexei Macheret"
+      "observed_entities": [
+        {
+          "entity_type": "Person",
+          "name": "Alexei Macheret",
+          "source": "Apostille document metadata"
+        },
+        {
+          "entity_type": "Organization",
+          "name": "Ministerul Justiției al Republici Moldova",
+          "source": "Apostille seal"
+        }
       ],
-      "organizations": [
-        "MAI RM",
-        "Consiliul pentru Egalitate",
-        "Judecătoria Chișinău"
+      "extracted_entities": [
+        {
+          "entity_type": "DocumentNumber",
+          "value": "DQ1N892ZFXDI3",
+          "source_file": "apostille-mirror/mirrors/apostille_DQ1N892ZFXDI3_2013074979347.pdf"
+        },
+        {
+          "entity_type": "SecurityCode",
+          "value": "2013074979347",
+          "source_file": "apostille-mirror/mirrors/apostille_DQ1N892ZFXDI3_2013074979347.pdf"
+        }
       ],
-      "locations": [
-        "Chișinău, Moldova"
+      "analyst_hypotheses": [
+        {
+          "hypothesis_id": "hyp_forgery_DQ1N892ZFXDI3",
+          "description": "Potential signature substitution or administrative concealment pattern",
+          "confidence": "high"
+        }
       ],
       "legal_norms": [
-        "Hague Convention 1961",
-        "ECHR Article 6",
-        "ECHR Article 13"
+        "Hague Convention 1961 Article 3",
+        "ECHR Article 6"
+      ],
+      "rights_violated": [
+        "right_to_fair_trial",
+        "right_to_effective_remedy"
+      ],
+      "remedy_ids": [
+        "remedy_echr_compensation",
+        "remedy_judicial_rehabilitation"
       ],
       "jus_cogens_vectors": [
         "PROHIBITION_OF_TORTURE",
@@ -2450,21 +4448,48 @@
       "event_ids": [
         "event_issuance_3SUU150WIRBO8"
       ],
-      "persons": [
-        "Alexei Macheret"
+      "observed_entities": [
+        {
+          "entity_type": "Person",
+          "name": "Alexei Macheret",
+          "source": "Apostille document metadata"
+        },
+        {
+          "entity_type": "Organization",
+          "name": "Ministerul Justiției al Republici Moldova",
+          "source": "Apostille seal"
+        }
       ],
-      "organizations": [
-        "MAI RM",
-        "Consiliul pentru Egalitate",
-        "Judecătoria Chișinău"
+      "extracted_entities": [
+        {
+          "entity_type": "DocumentNumber",
+          "value": "3SUU150WIRBO8",
+          "source_file": "apostille-mirror/mirrors/apostille_3SUU150WIRBO8_2013075137333.pdf"
+        },
+        {
+          "entity_type": "SecurityCode",
+          "value": "2013075137333",
+          "source_file": "apostille-mirror/mirrors/apostille_3SUU150WIRBO8_2013075137333.pdf"
+        }
       ],
-      "locations": [
-        "Chișinău, Moldova"
+      "analyst_hypotheses": [
+        {
+          "hypothesis_id": "hyp_forgery_3SUU150WIRBO8",
+          "description": "Potential signature substitution or administrative concealment pattern",
+          "confidence": "high"
+        }
       ],
       "legal_norms": [
-        "Hague Convention 1961",
-        "ECHR Article 6",
-        "ECHR Article 13"
+        "Hague Convention 1961 Article 3",
+        "ECHR Article 6"
+      ],
+      "rights_violated": [
+        "right_to_fair_trial",
+        "right_to_effective_remedy"
+      ],
+      "remedy_ids": [
+        "remedy_echr_compensation",
+        "remedy_judicial_rehabilitation"
       ],
       "jus_cogens_vectors": [
         "PROHIBITION_OF_TORTURE",
@@ -2483,21 +4508,48 @@
       "event_ids": [
         "event_issuance_DIV07B9RCV8P4"
       ],
-      "persons": [
-        "Alexei Macheret"
+      "observed_entities": [
+        {
+          "entity_type": "Person",
+          "name": "Alexei Macheret",
+          "source": "Apostille document metadata"
+        },
+        {
+          "entity_type": "Organization",
+          "name": "Ministerul Justiției al Republici Moldova",
+          "source": "Apostille seal"
+        }
       ],
-      "organizations": [
-        "MAI RM",
-        "Consiliul pentru Egalitate",
-        "Judecătoria Chișinău"
+      "extracted_entities": [
+        {
+          "entity_type": "DocumentNumber",
+          "value": "DIV07B9RCV8P4",
+          "source_file": "apostille-mirror/mirrors/apostille_DIV07B9RCV8P4_2013075137333.pdf"
+        },
+        {
+          "entity_type": "SecurityCode",
+          "value": "2013075137333",
+          "source_file": "apostille-mirror/mirrors/apostille_DIV07B9RCV8P4_2013075137333.pdf"
+        }
       ],
-      "locations": [
-        "Chișinău, Moldova"
+      "analyst_hypotheses": [
+        {
+          "hypothesis_id": "hyp_forgery_DIV07B9RCV8P4",
+          "description": "Potential signature substitution or administrative concealment pattern",
+          "confidence": "high"
+        }
       ],
       "legal_norms": [
-        "Hague Convention 1961",
-        "ECHR Article 6",
-        "ECHR Article 13"
+        "Hague Convention 1961 Article 3",
+        "ECHR Article 6"
+      ],
+      "rights_violated": [
+        "right_to_fair_trial",
+        "right_to_effective_remedy"
+      ],
+      "remedy_ids": [
+        "remedy_echr_compensation",
+        "remedy_judicial_rehabilitation"
       ],
       "jus_cogens_vectors": [
         "PROHIBITION_OF_TORTURE",
@@ -2516,21 +4568,48 @@
       "event_ids": [
         "event_issuance_8I6O30ASHY6M6"
       ],
-      "persons": [
-        "Alexei Macheret"
+      "observed_entities": [
+        {
+          "entity_type": "Person",
+          "name": "Alexei Macheret",
+          "source": "Apostille document metadata"
+        },
+        {
+          "entity_type": "Organization",
+          "name": "Ministerul Justiției al Republici Moldova",
+          "source": "Apostille seal"
+        }
       ],
-      "organizations": [
-        "MAI RM",
-        "Consiliul pentru Egalitate",
-        "Judecătoria Chișinău"
+      "extracted_entities": [
+        {
+          "entity_type": "DocumentNumber",
+          "value": "8I6O30ASHY6M6",
+          "source_file": "apostille-mirror/mirrors/apostille_816030ASHY6M6_2013073998714.pdf"
+        },
+        {
+          "entity_type": "SecurityCode",
+          "value": "2013073998714",
+          "source_file": "apostille-mirror/mirrors/apostille_816030ASHY6M6_2013073998714.pdf"
+        }
       ],
-      "locations": [
-        "Chișinău, Moldova"
+      "analyst_hypotheses": [
+        {
+          "hypothesis_id": "hyp_forgery_8I6O30ASHY6M6",
+          "description": "Potential signature substitution or administrative concealment pattern",
+          "confidence": "high"
+        }
       ],
       "legal_norms": [
-        "Hague Convention 1961",
-        "ECHR Article 6",
-        "ECHR Article 13"
+        "Hague Convention 1961 Article 3",
+        "ECHR Article 6"
+      ],
+      "rights_violated": [
+        "right_to_fair_trial",
+        "right_to_effective_remedy"
+      ],
+      "remedy_ids": [
+        "remedy_echr_compensation",
+        "remedy_judicial_rehabilitation"
       ],
       "jus_cogens_vectors": [
         "PROHIBITION_OF_TORTURE",
@@ -2549,21 +4628,48 @@
       "event_ids": [
         "event_issuance_DI6RDB72JYDL1"
       ],
-      "persons": [
-        "Alexei Macheret"
+      "observed_entities": [
+        {
+          "entity_type": "Person",
+          "name": "Alexei Macheret",
+          "source": "Apostille document metadata"
+        },
+        {
+          "entity_type": "Organization",
+          "name": "Ministerul Justiției al Republici Moldova",
+          "source": "Apostille seal"
+        }
       ],
-      "organizations": [
-        "MAI RM",
-        "Consiliul pentru Egalitate",
-        "Judecătoria Chișinău"
+      "extracted_entities": [
+        {
+          "entity_type": "DocumentNumber",
+          "value": "DI6RDB72JYDL1",
+          "source_file": "apostille-mirror/mirrors/apostille_DI6RDB72JYDL1_2013074139147.pdf"
+        },
+        {
+          "entity_type": "SecurityCode",
+          "value": "2013074139147",
+          "source_file": "apostille-mirror/mirrors/apostille_DI6RDB72JYDL1_2013074139147.pdf"
+        }
       ],
-      "locations": [
-        "Chișinău, Moldova"
+      "analyst_hypotheses": [
+        {
+          "hypothesis_id": "hyp_forgery_DI6RDB72JYDL1",
+          "description": "Potential signature substitution or administrative concealment pattern",
+          "confidence": "high"
+        }
       ],
       "legal_norms": [
-        "Hague Convention 1961",
-        "ECHR Article 6",
-        "ECHR Article 13"
+        "Hague Convention 1961 Article 3",
+        "ECHR Article 6"
+      ],
+      "rights_violated": [
+        "right_to_fair_trial",
+        "right_to_effective_remedy"
+      ],
+      "remedy_ids": [
+        "remedy_echr_compensation",
+        "remedy_judicial_rehabilitation"
       ],
       "jus_cogens_vectors": [
         "PROHIBITION_OF_TORTURE",
@@ -2582,21 +4688,48 @@
       "event_ids": [
         "event_issuance_HS0W3X5SGO6O3"
       ],
-      "persons": [
-        "Alexei Macheret"
+      "observed_entities": [
+        {
+          "entity_type": "Person",
+          "name": "Alexei Macheret",
+          "source": "Apostille document metadata"
+        },
+        {
+          "entity_type": "Organization",
+          "name": "Ministerul Justiției al Republici Moldova",
+          "source": "Apostille seal"
+        }
       ],
-      "organizations": [
-        "MAI RM",
-        "Consiliul pentru Egalitate",
-        "Judecătoria Chișinău"
+      "extracted_entities": [
+        {
+          "entity_type": "DocumentNumber",
+          "value": "HS0W3X5SGO6O3",
+          "source_file": "apostille-mirror/mirrors/apostille_HS0W3X5SGO603_2013074683466.pdf"
+        },
+        {
+          "entity_type": "SecurityCode",
+          "value": "2013074683466",
+          "source_file": "apostille-mirror/mirrors/apostille_HS0W3X5SGO603_2013074683466.pdf"
+        }
       ],
-      "locations": [
-        "Chișinău, Moldova"
+      "analyst_hypotheses": [
+        {
+          "hypothesis_id": "hyp_forgery_HS0W3X5SGO6O3",
+          "description": "Potential signature substitution or administrative concealment pattern",
+          "confidence": "high"
+        }
       ],
       "legal_norms": [
-        "Hague Convention 1961",
-        "ECHR Article 6",
-        "ECHR Article 13"
+        "Hague Convention 1961 Article 3",
+        "ECHR Article 6"
+      ],
+      "rights_violated": [
+        "right_to_fair_trial",
+        "right_to_effective_remedy"
+      ],
+      "remedy_ids": [
+        "remedy_echr_compensation",
+        "remedy_judicial_rehabilitation"
       ],
       "jus_cogens_vectors": [
         "PROHIBITION_OF_TORTURE",
@@ -2615,21 +4748,48 @@
       "event_ids": [
         "event_issuance_6R2V5Z4XBZBH8"
       ],
-      "persons": [
-        "Alexei Macheret"
+      "observed_entities": [
+        {
+          "entity_type": "Person",
+          "name": "Alexei Macheret",
+          "source": "Apostille document metadata"
+        },
+        {
+          "entity_type": "Organization",
+          "name": "Ministerul Justiției al Republici Moldova",
+          "source": "Apostille seal"
+        }
       ],
-      "organizations": [
-        "MAI RM",
-        "Consiliul pentru Egalitate",
-        "Judecătoria Chișinău"
+      "extracted_entities": [
+        {
+          "entity_type": "DocumentNumber",
+          "value": "6R2V5Z4XBZBH8",
+          "source_file": "apostille-mirror/mirrors/apostille_6R2V5Z4XBZBH8_2013074509902.pdf"
+        },
+        {
+          "entity_type": "SecurityCode",
+          "value": "2013074509902",
+          "source_file": "apostille-mirror/mirrors/apostille_6R2V5Z4XBZBH8_2013074509902.pdf"
+        }
       ],
-      "locations": [
-        "Chișinău, Moldova"
+      "analyst_hypotheses": [
+        {
+          "hypothesis_id": "hyp_forgery_6R2V5Z4XBZBH8",
+          "description": "Potential signature substitution or administrative concealment pattern",
+          "confidence": "high"
+        }
       ],
       "legal_norms": [
-        "Hague Convention 1961",
-        "ECHR Article 6",
-        "ECHR Article 13"
+        "Hague Convention 1961 Article 3",
+        "ECHR Article 6"
+      ],
+      "rights_violated": [
+        "right_to_fair_trial",
+        "right_to_effective_remedy"
+      ],
+      "remedy_ids": [
+        "remedy_echr_compensation",
+        "remedy_judicial_rehabilitation"
       ],
       "jus_cogens_vectors": [
         "PROHIBITION_OF_TORTURE",
@@ -2648,21 +4808,48 @@
       "event_ids": [
         "event_issuance_IT1PD8E29S5F5"
       ],
-      "persons": [
-        "Alexei Macheret"
+      "observed_entities": [
+        {
+          "entity_type": "Person",
+          "name": "Alexei Macheret",
+          "source": "Apostille document metadata"
+        },
+        {
+          "entity_type": "Organization",
+          "name": "Ministerul Justiției al Republici Moldova",
+          "source": "Apostille seal"
+        }
       ],
-      "organizations": [
-        "MAI RM",
-        "Consiliul pentru Egalitate",
-        "Judecătoria Chișinău"
+      "extracted_entities": [
+        {
+          "entity_type": "DocumentNumber",
+          "value": "IT1PD8E29S5F5",
+          "source_file": "apostille-mirror/mirrors/apostille_IT1PD8E29S5F5_2013074897031.pdf"
+        },
+        {
+          "entity_type": "SecurityCode",
+          "value": "2013074897031",
+          "source_file": "apostille-mirror/mirrors/apostille_IT1PD8E29S5F5_2013074897031.pdf"
+        }
       ],
-      "locations": [
-        "Chișinău, Moldova"
+      "analyst_hypotheses": [
+        {
+          "hypothesis_id": "hyp_forgery_IT1PD8E29S5F5",
+          "description": "Potential signature substitution or administrative concealment pattern",
+          "confidence": "high"
+        }
       ],
       "legal_norms": [
-        "Hague Convention 1961",
-        "ECHR Article 6",
-        "ECHR Article 13"
+        "Hague Convention 1961 Article 3",
+        "ECHR Article 6"
+      ],
+      "rights_violated": [
+        "right_to_fair_trial",
+        "right_to_effective_remedy"
+      ],
+      "remedy_ids": [
+        "remedy_echr_compensation",
+        "remedy_judicial_rehabilitation"
       ],
       "jus_cogens_vectors": [
         "PROHIBITION_OF_TORTURE",
@@ -2681,21 +4868,48 @@
       "event_ids": [
         "event_issuance_EQ6RD50ZGP8M0"
       ],
-      "persons": [
-        "Alexei Macheret"
+      "observed_entities": [
+        {
+          "entity_type": "Person",
+          "name": "Alexei Macheret",
+          "source": "Apostille document metadata"
+        },
+        {
+          "entity_type": "Organization",
+          "name": "Ministerul Justiției al Republici Moldova",
+          "source": "Apostille seal"
+        }
       ],
-      "organizations": [
-        "MAI RM",
-        "Consiliul pentru Egalitate",
-        "Judecătoria Chișinău"
+      "extracted_entities": [
+        {
+          "entity_type": "DocumentNumber",
+          "value": "EQ6RD50ZGP8M0",
+          "source_file": "apostille-mirror/mirrors/apostille_7G6YCW5R9NCP4_2013073967178.pdf"
+        },
+        {
+          "entity_type": "SecurityCode",
+          "value": "2013073967178",
+          "source_file": "apostille-mirror/mirrors/apostille_7G6YCW5R9NCP4_2013073967178.pdf"
+        }
       ],
-      "locations": [
-        "Chișinău, Moldova"
+      "analyst_hypotheses": [
+        {
+          "hypothesis_id": "hyp_forgery_EQ6RD50ZGP8M0",
+          "description": "Potential signature substitution or administrative concealment pattern",
+          "confidence": "high"
+        }
       ],
       "legal_norms": [
-        "Hague Convention 1961",
-        "ECHR Article 6",
-        "ECHR Article 13"
+        "Hague Convention 1961 Article 3",
+        "ECHR Article 6"
+      ],
+      "rights_violated": [
+        "right_to_fair_trial",
+        "right_to_effective_remedy"
+      ],
+      "remedy_ids": [
+        "remedy_echr_compensation",
+        "remedy_judicial_rehabilitation"
       ],
       "jus_cogens_vectors": [
         "PROHIBITION_OF_TORTURE",
@@ -2714,21 +4928,48 @@
       "event_ids": [
         "event_issuance_CQ5PF42YCMDO5"
       ],
-      "persons": [
-        "Alexei Macheret"
+      "observed_entities": [
+        {
+          "entity_type": "Person",
+          "name": "Alexei Macheret",
+          "source": "Apostille document metadata"
+        },
+        {
+          "entity_type": "Organization",
+          "name": "Ministerul Justiției al Republici Moldova",
+          "source": "Apostille seal"
+        }
       ],
-      "organizations": [
-        "MAI RM",
-        "Consiliul pentru Egalitate",
-        "Judecătoria Chișinău"
+      "extracted_entities": [
+        {
+          "entity_type": "DocumentNumber",
+          "value": "CQ5PF42YCMDO5",
+          "source_file": "apostille-mirror/mirrors/apostille_CQ5PF42YCMDO5_2013073913601.pdf"
+        },
+        {
+          "entity_type": "SecurityCode",
+          "value": "2013073913601",
+          "source_file": "apostille-mirror/mirrors/apostille_CQ5PF42YCMDO5_2013073913601.pdf"
+        }
       ],
-      "locations": [
-        "Chișinău, Moldova"
+      "analyst_hypotheses": [
+        {
+          "hypothesis_id": "hyp_forgery_CQ5PF42YCMDO5",
+          "description": "Potential signature substitution or administrative concealment pattern",
+          "confidence": "high"
+        }
       ],
       "legal_norms": [
-        "Hague Convention 1961",
-        "ECHR Article 6",
-        "ECHR Article 13"
+        "Hague Convention 1961 Article 3",
+        "ECHR Article 6"
+      ],
+      "rights_violated": [
+        "right_to_fair_trial",
+        "right_to_effective_remedy"
+      ],
+      "remedy_ids": [
+        "remedy_echr_compensation",
+        "remedy_judicial_rehabilitation"
       ],
       "jus_cogens_vectors": [
         "PROHIBITION_OF_TORTURE",
@@ -2747,21 +4988,48 @@
       "event_ids": [
         "event_issuance_4J20E98WFY7J2"
       ],
-      "persons": [
-        "Alexei Macheret"
+      "observed_entities": [
+        {
+          "entity_type": "Person",
+          "name": "Alexei Macheret",
+          "source": "Apostille document metadata"
+        },
+        {
+          "entity_type": "Organization",
+          "name": "Ministerul Justiției al Republici Moldova",
+          "source": "Apostille seal"
+        }
       ],
-      "organizations": [
-        "MAI RM",
-        "Consiliul pentru Egalitate",
-        "Judecătoria Chișinău"
+      "extracted_entities": [
+        {
+          "entity_type": "DocumentNumber",
+          "value": "4J20E98WFY7J2",
+          "source_file": "apostille-mirror/mirrors/apostille_4J20E98WFY7J2_2013074672491.pdf"
+        },
+        {
+          "entity_type": "SecurityCode",
+          "value": "2013074672491",
+          "source_file": "apostille-mirror/mirrors/apostille_4J20E98WFY7J2_2013074672491.pdf"
+        }
       ],
-      "locations": [
-        "Chișinău, Moldova"
+      "analyst_hypotheses": [
+        {
+          "hypothesis_id": "hyp_forgery_4J20E98WFY7J2",
+          "description": "Potential signature substitution or administrative concealment pattern",
+          "confidence": "high"
+        }
       ],
       "legal_norms": [
-        "Hague Convention 1961",
-        "ECHR Article 6",
-        "ECHR Article 13"
+        "Hague Convention 1961 Article 3",
+        "ECHR Article 6"
+      ],
+      "rights_violated": [
+        "right_to_fair_trial",
+        "right_to_effective_remedy"
+      ],
+      "remedy_ids": [
+        "remedy_echr_compensation",
+        "remedy_judicial_rehabilitation"
       ],
       "jus_cogens_vectors": [
         "PROHIBITION_OF_TORTURE",
@@ -2780,21 +5048,48 @@
       "event_ids": [
         "event_issuance_8OUW0ZDQJZGQ2"
       ],
-      "persons": [
-        "Alexei Macheret"
+      "observed_entities": [
+        {
+          "entity_type": "Person",
+          "name": "Alexei Macheret",
+          "source": "Apostille document metadata"
+        },
+        {
+          "entity_type": "Organization",
+          "name": "Ministerul Justiției al Republici Moldova",
+          "source": "Apostille seal"
+        }
       ],
-      "organizations": [
-        "MAI RM",
-        "Consiliul pentru Egalitate",
-        "Judecătoria Chișinău"
+      "extracted_entities": [
+        {
+          "entity_type": "DocumentNumber",
+          "value": "8OUW0ZDQJZGQ2",
+          "source_file": "apostille-mirror/mirrors/apostille_8OUWOZDQJZGQ2_2013074009846.pdf"
+        },
+        {
+          "entity_type": "SecurityCode",
+          "value": "2013074009846",
+          "source_file": "apostille-mirror/mirrors/apostille_8OUWOZDQJZGQ2_2013074009846.pdf"
+        }
       ],
-      "locations": [
-        "Chișinău, Moldova"
+      "analyst_hypotheses": [
+        {
+          "hypothesis_id": "hyp_forgery_8OUW0ZDQJZGQ2",
+          "description": "Potential signature substitution or administrative concealment pattern",
+          "confidence": "high"
+        }
       ],
       "legal_norms": [
-        "Hague Convention 1961",
-        "ECHR Article 6",
-        "ECHR Article 13"
+        "Hague Convention 1961 Article 3",
+        "ECHR Article 6"
+      ],
+      "rights_violated": [
+        "right_to_fair_trial",
+        "right_to_effective_remedy"
+      ],
+      "remedy_ids": [
+        "remedy_echr_compensation",
+        "remedy_judicial_rehabilitation"
       ],
       "jus_cogens_vectors": [
         "PROHIBITION_OF_TORTURE",
@@ -2813,21 +5108,48 @@
       "event_ids": [
         "event_issuance_6OZUD89VBUEJ3"
       ],
-      "persons": [
-        "Alexei Macheret"
+      "observed_entities": [
+        {
+          "entity_type": "Person",
+          "name": "Alexei Macheret",
+          "source": "Apostille document metadata"
+        },
+        {
+          "entity_type": "Organization",
+          "name": "Ministerul Justiției al Republici Moldova",
+          "source": "Apostille seal"
+        }
       ],
-      "organizations": [
-        "MAI RM",
-        "Consiliul pentru Egalitate",
-        "Judecătoria Chișinău"
+      "extracted_entities": [
+        {
+          "entity_type": "DocumentNumber",
+          "value": "6OZUD89VBUEJ3",
+          "source_file": "apostille-mirror/mirrors/apostille_6OZUD89VBUEJ3_2013074732485.pdf"
+        },
+        {
+          "entity_type": "SecurityCode",
+          "value": "2013074732485",
+          "source_file": "apostille-mirror/mirrors/apostille_6OZUD89VBUEJ3_2013074732485.pdf"
+        }
       ],
-      "locations": [
-        "Chișinău, Moldova"
+      "analyst_hypotheses": [
+        {
+          "hypothesis_id": "hyp_forgery_6OZUD89VBUEJ3",
+          "description": "Potential signature substitution or administrative concealment pattern",
+          "confidence": "high"
+        }
       ],
       "legal_norms": [
-        "Hague Convention 1961",
-        "ECHR Article 6",
-        "ECHR Article 13"
+        "Hague Convention 1961 Article 3",
+        "ECHR Article 6"
+      ],
+      "rights_violated": [
+        "right_to_fair_trial",
+        "right_to_effective_remedy"
+      ],
+      "remedy_ids": [
+        "remedy_echr_compensation",
+        "remedy_judicial_rehabilitation"
       ],
       "jus_cogens_vectors": [
         "PROHIBITION_OF_TORTURE",
@@ -2846,21 +5168,48 @@
       "event_ids": [
         "event_issuance_DOUM4B2ZHL7J7"
       ],
-      "persons": [
-        "Alexei Macheret"
+      "observed_entities": [
+        {
+          "entity_type": "Person",
+          "name": "Alexei Macheret",
+          "source": "Apostille document metadata"
+        },
+        {
+          "entity_type": "Organization",
+          "name": "Ministerul Justiției al Republici Moldova",
+          "source": "Apostille seal"
+        }
       ],
-      "organizations": [
-        "MAI RM",
-        "Consiliul pentru Egalitate",
-        "Judecătoria Chișinău"
+      "extracted_entities": [
+        {
+          "entity_type": "DocumentNumber",
+          "value": "DOUM4B2ZHL7J7",
+          "source_file": "apostille-mirror/mirrors/apostille_DOUM4B2ZHL7J7_2013075043849.pdf"
+        },
+        {
+          "entity_type": "SecurityCode",
+          "value": "2013075043849",
+          "source_file": "apostille-mirror/mirrors/apostille_DOUM4B2ZHL7J7_2013075043849.pdf"
+        }
       ],
-      "locations": [
-        "Chișinău, Moldova"
+      "analyst_hypotheses": [
+        {
+          "hypothesis_id": "hyp_forgery_DOUM4B2ZHL7J7",
+          "description": "Potential signature substitution or administrative concealment pattern",
+          "confidence": "high"
+        }
       ],
       "legal_norms": [
-        "Hague Convention 1961",
-        "ECHR Article 6",
-        "ECHR Article 13"
+        "Hague Convention 1961 Article 3",
+        "ECHR Article 6"
+      ],
+      "rights_violated": [
+        "right_to_fair_trial",
+        "right_to_effective_remedy"
+      ],
+      "remedy_ids": [
+        "remedy_echr_compensation",
+        "remedy_judicial_rehabilitation"
       ],
       "jus_cogens_vectors": [
         "PROHIBITION_OF_TORTURE",
@@ -2879,21 +5228,48 @@
       "event_ids": [
         "event_issuance_9L5ZBB6SHU9K5"
       ],
-      "persons": [
-        "Alexei Macheret"
+      "observed_entities": [
+        {
+          "entity_type": "Person",
+          "name": "Alexei Macheret",
+          "source": "Apostille document metadata"
+        },
+        {
+          "entity_type": "Organization",
+          "name": "Ministerul Justiției al Republici Moldova",
+          "source": "Apostille seal"
+        }
       ],
-      "organizations": [
-        "MAI RM",
-        "Consiliul pentru Egalitate",
-        "Judecătoria Chișinău"
+      "extracted_entities": [
+        {
+          "entity_type": "DocumentNumber",
+          "value": "9L5ZBB6SHU9K5",
+          "source_file": "apostille-mirror/mirrors/apostille_9L5ZBB6SHU9K5_2013074469061.pdf"
+        },
+        {
+          "entity_type": "SecurityCode",
+          "value": "2013074469061",
+          "source_file": "apostille-mirror/mirrors/apostille_9L5ZBB6SHU9K5_2013074469061.pdf"
+        }
       ],
-      "locations": [
-        "Chișinău, Moldova"
+      "analyst_hypotheses": [
+        {
+          "hypothesis_id": "hyp_forgery_9L5ZBB6SHU9K5",
+          "description": "Potential signature substitution or administrative concealment pattern",
+          "confidence": "high"
+        }
       ],
       "legal_norms": [
-        "Hague Convention 1961",
-        "ECHR Article 6",
-        "ECHR Article 13"
+        "Hague Convention 1961 Article 3",
+        "ECHR Article 6"
+      ],
+      "rights_violated": [
+        "right_to_fair_trial",
+        "right_to_effective_remedy"
+      ],
+      "remedy_ids": [
+        "remedy_echr_compensation",
+        "remedy_judicial_rehabilitation"
       ],
       "jus_cogens_vectors": [
         "PROHIBITION_OF_TORTURE",
@@ -2912,21 +5288,48 @@
       "event_ids": [
         "event_issuance_IHW093CZ8U8R7"
       ],
-      "persons": [
-        "Alexei Macheret"
+      "observed_entities": [
+        {
+          "entity_type": "Person",
+          "name": "Alexei Macheret",
+          "source": "Apostille document metadata"
+        },
+        {
+          "entity_type": "Organization",
+          "name": "Ministerul Justiției al Republici Moldova",
+          "source": "Apostille seal"
+        }
       ],
-      "organizations": [
-        "MAI RM",
-        "Consiliul pentru Egalitate",
-        "Judecătoria Chișinău"
+      "extracted_entities": [
+        {
+          "entity_type": "DocumentNumber",
+          "value": "IHW093CZ8U8R7",
+          "source_file": "apostille-mirror/mirrors/apostille_IHW093CZ8U8R7_2013074538582.pdf"
+        },
+        {
+          "entity_type": "SecurityCode",
+          "value": "2013074538582",
+          "source_file": "apostille-mirror/mirrors/apostille_IHW093CZ8U8R7_2013074538582.pdf"
+        }
       ],
-      "locations": [
-        "Chișinău, Moldova"
+      "analyst_hypotheses": [
+        {
+          "hypothesis_id": "hyp_forgery_IHW093CZ8U8R7",
+          "description": "Potential signature substitution or administrative concealment pattern",
+          "confidence": "high"
+        }
       ],
       "legal_norms": [
-        "Hague Convention 1961",
-        "ECHR Article 6",
-        "ECHR Article 13"
+        "Hague Convention 1961 Article 3",
+        "ECHR Article 6"
+      ],
+      "rights_violated": [
+        "right_to_fair_trial",
+        "right_to_effective_remedy"
+      ],
+      "remedy_ids": [
+        "remedy_echr_compensation",
+        "remedy_judicial_rehabilitation"
       ],
       "jus_cogens_vectors": [
         "PROHIBITION_OF_TORTURE",
@@ -2945,21 +5348,48 @@
       "event_ids": [
         "event_issuance_EOYXD0FZ7Y8P2"
       ],
-      "persons": [
-        "Alexei Macheret"
+      "observed_entities": [
+        {
+          "entity_type": "Person",
+          "name": "Alexei Macheret",
+          "source": "Apostille document metadata"
+        },
+        {
+          "entity_type": "Organization",
+          "name": "Ministerul Justiției al Republici Moldova",
+          "source": "Apostille seal"
+        }
       ],
-      "organizations": [
-        "MAI RM",
-        "Consiliul pentru Egalitate",
-        "Judecătoria Chișinău"
+      "extracted_entities": [
+        {
+          "entity_type": "DocumentNumber",
+          "value": "EOYXD0FZ7Y8P2",
+          "source_file": "apostille-mirror/mirrors/apostille_EOYXD0FZ7Y8P2_2013074031106.pdf"
+        },
+        {
+          "entity_type": "SecurityCode",
+          "value": "2013074031106",
+          "source_file": "apostille-mirror/mirrors/apostille_EOYXD0FZ7Y8P2_2013074031106.pdf"
+        }
       ],
-      "locations": [
-        "Chișinău, Moldova"
+      "analyst_hypotheses": [
+        {
+          "hypothesis_id": "hyp_forgery_EOYXD0FZ7Y8P2",
+          "description": "Potential signature substitution or administrative concealment pattern",
+          "confidence": "high"
+        }
       ],
       "legal_norms": [
-        "Hague Convention 1961",
-        "ECHR Article 6",
-        "ECHR Article 13"
+        "Hague Convention 1961 Article 3",
+        "ECHR Article 6"
+      ],
+      "rights_violated": [
+        "right_to_fair_trial",
+        "right_to_effective_remedy"
+      ],
+      "remedy_ids": [
+        "remedy_echr_compensation",
+        "remedy_judicial_rehabilitation"
       ],
       "jus_cogens_vectors": [
         "PROHIBITION_OF_TORTURE",
