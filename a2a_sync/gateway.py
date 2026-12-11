@@ -93,6 +93,14 @@ def create_gateway_app(
             "status": "verified",
         }
 
+    @app.get("/api/confidence/recalculate")
+    def get_confidence_recalculation() -> dict[str, Any]:
+        path = Path("registry/confidence_recalculation.json")
+        if path.exists():
+            with open(path, "r", encoding="utf-8") as f:
+                return json.load(f)
+        return {"error": "Confidence recalculation not found"}
+
     @app.get("/api/confidence/{claim_id}")
     def get_confidence(claim_id: str) -> dict[str, Any]:
         path = Path("registry/confidence_graph.json")
@@ -189,6 +197,38 @@ def create_gateway_app(
             with open(path, "r", encoding="utf-8") as f:
                 return json.load(f)
         return {"error": "Erga omnes propagation not found"}
+
+    @app.get("/api/compliance/summary")
+    def get_compliance_summary() -> dict[str, Any]:
+        path = Path("registry/compliance_summary.json")
+        if path.exists():
+            with open(path, "r", encoding="utf-8") as f:
+                return json.load(f)
+        return {"error": "Compliance summary not found"}
+
+    @app.get("/api/verification/chains")
+    def get_verification_chains() -> dict[str, Any]:
+        path = Path("registry/verification_chains.json")
+        if path.exists():
+            with open(path, "r", encoding="utf-8") as f:
+                return json.load(f)
+        return {"error": "Verification chains not found"}
+
+    @app.get("/api/compliance/jus-cogens")
+    def get_compliance_jus_cogens() -> dict[str, Any]:
+        path = Path("registry/jus_cogens_compliance_matrix.json")
+        if path.exists():
+            with open(path, "r", encoding="utf-8") as f:
+                return json.load(f)
+        return {"error": "Jus cogens compliance matrix not found"}
+
+    @app.get("/api/monitoring/erga-omnes")
+    def get_monitoring_erga_omnes() -> dict[str, Any]:
+        path = Path("registry/erga_omnes_monitoring.json")
+        if path.exists():
+            with open(path, "r", encoding="utf-8") as f:
+                return json.load(f)
+        return {"error": "Erga omnes monitoring not found"}
 
     @app.post("/relay")
     def relay_message(envelope: dict[str, Any]) -> dict[str, Any]:
