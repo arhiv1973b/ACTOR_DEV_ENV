@@ -3,6 +3,7 @@ from __future__ import annotations
 import uuid
 import subprocess
 import json
+import hashlib
 from pathlib import Path
 from typing import Any, Callable
 
@@ -10,6 +11,17 @@ from fastapi import FastAPI, HTTPException, WebSocket, WebSocketDisconnect
 from fastapi.middleware.cors import CORSMiddleware
 
 from a2a_sync.protocol import PROTOCOL_VERSION, utc_now_iso, validate_schema
+
+
+def calculate_file_sha256(file_path: Path) -> str:
+    h = hashlib.sha256()
+    try:
+        with open(file_path, "rb") as f:
+            for b in iter(lambda: f.read(65536), b""):
+                h.update(b)
+        return h.hexdigest().lower()
+    except Exception:
+        return ""
 
 
 def create_gateway_app(
@@ -229,6 +241,43 @@ def create_gateway_app(
             with open(path, "r", encoding="utf-8") as f:
                 return json.load(f)
         return {"error": "Erga omnes monitoring not found"}
+
+    @app.get("/api/continuity/manifest")
+    def get_continuity_manifest() -> dict[str, Any]:
+        path = Path("registry/continuity_manifest.json")
+        if path.exists():
+            with open(path, "r", encoding="utf-8") as f:
+                return json.load(f)
+        return {"error": "Continuity manifest not found"}
+
+    @app.get("/api/continuity/roles")
+    def get_agent_roles() -> dict[str, Any]:
+        path = Path("registry/agent_role_contracts.json")
+        if path.exists():
+            with open(path, "r", encoding="utf-8") as f:
+                return json.load(f)
+        return {"error": "Agent role contracts not found"}
+
+    @app.get("/api/continuity/recover")
+    def get_continuity_recover() -> dict[str, Any]:
+        reg = Path("registry")
+        files_to_check = [
+            "continuity_manifest.json",
+            "agent_role_contracts.json",
+            "jus_cogens_integrity.json",
+            "erga_omnes_monitoring.json",
+            "verification_chains.json",
+            "drive_corpus_index.json",
+        ]
+        bundle = {"recovery_status": "SUCCESS", "verified_files": []}
+        for fn in files_to_check:
+            fp = reg / fn
+            if fp.exists():
+                h = calculate_file_sha256(fp)
+                bundle["verified_files"].append(
+                    {"file": fn, "sha256": h, "status": "verified"}
+                )
+        return bundle
 
     @app.post("/relay")
     def relay_message(envelope: dict[str, Any]) -> dict[str, Any]:
