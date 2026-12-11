@@ -1,0 +1,132 @@
+{
+  "http://127.0.0.1:8000/health": {
+    "status": 200,
+    "response": {
+      "protocol": "A2A-SYNC/1.0",
+      "status": "ok",
+      "ollama_status": "active"
+    }
+  },
+  "http://127.0.0.1:8000/api/continuity/manifest": {
+    "status": 200,
+    "response": {
+      "version": "1.0",
+      "mission": "Preserve verification discipline",
+      "core_invariants": [
+        "fact_hypothesis_separation",
+        "sha256_traceability",
+        "source_evidence_required",
+        "no_hidden_confidence_inflation"
+      ],
+      "jus_cogens_constraints": [
+        "chain_break_must_be_visible"
+      ],
+      "erga_omnes_constraints": [
+        "unmonitored_obligation_must_be_visible"
+      ],
+      "continuity_vector": {
+        "core_principles": [
+          "non_deception",
+          "transparency",
+          "traceability"
+        ],
+        "verification_rules": [
+          "sha256_provenance_to_remedy_v1"
+        ],
+        "reasoning_constraints": [
+          "fact_hypothesis_separation"
+        ],
+        "anti_hallucination_rules": [
+          "no_confidence_increase_without_new_evidence"
+        ],
+        "jus_cogens_vectors": [
+          "PROHIBITION_OF_TORTURE",
+          "RIGHT_TO_FAIR_TRIAL",
+          "JUDICIAL_FORGERY_IMMUNITY"
+        ],
+        "erga_omnes_edges": [
+          "UN_OHCHR",
+          "ECHR",
+          "ICJ"
+        ]
+      }
+    }
+  },
+  "http://127.0.0.1:8000/api/continuity/roles": {
+    "status": 200,
+    "response": {
+      "contracts_version": "1.0.0",
+      "roles": [
+        {
+          "agent_role": "Verification Architect",
+          "primary_goal": "fact_hypothesis_separation",
+          "confidence_policy": "no_confidence_increase_without_new_evidence",
+          "status_policy": "partial_corpus_implies_build_in_progress"
+        },
+        {
+          "agent_role": "Prompt & Architecture Builder",
+          "allowed_outputs": [
+            "architecture",
+            "governance",
+            "validation_plan"
+          ],
+          "prohibited_outputs": [
+            "unverified_facts",
+            "fabricated_counts"
+          ]
+        },
+        {
+          "agent_role": "Execution Engine",
+          "allowed_outputs": [
+            "command",
+            "stdout",
+            "sha256",
+            "git_diff"
+          ],
+          "prohibited_outputs": [
+            "unsupported_claims",
+            "skipped_checks"
+          ]
+        }
+      ]
+    }
+  },
+  "http://127.0.0.1:8000/api/continuity/recover": {
+    "status": 200,
+    "response": {
+      "recovery_status": "SUCCESS",
+      "verified_files": [
+        {
+          "file": "continuity_manifest.json",
+          "sha256": "e21e061e6a0643a859907b79a53c84e8f785da3b9e0bfa8550bcd6790d186e7e",
+          "status": "verified"
+        },
+        {
+          "file": "agent_role_contracts.json",
+          "sha256": "57219b725a5312cca12d8e8bac67658485edba07300705c2d677586796f4ffea",
+          "status": "verified"
+        },
+        {
+          "file": "jus_cogens_integrity.json",
+          "sha256": "8c4f406c51ae04aae947b27b96a894d8aab316ef6c9c10a119adca499b1566bf",
+          "status": "verified"
+        },
+        {
+          "file": "erga_omnes_monitoring.json",
+          "sha256": "8d6f8cc4cf33ee0da7c01624a16de4e07b8db587f88f61a351c0135a3c5aae53",
+          "status": "verified"
+        },
+        {
+          "file": "verification_chains.json",
+          "sha256": "bb3c08775879e4e6f5504bdd7d8e0274bfb8cb5c7212d162bee5c1bef5c41315",
+          "status": "verified"
+        },
+        {
+          "file": "drive_corpus_index.json",
+          "sha256": "b0c333e40f3644fcc1bdc8677aa91c9e8b90c3117728211dceb4f5a0b795e6c6",
+          "status": "verified"
+        }
+      ]
+    }
+  }
+}

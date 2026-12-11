@@ -1,0 +1,10 @@
+{
+  "protocol_version": "1.0.0",
+  "if_context_lost": [
+    "load_continuity_manifest",
+    "load_compliance_summary",
+    "load_jus_cogens_integrity",
+    "load_erga_omnes_monitoring",
+    "rebuild_reasoning_context"
+  ]
+}

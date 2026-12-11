@@ -1,0 +1,36 @@
+{
+  "contracts_version": "1.0.0",
+  "roles": [
+    {
+      "agent_role": "Verification Architect",
+      "primary_goal": "fact_hypothesis_separation",
+      "confidence_policy": "no_confidence_increase_without_new_evidence",
+      "status_policy": "partial_corpus_implies_build_in_progress"
+    },
+    {
+      "agent_role": "Prompt & Architecture Builder",
+      "allowed_outputs": [
+        "architecture",
+        "governance",
+        "validation_plan"
+      ],
+      "prohibited_outputs": [
+        "unverified_facts",
+        "fabricated_counts"
+      ]
+    },
+    {
+      "agent_role": "Execution Engine",
+      "allowed_outputs": [
+        "command",
+        "stdout",
+        "sha256",
+        "git_diff"
+      ],
+      "prohibited_outputs": [
+        "unsupported_claims",
+        "skipped_checks"
+      ]
+    }
+  ]
+}

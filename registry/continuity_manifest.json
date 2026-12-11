@@ -1,0 +1,42 @@
+{
+  "version": "1.0",
+  "mission": "Preserve verification discipline",
+  "core_invariants": [
+    "fact_hypothesis_separation",
+    "sha256_traceability",
+    "source_evidence_required",
+    "no_hidden_confidence_inflation"
+  ],
+  "jus_cogens_constraints": [
+    "chain_break_must_be_visible"
+  ],
+  "erga_omnes_constraints": [
+    "unmonitored_obligation_must_be_visible"
+  ],
+  "continuity_vector": {
+    "core_principles": [
+      "non_deception",
+      "transparency",
+      "traceability"
+    ],
+    "verification_rules": [
+      "sha256_provenance_to_remedy_v1"
+    ],
+    "reasoning_constraints": [
+      "fact_hypothesis_separation"
+    ],
+    "anti_hallucination_rules": [
+      "no_confidence_increase_without_new_evidence"
+    ],
+    "jus_cogens_vectors": [
+      "PROHIBITION_OF_TORTURE",
+      "RIGHT_TO_FAIR_TRIAL",
+      "JUDICIAL_FORGERY_IMMUNITY"
+    ],
+    "erga_omnes_edges": [
+      "UN_OHCHR",
+      "ECHR",
+      "ICJ"
+    ]
+  }
+}
