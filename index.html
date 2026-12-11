@@ -2,19 +2,144 @@
 <html lang="ru">
 <head>
     <meta charset="UTF-8">
-    <title>Cazier Counter-Registry | Alexei Macheret IDNP 2000001159655</title>
-    <meta name="description" content="Официальный контр-реестр доказательств подлога MAI РМ по делу Алексея Мачерета (IDNP 2000001159655).">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CASE-MACHERET-1997-2026 | Holographic Evidence & Jus Cogens Portal</title>
+    <style>
+        :root {
+            --bg-color: #050a0f;
+            --panel-bg: rgba(6, 15, 26, 0.95);
+            --border-color: #0c2e4a;
+            --text-color: #c0d8ec;
+            --accent-gold: #f0c040;
+            --accent-blue: #3498db;
+            --accent-red: #cc0000;
+        }
+        body {
+            background-color: var(--bg-color);
+            color: var(--text-color);
+            font-family: 'Rajdhani', 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            margin: 0;
+            padding: 20px;
+        }
+        .header {
+            background: var(--panel-bg);
+            border: 1px solid var(--border-color);
+            padding: 20px;
+            border-radius: 8px;
+            margin-bottom: 20px;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.5);
+        }
+        h1 { color: var(--accent-gold); margin-top: 0; font-size: 1.8em; }
+        .nav-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+            gap: 15px;
+            margin-top: 20px;
+        }
+        .nav-card {
+            background: var(--panel-bg);
+            border: 1px solid var(--border-color);
+            padding: 20px;
+            border-radius: 6px;
+            text-align: center;
+            transition: all 0.3s ease;
+            text-decoration: none;
+            color: var(--text-color);
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+        }
+        .nav-card:hover {
+            border-color: var(--accent-blue);
+            box-shadow: 0 0 15px rgba(52, 152, 219, 0.3);
+            transform: translateY(-2px);
+        }
+        .nav-card h3 { color: var(--accent-gold); margin-bottom: 10px; }
+        .badge {
+            background: #112233;
+            border: 1px solid #224466;
+            padding: 4px 8px;
+            border-radius: 4px;
+            font-size: 0.85em;
+            margin-top: 10px;
+            display: inline-block;
+        }
+        .status-bar {
+            margin-top: 20px;
+            background: var(--panel-bg);
+            border: 1px solid var(--border-color);
+            padding: 15px;
+            border-radius: 6px;
+            font-family: monospace;
+            font-size: 0.9em;
+        }
+    </style>
 </head>
-<body style="font-family: sans-serif; padding: 20px; line-height: 1.6;">
-    <h1># [⚖ A©tor Declaration] | CASE-MACHERET-1997-2026</h1>
-    <p><strong>Субъект:</strong> Алексей Артурович Мачерет (Alexei Macheret / Alexei Maceret)</p>
-    <p><strong>IDNP:</strong> 2000001159655</p>
-    <hr>
-    <h2>Документы реестра:</h2>
-    <ul>
-        <li><a href="cazier_counter_registry_full_97.pdf">Итоговый PDF Реестр (14 сканов + 97 Апостилей)</a></li>
-        <li><a href="cazier_evidence_manifest_full.json">Манифест JSON (97 записей + SHA256)</a></li>
-        <li><a href="cazier_evidence_manifest_full.yaml">Манифест YAML</a></li>
-    </ul>
+<body>
+    <div class="header">
+        <h1>⚖ [A©tor Declaration] | CASE-MACHERET-1997-2026</h1>
+        <p><strong>Субъект:</strong> Алексей Артурович Мачерет (Alexei Macheret / Alexei Maceret) | <strong>IDNP:</strong> 2000001159655</p>
+        <p>Единый голографический контур доказательств: абсолютная привязка к нормам <em>Jus Cogens</em>, протоколам <em>Erga Omnes</em> и криптографическим SHA-256 якорям (90/90 верифицированных апостилей).</p>
+    </div>
+
+    <h2>Навигационный Портал Узлов Контура</h2>
+    <div class="nav-grid">
+        <a href="evidence_map.html" class="nav-card">
+            <div>
+                <h3>Голографический Граф</h3>
+                <p>Интерактивный граф узлов (vis-network) векторов Jus Cogens и связей Erga Omnes.</p>
+            </div>
+            <span class="badge">Vis-Network 3D/2D</span>
+        </a>
+
+        <a href="dashboard_index.html" class="nav-card">
+            <div>
+                <h3>Квантовый Дашборд Метрик</h3>
+                <p>Аналитика нарушений, частота векторов и статус процедурного щита.</p>
+            </div>
+            <span class="badge">Chart.js Analytics</span>
+        </a>
+
+        <a href="jus_cogens_dashboard.html" class="nav-card">
+            <div>
+                <h3>Jus Cogens Контур</h3>
+                <p>Юридическая доктрина абсолютного приоритета прав человека и иммунитета от процессуального произвола.</p>
+            </div>
+            <span class="badge">International Law</span>
+        </a>
+
+        <a href="consolidated_public_dashboard.html" class="nav-card">
+            <div>
+                <h3>Сводный Публичный Реестр</h3>
+                <p>Каталог всех доказательственных пакетов, финансовых трасс FinComBank и материалов дела.</p>
+            </div>
+            <span class="badge">Consolidated Hub</span>
+        </a>
+
+        <a href="https://arhiv1973b.github.io/apostille-archive-english/" target="_blank" class="nav-card">
+            <div>
+                <h3>Зеркало Апостилей (90/90)</h3>
+                <p>Официальный опубликованный реестр с прямыми скачиваниями и SHA-256 верификацией.</p>
+            </div>
+            <span class="badge">GitHub Pages Mirror</span>
+        </a>
+    </div>
+
+    <div class="status-bar" id="statusBar">
+        STATUS: Инициализация живого сокета A2A-SYNC (127.0.0.1:8000) и проверки Ollama...
+    </div>
+
+    <script>
+        async function checkGateway() {
+            try {
+                const res = await fetch('http://127.0.0.1:8000/health');
+                const data = await res.json();
+                document.getElementById('statusBarinnerHTML').innerHTML = `STATUS: A2A-SYNC Gateway Active | Protocol: ${data.protocol} | Status: ${data.status} | Ollama: ${data.ollama_status}`;
+            } catch (err) {
+                document.getElementById('statusBar').innerHTML = `STATUS: Статический режим (A2A-SYNC шлюз доступен локально через uvicorn на порту 8000)`;
+            }
+        }
+        checkGateway();
+    </script>
 </body>
 </html>
