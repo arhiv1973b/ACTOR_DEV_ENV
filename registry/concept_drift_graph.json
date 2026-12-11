@@ -1,0 +1,21 @@
+{
+  "drift_version": "1.0.0",
+  "checks": [
+    {
+      "term": "CHAIN_BREAK",
+      "previous_definition": "Broken link in evidence->norm->right->remedy chain",
+      "current_definition": "Broken link in evidence->norm->right->remedy chain",
+      "semantic_distance": 0.0,
+      "calculation_method": "token_jaccard_and_hash_v1",
+      "drift_status": "unchanged"
+    },
+    {
+      "term": "PARTIAL_CORPUS",
+      "previous_definition": "Active chunked traversal across F:\\ Мой диск subdirectories",
+      "current_definition": "Active chunked traversal across F:\\ Мой диск subdirectories",
+      "semantic_distance": 0.0,
+      "calculation_method": "token_jaccard_and_hash_v1",
+      "drift_status": "unchanged"
+    }
+  ]
+}

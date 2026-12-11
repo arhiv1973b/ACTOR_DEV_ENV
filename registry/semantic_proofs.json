@@ -1,0 +1,53 @@
+{
+  "proofs_version": "1.0.0",
+  "proofs": [
+    {
+      "concept": "JUS_COGENS",
+      "definition_hash": "0d2a281ac182a7fb5282e8225553dcd2a3a1660bcdcd9af7f9d0fb94aaab3873",
+      "proof_rule": "semantic_consistency_v1",
+      "verification_source": "registry/semantic_invariants.json",
+      "verification_result": "verified",
+      "result": "verified"
+    },
+    {
+      "concept": "ERGA_OMNES",
+      "definition_hash": "be4d104a783da098b4e3d489fcb7a3bf04284f8698b57b303a6d49e2d56f128b",
+      "proof_rule": "semantic_consistency_v1",
+      "verification_source": "registry/semantic_invariants.json",
+      "verification_result": "verified",
+      "result": "verified"
+    },
+    {
+      "concept": "RIGHT",
+      "definition_hash": "704903e4dfb6289563638b56d71cd8bdd25079bf8b96a8d0f4a181ca25590e69",
+      "proof_rule": "semantic_consistency_v1",
+      "verification_source": "registry/semantic_invariants.json",
+      "verification_result": "verified",
+      "result": "verified"
+    },
+    {
+      "concept": "REMEDY",
+      "definition_hash": "ddb52f5651bf1817ce2b2e3cd1e3a40697889df87ba36cb032da8e47bca3e9b3",
+      "proof_rule": "semantic_consistency_v1",
+      "verification_source": "registry/semantic_invariants.json",
+      "verification_result": "verified",
+      "result": "verified"
+    },
+    {
+      "concept": "EVIDENCE",
+      "definition_hash": "37391943498177671502a70f0828393a20082c9b2e93f5eb6e7561370c8c2ef3",
+      "proof_rule": "sha256_provenance_v1",
+      "verification_source": "registry/semantic_invariants.json",
+      "verification_result": "verified",
+      "result": "verified"
+    },
+    {
+      "concept": "CLAIM",
+      "definition_hash": "9944d3834247c230df6c85a7139279496fdfe231adbe8a326d0d164f855d2e18",
+      "proof_rule": "fact_hypothesis_separation_v1",
+      "verification_source": "registry/semantic_invariants.json",
+      "verification_result": "verified",
+      "result": "verified"
+    }
+  ]
+}

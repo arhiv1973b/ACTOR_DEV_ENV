@@ -1,0 +1,21 @@
+{
+  "matrix_version": "1.0.0",
+  "comparisons": [
+    {
+      "component": "semantic_invariants",
+      "pre_recovery_sha256": "26ddcb92351f3f4d78f6a1988328b23edb3764c1e1938ea7057e8867e94714b5",
+      "post_recovery_sha256": "26ddcb92351f3f4d78f6a1988328b23edb3764c1e1938ea7057e8867e94714b5",
+      "verification_rule": "post_recovery_hash_equality_v1",
+      "verification_source": "scripts/recover_continuity.py",
+      "verification_result": "verified"
+    },
+    {
+      "component": "continuity_manifest",
+      "pre_recovery_sha256": "aa43986371f545e155cd0a4aa54046f37a6b1cb361195c0e9b1f54e597b3e341",
+      "post_recovery_sha256": "aa43986371f545e155cd0a4aa54046f37a6b1cb361195c0e9b1f54e597b3e341",
+      "verification_rule": "post_recovery_hash_equality_v1",
+      "verification_source": "scripts/recover_continuity.py",
+      "verification_result": "verified"
+    }
+  ]
+}

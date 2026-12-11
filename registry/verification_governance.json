@@ -1,0 +1,30 @@
+{
+  "governance_version": "1.0.0",
+  "subsystems": [
+    {
+      "subsystem": "verification_chains",
+      "status": "active",
+      "governance_rule": "sha256_provenance_to_remedy_v1"
+    },
+    {
+      "subsystem": "jus_cogens_integrity",
+      "status": "active",
+      "governance_rule": "evidence->norm->right->remedy"
+    },
+    {
+      "subsystem": "erga_omnes_monitoring",
+      "status": "active",
+      "governance_rule": "external_docket_status_check_v1"
+    },
+    {
+      "subsystem": "continuity_integrity",
+      "status": "active",
+      "governance_rule": "post_recovery_hash_equality_v1"
+    },
+    {
+      "subsystem": "semantic_proofs",
+      "status": "active",
+      "governance_rule": "semantic_consistency_v1"
+    }
+  ]
+}
