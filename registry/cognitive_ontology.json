@@ -1,0 +1,18 @@
+{
+  "meta_ontology_version": "1.0.0",
+  "description": "Isolated philosophical and cognitive model (time as variable, evolution, observer consciousness) strictly separated from legal facts and evidence graphs.",
+  "concepts": [
+    {
+      "concept_id": "time_variable",
+      "name": "Time as Continuous Variable"
+    },
+    {
+      "concept_id": "evolution_regress",
+      "name": "Dialectical Evolution and Institutional Regress"
+    },
+    {
+      "concept_id": "unitary_observer",
+      "name": "Unitary Conscious Observer"
+    }
+  ]
+}

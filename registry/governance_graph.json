@@ -1,0 +1,34 @@
+{
+  "governance_version": "1.0.0",
+  "nodes_count": 4,
+  "obligations": [
+    {
+      "institution": "ECtHR",
+      "obligation": "review_application",
+      "verification_mechanism": "admissibility_criteria_check",
+      "accountability_channel": "state_execution_supervision",
+      "status": "external"
+    },
+    {
+      "institution": "UN_HRC",
+      "obligation": "consider_communication",
+      "verification_mechanism": "optional_protocol_review",
+      "accountability_channel": "concluding_observations",
+      "status": "external"
+    },
+    {
+      "institution": "UN_OHCHR",
+      "obligation": "special_procedures_intervention",
+      "verification_mechanism": "allegation_letter",
+      "accountability_channel": "annual_report_to_hrc",
+      "status": "external"
+    },
+    {
+      "institution": "ICJ",
+      "obligation": "state_responsibility_adjudication",
+      "verification_mechanism": "treaty_breach_proceedings",
+      "accountability_channel": "binding_judgment",
+      "status": "external"
+    }
+  ]
+}

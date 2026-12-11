@@ -1,0 +1,23 @@
+{
+  "evolution_ontology_version": "1.0.0",
+  "adaptation": {
+    "mechanism": "incremental_manifest_patching",
+    "status": "active"
+  },
+  "learning": {
+    "mechanism": "evidence_gap_feedback_loop",
+    "status": "active"
+  },
+  "feedback": {
+    "mechanism": "self_audit_verification_checks",
+    "status": "active"
+  },
+  "error_correction": {
+    "mechanism": "provenance_chain_reconciliation",
+    "status": "active"
+  },
+  "knowledge_growth": {
+    "mechanism": "deterministic_graph_expansion",
+    "status": "active"
+  }
+}

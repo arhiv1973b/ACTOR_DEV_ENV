@@ -1,0 +1,996 @@
+{
+  "gap_analysis_version": "1.0.0",
+  "gaps_count": 90,
+  "items": [
+    {
+      "claim_id": "hyp_forgery_IMWM44AZGX6N6",
+      "claim": "Potential signature substitution or administrative concealment pattern",
+      "confidence": 0.42,
+      "status": "unverified",
+      "missing_evidence": [
+        "court_decision",
+        "financial_record"
+      ],
+      "next_action": "obtain_primary_source"
+    },
+    {
+      "claim_id": "hyp_forgery_BOUS9XAQDTFH2",
+      "claim": "Potential signature substitution or administrative concealment pattern",
+      "confidence": 0.42,
+      "status": "unverified",
+      "missing_evidence": [
+        "court_decision",
+        "financial_record"
+      ],
+      "next_action": "obtain_primary_source"
+    },
+    {
+      "claim_id": "hyp_forgery_CQ0VC27VGTCK6",
+      "claim": "Potential signature substitution or administrative concealment pattern",
+      "confidence": 0.42,
+      "status": "unverified",
+      "missing_evidence": [
+        "court_decision",
+        "financial_record"
+      ],
+      "next_action": "obtain_primary_source"
+    },
+    {
+      "claim_id": "hyp_forgery_DR4Y1584JW9F4",
+      "claim": "Potential signature substitution or administrative concealment pattern",
+      "confidence": 0.42,
+      "status": "unverified",
+      "missing_evidence": [
+        "court_decision",
+        "financial_record"
+      ],
+      "next_action": "obtain_primary_source"
+    },
+    {
+      "claim_id": "hyp_forgery_7H2Q3790FZEI5",
+      "claim": "Potential signature substitution or administrative concealment pattern",
+      "confidence": 0.42,
+      "status": "unverified",
+      "missing_evidence": [
+        "court_decision",
+        "financial_record"
+      ],
+      "next_action": "obtain_primary_source"
+    },
+    {
+      "claim_id": "hyp_forgery_5GTUD58SJQ5N6",
+      "claim": "Potential signature substitution or administrative concealment pattern",
+      "confidence": 0.42,
+      "status": "unverified",
+      "missing_evidence": [
+        "court_decision",
+        "financial_record"
+      ],
+      "next_action": "obtain_primary_source"
+    },
+    {
+      "claim_id": "hyp_forgery_9OVS71FRKM4S3",
+      "claim": "Potential signature substitution or administrative concealment pattern",
+      "confidence": 0.42,
+      "status": "unverified",
+      "missing_evidence": [
+        "court_decision",
+        "financial_record"
+      ],
+      "next_action": "obtain_primary_source"
+    },
+    {
+      "claim_id": "hyp_forgery_7G6YCW5R9NCP4",
+      "claim": "Potential signature substitution or administrative concealment pattern",
+      "confidence": 0.42,
+      "status": "unverified",
+      "missing_evidence": [
+        "court_decision",
+        "financial_record"
+      ],
+      "next_action": "obtain_primary_source"
+    },
+    {
+      "claim_id": "hyp_forgery_9T3M953ZBUHO4",
+      "claim": "Potential signature substitution or administrative concealment pattern",
+      "confidence": 0.42,
+      "status": "unverified",
+      "missing_evidence": [
+        "court_decision",
+        "financial_record"
+      ],
+      "next_action": "obtain_primary_source"
+    },
+    {
+      "claim_id": "hyp_forgery_4O2V205Z9TCG2",
+      "claim": "Potential signature substitution or administrative concealment pattern",
+      "confidence": 0.42,
+      "status": "unverified",
+      "missing_evidence": [
+        "court_decision",
+        "financial_record"
+      ],
+      "next_action": "obtain_primary_source"
+    },
+    {
+      "claim_id": "hyp_forgery_3R3T11BQ6TJI1",
+      "claim": "Potential signature substitution or administrative concealment pattern",
+      "confidence": 0.42,
+      "status": "unverified",
+      "missing_evidence": [
+        "court_decision",
+        "financial_record"
+      ],
+      "next_action": "obtain_primary_source"
+    },
+    {
+      "claim_id": "hyp_forgery_8I2N14CVELIQ5",
+      "claim": "Potential signature substitution or administrative concealment pattern",
+      "confidence": 0.42,
+      "status": "unverified",
+      "missing_evidence": [
+        "court_decision",
+        "financial_record"
+      ],
+      "next_action": "obtain_primary_source"
+    },
+    {
+      "claim_id": "hyp_forgery_HS5N558YBNEK3",
+      "claim": "Potential signature substitution or administrative concealment pattern",
+      "confidence": 0.42,
+      "status": "unverified",
+      "missing_evidence": [
+        "court_decision",
+        "financial_record"
+      ],
+      "next_action": "obtain_primary_source"
+    },
+    {
+      "claim_id": "hyp_forgery_COUQ976XEZCH7",
+      "claim": "Potential signature substitution or administrative concealment pattern",
+      "confidence": 0.42,
+      "status": "unverified",
+      "missing_evidence": [
+        "court_decision",
+        "financial_record"
+      ],
+      "next_action": "obtain_primary_source"
+    },
+    {
+      "claim_id": "hyp_forgery_DLUX84ASKYII6",
+      "claim": "Potential signature substitution or administrative concealment pattern",
+      "confidence": 0.42,
+      "status": "unverified",
+      "missing_evidence": [
+        "court_decision",
+        "financial_record"
+      ],
+      "next_action": "obtain_primary_source"
+    },
+    {
+      "claim_id": "hyp_forgery_7FYS428VLM4F4",
+      "claim": "Potential signature substitution or administrative concealment pattern",
+      "confidence": 0.42,
+      "status": "unverified",
+      "missing_evidence": [
+        "court_decision",
+        "financial_record"
+      ],
+      "next_action": "obtain_primary_source"
+    },
+    {
+      "claim_id": "hyp_forgery_FN5P1X6ZIP6R3",
+      "claim": "Potential signature substitution or administrative concealment pattern",
+      "confidence": 0.42,
+      "status": "unverified",
+      "missing_evidence": [
+        "court_decision",
+        "financial_record"
+      ],
+      "next_action": "obtain_primary_source"
+    },
+    {
+      "claim_id": "hyp_forgery_3HWVD912FN7H4",
+      "claim": "Potential signature substitution or administrative concealment pattern",
+      "confidence": 0.42,
+      "status": "unverified",
+      "missing_evidence": [
+        "court_decision",
+        "financial_record"
+      ],
+      "next_action": "obtain_primary_source"
+    },
+    {
+      "claim_id": "hyp_forgery_BO2TCZ6WHSFG4",
+      "claim": "Potential signature substitution or administrative concealment pattern",
+      "confidence": 0.42,
+      "status": "unverified",
+      "missing_evidence": [
+        "court_decision",
+        "financial_record"
+      ],
+      "next_action": "obtain_primary_source"
+    },
+    {
+      "claim_id": "hyp_forgery_5G2T615VCPFG1",
+      "claim": "Potential signature substitution or administrative concealment pattern",
+      "confidence": 0.42,
+      "status": "unverified",
+      "missing_evidence": [
+        "court_decision",
+        "financial_record"
+      ],
+      "next_action": "obtain_primary_source"
+    },
+    {
+      "claim_id": "hyp_forgery_IG4Q770QDXGH7",
+      "claim": "Potential signature substitution or administrative concealment pattern",
+      "confidence": 0.42,
+      "status": "unverified",
+      "missing_evidence": [
+        "court_decision",
+        "financial_record"
+      ],
+      "next_action": "obtain_primary_source"
+    },
+    {
+      "claim_id": "hyp_forgery_EJ3U9703FPFS4",
+      "claim": "Potential signature substitution or administrative concealment pattern",
+      "confidence": 0.42,
+      "status": "unverified",
+      "missing_evidence": [
+        "court_decision",
+        "financial_record"
+      ],
+      "next_action": "obtain_primary_source"
+    },
+    {
+      "claim_id": "hyp_forgery_CTTO324Z8MDO7",
+      "claim": "Potential signature substitution or administrative concealment pattern",
+      "confidence": 0.42,
+      "status": "unverified",
+      "missing_evidence": [
+        "court_decision",
+        "financial_record"
+      ],
+      "next_action": "obtain_primary_source"
+    },
+    {
+      "claim_id": "hyp_forgery_9J3V97AV8T4M8",
+      "claim": "Potential signature substitution or administrative concealment pattern",
+      "confidence": 0.42,
+      "status": "unverified",
+      "missing_evidence": [
+        "court_decision",
+        "financial_record"
+      ],
+      "next_action": "obtain_primary_source"
+    },
+    {
+      "claim_id": "hyp_forgery_6QTV0Z4VIS7I1",
+      "claim": "Potential signature substitution or administrative concealment pattern",
+      "confidence": 0.42,
+      "status": "unverified",
+      "missing_evidence": [
+        "court_decision",
+        "financial_record"
+      ],
+      "next_action": "obtain_primary_source"
+    },
+    {
+      "claim_id": "hyp_forgery_FRWX11FTJU5F9",
+      "claim": "Potential signature substitution or administrative concealment pattern",
+      "confidence": 0.42,
+      "status": "unverified",
+      "missing_evidence": [
+        "court_decision",
+        "financial_record"
+      ],
+      "next_action": "obtain_primary_source"
+    },
+    {
+      "claim_id": "hyp_forgery_CFYN438ZLLFN2",
+      "claim": "Potential signature substitution or administrative concealment pattern",
+      "confidence": 0.42,
+      "status": "unverified",
+      "missing_evidence": [
+        "court_decision",
+        "financial_record"
+      ],
+      "next_action": "obtain_primary_source"
+    },
+    {
+      "claim_id": "hyp_forgery_CK5O133ZKLJE8",
+      "claim": "Potential signature substitution or administrative concealment pattern",
+      "confidence": 0.42,
+      "status": "unverified",
+      "missing_evidence": [
+        "court_decision",
+        "financial_record"
+      ],
+      "next_action": "obtain_primary_source"
+    },
+    {
+      "claim_id": "hyp_forgery_5S2WF92X7X4R8",
+      "claim": "Potential signature substitution or administrative concealment pattern",
+      "confidence": 0.42,
+      "status": "unverified",
+      "missing_evidence": [
+        "court_decision",
+        "financial_record"
+      ],
+      "next_action": "obtain_primary_source"
+    },
+    {
+      "claim_id": "hyp_forgery_DOYO489SCL5K2",
+      "claim": "Potential signature substitution or administrative concealment pattern",
+      "confidence": 0.42,
+      "status": "unverified",
+      "missing_evidence": [
+        "court_decision",
+        "financial_record"
+      ],
+      "next_action": "obtain_primary_source"
+    },
+    {
+      "claim_id": "hyp_forgery_6R3U2Y63JZ6M3",
+      "claim": "Potential signature substitution or administrative concealment pattern",
+      "confidence": 0.42,
+      "status": "unverified",
+      "missing_evidence": [
+        "court_decision",
+        "financial_record"
+      ],
+      "next_action": "obtain_primary_source"
+    },
+    {
+      "claim_id": "hyp_forgery_3S6V078ZELJK9",
+      "claim": "Potential signature substitution or administrative concealment pattern",
+      "confidence": 0.42,
+      "status": "unverified",
+      "missing_evidence": [
+        "court_decision",
+        "financial_record"
+      ],
+      "next_action": "obtain_primary_source"
+    },
+    {
+      "claim_id": "hyp_forgery_CH3OF03S9Q7F9",
+      "claim": "Potential signature substitution or administrative concealment pattern",
+      "confidence": 0.42,
+      "status": "unverified",
+      "missing_evidence": [
+        "court_decision",
+        "financial_record"
+      ],
+      "next_action": "obtain_primary_source"
+    },
+    {
+      "claim_id": "hyp_forgery_5OTZ38FVFN8R2",
+      "claim": "Potential signature substitution or administrative concealment pattern",
+      "confidence": 0.42,
+      "status": "unverified",
+      "missing_evidence": [
+        "court_decision",
+        "financial_record"
+      ],
+      "next_action": "obtain_primary_source"
+    },
+    {
+      "claim_id": "hyp_forgery_DLTP7B8ZHWGQ7",
+      "claim": "Potential signature substitution or administrative concealment pattern",
+      "confidence": 0.42,
+      "status": "unverified",
+      "missing_evidence": [
+        "court_decision",
+        "financial_record"
+      ],
+      "next_action": "obtain_primary_source"
+    },
+    {
+      "claim_id": "hyp_forgery_7R0W7XAY9OFH2",
+      "claim": "Potential signature substitution or administrative concealment pattern",
+      "confidence": 0.42,
+      "status": "unverified",
+      "missing_evidence": [
+        "court_decision",
+        "financial_record"
+      ],
+      "next_action": "obtain_primary_source"
+    },
+    {
+      "claim_id": "hyp_forgery_BO1SF0EV8U6P7",
+      "claim": "Potential signature substitution or administrative concealment pattern",
+      "confidence": 0.42,
+      "status": "unverified",
+      "missing_evidence": [
+        "court_decision",
+        "financial_record"
+      ],
+      "next_action": "obtain_primary_source"
+    },
+    {
+      "claim_id": "hyp_forgery_3RX0DXD1DOFL2",
+      "claim": "Potential signature substitution or administrative concealment pattern",
+      "confidence": 0.42,
+      "status": "unverified",
+      "missing_evidence": [
+        "court_decision",
+        "financial_record"
+      ],
+      "next_action": "obtain_primary_source"
+    },
+    {
+      "claim_id": "hyp_forgery_DQWVCZCRGYBP4",
+      "claim": "Potential signature substitution or administrative concealment pattern",
+      "confidence": 0.42,
+      "status": "unverified",
+      "missing_evidence": [
+        "court_decision",
+        "financial_record"
+      ],
+      "next_action": "obtain_primary_source"
+    },
+    {
+      "claim_id": "hyp_forgery_CG0T6Y1TBUEL7",
+      "claim": "Potential signature substitution or administrative concealment pattern",
+      "confidence": 0.42,
+      "status": "unverified",
+      "missing_evidence": [
+        "court_decision",
+        "financial_record"
+      ],
+      "next_action": "obtain_primary_source"
+    },
+    {
+      "claim_id": "hyp_forgery_GGTUEBEZGYGH7",
+      "claim": "Potential signature substitution or administrative concealment pattern",
+      "confidence": 0.42,
+      "status": "unverified",
+      "missing_evidence": [
+        "court_decision",
+        "financial_record"
+      ],
+      "next_action": "obtain_primary_source"
+    },
+    {
+      "claim_id": "hyp_forgery_3QWY79726SDN4",
+      "claim": "Potential signature substitution or administrative concealment pattern",
+      "confidence": 0.42,
+      "status": "unverified",
+      "missing_evidence": [
+        "court_decision",
+        "financial_record"
+      ],
+      "next_action": "obtain_primary_source"
+    },
+    {
+      "claim_id": "hyp_forgery_FJXU588SHPDP2",
+      "claim": "Potential signature substitution or administrative concealment pattern",
+      "confidence": 0.42,
+      "status": "unverified",
+      "missing_evidence": [
+        "court_decision",
+        "financial_record"
+      ],
+      "next_action": "obtain_primary_source"
+    },
+    {
+      "claim_id": "hyp_forgery_5L7N238Z7QHH5",
+      "claim": "Potential signature substitution or administrative concealment pattern",
+      "confidence": 0.42,
+      "status": "unverified",
+      "missing_evidence": [
+        "court_decision",
+        "financial_record"
+      ],
+      "next_action": "obtain_primary_source"
+    },
+    {
+      "claim_id": "hyp_forgery_IPTZ514SCO6R9",
+      "claim": "Potential signature substitution or administrative concealment pattern",
+      "confidence": 0.42,
+      "status": "unverified",
+      "missing_evidence": [
+        "court_decision",
+        "financial_record"
+      ],
+      "next_action": "obtain_primary_source"
+    },
+    {
+      "claim_id": "hyp_forgery_7G6OCX9YIR8K7",
+      "claim": "Potential signature substitution or administrative concealment pattern",
+      "confidence": 0.42,
+      "status": "unverified",
+      "missing_evidence": [
+        "court_decision",
+        "financial_record"
+      ],
+      "next_action": "obtain_primary_source"
+    },
+    {
+      "claim_id": "hyp_forgery_CI6P9821GWFR5",
+      "claim": "Potential signature substitution or administrative concealment pattern",
+      "confidence": 0.42,
+      "status": "unverified",
+      "missing_evidence": [
+        "court_decision",
+        "financial_record"
+      ],
+      "next_action": "obtain_primary_source"
+    },
+    {
+      "claim_id": "hyp_forgery_HFUO1X3XGUDF7",
+      "claim": "Potential signature substitution or administrative concealment pattern",
+      "confidence": 0.42,
+      "status": "unverified",
+      "missing_evidence": [
+        "court_decision",
+        "financial_record"
+      ],
+      "next_action": "obtain_primary_source"
+    },
+    {
+      "claim_id": "hyp_forgery_GS5T609ZFL4E3",
+      "claim": "Potential signature substitution or administrative concealment pattern",
+      "confidence": 0.42,
+      "status": "unverified",
+      "missing_evidence": [
+        "court_decision",
+        "financial_record"
+      ],
+      "next_action": "obtain_primary_source"
+    },
+    {
+      "claim_id": "hyp_forgery_5J1O95ARLQJN5",
+      "claim": "Potential signature substitution or administrative concealment pattern",
+      "confidence": 0.42,
+      "status": "unverified",
+      "missing_evidence": [
+        "court_decision",
+        "financial_record"
+      ],
+      "next_action": "obtain_primary_source"
+    },
+    {
+      "claim_id": "hyp_forgery_6LTO0B9ZBV7N3",
+      "claim": "Potential signature substitution or administrative concealment pattern",
+      "confidence": 0.42,
+      "status": "unverified",
+      "missing_evidence": [
+        "court_decision",
+        "financial_record"
+      ],
+      "next_action": "obtain_primary_source"
+    },
+    {
+      "claim_id": "hyp_forgery_DJ6Z0130LM7H2",
+      "claim": "Potential signature substitution or administrative concealment pattern",
+      "confidence": 0.42,
+      "status": "unverified",
+      "missing_evidence": [
+        "court_decision",
+        "financial_record"
+      ],
+      "next_action": "obtain_primary_source"
+    },
+    {
+      "claim_id": "hyp_forgery_6H0S225X9UFN2",
+      "claim": "Potential signature substitution or administrative concealment pattern",
+      "confidence": 0.42,
+      "status": "unverified",
+      "missing_evidence": [
+        "court_decision",
+        "financial_record"
+      ],
+      "next_action": "obtain_primary_source"
+    },
+    {
+      "claim_id": "hyp_forgery_FPWSB4ARCR9L3",
+      "claim": "Potential signature substitution or administrative concealment pattern",
+      "confidence": 0.42,
+      "status": "unverified",
+      "missing_evidence": [
+        "court_decision",
+        "financial_record"
+      ],
+      "next_action": "obtain_primary_source"
+    },
+    {
+      "claim_id": "hyp_forgery_FL2VB340JYEG5",
+      "claim": "Potential signature substitution or administrative concealment pattern",
+      "confidence": 0.42,
+      "status": "unverified",
+      "missing_evidence": [
+        "court_decision",
+        "financial_record"
+      ],
+      "next_action": "obtain_primary_source"
+    },
+    {
+      "claim_id": "hyp_forgery_CT5X1Y51KUDM1",
+      "claim": "Potential signature substitution or administrative concealment pattern",
+      "confidence": 0.42,
+      "status": "unverified",
+      "missing_evidence": [
+        "court_decision",
+        "financial_record"
+      ],
+      "next_action": "obtain_primary_source"
+    },
+    {
+      "claim_id": "hyp_forgery_GO5V1W1R7XCF7",
+      "claim": "Potential signature substitution or administrative concealment pattern",
+      "confidence": 0.42,
+      "status": "unverified",
+      "missing_evidence": [
+        "court_decision",
+        "financial_record"
+      ],
+      "next_action": "obtain_primary_source"
+    },
+    {
+      "claim_id": "hyp_forgery_IJ1S0403JYEH8",
+      "claim": "Potential signature substitution or administrative concealment pattern",
+      "confidence": 0.42,
+      "status": "unverified",
+      "missing_evidence": [
+        "court_decision",
+        "financial_record"
+      ],
+      "next_action": "obtain_primary_source"
+    },
+    {
+      "claim_id": "hyp_forgery_8Q0V733ZLQFO7",
+      "claim": "Potential signature substitution or administrative concealment pattern",
+      "confidence": 0.42,
+      "status": "unverified",
+      "missing_evidence": [
+        "court_decision",
+        "financial_record"
+      ],
+      "next_action": "obtain_primary_source"
+    },
+    {
+      "claim_id": "hyp_forgery_CO2S9BA3JX6H1",
+      "claim": "Potential signature substitution or administrative concealment pattern",
+      "confidence": 0.42,
+      "status": "unverified",
+      "missing_evidence": [
+        "court_decision",
+        "financial_record"
+      ],
+      "next_action": "obtain_primary_source"
+    },
+    {
+      "claim_id": "hyp_forgery_5PWVD5A28PBS8",
+      "claim": "Potential signature substitution or administrative concealment pattern",
+      "confidence": 0.42,
+      "status": "unverified",
+      "missing_evidence": [
+        "court_decision",
+        "financial_record"
+      ],
+      "next_action": "obtain_primary_source"
+    },
+    {
+      "claim_id": "hyp_forgery_8OUQ636YBZGI7",
+      "claim": "Potential signature substitution or administrative concealment pattern",
+      "confidence": 0.42,
+      "status": "unverified",
+      "missing_evidence": [
+        "court_decision",
+        "financial_record"
+      ],
+      "next_action": "obtain_primary_source"
+    },
+    {
+      "claim_id": "hyp_forgery_6S1Q564XIRJJ8",
+      "claim": "Potential signature substitution or administrative concealment pattern",
+      "confidence": 0.42,
+      "status": "unverified",
+      "missing_evidence": [
+        "court_decision",
+        "financial_record"
+      ],
+      "next_action": "obtain_primary_source"
+    },
+    {
+      "claim_id": "hyp_forgery_DFVMD2FQLW5N3",
+      "claim": "Potential signature substitution or administrative concealment pattern",
+      "confidence": 0.42,
+      "status": "unverified",
+      "missing_evidence": [
+        "court_decision",
+        "financial_record"
+      ],
+      "next_action": "obtain_primary_source"
+    },
+    {
+      "claim_id": "hyp_forgery_IMTQ930Z8U4N7",
+      "claim": "Potential signature substitution or administrative concealment pattern",
+      "confidence": 0.42,
+      "status": "unverified",
+      "missing_evidence": [
+        "court_decision",
+        "financial_record"
+      ],
+      "next_action": "obtain_primary_source"
+    },
+    {
+      "claim_id": "hyp_forgery_HQ7X9W62GUJL9",
+      "claim": "Potential signature substitution or administrative concealment pattern",
+      "confidence": 0.42,
+      "status": "unverified",
+      "missing_evidence": [
+        "court_decision",
+        "financial_record"
+      ],
+      "next_action": "obtain_primary_source"
+    },
+    {
+      "claim_id": "hyp_forgery_BS7XCZF1EUJG3",
+      "claim": "Potential signature substitution or administrative concealment pattern",
+      "confidence": 0.42,
+      "status": "unverified",
+      "missing_evidence": [
+        "court_decision",
+        "financial_record"
+      ],
+      "next_action": "obtain_primary_source"
+    },
+    {
+      "claim_id": "hyp_forgery_EJ2077249VEH8",
+      "claim": "Potential signature substitution or administrative concealment pattern",
+      "confidence": 0.42,
+      "status": "unverified",
+      "missing_evidence": [
+        "court_decision",
+        "financial_record"
+      ],
+      "next_action": "obtain_primary_source"
+    },
+    {
+      "claim_id": "hyp_forgery_EL3X827SBY4J0",
+      "claim": "Potential signature substitution or administrative concealment pattern",
+      "confidence": 0.42,
+      "status": "unverified",
+      "missing_evidence": [
+        "court_decision",
+        "financial_record"
+      ],
+      "next_action": "obtain_primary_source"
+    },
+    {
+      "claim_id": "hyp_forgery_6J4V25F3DNGJ8",
+      "claim": "Potential signature substitution or administrative concealment pattern",
+      "confidence": 0.42,
+      "status": "unverified",
+      "missing_evidence": [
+        "court_decision",
+        "financial_record"
+      ],
+      "next_action": "obtain_primary_source"
+    },
+    {
+      "claim_id": "hyp_forgery_HI4O379ZEPGN2",
+      "claim": "Potential signature substitution or administrative concealment pattern",
+      "confidence": 0.42,
+      "status": "unverified",
+      "missing_evidence": [
+        "court_decision",
+        "financial_record"
+      ],
+      "next_action": "obtain_primary_source"
+    },
+    {
+      "claim_id": "hyp_forgery_4O3WF02QGRCI1",
+      "claim": "Potential signature substitution or administrative concealment pattern",
+      "confidence": 0.42,
+      "status": "unverified",
+      "missing_evidence": [
+        "court_decision",
+        "financial_record"
+      ],
+      "next_action": "obtain_primary_source"
+    },
+    {
+      "claim_id": "hyp_forgery_IQVY40CXISHM2",
+      "claim": "Potential signature substitution or administrative concealment pattern",
+      "confidence": 0.42,
+      "status": "unverified",
+      "missing_evidence": [
+        "court_decision",
+        "financial_record"
+      ],
+      "next_action": "obtain_primary_source"
+    },
+    {
+      "claim_id": "hyp_forgery_DQ1N892ZFXDI3",
+      "claim": "Potential signature substitution or administrative concealment pattern",
+      "confidence": 0.42,
+      "status": "unverified",
+      "missing_evidence": [
+        "court_decision",
+        "financial_record"
+      ],
+      "next_action": "obtain_primary_source"
+    },
+    {
+      "claim_id": "hyp_forgery_3SUU150WIRBO8",
+      "claim": "Potential signature substitution or administrative concealment pattern",
+      "confidence": 0.42,
+      "status": "unverified",
+      "missing_evidence": [
+        "court_decision",
+        "financial_record"
+      ],
+      "next_action": "obtain_primary_source"
+    },
+    {
+      "claim_id": "hyp_forgery_DIV07B9RCV8P4",
+      "claim": "Potential signature substitution or administrative concealment pattern",
+      "confidence": 0.42,
+      "status": "unverified",
+      "missing_evidence": [
+        "court_decision",
+        "financial_record"
+      ],
+      "next_action": "obtain_primary_source"
+    },
+    {
+      "claim_id": "hyp_forgery_8I6O30ASHY6M6",
+      "claim": "Potential signature substitution or administrative concealment pattern",
+      "confidence": 0.42,
+      "status": "unverified",
+      "missing_evidence": [
+        "court_decision",
+        "financial_record"
+      ],
+      "next_action": "obtain_primary_source"
+    },
+    {
+      "claim_id": "hyp_forgery_DI6RDB72JYDL1",
+      "claim": "Potential signature substitution or administrative concealment pattern",
+      "confidence": 0.42,
+      "status": "unverified",
+      "missing_evidence": [
+        "court_decision",
+        "financial_record"
+      ],
+      "next_action": "obtain_primary_source"
+    },
+    {
+      "claim_id": "hyp_forgery_HS0W3X5SGO6O3",
+      "claim": "Potential signature substitution or administrative concealment pattern",
+      "confidence": 0.42,
+      "status": "unverified",
+      "missing_evidence": [
+        "court_decision",
+        "financial_record"
+      ],
+      "next_action": "obtain_primary_source"
+    },
+    {
+      "claim_id": "hyp_forgery_6R2V5Z4XBZBH8",
+      "claim": "Potential signature substitution or administrative concealment pattern",
+      "confidence": 0.42,
+      "status": "unverified",
+      "missing_evidence": [
+        "court_decision",
+        "financial_record"
+      ],
+      "next_action": "obtain_primary_source"
+    },
+    {
+      "claim_id": "hyp_forgery_IT1PD8E29S5F5",
+      "claim": "Potential signature substitution or administrative concealment pattern",
+      "confidence": 0.42,
+      "status": "unverified",
+      "missing_evidence": [
+        "court_decision",
+        "financial_record"
+      ],
+      "next_action": "obtain_primary_source"
+    },
+    {
+      "claim_id": "hyp_forgery_EQ6RD50ZGP8M0",
+      "claim": "Potential signature substitution or administrative concealment pattern",
+      "confidence": 0.42,
+      "status": "unverified",
+      "missing_evidence": [
+        "court_decision",
+        "financial_record"
+      ],
+      "next_action": "obtain_primary_source"
+    },
+    {
+      "claim_id": "hyp_forgery_CQ5PF42YCMDO5",
+      "claim": "Potential signature substitution or administrative concealment pattern",
+      "confidence": 0.42,
+      "status": "unverified",
+      "missing_evidence": [
+        "court_decision",
+        "financial_record"
+      ],
+      "next_action": "obtain_primary_source"
+    },
+    {
+      "claim_id": "hyp_forgery_4J20E98WFY7J2",
+      "claim": "Potential signature substitution or administrative concealment pattern",
+      "confidence": 0.42,
+      "status": "unverified",
+      "missing_evidence": [
+        "court_decision",
+        "financial_record"
+      ],
+      "next_action": "obtain_primary_source"
+    },
+    {
+      "claim_id": "hyp_forgery_8OUW0ZDQJZGQ2",
+      "claim": "Potential signature substitution or administrative concealment pattern",
+      "confidence": 0.42,
+      "status": "unverified",
+      "missing_evidence": [
+        "court_decision",
+        "financial_record"
+      ],
+      "next_action": "obtain_primary_source"
+    },
+    {
+      "claim_id": "hyp_forgery_6OZUD89VBUEJ3",
+      "claim": "Potential signature substitution or administrative concealment pattern",
+      "confidence": 0.42,
+      "status": "unverified",
+      "missing_evidence": [
+        "court_decision",
+        "financial_record"
+      ],
+      "next_action": "obtain_primary_source"
+    },
+    {
+      "claim_id": "hyp_forgery_DOUM4B2ZHL7J7",
+      "claim": "Potential signature substitution or administrative concealment pattern",
+      "confidence": 0.42,
+      "status": "unverified",
+      "missing_evidence": [
+        "court_decision",
+        "financial_record"
+      ],
+      "next_action": "obtain_primary_source"
+    },
+    {
+      "claim_id": "hyp_forgery_9L5ZBB6SHU9K5",
+      "claim": "Potential signature substitution or administrative concealment pattern",
+      "confidence": 0.42,
+      "status": "unverified",
+      "missing_evidence": [
+        "court_decision",
+        "financial_record"
+      ],
+      "next_action": "obtain_primary_source"
+    },
+    {
+      "claim_id": "hyp_forgery_IHW093CZ8U8R7",
+      "claim": "Potential signature substitution or administrative concealment pattern",
+      "confidence": 0.42,
+      "status": "unverified",
+      "missing_evidence": [
+        "court_decision",
+        "financial_record"
+      ],
+      "next_action": "obtain_primary_source"
+    },
+    {
+      "claim_id": "hyp_forgery_EOYXD0FZ7Y8P2",
+      "claim": "Potential signature substitution or administrative concealment pattern",
+      "confidence": 0.42,
+      "status": "unverified",
+      "missing_evidence": [
+        "court_decision",
+        "financial_record"
+      ],
+      "next_action": "obtain_primary_source"
+    }
+  ]
+}

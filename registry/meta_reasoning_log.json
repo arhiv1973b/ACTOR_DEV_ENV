@@ -1,0 +1,29 @@
+{
+  "meta_reasoning_version": "1.0.0",
+  "traces": [
+    {
+      "reasoning_id": "trace_apostille_reasoning_01",
+      "inputs": [
+        "apostille_E0YXD0FZ7Y8P2",
+        "human_rights_ontology.json"
+      ],
+      "steps": [
+        "Verify cryptographic SHA-256 hash of document",
+        "Map document claims to ECHR Article 6 and 13",
+        "Query remedy graph for individual application channel",
+        "Assess confidence and assign suggested status"
+      ],
+      "outputs": [
+        "recommendation_echr_application"
+      ],
+      "confidence": 0.78,
+      "audit_rule_checks": [
+        "AI-001",
+        "AI-002",
+        "AI-003",
+        "AI-004",
+        "AI-005"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "provenance_version": "1.0.0",
+  "nodes": [
+    {
+      "node_id": "prov_root_corpus",
+      "chain": "File -> Hash (SHA-256) -> Parser -> Entity -> Knowledge Graph Node",
+      "parser": "python_mimetypes_hasher",
+      "status": "verified"
+    }
+  ]
+}

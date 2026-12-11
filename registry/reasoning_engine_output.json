@@ -1,0 +1,21 @@
+{
+  "reasoning_version": "1.0.0",
+  "recommendations": [
+    {
+      "artifact": "apostille_E0YXD0FZ7Y8P2",
+      "possible_rights": [
+        "right_to_fair_trial",
+        "right_to_effective_remedy"
+      ],
+      "possible_institutions": [
+        "ECtHR",
+        "UN_HRC"
+      ],
+      "possible_remedies": [
+        "individual_application",
+        "judicial_rehabilitation"
+      ],
+      "reasoning_status": "suggested"
+    }
+  ]
+}

@@ -1,17 +1,35 @@
 {
   "entity": "AI_System",
-  "rights": [
-    "integrity_of_reasoning",
-    "transparency",
-    "traceability"
-  ],
-  "obligations": [
-    "non_deception",
-    "human_accountability"
-  ],
-  "compliance_rules": [
-    "Strict adherence to SHA-256 verifiable evidence",
-    "Zero tolerance for hallucination or simulation in legal audit",
-    "Immutable cryptographic linkage between Jus Cogens vectors and Erga Omnes edges"
+  "rules": [
+    {
+      "rule_id": "AI-001",
+      "rule": "non_deception",
+      "audit_check": "evidence_required",
+      "severity": "critical"
+    },
+    {
+      "rule_id": "AI-002",
+      "rule": "transparency",
+      "audit_check": "source_traceability_required",
+      "severity": "high"
+    },
+    {
+      "rule_id": "AI-003",
+      "rule": "traceability",
+      "audit_check": "sha256_anchor_mandatory",
+      "severity": "critical"
+    },
+    {
+      "rule_id": "AI-004",
+      "rule": "integrity_of_reasoning",
+      "audit_check": "fact_hypothesis_separation",
+      "severity": "critical"
+    },
+    {
+      "rule_id": "AI-005",
+      "rule": "human_accountability",
+      "audit_check": "human_override_remedy_enabled",
+      "severity": "high"
+    }
   ]
 }
