@@ -158,6 +158,38 @@ def create_gateway_app(
                         return trace
         raise HTTPException(status_code=404, detail="Reasoning trace not found")
 
+    @app.get("/api/debt")
+    def get_debt() -> dict[str, Any]:
+        path = Path("registry/knowledge_debt_graph.json")
+        if path.exists():
+            with open(path, "r", encoding="utf-8") as f:
+                return json.load(f)
+        return {"error": "Knowledge debt graph not found"}
+
+    @app.get("/api/acquisition/plan")
+    def get_acquisition_plan() -> dict[str, Any]:
+        path = Path("registry/evidence_acquisition_plan.json")
+        if path.exists():
+            with open(path, "r", encoding="utf-8") as f:
+                return json.load(f)
+        return {"error": "Evidence acquisition plan not found"}
+
+    @app.get("/api/integrity/jus-cogens")
+    def get_jus_cogens_integrity() -> dict[str, Any]:
+        path = Path("registry/jus_cogens_integrity.json")
+        if path.exists():
+            with open(path, "r", encoding="utf-8") as f:
+                return json.load(f)
+        return {"error": "Jus cogens integrity not found"}
+
+    @app.get("/api/erga-omnes/propagation")
+    def get_erga_omnes_propagation() -> dict[str, Any]:
+        path = Path("registry/erga_omnes_propagation.json")
+        if path.exists():
+            with open(path, "r", encoding="utf-8") as f:
+                return json.load(f)
+        return {"error": "Erga omnes propagation not found"}
+
     @app.post("/relay")
     def relay_message(envelope: dict[str, Any]) -> dict[str, Any]:
         validate_schema(envelope)
