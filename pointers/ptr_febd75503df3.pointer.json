@@ -1,0 +1,13 @@
+{
+  "sha256": "febd75503df3738a319347f25b2e1779eeb24418f5603b2a0a8feb1206352504",
+  "relative_path": "actual\\17 Дело(1).pdf",
+  "size_bytes": 51307305,
+  "mime_type": "application/pdf",
+  "repository_links": [
+    "H:\\ACTOR_DEV_ENV"
+  ],
+  "docker_links": [
+    "case_macheret_registry"
+  ],
+  "witness_status": "verified"
+}

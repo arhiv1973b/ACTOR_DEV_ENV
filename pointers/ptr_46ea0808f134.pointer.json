@@ -1,0 +1,13 @@
+{
+  "sha256": "46ea0808f13414e30e6f816b235a7b28760ecdd79b9f383771d79363eb85779f",
+  "relative_path": "actual\\1494094269370&simpl=msg-a%3Ar75199601 - G - A©tor.pdf",
+  "size_bytes": 540401,
+  "mime_type": "application/pdf",
+  "repository_links": [
+    "H:\\ACTOR_DEV_ENV"
+  ],
+  "docker_links": [
+    "case_macheret_registry"
+  ],
+  "witness_status": "verified"
+}

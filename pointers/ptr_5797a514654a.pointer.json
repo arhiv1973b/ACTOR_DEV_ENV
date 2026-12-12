@@ -1,0 +1,13 @@
+{
+  "sha256": "5797a514654acfb95cfb2b9bc554d632189cf7aba22fe8a07331b9e2a6f88f66",
+  "relative_path": "actual\\Procuratura Republicii Moldova от A©tor (Конфликтующая копия пользователя Alexei Macheret 2022-03-26 03.24.24 PM).pdf",
+  "size_bytes": 12654780,
+  "mime_type": "application/pdf",
+  "repository_links": [
+    "H:\\ACTOR_DEV_ENV"
+  ],
+  "docker_links": [
+    "case_macheret_registry"
+  ],
+  "witness_status": "verified"
+}

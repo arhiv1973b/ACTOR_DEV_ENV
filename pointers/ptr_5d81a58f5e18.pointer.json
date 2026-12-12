@@ -1,0 +1,13 @@
+{
+  "sha256": "5d81a58f5e185c7a6c800b4cab30b817f3bd3606047a056f5e971da05647406f",
+  "relative_path": "actual\\certificat.pdf",
+  "size_bytes": 155257,
+  "mime_type": "application/pdf",
+  "repository_links": [
+    "H:\\ACTOR_DEV_ENV"
+  ],
+  "docker_links": [
+    "case_macheret_registry"
+  ],
+  "witness_status": "verified"
+}

@@ -1,0 +1,13 @@
+{
+  "sha256": "f43cf35a4712f1159206abb1f0f1432b2809b3c3e535336dd7c049b6d58a0601",
+  "relative_path": "actual\\Подтверждение - отсутствий законных электронных подписей всех органов РМ.pdf",
+  "size_bytes": 186132,
+  "mime_type": "application/pdf",
+  "repository_links": [
+    "H:\\ACTOR_DEV_ENV"
+  ],
+  "docker_links": [
+    "case_macheret_registry"
+  ],
+  "witness_status": "verified"
+}

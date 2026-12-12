@@ -1,0 +1,13 @@
+{
+  "sha256": "b213e3b7b6804d9e3f0e78d31aa6896515269f0f6bbc6ceac5584749b026535a",
+  "relative_path": "actual\\Суд мун Кишинёв - апелляция на определение Авасилае.pdf",
+  "size_bytes": 211722,
+  "mime_type": "application/pdf",
+  "repository_links": [
+    "H:\\ACTOR_DEV_ENV"
+  ],
+  "docker_links": [
+    "case_macheret_registry"
+  ],
+  "witness_status": "verified"
+}

@@ -1,0 +1,13 @@
+{
+  "sha256": "98ba8c736c2c83a8162337eccbc79100a9f52d2a0ba98193b5444dbfb593d522",
+  "relative_path": "actual\\УСТАВ Организации Объединенных Наций (с изменениями на 16 сентября 2005 года).pdf",
+  "size_bytes": 2651901,
+  "mime_type": "application/pdf",
+  "repository_links": [
+    "H:\\ACTOR_DEV_ENV"
+  ],
+  "docker_links": [
+    "case_macheret_registry"
+  ],
+  "witness_status": "verified"
+}

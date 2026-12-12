@@ -1,0 +1,13 @@
+{
+  "sha256": "4eb8c70f714a3f94bcc57b4f64f0c2d71e3cd647d8125832e3f6c39a45cd66fd",
+  "relative_path": "actual\\ЗАПИСКА.pdf",
+  "size_bytes": 2463695,
+  "mime_type": "application/pdf",
+  "repository_links": [
+    "H:\\ACTOR_DEV_ENV"
+  ],
+  "docker_links": [
+    "case_macheret_registry"
+  ],
+  "witness_status": "verified"
+}

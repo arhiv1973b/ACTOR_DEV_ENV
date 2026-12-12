@@ -1,0 +1,13 @@
+{
+  "sha256": "d30b30eecbb2943744c3813a490e6923b9a22f830379ac8814a81fec4793f7db",
+  "relative_path": "actual\\Для Комитета в  Секретариаты  Судов. Международного Трибунала статью 85 Рим. статута и ст. 66 Венской Конвенции.pdf",
+  "size_bytes": 149668967,
+  "mime_type": "application/pdf",
+  "repository_links": [
+    "H:\\ACTOR_DEV_ENV"
+  ],
+  "docker_links": [
+    "case_macheret_registry"
+  ],
+  "witness_status": "verified"
+}

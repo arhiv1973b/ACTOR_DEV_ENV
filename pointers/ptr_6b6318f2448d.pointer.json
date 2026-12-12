@@ -1,0 +1,13 @@
+{
+  "sha256": "6b6318f2448dd31e4a6ed53a9ddfb3ff8611cec08c03b60ea88086ebbfd4192a",
+  "relative_path": "actual\\вода.pdf",
+  "size_bytes": 997128,
+  "mime_type": "application/pdf",
+  "repository_links": [
+    "H:\\ACTOR_DEV_ENV"
+  ],
+  "docker_links": [
+    "case_macheret_registry"
+  ],
+  "witness_status": "verified"
+}

@@ -1,0 +1,13 @@
+{
+  "sha256": "2092114d101e9f1cbc394c991af9cf37ad12e60d5704c0e558d519ba9c143628",
+  "relative_path": "actual\\Gmail -Iurie Iordan.pdf",
+  "size_bytes": 487171,
+  "mime_type": "application/pdf",
+  "repository_links": [
+    "H:\\ACTOR_DEV_ENV"
+  ],
+  "docker_links": [
+    "case_macheret_registry"
+  ],
+  "witness_status": "verified"
+}

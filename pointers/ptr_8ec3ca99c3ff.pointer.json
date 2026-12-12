@@ -1,0 +1,13 @@
+{
+  "sha256": "8ec3ca99c3ff4c00a6f205289e5e9477e04773e653dc7f91d20e6c56d5ad0370",
+  "relative_path": "actual\\Constitucia 1009.pdf",
+  "size_bytes": 17254216,
+  "mime_type": "application/pdf",
+  "repository_links": [
+    "H:\\ACTOR_DEV_ENV"
+  ],
+  "docker_links": [
+    "case_macheret_registry"
+  ],
+  "witness_status": "verified"
+}

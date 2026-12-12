@@ -1,0 +1,13 @@
+{
+  "sha256": "b7a498bd7a1970a765c326c5e2facbd2b3ffc09e903e437a5a20ed1340a21394",
+  "relative_path": "actual\\Рисунок.pdf",
+  "size_bytes": 793407,
+  "mime_type": "application/pdf",
+  "repository_links": [
+    "H:\\ACTOR_DEV_ENV"
+  ],
+  "docker_links": [
+    "case_macheret_registry"
+  ],
+  "witness_status": "verified"
+}

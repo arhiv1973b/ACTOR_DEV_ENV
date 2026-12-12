@@ -1,0 +1,13 @@
+{
+  "sha256": "494e5cc10414da14a1181b7aeb034ff23eb6cf71ce4b18ebf0a9754c34116c06",
+  "relative_path": "actual\\Gmail - Răspunsul la cererea din 01.02.pdf",
+  "size_bytes": 4975913,
+  "mime_type": "application/pdf",
+  "repository_links": [
+    "H:\\ACTOR_DEV_ENV"
+  ],
+  "docker_links": [
+    "case_macheret_registry"
+  ],
+  "witness_status": "verified"
+}

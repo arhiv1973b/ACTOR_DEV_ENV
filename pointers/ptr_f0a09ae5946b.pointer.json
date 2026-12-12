@@ -1,0 +1,13 @@
+{
+  "sha256": "f0a09ae5946b91435a556d5c1275db16dfa970797e3ba972d93bec72dfdfbc9f",
+  "relative_path": "actual\\Через Суды и Мин Юст в Конституционный Суд в МС ООН- Консультативный Запрос.pdf",
+  "size_bytes": 1355605,
+  "mime_type": "application/pdf",
+  "repository_links": [
+    "H:\\ACTOR_DEV_ENV"
+  ],
+  "docker_links": [
+    "case_macheret_registry"
+  ],
+  "witness_status": "verified"
+}

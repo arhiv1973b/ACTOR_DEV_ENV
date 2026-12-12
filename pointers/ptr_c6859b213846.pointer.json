@@ -1,0 +1,13 @@
+{
+  "sha256": "c6859b21384637e346f59928c855c5475d5fc9fb8bcfacade5f8db8aef1e92e7",
+  "relative_path": "actual\\В ООН без  ПЕРЕВОДА- основной материал по военным преступлениям и суверинитета (1).pdf",
+  "size_bytes": 571021,
+  "mime_type": "application/pdf",
+  "repository_links": [
+    "H:\\ACTOR_DEV_ENV"
+  ],
+  "docker_links": [
+    "case_macheret_registry"
+  ],
+  "witness_status": "verified"
+}

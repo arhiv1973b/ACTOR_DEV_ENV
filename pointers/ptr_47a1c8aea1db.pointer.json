@@ -1,0 +1,13 @@
+{
+  "sha256": "47a1c8aea1db762ac546c72ddf3d3c4446f283c84c10c359219541d81c562cf4",
+  "relative_path": "actual\\napr.pdf",
+  "size_bytes": 511497,
+  "mime_type": "application/pdf",
+  "repository_links": [
+    "H:\\ACTOR_DEV_ENV"
+  ],
+  "docker_links": [
+    "case_macheret_registry"
+  ],
+  "witness_status": "verified"
+}

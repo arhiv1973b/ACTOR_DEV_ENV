@@ -1,0 +1,13 @@
+{
+  "sha256": "ddb82f0b5127ae465af8f2f6f4f90c646923f811026bbacc147ffc7a7b459918",
+  "relative_path": "actual\\Gmail - (без темы).pdf",
+  "size_bytes": 306578,
+  "mime_type": "application/pdf",
+  "repository_links": [
+    "H:\\ACTOR_DEV_ENV"
+  ],
+  "docker_links": [
+    "case_macheret_registry"
+  ],
+  "witness_status": "verified"
+}

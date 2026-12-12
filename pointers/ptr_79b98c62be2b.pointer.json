@@ -1,0 +1,13 @@
+{
+  "sha256": "79b98c62be2b6e818e94e08e4689743a20f6f2d4294966e011bc0be6ce7594dd",
+  "relative_path": "actual\\Judecătoria  sediul Buiucani.pdf",
+  "size_bytes": 24840931,
+  "mime_type": "application/pdf",
+  "repository_links": [
+    "H:\\ACTOR_DEV_ENV"
+  ],
+  "docker_links": [
+    "case_macheret_registry"
+  ],
+  "witness_status": "verified"
+}

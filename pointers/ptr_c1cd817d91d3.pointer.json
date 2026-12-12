@@ -1,0 +1,13 @@
+{
+  "sha256": "c1cd817d91d3c2b8b887176ae1b28c0047d20be5eb2c8c962ba65d3770ea5cc7",
+  "relative_path": "actual\\Gmail - Прошу Суд сектор Центр - о пере...на гос. языке - к второй половине дня.pdf",
+  "size_bytes": 586970,
+  "mime_type": "application/pdf",
+  "repository_links": [
+    "H:\\ACTOR_DEV_ENV"
+  ],
+  "docker_links": [
+    "case_macheret_registry"
+  ],
+  "witness_status": "verified"
+}

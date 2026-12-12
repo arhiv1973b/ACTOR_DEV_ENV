@@ -1,0 +1,13 @@
+{
+  "sha256": "05db9540e2c611a0ad93869768ef48775918c78167245e1045a0a613001f9ae4",
+  "relative_path": "actual\\Аудит - по возможной взятке.pdf",
+  "size_bytes": 1237959,
+  "mime_type": "application/pdf",
+  "repository_links": [
+    "H:\\ACTOR_DEV_ENV"
+  ],
+  "docker_links": [
+    "case_macheret_registry"
+  ],
+  "witness_status": "verified"
+}

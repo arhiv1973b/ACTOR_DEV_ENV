@@ -1,0 +1,13 @@
+{
+  "sha256": "2a56e04d13b463046e50b9c034e58e41529224caf3bdf64cb740c69a6253b4cc",
+  "relative_path": "actual\\Eugeniu Beşelea (автовосстановление).pdf",
+  "size_bytes": 631554,
+  "mime_type": "application/pdf",
+  "repository_links": [
+    "H:\\ACTOR_DEV_ENV"
+  ],
+  "docker_links": [
+    "case_macheret_registry"
+  ],
+  "witness_status": "verified"
+}

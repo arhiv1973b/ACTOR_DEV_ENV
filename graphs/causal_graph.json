@@ -1,35 +1,42 @@
 {
-  "nodes_count": 6,
+  "causal_graph_version": "2.0.0",
+  "nodes_count": 5,
   "edges": [
     {
       "from_event": "doc_forgery_1997",
       "to_event": "unlawful_detention_1_568_98",
-      "relation": "causes",
-      "evidence_sha256": "38ea85841771..."
+      "relation_type": "documented_causal_link",
+      "confidence": "verified",
+      "supporting_evidence": [
+        {
+          "sha256": "38ea85841771...",
+          "source": "case_file_1"
+        }
+      ]
     },
     {
       "from_event": "unlawful_detention_1_568_98",
       "to_event": "financial_sabotage_fincombank",
-      "relation": "enables",
-      "evidence_sha256": "f669291013e3..."
+      "relation_type": "documented_causal_link",
+      "confidence": "verified",
+      "supporting_evidence": [
+        {
+          "sha256": "f669291013e3...",
+          "source": "fincombank_audit"
+        }
+      ]
     },
     {
       "from_event": "financial_sabotage_fincombank",
       "to_event": "property_expropriation",
-      "relation": "results_in",
-      "evidence_sha256": "3c353ed72b80..."
-    },
-    {
-      "from_event": "property_expropriation",
-      "to_event": "right_to_property_violation",
-      "relation": "violates",
-      "evidence_sha256": "4df67ac60041..."
-    },
-    {
-      "from_event": "right_to_property_violation",
-      "to_event": "denial_of_effective_remedy",
-      "relation": "triggers",
-      "evidence_sha256": "562cb4f57833..."
+      "relation_type": "hypothesized_causal_link",
+      "confidence": "unverified",
+      "supporting_evidence": [
+        {
+          "sha256": "3c353ed72b80...",
+          "source": "analyst_report"
+        }
+      ]
     }
   ]
 }

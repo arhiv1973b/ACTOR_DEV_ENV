@@ -1,0 +1,13 @@
+{
+  "sha256": "a2ff4ba09bd00cde2741eeaf2258aa5cb4b2986e7d14750a6d6ca1f229636d66",
+  "relative_path": "actual\\Office of the High Commissioner for Нитап Rights of the United Nations - Russian.pdf",
+  "size_bytes": 699312,
+  "mime_type": "application/pdf",
+  "repository_links": [
+    "H:\\ACTOR_DEV_ENV"
+  ],
+  "docker_links": [
+    "case_macheret_registry"
+  ],
+  "witness_status": "verified"
+}

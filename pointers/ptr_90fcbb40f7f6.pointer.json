@@ -1,0 +1,13 @@
+{
+  "sha256": "90fcbb40f7f6dc28738b4c53c4335af9bc17708b0796f2a85ddd7c4c39c604e3",
+  "relative_path": "actual\\Прокуратура Республики Молдова.pdf",
+  "size_bytes": 3604367,
+  "mime_type": "application/pdf",
+  "repository_links": [
+    "H:\\ACTOR_DEV_ENV"
+  ],
+  "docker_links": [
+    "case_macheret_registry"
+  ],
+  "witness_status": "verified"
+}

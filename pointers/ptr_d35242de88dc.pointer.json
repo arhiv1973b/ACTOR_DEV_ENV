@@ -1,0 +1,13 @@
+{
+  "sha256": "d35242de88dc053f787437d98e81e9a908f4e0d6afb08908e56308a38408c23a",
+  "relative_path": "actual\\Авасилае - к apel.pdf",
+  "size_bytes": 1000221,
+  "mime_type": "application/pdf",
+  "repository_links": [
+    "H:\\ACTOR_DEV_ENV"
+  ],
+  "docker_links": [
+    "case_macheret_registry"
+  ],
+  "witness_status": "verified"
+}

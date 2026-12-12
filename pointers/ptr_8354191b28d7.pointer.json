@@ -1,0 +1,13 @@
+{
+  "sha256": "8354191b28d76b41bd5b7bfd115df09f79eb74ca829ee4688a981861bccdf606",
+  "relative_path": "actual\\Секция по ходатайствам и срочным мерам.pdf",
+  "size_bytes": 810449,
+  "mime_type": "application/pdf",
+  "repository_links": [
+    "H:\\ACTOR_DEV_ENV"
+  ],
+  "docker_links": [
+    "case_macheret_registry"
+  ],
+  "witness_status": "verified"
+}

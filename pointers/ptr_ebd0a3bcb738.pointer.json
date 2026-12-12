@@ -1,0 +1,13 @@
+{
+  "sha256": "ebd0a3bcb738ac45f14099a0db21b483260d444b49b35ae59f33cb28756d0933",
+  "relative_path": "actual\\doumentii na nsasledstvo.pdf",
+  "size_bytes": 19040807,
+  "mime_type": "application/pdf",
+  "repository_links": [
+    "H:\\ACTOR_DEV_ENV"
+  ],
+  "docker_links": [
+    "case_macheret_registry"
+  ],
+  "witness_status": "verified"
+}

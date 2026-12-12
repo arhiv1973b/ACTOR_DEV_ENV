@@ -1,0 +1,13 @@
+{
+  "sha256": "c2ad9c7e3d7f5a02a36b31c7047867e58af4f9dcbc4b4b822d56808007045be6",
+  "relative_path": "actual\\Всеобщая декларация прав человека 1948 г.pdf",
+  "size_bytes": 569423,
+  "mime_type": "application/pdf",
+  "repository_links": [
+    "H:\\ACTOR_DEV_ENV"
+  ],
+  "docker_links": [
+    "case_macheret_registry"
+  ],
+  "witness_status": "verified"
+}

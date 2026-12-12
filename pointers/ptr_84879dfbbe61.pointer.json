@@ -1,0 +1,13 @@
+{
+  "sha256": "84879dfbbe6104e8f8b0f5679109d954c76dbaa3896506ce701f77327e0eff54",
+  "relative_path": "actual\\1-568 от Центра.pdf",
+  "size_bytes": 1783755,
+  "mime_type": "application/pdf",
+  "repository_links": [
+    "H:\\ACTOR_DEV_ENV"
+  ],
+  "docker_links": [
+    "case_macheret_registry"
+  ],
+  "witness_status": "verified"
+}

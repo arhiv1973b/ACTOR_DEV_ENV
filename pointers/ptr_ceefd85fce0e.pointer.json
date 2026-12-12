@@ -1,0 +1,13 @@
+{
+  "sha256": "ceefd85fce0ef5c80522ac1245fc482aa815523858d7938f81c0768dd854ff83",
+  "relative_path": "actual\\Юлиан Русу - по запросу - на публикацию решения на языке - Получателя.pdf",
+  "size_bytes": 421716,
+  "mime_type": "application/pdf",
+  "repository_links": [
+    "H:\\ACTOR_DEV_ENV"
+  ],
+  "docker_links": [
+    "case_macheret_registry"
+  ],
+  "witness_status": "verified"
+}

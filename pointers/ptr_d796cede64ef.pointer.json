@@ -1,0 +1,13 @@
+{
+  "sha256": "d796cede64efe894f9e1d1526c8c7ee47145b0356069aa1b05375a19a7253361",
+  "relative_path": "actual\\Gmail - Прошу принять - жалобу как есть и отправить извещение об получении.pdf",
+  "size_bytes": 180188,
+  "mime_type": "application/pdf",
+  "repository_links": [
+    "H:\\ACTOR_DEV_ENV"
+  ],
+  "docker_links": [
+    "case_macheret_registry"
+  ],
+  "witness_status": "verified"
+}

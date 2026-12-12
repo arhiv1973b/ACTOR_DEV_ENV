@@ -1,0 +1,13 @@
+{
+  "sha256": "be24589a3063c6325aefd7e28c0807a0b41efbdb3005cb5fd7181836ca1bae49",
+  "relative_path": "actual\\Экспертиза.pdf",
+  "size_bytes": 58459,
+  "mime_type": "application/pdf",
+  "repository_links": [
+    "H:\\ACTOR_DEV_ENV"
+  ],
+  "docker_links": [
+    "case_macheret_registry"
+  ],
+  "witness_status": "verified"
+}

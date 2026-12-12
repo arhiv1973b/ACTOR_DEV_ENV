@@ -1,0 +1,13 @@
+{
+  "sha256": "2ca0b36080f6d420e1e0d22c591c62d6bcafd24222739beacf2385ac7a18fe93",
+  "relative_path": "actual\\Gmail - Председателю Суда сектор Центр.pdf",
+  "size_bytes": 495376,
+  "mime_type": "application/pdf",
+  "repository_links": [
+    "H:\\ACTOR_DEV_ENV"
+  ],
+  "docker_links": [
+    "case_macheret_registry"
+  ],
+  "witness_status": "verified"
+}

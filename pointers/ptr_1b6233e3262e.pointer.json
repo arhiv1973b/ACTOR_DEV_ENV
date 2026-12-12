@@ -1,0 +1,13 @@
+{
+  "sha256": "1b6233e3262e951c6e139eef7cd142fad54e7eccc4523876982c89f42402736f",
+  "relative_path": "actual\\Апелляционному Суду _ и к Суду Рышкановка - судье Авасилае - апелляци~ла   в МС ООН и Прокурору Уголовного Трибунала от А(c)тора или Мачерет.pdf",
+  "size_bytes": 310461,
+  "mime_type": "application/pdf",
+  "repository_links": [
+    "H:\\ACTOR_DEV_ENV"
+  ],
+  "docker_links": [
+    "case_macheret_registry"
+  ],
+  "witness_status": "verified"
+}

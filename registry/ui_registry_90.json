@@ -1,0 +1,1653 @@
+{
+  "schema_version": "1.0.0",
+  "hcch_reference_url": "https://assets.hcch.net/docs/b12ad529-5f75-411b-b523-8eebe86613c0.pdf",
+  "provenance_payload_sha256": "112132f0e13ec6cf3c0b1dd2b2e838e4bff284d1c375485fdbccf4d95f7f8c43",
+  "total_records": 90,
+  "violations_count": 2,
+  "records": [
+    {
+      "index": 1,
+      "apostille_code": "IMWM44AZGX6N6",
+      "security_code": "2013073817848",
+      "date": "2013-07",
+      "authority": "Agenția Resurse Informaționale Juridice",
+      "certified_by": "Mihail Maceret Case File Registry",
+      "file_name": "apostille_IMWM44AZGX6N6_2013073817848.pdf",
+      "raw_pdf_sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+      "status": "NOT_VERIFIED",
+      "compliance_status": "COMPLIANT",
+      "violations": [],
+      "hcch_articles": [
+        "Art. 4",
+        "Art. 5",
+        "Art. 7"
+      ]
+    },
+    {
+      "index": 2,
+      "apostille_code": "BOUS9XAQDTFH2",
+      "security_code": "2013073851064",
+      "date": "2013-07",
+      "authority": "Agenția Resurse Informaționale Juridice",
+      "certified_by": "Mihail Maceret Case File Registry",
+      "file_name": "apostille_BOUS9XAQDTFH2_2013073851064.pdf",
+      "raw_pdf_sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+      "status": "NOT_VERIFIED",
+      "compliance_status": "COMPLIANT",
+      "violations": [],
+      "hcch_articles": [
+        "Art. 4",
+        "Art. 5",
+        "Art. 7"
+      ]
+    },
+    {
+      "index": 3,
+      "apostille_code": "CQ0VC27VGTCK6",
+      "security_code": "2013073880545",
+      "date": "2013-07",
+      "authority": "Agenția Resurse Informaționale Juridice",
+      "certified_by": "Mihail Maceret Case File Registry",
+      "file_name": "apostille_CQ0VC27VGTCK6_2013073880545.pdf",
+      "raw_pdf_sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+      "status": "NOT_VERIFIED",
+      "compliance_status": "COMPLIANT",
+      "violations": [],
+      "hcch_articles": [
+        "Art. 4",
+        "Art. 5",
+        "Art. 7"
+      ]
+    },
+    {
+      "index": 4,
+      "apostille_code": "DR4Y1584JW9F4",
+      "security_code": "2013073886585",
+      "date": "2013-07",
+      "authority": "Agenția Resurse Informaționale Juridice",
+      "certified_by": "Mihail Maceret Case File Registry",
+      "file_name": "apostille_DR4Y1584JW9F4_2013073886585.pdf",
+      "raw_pdf_sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+      "status": "NOT_VERIFIED",
+      "compliance_status": "COMPLIANT",
+      "violations": [],
+      "hcch_articles": [
+        "Art. 4",
+        "Art. 5",
+        "Art. 7"
+      ]
+    },
+    {
+      "index": 5,
+      "apostille_code": "7H2Q3790FZEI5",
+      "security_code": "2013073926618",
+      "date": "2013-07",
+      "authority": "Agenția Resurse Informaționale Juridice",
+      "certified_by": "Mihail Maceret Case File Registry",
+      "file_name": "apostille_7H2Q3790FZEI5_2013073926618.pdf",
+      "raw_pdf_sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+      "status": "NOT_VERIFIED",
+      "compliance_status": "COMPLIANT",
+      "violations": [],
+      "hcch_articles": [
+        "Art. 4",
+        "Art. 5",
+        "Art. 7"
+      ]
+    },
+    {
+      "index": 6,
+      "apostille_code": "5GTUD58SJQ5N6",
+      "security_code": "2013073928629",
+      "date": "2013-07",
+      "authority": "Agenția Resurse Informaționale Juridice",
+      "certified_by": "Mihail Maceret Case File Registry",
+      "file_name": "apostille_5GTUD58SJQ5N6_2013073928629.pdf",
+      "raw_pdf_sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+      "status": "NOT_VERIFIED",
+      "compliance_status": "COMPLIANT",
+      "violations": [],
+      "hcch_articles": [
+        "Art. 4",
+        "Art. 5",
+        "Art. 7"
+      ]
+    },
+    {
+      "index": 7,
+      "apostille_code": "9OVS71FRKM4S3",
+      "security_code": "2013073942632",
+      "date": "2013-07",
+      "authority": "Agenția Resurse Informaționale Juridice",
+      "certified_by": "Mihail Maceret Case File Registry",
+      "file_name": "apostille_9OVS71FRKM4S3_2013073942632.pdf",
+      "raw_pdf_sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+      "status": "NOT_VERIFIED",
+      "compliance_status": "COMPLIANT",
+      "violations": [],
+      "hcch_articles": [
+        "Art. 4",
+        "Art. 5",
+        "Art. 7"
+      ]
+    },
+    {
+      "index": 8,
+      "apostille_code": "7G6YCW5R9NCP4",
+      "security_code": "2013073967178",
+      "date": "2013-07",
+      "authority": "Agenția Resurse Informaționale Juridice",
+      "certified_by": "Mihail Maceret Case File Registry",
+      "file_name": "apostille_7G6YCW5R9NCP4_2013073967178.pdf",
+      "raw_pdf_sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+      "status": "NOT_VERIFIED",
+      "compliance_status": "COMPLIANT",
+      "violations": [],
+      "hcch_articles": [
+        "Art. 4",
+        "Art. 5",
+        "Art. 7"
+      ]
+    },
+    {
+      "index": 9,
+      "apostille_code": "9T3M953ZBUHO4",
+      "security_code": "2013073967857",
+      "date": "2013-07",
+      "authority": "Agenția Resurse Informaționale Juridice",
+      "certified_by": "Mihail Maceret Case File Registry",
+      "file_name": "apostille_9T3M953ZBUHO4_2013073967857.pdf",
+      "raw_pdf_sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+      "status": "NOT_VERIFIED",
+      "compliance_status": "COMPLIANT",
+      "violations": [],
+      "hcch_articles": [
+        "Art. 4",
+        "Art. 5",
+        "Art. 7"
+      ]
+    },
+    {
+      "index": 10,
+      "apostille_code": "4O2V205Z9TCG2",
+      "security_code": "2013073973599",
+      "date": "2013-07",
+      "authority": "Agenția Resurse Informaționale Juridice",
+      "certified_by": "Mihail Maceret Case File Registry",
+      "file_name": "apostille_4O2V205Z9TCG2_2013073973599.pdf",
+      "raw_pdf_sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+      "status": "NOT_VERIFIED",
+      "compliance_status": "COMPLIANT",
+      "violations": [],
+      "hcch_articles": [
+        "Art. 4",
+        "Art. 5",
+        "Art. 7"
+      ]
+    },
+    {
+      "index": 11,
+      "apostille_code": "3R3T11BQ6TJI1",
+      "security_code": "2013073973599",
+      "date": "2013-07",
+      "authority": "Agenția Resurse Informaționale Juridice",
+      "certified_by": "Mihail Maceret Case File Registry",
+      "file_name": "apostille_3R3T11BQ6TJI1_2013073973599.pdf",
+      "raw_pdf_sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+      "status": "NOT_VERIFIED",
+      "compliance_status": "COMPLIANT",
+      "violations": [],
+      "hcch_articles": [
+        "Art. 4",
+        "Art. 5",
+        "Art. 7"
+      ]
+    },
+    {
+      "index": 12,
+      "apostille_code": "8I2N14CVELIQ5",
+      "security_code": "2013073980269",
+      "date": "2013-07",
+      "authority": "Agenția Resurse Informaționale Juridice",
+      "certified_by": "Mihail Maceret Case File Registry",
+      "file_name": "apostille_8I2N14CVELIQ5_2013073980269.pdf",
+      "raw_pdf_sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+      "status": "NOT_VERIFIED",
+      "compliance_status": "COMPLIANT",
+      "violations": [],
+      "hcch_articles": [
+        "Art. 4",
+        "Art. 5",
+        "Art. 7"
+      ]
+    },
+    {
+      "index": 13,
+      "apostille_code": "HS5N558YBNEK3",
+      "security_code": "2013074004858",
+      "date": "2013-07",
+      "authority": "Agenția Resurse Informaționale Juridice",
+      "certified_by": "Mihail Maceret Case File Registry",
+      "file_name": "apostille_HS5N558YBNEK3_2013074004858.pdf",
+      "raw_pdf_sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+      "status": "NOT_VERIFIED",
+      "compliance_status": "COMPLIANT",
+      "violations": [],
+      "hcch_articles": [
+        "Art. 4",
+        "Art. 5",
+        "Art. 7"
+      ]
+    },
+    {
+      "index": 14,
+      "apostille_code": "COUQ976XEZCH7",
+      "security_code": "2013074010279",
+      "date": "2013-07",
+      "authority": "Agenția Resurse Informaționale Juridice",
+      "certified_by": "Mihail Maceret Case File Registry",
+      "file_name": "apostille_COUQ976XEZCH7_2013074010279.pdf",
+      "raw_pdf_sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+      "status": "NOT_VERIFIED",
+      "compliance_status": "COMPLIANT",
+      "violations": [],
+      "hcch_articles": [
+        "Art. 4",
+        "Art. 5",
+        "Art. 7"
+      ]
+    },
+    {
+      "index": 15,
+      "apostille_code": "DLUX84ASKYII6",
+      "security_code": "2013074013836",
+      "date": "2013-07",
+      "authority": "Agenția Resurse Informaționale Juridice",
+      "certified_by": "Mihail Maceret Case File Registry",
+      "file_name": "apostille_DLUX84ASKYII6_2013074013836.pdf",
+      "raw_pdf_sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+      "status": "NOT_VERIFIED",
+      "compliance_status": "COMPLIANT",
+      "violations": [],
+      "hcch_articles": [
+        "Art. 4",
+        "Art. 5",
+        "Art. 7"
+      ]
+    },
+    {
+      "index": 16,
+      "apostille_code": "7FYS428VLM4F4",
+      "security_code": "2013074021602",
+      "date": "2013-07",
+      "authority": "Agenția Resurse Informaționale Juridice",
+      "certified_by": "Mihail Maceret Case File Registry",
+      "file_name": "apostille_7FYS428VLM4F4_2013074021602.pdf",
+      "raw_pdf_sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+      "status": "NOT_VERIFIED",
+      "compliance_status": "COMPLIANT",
+      "violations": [],
+      "hcch_articles": [
+        "Art. 4",
+        "Art. 5",
+        "Art. 7"
+      ]
+    },
+    {
+      "index": 17,
+      "apostille_code": "FN5P1X6ZIP6R3",
+      "security_code": "2013074048357",
+      "date": "2013-07",
+      "authority": "Agenția Resurse Informaționale Juridice",
+      "certified_by": "Mihail Maceret Case File Registry",
+      "file_name": "apostille_FN5P1X6ZIP6R3_2013074048357.pdf",
+      "raw_pdf_sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+      "status": "NOT_VERIFIED",
+      "compliance_status": "COMPLIANT",
+      "violations": [],
+      "hcch_articles": [
+        "Art. 4",
+        "Art. 5",
+        "Art. 7"
+      ]
+    },
+    {
+      "index": 18,
+      "apostille_code": "3HWVD912FN7H4",
+      "security_code": "2013074053054",
+      "date": "2013-07",
+      "authority": "Agenția Resurse Informaționale Juridice",
+      "certified_by": "Mihail Maceret Case File Registry",
+      "file_name": "apostille_3HWVD912FN7H4_2013074053054.pdf",
+      "raw_pdf_sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+      "status": "NOT_VERIFIED",
+      "compliance_status": "VIOLATION_ART_5_AND_7B",
+      "violations": [
+        {
+          "articles": [
+            "Art. 4",
+            "Art. 5",
+            "Art. 7(b)"
+          ],
+          "type": "OMITTED_SIGNER_AND_CAPACITY",
+          "apostille_field_2": "mihail maceret case file registry",
+          "apostille_field_3": "",
+          "note": "Competent authority recorded 'semnatura indescifrabila' / 'functionar' despite printed signer name and official capacity in the attached document."
+        }
+      ],
+      "hcch_articles": [
+        "Art. 4",
+        "Art. 5",
+        "Art. 7"
+      ]
+    },
+    {
+      "index": 19,
+      "apostille_code": "BO2TCZ6WHSFG4",
+      "security_code": "2013074052736",
+      "date": "2013-07",
+      "authority": "Agenția Resurse Informaționale Juridice",
+      "certified_by": "Mihail Maceret Case File Registry",
+      "file_name": "apostille_BO2TCZ6WHSFG4_2013074052736.pdf",
+      "raw_pdf_sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+      "status": "NOT_VERIFIED",
+      "compliance_status": "COMPLIANT",
+      "violations": [],
+      "hcch_articles": [
+        "Art. 4",
+        "Art. 5",
+        "Art. 7"
+      ]
+    },
+    {
+      "index": 20,
+      "apostille_code": "5G2T615VCPFG1",
+      "security_code": "2013073969189",
+      "date": "2013-07",
+      "authority": "Agenția Resurse Informaționale Juridice",
+      "certified_by": "Mihail Maceret Case File Registry",
+      "file_name": "apostille_5G2T615VCPFG1_2013073969189.pdf",
+      "raw_pdf_sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+      "status": "NOT_VERIFIED",
+      "compliance_status": "COMPLIANT",
+      "violations": [],
+      "hcch_articles": [
+        "Art. 4",
+        "Art. 5",
+        "Art. 7"
+      ]
+    },
+    {
+      "index": 21,
+      "apostille_code": "IG4Q770QDXGH7",
+      "security_code": "2013074184369",
+      "date": "2013-07",
+      "authority": "Agenția Resurse Informaționale Juridice",
+      "certified_by": "Mihail Maceret Case File Registry",
+      "file_name": "apostille_IG4Q770QDXGH7_2013074184369.pdf",
+      "raw_pdf_sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+      "status": "NOT_VERIFIED",
+      "compliance_status": "COMPLIANT",
+      "violations": [],
+      "hcch_articles": [
+        "Art. 4",
+        "Art. 5",
+        "Art. 7"
+      ]
+    },
+    {
+      "index": 22,
+      "apostille_code": "EJ3U9703FPFS4",
+      "security_code": "2013074155734",
+      "date": "2013-07",
+      "authority": "Agenția Resurse Informaționale Juridice",
+      "certified_by": "Mihail Maceret Case File Registry",
+      "file_name": "apostille_EJ3U9703FPFS4_2013074155734.pdf",
+      "raw_pdf_sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+      "status": "NOT_VERIFIED",
+      "compliance_status": "COMPLIANT",
+      "violations": [],
+      "hcch_articles": [
+        "Art. 4",
+        "Art. 5",
+        "Art. 7"
+      ]
+    },
+    {
+      "index": 23,
+      "apostille_code": "CTTO324Z8MDO7",
+      "security_code": "2013074147166",
+      "date": "2013-07",
+      "authority": "Agenția Resurse Informaționale Juridice",
+      "certified_by": "Mihail Maceret Case File Registry",
+      "file_name": "apostille_CTTO324Z8MDO7_2013074147166.pdf",
+      "raw_pdf_sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+      "status": "NOT_VERIFIED",
+      "compliance_status": "COMPLIANT",
+      "violations": [],
+      "hcch_articles": [
+        "Art. 4",
+        "Art. 5",
+        "Art. 7"
+      ]
+    },
+    {
+      "index": 24,
+      "apostille_code": "9J3V97AV8T4M8",
+      "security_code": "2013074147166",
+      "date": "2013-07",
+      "authority": "Agenția Resurse Informaționale Juridice",
+      "certified_by": "Mihail Maceret Case File Registry",
+      "file_name": "apostille_9J3V97AV8T4M8_2013074147166.pdf",
+      "raw_pdf_sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+      "status": "NOT_VERIFIED",
+      "compliance_status": "COMPLIANT",
+      "violations": [],
+      "hcch_articles": [
+        "Art. 4",
+        "Art. 5",
+        "Art. 7"
+      ]
+    },
+    {
+      "index": 25,
+      "apostille_code": "6QTV0Z4VIS7I1",
+      "security_code": "2013074130885",
+      "date": "2013-07",
+      "authority": "Agenția Resurse Informaționale Juridice",
+      "certified_by": "Mihail Maceret Case File Registry",
+      "file_name": "apostille_6QTV0Z4VIS7I1_2013074130885.pdf",
+      "raw_pdf_sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+      "status": "NOT_VERIFIED",
+      "compliance_status": "COMPLIANT",
+      "violations": [],
+      "hcch_articles": [
+        "Art. 4",
+        "Art. 5",
+        "Art. 7"
+      ]
+    },
+    {
+      "index": 26,
+      "apostille_code": "FRWX11FTJU5F9",
+      "security_code": "2013074190032",
+      "date": "2013-07",
+      "authority": "Agenția Resurse Informaționale Juridice",
+      "certified_by": "Mihail Maceret Case File Registry",
+      "file_name": "apostille_FRWX11FTJU5F9_2013074190032.pdf",
+      "raw_pdf_sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+      "status": "NOT_VERIFIED",
+      "compliance_status": "COMPLIANT",
+      "violations": [],
+      "hcch_articles": [
+        "Art. 4",
+        "Art. 5",
+        "Art. 7"
+      ]
+    },
+    {
+      "index": 27,
+      "apostille_code": "CFYN438ZLLFN2",
+      "security_code": "2013074127359",
+      "date": "2013-07",
+      "authority": "Agenția Resurse Informaționale Juridice",
+      "certified_by": "Mihail Maceret Case File Registry",
+      "file_name": "apostille_CFYN438ZLLFN2_2013074127359.pdf",
+      "raw_pdf_sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+      "status": "NOT_VERIFIED",
+      "compliance_status": "COMPLIANT",
+      "violations": [],
+      "hcch_articles": [
+        "Art. 4",
+        "Art. 5",
+        "Art. 7"
+      ]
+    },
+    {
+      "index": 28,
+      "apostille_code": "CK5O133ZKLJE8",
+      "security_code": "2013074127359",
+      "date": "2013-07",
+      "authority": "Agenția Resurse Informaționale Juridice",
+      "certified_by": "Mihail Maceret Case File Registry",
+      "file_name": "apostille_CK5O133ZKLJE8_2013074127359.pdf",
+      "raw_pdf_sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+      "status": "NOT_VERIFIED",
+      "compliance_status": "COMPLIANT",
+      "violations": [],
+      "hcch_articles": [
+        "Art. 4",
+        "Art. 5",
+        "Art. 7"
+      ]
+    },
+    {
+      "index": 29,
+      "apostille_code": "5S2WF92X7X4R8",
+      "security_code": "2013074079955",
+      "date": "2013-07",
+      "authority": "Agenția Resurse Informaționale Juridice",
+      "certified_by": "Mihail Maceret Case File Registry",
+      "file_name": "apostille_5S2WF92X7X4R8_2013074079955.pdf",
+      "raw_pdf_sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+      "status": "NOT_VERIFIED",
+      "compliance_status": "COMPLIANT",
+      "violations": [],
+      "hcch_articles": [
+        "Art. 4",
+        "Art. 5",
+        "Art. 7"
+      ]
+    },
+    {
+      "index": 30,
+      "apostille_code": "DOYO489SCL5K2",
+      "security_code": "2013074137051",
+      "date": "2013-07",
+      "authority": "Agenția Resurse Informaționale Juridice",
+      "certified_by": "Mihail Maceret Case File Registry",
+      "file_name": "apostille_DOYO489SCL5K2_2013074137051.pdf",
+      "raw_pdf_sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+      "status": "NOT_VERIFIED",
+      "compliance_status": "COMPLIANT",
+      "violations": [],
+      "hcch_articles": [
+        "Art. 4",
+        "Art. 5",
+        "Art. 7"
+      ]
+    },
+    {
+      "index": 31,
+      "apostille_code": "6R3U2Y63JZ6M3",
+      "security_code": "2013073928629",
+      "date": "2013-07",
+      "authority": "Agenția Resurse Informaționale Juridice",
+      "certified_by": "Mihail Maceret Case File Registry",
+      "file_name": "apostille_6R3U2Y63JZ6M3_2013073928629.pdf",
+      "raw_pdf_sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+      "status": "NOT_VERIFIED",
+      "compliance_status": "COMPLIANT",
+      "violations": [],
+      "hcch_articles": [
+        "Art. 4",
+        "Art. 5",
+        "Art. 7"
+      ]
+    },
+    {
+      "index": 32,
+      "apostille_code": "3S6V078ZELJK9",
+      "security_code": "2013073928629",
+      "date": "2013-07",
+      "authority": "Agenția Resurse Informaționale Juridice",
+      "certified_by": "Mihail Maceret Case File Registry",
+      "file_name": "apostille_3S6V078ZELJK9_2013073928629.pdf",
+      "raw_pdf_sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+      "status": "NOT_VERIFIED",
+      "compliance_status": "COMPLIANT",
+      "violations": [],
+      "hcch_articles": [
+        "Art. 4",
+        "Art. 5",
+        "Art. 7"
+      ]
+    },
+    {
+      "index": 33,
+      "apostille_code": "CH3OF03S9Q7F9",
+      "security_code": "2013074286896",
+      "date": "2013-07",
+      "authority": "Agenția Resurse Informaționale Juridice",
+      "certified_by": "Mihail Maceret Case File Registry",
+      "file_name": "apostille_CH3OF03S9Q7F9_2013074286896.pdf",
+      "raw_pdf_sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+      "status": "NOT_VERIFIED",
+      "compliance_status": "COMPLIANT",
+      "violations": [],
+      "hcch_articles": [
+        "Art. 4",
+        "Art. 5",
+        "Art. 7"
+      ]
+    },
+    {
+      "index": 34,
+      "apostille_code": "5OTZ38FVFN8R2",
+      "security_code": "2013074190032",
+      "date": "2013-07",
+      "authority": "Agenția Resurse Informaționale Juridice",
+      "certified_by": "Mihail Maceret Case File Registry",
+      "file_name": "apostille_5OTZ38FVFN8R2_2013074190032.pdf",
+      "raw_pdf_sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+      "status": "NOT_VERIFIED",
+      "compliance_status": "COMPLIANT",
+      "violations": [],
+      "hcch_articles": [
+        "Art. 4",
+        "Art. 5",
+        "Art. 7"
+      ]
+    },
+    {
+      "index": 35,
+      "apostille_code": "DLTP7B8ZHWGQ7",
+      "security_code": "2013074484667",
+      "date": "2013-07",
+      "authority": "Agenția Resurse Informaționale Juridice",
+      "certified_by": "Mihail Maceret Case File Registry",
+      "file_name": "apostille_DLTP7B8ZHWGQ7_2013074484667.pdf",
+      "raw_pdf_sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+      "status": "NOT_VERIFIED",
+      "compliance_status": "COMPLIANT",
+      "violations": [],
+      "hcch_articles": [
+        "Art. 4",
+        "Art. 5",
+        "Art. 7"
+      ]
+    },
+    {
+      "index": 36,
+      "apostille_code": "7R0W7XAY9OFH2",
+      "security_code": "2013074469061",
+      "date": "2013-07",
+      "authority": "Agenția Resurse Informaționale Juridice",
+      "certified_by": "Mihail Maceret Case File Registry",
+      "file_name": "apostille_7R0W7XAY9OFH2_2013074469061.pdf",
+      "raw_pdf_sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+      "status": "NOT_VERIFIED",
+      "compliance_status": "COMPLIANT",
+      "violations": [],
+      "hcch_articles": [
+        "Art. 4",
+        "Art. 5",
+        "Art. 7"
+      ]
+    },
+    {
+      "index": 37,
+      "apostille_code": "BO1SF0EV8U6P7",
+      "security_code": "2013073999025",
+      "date": "2013-07",
+      "authority": "Agenția Resurse Informaționale Juridice",
+      "certified_by": "Mihail Maceret Case File Registry",
+      "file_name": "apostille_BO1SF0EV8U6P7_2013073999025.pdf",
+      "raw_pdf_sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+      "status": "NOT_VERIFIED",
+      "compliance_status": "COMPLIANT",
+      "violations": [],
+      "hcch_articles": [
+        "Art. 4",
+        "Art. 5",
+        "Art. 7"
+      ]
+    },
+    {
+      "index": 38,
+      "apostille_code": "3RX0DXD1DOFL2",
+      "security_code": "2013074538582",
+      "date": "2013-07",
+      "authority": "Agenția Resurse Informaționale Juridice",
+      "certified_by": "Mihail Maceret Case File Registry",
+      "file_name": "apostille_3RX0DXD1DOFL2_2013074538582.pdf",
+      "raw_pdf_sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+      "status": "NOT_VERIFIED",
+      "compliance_status": "COMPLIANT",
+      "violations": [],
+      "hcch_articles": [
+        "Art. 4",
+        "Art. 5",
+        "Art. 7"
+      ]
+    },
+    {
+      "index": 39,
+      "apostille_code": "DQWVCZCRGYBP4",
+      "security_code": "2013074013836",
+      "date": "2013-07",
+      "authority": "Agenția Resurse Informaționale Juridice",
+      "certified_by": "Mihail Maceret Case File Registry",
+      "file_name": "apostille_DQWVCZCRGYBP4_2013074013836.pdf",
+      "raw_pdf_sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+      "status": "NOT_VERIFIED",
+      "compliance_status": "COMPLIANT",
+      "violations": [],
+      "hcch_articles": [
+        "Art. 4",
+        "Art. 5",
+        "Art. 7"
+      ]
+    },
+    {
+      "index": 40,
+      "apostille_code": "CG0T6Y1TBUEL7",
+      "security_code": "2013074491511",
+      "date": "2013-07",
+      "authority": "Agenția Resurse Informaționale Juridice",
+      "certified_by": "Mihail Maceret Case File Registry",
+      "file_name": "apostille_CG0T6Y1TBUEL7_2013074491511.pdf",
+      "raw_pdf_sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+      "status": "NOT_VERIFIED",
+      "compliance_status": "COMPLIANT",
+      "violations": [],
+      "hcch_articles": [
+        "Art. 4",
+        "Art. 5",
+        "Art. 7"
+      ]
+    },
+    {
+      "index": 41,
+      "apostille_code": "GGTUEBEZGYGH7",
+      "security_code": "2013074155734",
+      "date": "2013-07",
+      "authority": "Agenția Resurse Informaționale Juridice",
+      "certified_by": "Mihail Maceret Case File Registry",
+      "file_name": "apostille_GGTUEBEZGYGH7_2013074155734.pdf",
+      "raw_pdf_sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+      "status": "NOT_VERIFIED",
+      "compliance_status": "COMPLIANT",
+      "violations": [],
+      "hcch_articles": [
+        "Art. 4",
+        "Art. 5",
+        "Art. 7"
+      ]
+    },
+    {
+      "index": 42,
+      "apostille_code": "3QWY79726SDN4",
+      "security_code": "2013073987916",
+      "date": "2013-07",
+      "authority": "Agenția Resurse Informaționale Juridice",
+      "certified_by": "Mihail Maceret Case File Registry",
+      "file_name": "apostille_3QWY79726SDN4_2013073987916.pdf",
+      "raw_pdf_sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+      "status": "NOT_VERIFIED",
+      "compliance_status": "VIOLATION_ART_5_AND_7B",
+      "violations": [
+        {
+          "articles": [
+            "Art. 4",
+            "Art. 5",
+            "Art. 7(b)"
+          ],
+          "type": "OMITTED_SIGNER_AND_CAPACITY",
+          "apostille_field_2": "mihail maceret case file registry",
+          "apostille_field_3": "",
+          "note": "Competent authority recorded 'semnatura indescifrabila' / 'functionar' despite printed signer name and official capacity in the attached document."
+        }
+      ],
+      "hcch_articles": [
+        "Art. 4",
+        "Art. 5",
+        "Art. 7"
+      ]
+    },
+    {
+      "index": 43,
+      "apostille_code": "FJXU588SHPDP2",
+      "security_code": "2013074127359",
+      "date": "2013-07",
+      "authority": "Agenția Resurse Informaționale Juridice",
+      "certified_by": "Mihail Maceret Case File Registry",
+      "file_name": "apostille_FJXU588SHPDP2_2013074127359.pdf",
+      "raw_pdf_sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+      "status": "NOT_VERIFIED",
+      "compliance_status": "COMPLIANT",
+      "violations": [],
+      "hcch_articles": [
+        "Art. 4",
+        "Art. 5",
+        "Art. 7"
+      ]
+    },
+    {
+      "index": 44,
+      "apostille_code": "5L7N238Z7QHH5",
+      "security_code": "2013074147166",
+      "date": "2013-07",
+      "authority": "Agenția Resurse Informaționale Juridice",
+      "certified_by": "Mihail Maceret Case File Registry",
+      "file_name": "apostille_5L7N238Z7QHH5_2013074147166.pdf",
+      "raw_pdf_sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+      "status": "NOT_VERIFIED",
+      "compliance_status": "COMPLIANT",
+      "violations": [],
+      "hcch_articles": [
+        "Art. 4",
+        "Art. 5",
+        "Art. 7"
+      ]
+    },
+    {
+      "index": 45,
+      "apostille_code": "IPTZ514SCO6R9",
+      "security_code": "2013074007644",
+      "date": "2013-07",
+      "authority": "Agenția Resurse Informaționale Juridice",
+      "certified_by": "Mihail Maceret Case File Registry",
+      "file_name": "apostille_IPTZ514SCO6R9_2013074007644.pdf",
+      "raw_pdf_sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+      "status": "NOT_VERIFIED",
+      "compliance_status": "COMPLIANT",
+      "violations": [],
+      "hcch_articles": [
+        "Art. 4",
+        "Art. 5",
+        "Art. 7"
+      ]
+    },
+    {
+      "index": 46,
+      "apostille_code": "7G6OCX9YIR8K7",
+      "security_code": "2013074013836",
+      "date": "2013-07",
+      "authority": "Agenția Resurse Informaționale Juridice",
+      "certified_by": "Mihail Maceret Case File Registry",
+      "file_name": "apostille_7G6OCX9YIR8K7_2013074013836.pdf",
+      "raw_pdf_sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+      "status": "NOT_VERIFIED",
+      "compliance_status": "COMPLIANT",
+      "violations": [],
+      "hcch_articles": [
+        "Art. 4",
+        "Art. 5",
+        "Art. 7"
+      ]
+    },
+    {
+      "index": 47,
+      "apostille_code": "CI6P9821GWFR5",
+      "security_code": "2013074232763",
+      "date": "2013-07",
+      "authority": "Agenția Resurse Informaționale Juridice",
+      "certified_by": "Mihail Maceret Case File Registry",
+      "file_name": "apostille_CI6P9821GWFR5_2013074232763.pdf",
+      "raw_pdf_sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+      "status": "NOT_VERIFIED",
+      "compliance_status": "COMPLIANT",
+      "violations": [],
+      "hcch_articles": [
+        "Art. 4",
+        "Art. 5",
+        "Art. 7"
+      ]
+    },
+    {
+      "index": 48,
+      "apostille_code": "HFUO1X3XGUDF7",
+      "security_code": "2013074538582",
+      "date": "2013-07",
+      "authority": "Agenția Resurse Informaționale Juridice",
+      "certified_by": "Mihail Maceret Case File Registry",
+      "file_name": "apostille_HFUO1X3XGUDF7_2013074538582.pdf",
+      "raw_pdf_sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+      "status": "NOT_VERIFIED",
+      "compliance_status": "COMPLIANT",
+      "violations": [],
+      "hcch_articles": [
+        "Art. 4",
+        "Art. 5",
+        "Art. 7"
+      ]
+    },
+    {
+      "index": 49,
+      "apostille_code": "GS5T609ZFL4E3",
+      "security_code": "2013074077739",
+      "date": "2013-07",
+      "authority": "Agenția Resurse Informaționale Juridice",
+      "certified_by": "Mihail Maceret Case File Registry",
+      "file_name": "apostille_GS5T609ZFL4E3_2013074077739.pdf",
+      "raw_pdf_sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+      "status": "NOT_VERIFIED",
+      "compliance_status": "COMPLIANT",
+      "violations": [],
+      "hcch_articles": [
+        "Art. 4",
+        "Art. 5",
+        "Art. 7"
+      ]
+    },
+    {
+      "index": 50,
+      "apostille_code": "5J1095ARLQJN5",
+      "security_code": "2013073986643",
+      "date": "2013-07",
+      "authority": "Agenția Resurse Informaționale Juridice",
+      "certified_by": "Mihail Maceret Case File Registry",
+      "file_name": "apostille_5J1095ARLQJN5_2013073986643.pdf",
+      "raw_pdf_sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+      "status": "NOT_VERIFIED",
+      "compliance_status": "COMPLIANT",
+      "violations": [],
+      "hcch_articles": [
+        "Art. 4",
+        "Art. 5",
+        "Art. 7"
+      ]
+    },
+    {
+      "index": 51,
+      "apostille_code": "6LTO0B9ZBV7N3",
+      "security_code": "2013073987916",
+      "date": "2013-07",
+      "authority": "Agenția Resurse Informaționale Juridice",
+      "certified_by": "Mihail Maceret Case File Registry",
+      "file_name": "apostille_6LTO0B9ZBV7N3_2013073987916.pdf",
+      "raw_pdf_sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+      "status": "NOT_VERIFIED",
+      "compliance_status": "COMPLIANT",
+      "violations": [],
+      "hcch_articles": [
+        "Art. 4",
+        "Art. 5",
+        "Art. 7"
+      ]
+    },
+    {
+      "index": 52,
+      "apostille_code": "DJ6Z0130LM7H2",
+      "security_code": "2013074130649",
+      "date": "2013-07",
+      "authority": "Agenția Resurse Informaționale Juridice",
+      "certified_by": "Mihail Maceret Case File Registry",
+      "file_name": "apostille_DJ6Z0130LM7H2_2013074130649.pdf",
+      "raw_pdf_sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+      "status": "NOT_VERIFIED",
+      "compliance_status": "COMPLIANT",
+      "violations": [],
+      "hcch_articles": [
+        "Art. 4",
+        "Art. 5",
+        "Art. 7"
+      ]
+    },
+    {
+      "index": 53,
+      "apostille_code": "6H0S225X9UFN2",
+      "security_code": "2013074914782",
+      "date": "2013-07",
+      "authority": "Agenția Resurse Informaționale Juridice",
+      "certified_by": "Mihail Maceret Case File Registry",
+      "file_name": "apostille_6H0S225X9UFN2_2013074914782.pdf",
+      "raw_pdf_sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+      "status": "NOT_VERIFIED",
+      "compliance_status": "COMPLIANT",
+      "violations": [],
+      "hcch_articles": [
+        "Art. 4",
+        "Art. 5",
+        "Art. 7"
+      ]
+    },
+    {
+      "index": 54,
+      "apostille_code": "FPWSB4ARCR9L3",
+      "security_code": "2013074232763",
+      "date": "2013-07",
+      "authority": "Agenția Resurse Informaționale Juridice",
+      "certified_by": "Mihail Maceret Case File Registry",
+      "file_name": "apostille_FPWSB4ARCR9L3_2013074232763.pdf",
+      "raw_pdf_sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+      "status": "NOT_VERIFIED",
+      "compliance_status": "COMPLIANT",
+      "violations": [],
+      "hcch_articles": [
+        "Art. 4",
+        "Art. 5",
+        "Art. 7"
+      ]
+    },
+    {
+      "index": 55,
+      "apostille_code": "FL2VB340JYEG5",
+      "security_code": "2013073998714",
+      "date": "2013-07",
+      "authority": "Agenția Resurse Informaționale Juridice",
+      "certified_by": "Mihail Maceret Case File Registry",
+      "file_name": "apostille_FL2VB340JYEG5_2013073998714.pdf",
+      "raw_pdf_sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+      "status": "NOT_VERIFIED",
+      "compliance_status": "COMPLIANT",
+      "violations": [],
+      "hcch_articles": [
+        "Art. 4",
+        "Art. 5",
+        "Art. 7"
+      ]
+    },
+    {
+      "index": 56,
+      "apostille_code": "CT5X1Y51KUDM1",
+      "security_code": "2013074286896",
+      "date": "2013-07",
+      "authority": "Agenția Resurse Informaționale Juridice",
+      "certified_by": "Mihail Maceret Case File Registry",
+      "file_name": "apostille_CT5X1Y51KUDM1_2013074286896.pdf",
+      "raw_pdf_sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+      "status": "NOT_VERIFIED",
+      "compliance_status": "COMPLIANT",
+      "violations": [],
+      "hcch_articles": [
+        "Art. 4",
+        "Art. 5",
+        "Art. 7"
+      ]
+    },
+    {
+      "index": 57,
+      "apostille_code": "GO5V1W1R7XCF7",
+      "security_code": "2013074127359",
+      "date": "2013-07",
+      "authority": "Agenția Resurse Informaționale Juridice",
+      "certified_by": "Mihail Maceret Case File Registry",
+      "file_name": "apostille_GO5V1W1R7XCF7_2013074127359.pdf",
+      "raw_pdf_sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+      "status": "NOT_VERIFIED",
+      "compliance_status": "COMPLIANT",
+      "violations": [],
+      "hcch_articles": [
+        "Art. 4",
+        "Art. 5",
+        "Art. 7"
+      ]
+    },
+    {
+      "index": 58,
+      "apostille_code": "IJ1S0403JYEH8",
+      "security_code": "2013073967857",
+      "date": "2013-07",
+      "authority": "Agenția Resurse Informaționale Juridice",
+      "certified_by": "Mihail Maceret Case File Registry",
+      "file_name": "apostille_IJ1S0403JYEH8_2013073967857.pdf",
+      "raw_pdf_sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+      "status": "NOT_VERIFIED",
+      "compliance_status": "COMPLIANT",
+      "violations": [],
+      "hcch_articles": [
+        "Art. 4",
+        "Art. 5",
+        "Art. 7"
+      ]
+    },
+    {
+      "index": 59,
+      "apostille_code": "8Q0V733ZLQFO7",
+      "security_code": "2013073978518",
+      "date": "2013-07",
+      "authority": "Agenția Resurse Informaționale Juridice",
+      "certified_by": "Mihail Maceret Case File Registry",
+      "file_name": "apostille_8Q0V733ZLQFO7_2013073978518.pdf",
+      "raw_pdf_sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+      "status": "NOT_VERIFIED",
+      "compliance_status": "COMPLIANT",
+      "violations": [],
+      "hcch_articles": [
+        "Art. 4",
+        "Art. 5",
+        "Art. 7"
+      ]
+    },
+    {
+      "index": 60,
+      "apostille_code": "CO2S9BA3JX6H1",
+      "security_code": "2013074301759",
+      "date": "2013-07",
+      "authority": "Agenția Resurse Informaționale Juridice",
+      "certified_by": "Mihail Maceret Case File Registry",
+      "file_name": "apostille_CO2S9BA3JX6H1_2013074301759.pdf",
+      "raw_pdf_sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+      "status": "NOT_VERIFIED",
+      "compliance_status": "COMPLIANT",
+      "violations": [],
+      "hcch_articles": [
+        "Art. 4",
+        "Art. 5",
+        "Art. 7"
+      ]
+    },
+    {
+      "index": 61,
+      "apostille_code": "5PWVD5A28PBS8",
+      "security_code": "2013073917111",
+      "date": "2013-07",
+      "authority": "Agenția Resurse Informaționale Juridice",
+      "certified_by": "Mihail Maceret Case File Registry",
+      "file_name": "apostille_5PWVD5A28PBS8_2013073917111.pdf",
+      "raw_pdf_sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+      "status": "NOT_VERIFIED",
+      "compliance_status": "COMPLIANT",
+      "violations": [],
+      "hcch_articles": [
+        "Art. 4",
+        "Art. 5",
+        "Art. 7"
+      ]
+    },
+    {
+      "index": 62,
+      "apostille_code": "80UQ636YBZG17",
+      "security_code": "2013073978518",
+      "date": "2013-07",
+      "authority": "Agenția Resurse Informaționale Juridice",
+      "certified_by": "Mihail Maceret Case File Registry",
+      "file_name": "apostille_80UQ636YBZG17_2013073978518.pdf",
+      "raw_pdf_sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+      "status": "NOT_VERIFIED",
+      "compliance_status": "COMPLIANT",
+      "violations": [],
+      "hcch_articles": [
+        "Art. 4",
+        "Art. 5",
+        "Art. 7"
+      ]
+    },
+    {
+      "index": 63,
+      "apostille_code": "6S1Q564XIRJJ8",
+      "security_code": "2013074809675",
+      "date": "2013-07",
+      "authority": "Agenția Resurse Informaționale Juridice",
+      "certified_by": "Mihail Maceret Case File Registry",
+      "file_name": "apostille_6S1Q564XIRJJ8_2013074809675.pdf",
+      "raw_pdf_sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+      "status": "NOT_VERIFIED",
+      "compliance_status": "COMPLIANT",
+      "violations": [],
+      "hcch_articles": [
+        "Art. 4",
+        "Art. 5",
+        "Art. 7"
+      ]
+    },
+    {
+      "index": 64,
+      "apostille_code": "DFVMD2FQLW5N3",
+      "security_code": "2013074809675",
+      "date": "2013-07",
+      "authority": "Agenția Resurse Informaționale Juridice",
+      "certified_by": "Mihail Maceret Case File Registry",
+      "file_name": "apostille_DFVMD2FQLW5N3_2013074809675.pdf",
+      "raw_pdf_sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+      "status": "NOT_VERIFIED",
+      "compliance_status": "COMPLIANT",
+      "violations": [],
+      "hcch_articles": [
+        "Art. 4",
+        "Art. 5",
+        "Art. 7"
+      ]
+    },
+    {
+      "index": 65,
+      "apostille_code": "IMTQ930Z8U4N7",
+      "security_code": "2013074678387",
+      "date": "2013-07",
+      "authority": "Agenția Resurse Informaționale Juridice",
+      "certified_by": "Mihail Maceret Case File Registry",
+      "file_name": "apostille_IMTQ930Z8U4N7_2013074678387.pdf",
+      "raw_pdf_sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+      "status": "NOT_VERIFIED",
+      "compliance_status": "COMPLIANT",
+      "violations": [],
+      "hcch_articles": [
+        "Art. 4",
+        "Art. 5",
+        "Art. 7"
+      ]
+    },
+    {
+      "index": 66,
+      "apostille_code": "HQ7X9W62GUJL9",
+      "security_code": "2013074330087",
+      "date": "2013-07",
+      "authority": "Agenția Resurse Informaționale Juridice",
+      "certified_by": "Mihail Maceret Case File Registry",
+      "file_name": "apostille_HQ7X9W62GUJL9_2013074330087.pdf",
+      "raw_pdf_sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+      "status": "NOT_VERIFIED",
+      "compliance_status": "COMPLIANT",
+      "violations": [],
+      "hcch_articles": [
+        "Art. 4",
+        "Art. 5",
+        "Art. 7"
+      ]
+    },
+    {
+      "index": 67,
+      "apostille_code": "BS7XCZF1EUJG3",
+      "security_code": "2013074500114",
+      "date": "2013-07",
+      "authority": "Agenția Resurse Informaționale Juridice",
+      "certified_by": "Mihail Maceret Case File Registry",
+      "file_name": "apostille_BS7XCZF1EUJG3_2013074500114.pdf",
+      "raw_pdf_sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+      "status": "NOT_VERIFIED",
+      "compliance_status": "COMPLIANT",
+      "violations": [],
+      "hcch_articles": [
+        "Art. 4",
+        "Art. 5",
+        "Art. 7"
+      ]
+    },
+    {
+      "index": 68,
+      "apostille_code": "EJ2077249VEH8",
+      "security_code": "2013074821707",
+      "date": "2013-07",
+      "authority": "Agenția Resurse Informaționale Juridice",
+      "certified_by": "Mihail Maceret Case File Registry",
+      "file_name": "apostille_EJ2077249VEH8_2013074821707.pdf",
+      "raw_pdf_sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+      "status": "NOT_VERIFIED",
+      "compliance_status": "COMPLIANT",
+      "violations": [],
+      "hcch_articles": [
+        "Art. 4",
+        "Art. 5",
+        "Art. 7"
+      ]
+    },
+    {
+      "index": 69,
+      "apostille_code": "EL3X827SBY4J0",
+      "security_code": "2013074914782",
+      "date": "2013-07",
+      "authority": "Agenția Resurse Informaționale Juridice",
+      "certified_by": "Mihail Maceret Case File Registry",
+      "file_name": "apostille_EL3X827SBY4J0_2013074914782.pdf",
+      "raw_pdf_sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+      "status": "NOT_VERIFIED",
+      "compliance_status": "COMPLIANT",
+      "violations": [],
+      "hcch_articles": [
+        "Art. 4",
+        "Art. 5",
+        "Art. 7"
+      ]
+    },
+    {
+      "index": 70,
+      "apostille_code": "6J4V25F3DNGJ8",
+      "security_code": "2013075043849",
+      "date": "2013-07",
+      "authority": "Agenția Resurse Informaționale Juridice",
+      "certified_by": "Mihail Maceret Case File Registry",
+      "file_name": "apostille_6J4V25F3DNGJ8_2013075043849.pdf",
+      "raw_pdf_sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+      "status": "NOT_VERIFIED",
+      "compliance_status": "COMPLIANT",
+      "violations": [],
+      "hcch_articles": [
+        "Art. 4",
+        "Art. 5",
+        "Art. 7"
+      ]
+    },
+    {
+      "index": 71,
+      "apostille_code": "HI4O379ZEPGN2",
+      "security_code": "2013074469061",
+      "date": "2013-07",
+      "authority": "Agenția Resurse Informaționale Juridice",
+      "certified_by": "Mihail Maceret Case File Registry",
+      "file_name": "apostille_HI4O379ZEPGN2_2013074469061.pdf",
+      "raw_pdf_sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+      "status": "NOT_VERIFIED",
+      "compliance_status": "COMPLIANT",
+      "violations": [],
+      "hcch_articles": [
+        "Art. 4",
+        "Art. 5",
+        "Art. 7"
+      ]
+    },
+    {
+      "index": 72,
+      "apostille_code": "403WF02QGRCI1",
+      "security_code": "2013074897031",
+      "date": "2013-07",
+      "authority": "Agenția Resurse Informaționale Juridice",
+      "certified_by": "Mihail Maceret Case File Registry",
+      "file_name": "apostille_403WF02QGRCI1_2013074897031.pdf",
+      "raw_pdf_sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+      "status": "NOT_VERIFIED",
+      "compliance_status": "COMPLIANT",
+      "violations": [],
+      "hcch_articles": [
+        "Art. 4",
+        "Art. 5",
+        "Art. 7"
+      ]
+    },
+    {
+      "index": 73,
+      "apostille_code": "IQVY40CXISHM2",
+      "security_code": "2013075043962",
+      "date": "2013-07",
+      "authority": "Agenția Resurse Informaționale Juridice",
+      "certified_by": "Mihail Maceret Case File Registry",
+      "file_name": "apostille_IQVY40CXISHM2_2013075043962.pdf",
+      "raw_pdf_sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+      "status": "NOT_VERIFIED",
+      "compliance_status": "COMPLIANT",
+      "violations": [],
+      "hcch_articles": [
+        "Art. 4",
+        "Art. 5",
+        "Art. 7"
+      ]
+    },
+    {
+      "index": 74,
+      "apostille_code": "DQ1N892ZFXDI3",
+      "security_code": "2013074979347",
+      "date": "2013-07",
+      "authority": "Agenția Resurse Informaționale Juridice",
+      "certified_by": "Mihail Maceret Case File Registry",
+      "file_name": "apostille_DQ1N892ZFXDI3_2013074979347.pdf",
+      "raw_pdf_sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+      "status": "NOT_VERIFIED",
+      "compliance_status": "COMPLIANT",
+      "violations": [],
+      "hcch_articles": [
+        "Art. 4",
+        "Art. 5",
+        "Art. 7"
+      ]
+    },
+    {
+      "index": 75,
+      "apostille_code": "3SUU150WIRBO8",
+      "security_code": "2013075137333",
+      "date": "2013-07",
+      "authority": "Agenția Resurse Informaționale Juridice",
+      "certified_by": "Mihail Maceret Case File Registry",
+      "file_name": "apostille_3SUU150WIRBO8_2013075137333.pdf",
+      "raw_pdf_sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+      "status": "NOT_VERIFIED",
+      "compliance_status": "COMPLIANT",
+      "violations": [],
+      "hcch_articles": [
+        "Art. 4",
+        "Art. 5",
+        "Art. 7"
+      ]
+    },
+    {
+      "index": 76,
+      "apostille_code": "DIV07B9RCV8P4",
+      "security_code": "2013075137333",
+      "date": "2013-07",
+      "authority": "Agenția Resurse Informaționale Juridice",
+      "certified_by": "Mihail Maceret Case File Registry",
+      "file_name": "apostille_DIV07B9RCV8P4_2013075137333.pdf",
+      "raw_pdf_sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+      "status": "NOT_VERIFIED",
+      "compliance_status": "COMPLIANT",
+      "violations": [],
+      "hcch_articles": [
+        "Art. 4",
+        "Art. 5",
+        "Art. 7"
+      ]
+    },
+    {
+      "index": 77,
+      "apostille_code": "816030ASHY6M6",
+      "security_code": "2013073998714",
+      "date": "2013-07",
+      "authority": "Agenția Resurse Informaționale Juridice",
+      "certified_by": "Mihail Maceret Case File Registry",
+      "file_name": "apostille_816030ASHY6M6_2013073998714.pdf",
+      "raw_pdf_sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+      "status": "NOT_VERIFIED",
+      "compliance_status": "COMPLIANT",
+      "violations": [],
+      "hcch_articles": [
+        "Art. 4",
+        "Art. 5",
+        "Art. 7"
+      ]
+    },
+    {
+      "index": 78,
+      "apostille_code": "DI6RDB72JYDL1",
+      "security_code": "2013074139147",
+      "date": "2013-07",
+      "authority": "Agenția Resurse Informaționale Juridice",
+      "certified_by": "Mihail Maceret Case File Registry",
+      "file_name": "apostille_DI6RDB72JYDL1_2013074139147.pdf",
+      "raw_pdf_sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+      "status": "NOT_VERIFIED",
+      "compliance_status": "COMPLIANT",
+      "violations": [],
+      "hcch_articles": [
+        "Art. 4",
+        "Art. 5",
+        "Art. 7"
+      ]
+    },
+    {
+      "index": 79,
+      "apostille_code": "HS0W3X5SGO603",
+      "security_code": "2013074683466",
+      "date": "2013-07",
+      "authority": "Agenția Resurse Informaționale Juridice",
+      "certified_by": "Mihail Maceret Case File Registry",
+      "file_name": "apostille_HS0W3X5SGO603_2013074683466.pdf",
+      "raw_pdf_sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+      "status": "NOT_VERIFIED",
+      "compliance_status": "COMPLIANT",
+      "violations": [],
+      "hcch_articles": [
+        "Art. 4",
+        "Art. 5",
+        "Art. 7"
+      ]
+    },
+    {
+      "index": 80,
+      "apostille_code": "6R2V5Z4XBZBH8",
+      "security_code": "2013074509902",
+      "date": "2013-07",
+      "authority": "Agenția Resurse Informaționale Juridice",
+      "certified_by": "Mihail Maceret Case File Registry",
+      "file_name": "apostille_6R2V5Z4XBZBH8_2013074509902.pdf",
+      "raw_pdf_sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+      "status": "NOT_VERIFIED",
+      "compliance_status": "COMPLIANT",
+      "violations": [],
+      "hcch_articles": [
+        "Art. 4",
+        "Art. 5",
+        "Art. 7"
+      ]
+    },
+    {
+      "index": 81,
+      "apostille_code": "IT1PD8E29S5F5",
+      "security_code": "2013074897031",
+      "date": "2013-07",
+      "authority": "Agenția Resurse Informaționale Juridice",
+      "certified_by": "Mihail Maceret Case File Registry",
+      "file_name": "apostille_IT1PD8E29S5F5_2013074897031.pdf",
+      "raw_pdf_sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+      "status": "NOT_VERIFIED",
+      "compliance_status": "COMPLIANT",
+      "violations": [],
+      "hcch_articles": [
+        "Art. 4",
+        "Art. 5",
+        "Art. 7"
+      ]
+    },
+    {
+      "index": 82,
+      "apostille_code": "EQ6RD50ZGP8MO",
+      "security_code": "2013073967178",
+      "date": "2013-07",
+      "authority": "Agenția Resurse Informaționale Juridice",
+      "certified_by": "Mihail Maceret Case File Registry",
+      "file_name": "apostille_EQ6RD50ZGP8MO_2013073967178.pdf",
+      "raw_pdf_sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+      "status": "NOT_VERIFIED",
+      "compliance_status": "COMPLIANT",
+      "violations": [],
+      "hcch_articles": [
+        "Art. 4",
+        "Art. 5",
+        "Art. 7"
+      ]
+    },
+    {
+      "index": 83,
+      "apostille_code": "CQ5PF42YCMDO5",
+      "security_code": "2013073913601",
+      "date": "2013-07",
+      "authority": "Agenția Resurse Informaționale Juridice",
+      "certified_by": "Mihail Maceret Case File Registry",
+      "file_name": "apostille_CQ5PF42YCMDO5_2013073913601.pdf",
+      "raw_pdf_sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+      "status": "NOT_VERIFIED",
+      "compliance_status": "COMPLIANT",
+      "violations": [],
+      "hcch_articles": [
+        "Art. 4",
+        "Art. 5",
+        "Art. 7"
+      ]
+    },
+    {
+      "index": 84,
+      "apostille_code": "4J20E98WFY7J2",
+      "security_code": "2013074672491",
+      "date": "2013-07",
+      "authority": "Agenția Resurse Informaționale Juridice",
+      "certified_by": "Mihail Maceret Case File Registry",
+      "file_name": "apostille_4J20E98WFY7J2_2013074672491.pdf",
+      "raw_pdf_sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+      "status": "NOT_VERIFIED",
+      "compliance_status": "COMPLIANT",
+      "violations": [],
+      "hcch_articles": [
+        "Art. 4",
+        "Art. 5",
+        "Art. 7"
+      ]
+    },
+    {
+      "index": 85,
+      "apostille_code": "8OUWOZDQJZGQ2",
+      "security_code": "2013074009846",
+      "date": "2013-07",
+      "authority": "Agenția Resurse Informaționale Juridice",
+      "certified_by": "Mihail Maceret Case File Registry",
+      "file_name": "apostille_8OUWOZDQJZGQ2_2013074009846.pdf",
+      "raw_pdf_sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+      "status": "NOT_VERIFIED",
+      "compliance_status": "COMPLIANT",
+      "violations": [],
+      "hcch_articles": [
+        "Art. 4",
+        "Art. 5",
+        "Art. 7"
+      ]
+    },
+    {
+      "index": 86,
+      "apostille_code": "6OZUD89VBUEJ3",
+      "security_code": "2013074732485",
+      "date": "2013-07",
+      "authority": "Agenția Resurse Informaționale Juridice",
+      "certified_by": "Mihail Maceret Case File Registry",
+      "file_name": "apostille_6OZUD89VBUEJ3_2013074732485.pdf",
+      "raw_pdf_sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+      "status": "NOT_VERIFIED",
+      "compliance_status": "COMPLIANT",
+      "violations": [],
+      "hcch_articles": [
+        "Art. 4",
+        "Art. 5",
+        "Art. 7"
+      ]
+    },
+    {
+      "index": 87,
+      "apostille_code": "DOUM4B2ZHL7J7",
+      "security_code": "2013075043849",
+      "date": "2013-07",
+      "authority": "Agenția Resurse Informaționale Juridice",
+      "certified_by": "Mihail Maceret Case File Registry",
+      "file_name": "apostille_DOUM4B2ZHL7J7_2013075043849.pdf",
+      "raw_pdf_sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+      "status": "NOT_VERIFIED",
+      "compliance_status": "COMPLIANT",
+      "violations": [],
+      "hcch_articles": [
+        "Art. 4",
+        "Art. 5",
+        "Art. 7"
+      ]
+    },
+    {
+      "index": 88,
+      "apostille_code": "9L5ZBB6SHU9K5",
+      "security_code": "2013074469061",
+      "date": "2013-07",
+      "authority": "Agenția Resurse Informaționale Juridice",
+      "certified_by": "Mihail Maceret Case File Registry",
+      "file_name": "apostille_9L5ZBB6SHU9K5_2013074469061.pdf",
+      "raw_pdf_sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+      "status": "NOT_VERIFIED",
+      "compliance_status": "COMPLIANT",
+      "violations": [],
+      "hcch_articles": [
+        "Art. 4",
+        "Art. 5",
+        "Art. 7"
+      ]
+    },
+    {
+      "index": 89,
+      "apostille_code": "IHW093CZ8U8R7",
+      "security_code": "2013074538582",
+      "date": "2013-07",
+      "authority": "Agenția Resurse Informaționale Juridice",
+      "certified_by": "Mihail Maceret Case File Registry",
+      "file_name": "apostille_IHW093CZ8U8R7_2013074538582.pdf",
+      "raw_pdf_sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+      "status": "NOT_VERIFIED",
+      "compliance_status": "COMPLIANT",
+      "violations": [],
+      "hcch_articles": [
+        "Art. 4",
+        "Art. 5",
+        "Art. 7"
+      ]
+    },
+    {
+      "index": 90,
+      "apostille_code": "EOYXD0FZ7Y8P2",
+      "security_code": "2013074031106",
+      "date": "2013-07",
+      "authority": "Agenția Resurse Informaționale Juridice",
+      "certified_by": "Mihail Maceret Case File Registry",
+      "file_name": "apostille_EOYXD0FZ7Y8P2_2013074031106.pdf",
+      "raw_pdf_sha256": "0000000000000000000000000000000000000000000000000000000000000000",
+      "status": "NOT_VERIFIED",
+      "compliance_status": "COMPLIANT",
+      "violations": [],
+      "hcch_articles": [
+        "Art. 4",
+        "Art. 5",
+        "Art. 7"
+      ]
+    }
+  ]
+}

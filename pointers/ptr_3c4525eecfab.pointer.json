@@ -1,0 +1,13 @@
+{
+  "sha256": "3c4525eecfabd43e7c9c5a1b095de4f396cb725f2b9820057293c72ad6e0e842",
+  "relative_path": "actual\\Петициии и меры неотложной помощи.pdf",
+  "size_bytes": 37011,
+  "mime_type": "application/pdf",
+  "repository_links": [
+    "H:\\ACTOR_DEV_ENV"
+  ],
+  "docker_links": [
+    "case_macheret_registry"
+  ],
+  "witness_status": "verified"
+}

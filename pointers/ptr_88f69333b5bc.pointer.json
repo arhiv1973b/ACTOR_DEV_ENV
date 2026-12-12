@@ -1,0 +1,13 @@
+{
+  "sha256": "88f69333b5bca2968d215c1998848186af11ac50e410a38ad3547387ec4b7344",
+  "relative_path": "actual\\Gmail - Судье Авасилае.pdf",
+  "size_bytes": 171592,
+  "mime_type": "application/pdf",
+  "repository_links": [
+    "H:\\ACTOR_DEV_ENV"
+  ],
+  "docker_links": [
+    "case_macheret_registry"
+  ],
+  "witness_status": "verified"
+}

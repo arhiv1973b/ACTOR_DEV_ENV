@@ -1,0 +1,13 @@
+{
+  "sha256": "47dd5c5360ce512b2dc255be965badd31f6fe3820dfdcd856b9527b6a8a7c6f5",
+  "relative_path": "actual\\tomografia.pdf",
+  "size_bytes": 283925,
+  "mime_type": "application/pdf",
+  "repository_links": [
+    "H:\\ACTOR_DEV_ENV"
+  ],
+  "docker_links": [
+    "case_macheret_registry"
+  ],
+  "witness_status": "verified"
+}

@@ -1,0 +1,13 @@
+{
+  "sha256": "fdeb86a6724db17da7ce73c860aa57640fb2ecaf39168a7fcf0dd66897c5f46e",
+  "relative_path": "actual\\Апел и Суд Рышкановка.pdf",
+  "size_bytes": 925328,
+  "mime_type": "application/pdf",
+  "repository_links": [
+    "H:\\ACTOR_DEV_ENV"
+  ],
+  "docker_links": [
+    "case_macheret_registry"
+  ],
+  "witness_status": "verified"
+}

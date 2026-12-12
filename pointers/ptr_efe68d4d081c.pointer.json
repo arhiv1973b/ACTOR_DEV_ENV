@@ -1,0 +1,13 @@
+{
+  "sha256": "efe68d4d081c95efa467c4fa3e7c8e653509a4ae3a1c478baddc008dc6f647e0",
+  "relative_path": "actual\\Procuratura Republicii Moldova от A©tor.pdf",
+  "size_bytes": 81421,
+  "mime_type": "application/pdf",
+  "repository_links": [
+    "H:\\ACTOR_DEV_ENV"
+  ],
+  "docker_links": [
+    "case_macheret_registry"
+  ],
+  "witness_status": "verified"
+}

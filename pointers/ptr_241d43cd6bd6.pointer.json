@@ -1,0 +1,13 @@
+{
+  "sha256": "241d43cd6bd64979b51bdf290fd73f0b858f9685c88c4c41fc4554c7db17a391",
+  "relative_path": "actual\\Gmail - Как и главное каким образом - Г...pdf",
+  "size_bytes": 566700,
+  "mime_type": "application/pdf",
+  "repository_links": [
+    "H:\\ACTOR_DEV_ENV"
+  ],
+  "docker_links": [
+    "case_macheret_registry"
+  ],
+  "witness_status": "verified"
+}

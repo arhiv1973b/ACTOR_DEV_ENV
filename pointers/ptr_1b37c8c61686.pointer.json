@@ -1,0 +1,13 @@
+{
+  "sha256": "1b37c8c61686d6315b0db91813c0c48472fa5be798f9ec85249ee308cc328b24",
+  "relative_path": "actual\\Мынэскурта и Наталия Молошаг (Омбусмен).pdf",
+  "size_bytes": 105257652,
+  "mime_type": "application/pdf",
+  "repository_links": [
+    "H:\\ACTOR_DEV_ENV"
+  ],
+  "docker_links": [
+    "case_macheret_registry"
+  ],
+  "witness_status": "verified"
+}

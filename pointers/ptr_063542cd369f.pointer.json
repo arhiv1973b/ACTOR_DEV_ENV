@@ -1,0 +1,13 @@
+{
+  "sha256": "063542cd369f61606ca7f801158ba276520a3dcc18a4b04648feae5752c660c1",
+  "relative_path": "actual\\Ne bis in idem.pdf",
+  "size_bytes": 603710,
+  "mime_type": "application/pdf",
+  "repository_links": [
+    "H:\\ACTOR_DEV_ENV"
+  ],
+  "docker_links": [
+    "case_macheret_registry"
+  ],
+  "witness_status": "verified"
+}

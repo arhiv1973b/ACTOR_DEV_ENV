@@ -1,0 +1,13 @@
+{
+  "sha256": "e89429c5a51d455454604234008166cbce7ec0da3a81659090b393f726bc2bc1",
+  "relative_path": "actual\\Подготовка к Всеобщей.pdf",
+  "size_bytes": 685265,
+  "mime_type": "application/pdf",
+  "repository_links": [
+    "H:\\ACTOR_DEV_ENV"
+  ],
+  "docker_links": [
+    "case_macheret_registry"
+  ],
+  "witness_status": "verified"
+}

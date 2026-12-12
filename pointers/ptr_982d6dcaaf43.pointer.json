@@ -1,0 +1,13 @@
+{
+  "sha256": "982d6dcaaf438952cb892471722c8257b240fe04ee9258aae6dc241e0dcb34a4",
+  "relative_path": "actual\\Исправленная подпись - для Судьи Авасилае.pdf",
+  "size_bytes": 1072608,
+  "mime_type": "application/pdf",
+  "repository_links": [
+    "H:\\ACTOR_DEV_ENV"
+  ],
+  "docker_links": [
+    "case_macheret_registry"
+  ],
+  "witness_status": "verified"
+}

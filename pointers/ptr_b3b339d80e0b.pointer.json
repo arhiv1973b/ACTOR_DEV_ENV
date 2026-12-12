@@ -1,0 +1,13 @@
+{
+  "sha256": "b3b339d80e0b8dbd433b3a9231a772535fbd535b4e45633ddf445866923eba7c",
+  "relative_path": "actual\\Евгений Бишлиу.pdf",
+  "size_bytes": 996354,
+  "mime_type": "application/pdf",
+  "repository_links": [
+    "H:\\ACTOR_DEV_ENV"
+  ],
+  "docker_links": [
+    "case_macheret_registry"
+  ],
+  "witness_status": "verified"
+}

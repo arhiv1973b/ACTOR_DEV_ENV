@@ -1,0 +1,13 @@
+{
+  "sha256": "a9b817aef28becfb2aaf5feaf1b07622b9e1b97f0396abdcf79325536451d50f",
+  "relative_path": "actual\\Gmail - Изменение текста Конституции - ...ставе Организации Объединенных .Наций.pdf",
+  "size_bytes": 468116,
+  "mime_type": "application/pdf",
+  "repository_links": [
+    "H:\\ACTOR_DEV_ENV"
+  ],
+  "docker_links": [
+    "case_macheret_registry"
+  ],
+  "witness_status": "verified"
+}

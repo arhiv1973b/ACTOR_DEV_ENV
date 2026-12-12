@@ -1,0 +1,13 @@
+{
+  "sha256": "0d851153d4db748365f5f6a45dedcd1f562cdfe4c8c6adf88c2a3a1befc44195",
+  "relative_path": "actual\\Gmail - Мачерет.pdf",
+  "size_bytes": 422463,
+  "mime_type": "application/pdf",
+  "repository_links": [
+    "H:\\ACTOR_DEV_ENV"
+  ],
+  "docker_links": [
+    "case_macheret_registry"
+  ],
+  "witness_status": "verified"
+}

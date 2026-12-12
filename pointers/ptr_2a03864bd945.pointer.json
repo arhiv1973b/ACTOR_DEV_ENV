@@ -1,0 +1,13 @@
+{
+  "sha256": "2a03864bd94557dd72bc40aef690bee322022478ab8af95420d6280f3356ce4b",
+  "relative_path": "actual\\МINISTERUL JUSTЦIEI AL REPUВLICII MOLDOVA str.pdf",
+  "size_bytes": 372776,
+  "mime_type": "application/pdf",
+  "repository_links": [
+    "H:\\ACTOR_DEV_ENV"
+  ],
+  "docker_links": [
+    "case_macheret_registry"
+  ],
+  "witness_status": "verified"
+}

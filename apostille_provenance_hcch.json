@@ -1,0 +1,3568 @@
+{
+  "payload": {
+    "provenance_version": "2.1.0",
+    "nodes": [
+      {
+        "index": 1,
+        "node_id": "apostille_node_1_IMWM44AZGX6N6",
+        "type": "apostille_record",
+        "metadata": {
+          "apostille_number": "IMWM44AZGX6N6",
+          "security_code": "2013073817848",
+          "issue_date": "2013-07",
+          "authority": "Agenția Resurse Informaționale Juridice",
+          "certified_by": "Mihail Maceret Case File Registry",
+          "file_name": "apostille_IMWM44AZGX6N6_2013073817848.pdf"
+        },
+        "hashes": {
+          "raw_pdf_sha256": "0000000000000000000000000000000000000000000000000000000000000000"
+        },
+        "verification": {
+          "status": "NOT_VERIFIED"
+        },
+        "hcch_1961_mapping": {
+          "art_4_title": "Apostille (Convention de La Haye du 5 octobre 1961)",
+          "art_5_legal_scope": {
+            "certifies_signature_capacity_seal": true,
+            "certifies_document_content": false
+          },
+          "art_7_register_fields": {
+            "7a_apostille_number": "IMWM44AZGX6N6",
+            "7a_issue_date": "2013-07",
+            "7b_authority": "Agenția Resurse Informaționale Juridice",
+            "7b_certified_by": "Mihail Maceret Case File Registry"
+          },
+          "art_7_verification_endpoint": "https://www.apostila.gov.md",
+          "compliance_status": "COMPLIANT"
+        }
+      },
+      {
+        "index": 2,
+        "node_id": "apostille_node_2_BOUS9XAQDTFH2",
+        "type": "apostille_record",
+        "metadata": {
+          "apostille_number": "BOUS9XAQDTFH2",
+          "security_code": "2013073851064",
+          "issue_date": "2013-07",
+          "authority": "Agenția Resurse Informaționale Juridice",
+          "certified_by": "Mihail Maceret Case File Registry",
+          "file_name": "apostille_BOUS9XAQDTFH2_2013073851064.pdf"
+        },
+        "hashes": {
+          "raw_pdf_sha256": "0000000000000000000000000000000000000000000000000000000000000000"
+        },
+        "verification": {
+          "status": "NOT_VERIFIED"
+        },
+        "hcch_1961_mapping": {
+          "art_4_title": "Apostille (Convention de La Haye du 5 octobre 1961)",
+          "art_5_legal_scope": {
+            "certifies_signature_capacity_seal": true,
+            "certifies_document_content": false
+          },
+          "art_7_register_fields": {
+            "7a_apostille_number": "BOUS9XAQDTFH2",
+            "7a_issue_date": "2013-07",
+            "7b_authority": "Agenția Resurse Informaționale Juridice",
+            "7b_certified_by": "Mihail Maceret Case File Registry"
+          },
+          "art_7_verification_endpoint": "https://www.apostila.gov.md",
+          "compliance_status": "COMPLIANT"
+        }
+      },
+      {
+        "index": 3,
+        "node_id": "apostille_node_3_CQ0VC27VGTCK6",
+        "type": "apostille_record",
+        "metadata": {
+          "apostille_number": "CQ0VC27VGTCK6",
+          "security_code": "2013073880545",
+          "issue_date": "2013-07",
+          "authority": "Agenția Resurse Informaționale Juridice",
+          "certified_by": "Mihail Maceret Case File Registry",
+          "file_name": "apostille_CQ0VC27VGTCK6_2013073880545.pdf"
+        },
+        "hashes": {
+          "raw_pdf_sha256": "0000000000000000000000000000000000000000000000000000000000000000"
+        },
+        "verification": {
+          "status": "NOT_VERIFIED"
+        },
+        "hcch_1961_mapping": {
+          "art_4_title": "Apostille (Convention de La Haye du 5 octobre 1961)",
+          "art_5_legal_scope": {
+            "certifies_signature_capacity_seal": true,
+            "certifies_document_content": false
+          },
+          "art_7_register_fields": {
+            "7a_apostille_number": "CQ0VC27VGTCK6",
+            "7a_issue_date": "2013-07",
+            "7b_authority": "Agenția Resurse Informaționale Juridice",
+            "7b_certified_by": "Mihail Maceret Case File Registry"
+          },
+          "art_7_verification_endpoint": "https://www.apostila.gov.md",
+          "compliance_status": "COMPLIANT"
+        }
+      },
+      {
+        "index": 4,
+        "node_id": "apostille_node_4_DR4Y1584JW9F4",
+        "type": "apostille_record",
+        "metadata": {
+          "apostille_number": "DR4Y1584JW9F4",
+          "security_code": "2013073886585",
+          "issue_date": "2013-07",
+          "authority": "Agenția Resurse Informaționale Juridice",
+          "certified_by": "Mihail Maceret Case File Registry",
+          "file_name": "apostille_DR4Y1584JW9F4_2013073886585.pdf"
+        },
+        "hashes": {
+          "raw_pdf_sha256": "0000000000000000000000000000000000000000000000000000000000000000"
+        },
+        "verification": {
+          "status": "NOT_VERIFIED"
+        },
+        "hcch_1961_mapping": {
+          "art_4_title": "Apostille (Convention de La Haye du 5 octobre 1961)",
+          "art_5_legal_scope": {
+            "certifies_signature_capacity_seal": true,
+            "certifies_document_content": false
+          },
+          "art_7_register_fields": {
+            "7a_apostille_number": "DR4Y1584JW9F4",
+            "7a_issue_date": "2013-07",
+            "7b_authority": "Agenția Resurse Informaționale Juridice",
+            "7b_certified_by": "Mihail Maceret Case File Registry"
+          },
+          "art_7_verification_endpoint": "https://www.apostila.gov.md",
+          "compliance_status": "COMPLIANT"
+        }
+      },
+      {
+        "index": 5,
+        "node_id": "apostille_node_5_7H2Q3790FZEI5",
+        "type": "apostille_record",
+        "metadata": {
+          "apostille_number": "7H2Q3790FZEI5",
+          "security_code": "2013073926618",
+          "issue_date": "2013-07",
+          "authority": "Agenția Resurse Informaționale Juridice",
+          "certified_by": "Mihail Maceret Case File Registry",
+          "file_name": "apostille_7H2Q3790FZEI5_2013073926618.pdf"
+        },
+        "hashes": {
+          "raw_pdf_sha256": "0000000000000000000000000000000000000000000000000000000000000000"
+        },
+        "verification": {
+          "status": "NOT_VERIFIED"
+        },
+        "hcch_1961_mapping": {
+          "art_4_title": "Apostille (Convention de La Haye du 5 octobre 1961)",
+          "art_5_legal_scope": {
+            "certifies_signature_capacity_seal": true,
+            "certifies_document_content": false
+          },
+          "art_7_register_fields": {
+            "7a_apostille_number": "7H2Q3790FZEI5",
+            "7a_issue_date": "2013-07",
+            "7b_authority": "Agenția Resurse Informaționale Juridice",
+            "7b_certified_by": "Mihail Maceret Case File Registry"
+          },
+          "art_7_verification_endpoint": "https://www.apostila.gov.md",
+          "compliance_status": "COMPLIANT"
+        }
+      },
+      {
+        "index": 6,
+        "node_id": "apostille_node_6_5GTUD58SJQ5N6",
+        "type": "apostille_record",
+        "metadata": {
+          "apostille_number": "5GTUD58SJQ5N6",
+          "security_code": "2013073928629",
+          "issue_date": "2013-07",
+          "authority": "Agenția Resurse Informaționale Juridice",
+          "certified_by": "Mihail Maceret Case File Registry",
+          "file_name": "apostille_5GTUD58SJQ5N6_2013073928629.pdf"
+        },
+        "hashes": {
+          "raw_pdf_sha256": "0000000000000000000000000000000000000000000000000000000000000000"
+        },
+        "verification": {
+          "status": "NOT_VERIFIED"
+        },
+        "hcch_1961_mapping": {
+          "art_4_title": "Apostille (Convention de La Haye du 5 octobre 1961)",
+          "art_5_legal_scope": {
+            "certifies_signature_capacity_seal": true,
+            "certifies_document_content": false
+          },
+          "art_7_register_fields": {
+            "7a_apostille_number": "5GTUD58SJQ5N6",
+            "7a_issue_date": "2013-07",
+            "7b_authority": "Agenția Resurse Informaționale Juridice",
+            "7b_certified_by": "Mihail Maceret Case File Registry"
+          },
+          "art_7_verification_endpoint": "https://www.apostila.gov.md",
+          "compliance_status": "COMPLIANT"
+        }
+      },
+      {
+        "index": 7,
+        "node_id": "apostille_node_7_9OVS71FRKM4S3",
+        "type": "apostille_record",
+        "metadata": {
+          "apostille_number": "9OVS71FRKM4S3",
+          "security_code": "2013073942632",
+          "issue_date": "2013-07",
+          "authority": "Agenția Resurse Informaționale Juridice",
+          "certified_by": "Mihail Maceret Case File Registry",
+          "file_name": "apostille_9OVS71FRKM4S3_2013073942632.pdf"
+        },
+        "hashes": {
+          "raw_pdf_sha256": "0000000000000000000000000000000000000000000000000000000000000000"
+        },
+        "verification": {
+          "status": "NOT_VERIFIED"
+        },
+        "hcch_1961_mapping": {
+          "art_4_title": "Apostille (Convention de La Haye du 5 octobre 1961)",
+          "art_5_legal_scope": {
+            "certifies_signature_capacity_seal": true,
+            "certifies_document_content": false
+          },
+          "art_7_register_fields": {
+            "7a_apostille_number": "9OVS71FRKM4S3",
+            "7a_issue_date": "2013-07",
+            "7b_authority": "Agenția Resurse Informaționale Juridice",
+            "7b_certified_by": "Mihail Maceret Case File Registry"
+          },
+          "art_7_verification_endpoint": "https://www.apostila.gov.md",
+          "compliance_status": "COMPLIANT"
+        }
+      },
+      {
+        "index": 8,
+        "node_id": "apostille_node_8_7G6YCW5R9NCP4",
+        "type": "apostille_record",
+        "metadata": {
+          "apostille_number": "7G6YCW5R9NCP4",
+          "security_code": "2013073967178",
+          "issue_date": "2013-07",
+          "authority": "Agenția Resurse Informaționale Juridice",
+          "certified_by": "Mihail Maceret Case File Registry",
+          "file_name": "apostille_7G6YCW5R9NCP4_2013073967178.pdf"
+        },
+        "hashes": {
+          "raw_pdf_sha256": "0000000000000000000000000000000000000000000000000000000000000000"
+        },
+        "verification": {
+          "status": "NOT_VERIFIED"
+        },
+        "hcch_1961_mapping": {
+          "art_4_title": "Apostille (Convention de La Haye du 5 octobre 1961)",
+          "art_5_legal_scope": {
+            "certifies_signature_capacity_seal": true,
+            "certifies_document_content": false
+          },
+          "art_7_register_fields": {
+            "7a_apostille_number": "7G6YCW5R9NCP4",
+            "7a_issue_date": "2013-07",
+            "7b_authority": "Agenția Resurse Informaționale Juridice",
+            "7b_certified_by": "Mihail Maceret Case File Registry"
+          },
+          "art_7_verification_endpoint": "https://www.apostila.gov.md",
+          "compliance_status": "COMPLIANT"
+        }
+      },
+      {
+        "index": 9,
+        "node_id": "apostille_node_9_9T3M953ZBUHO4",
+        "type": "apostille_record",
+        "metadata": {
+          "apostille_number": "9T3M953ZBUHO4",
+          "security_code": "2013073967857",
+          "issue_date": "2013-07",
+          "authority": "Agenția Resurse Informaționale Juridice",
+          "certified_by": "Mihail Maceret Case File Registry",
+          "file_name": "apostille_9T3M953ZBUHO4_2013073967857.pdf"
+        },
+        "hashes": {
+          "raw_pdf_sha256": "0000000000000000000000000000000000000000000000000000000000000000"
+        },
+        "verification": {
+          "status": "NOT_VERIFIED"
+        },
+        "hcch_1961_mapping": {
+          "art_4_title": "Apostille (Convention de La Haye du 5 octobre 1961)",
+          "art_5_legal_scope": {
+            "certifies_signature_capacity_seal": true,
+            "certifies_document_content": false
+          },
+          "art_7_register_fields": {
+            "7a_apostille_number": "9T3M953ZBUHO4",
+            "7a_issue_date": "2013-07",
+            "7b_authority": "Agenția Resurse Informaționale Juridice",
+            "7b_certified_by": "Mihail Maceret Case File Registry"
+          },
+          "art_7_verification_endpoint": "https://www.apostila.gov.md",
+          "compliance_status": "COMPLIANT"
+        }
+      },
+      {
+        "index": 10,
+        "node_id": "apostille_node_10_4O2V205Z9TCG2",
+        "type": "apostille_record",
+        "metadata": {
+          "apostille_number": "4O2V205Z9TCG2",
+          "security_code": "2013073973599",
+          "issue_date": "2013-07",
+          "authority": "Agenția Resurse Informaționale Juridice",
+          "certified_by": "Mihail Maceret Case File Registry",
+          "file_name": "apostille_4O2V205Z9TCG2_2013073973599.pdf"
+        },
+        "hashes": {
+          "raw_pdf_sha256": "0000000000000000000000000000000000000000000000000000000000000000"
+        },
+        "verification": {
+          "status": "NOT_VERIFIED"
+        },
+        "hcch_1961_mapping": {
+          "art_4_title": "Apostille (Convention de La Haye du 5 octobre 1961)",
+          "art_5_legal_scope": {
+            "certifies_signature_capacity_seal": true,
+            "certifies_document_content": false
+          },
+          "art_7_register_fields": {
+            "7a_apostille_number": "4O2V205Z9TCG2",
+            "7a_issue_date": "2013-07",
+            "7b_authority": "Agenția Resurse Informaționale Juridice",
+            "7b_certified_by": "Mihail Maceret Case File Registry"
+          },
+          "art_7_verification_endpoint": "https://www.apostila.gov.md",
+          "compliance_status": "COMPLIANT"
+        }
+      },
+      {
+        "index": 11,
+        "node_id": "apostille_node_11_3R3T11BQ6TJI1",
+        "type": "apostille_record",
+        "metadata": {
+          "apostille_number": "3R3T11BQ6TJI1",
+          "security_code": "2013073973599",
+          "issue_date": "2013-07",
+          "authority": "Agenția Resurse Informaționale Juridice",
+          "certified_by": "Mihail Maceret Case File Registry",
+          "file_name": "apostille_3R3T11BQ6TJI1_2013073973599.pdf"
+        },
+        "hashes": {
+          "raw_pdf_sha256": "0000000000000000000000000000000000000000000000000000000000000000"
+        },
+        "verification": {
+          "status": "NOT_VERIFIED"
+        },
+        "hcch_1961_mapping": {
+          "art_4_title": "Apostille (Convention de La Haye du 5 octobre 1961)",
+          "art_5_legal_scope": {
+            "certifies_signature_capacity_seal": true,
+            "certifies_document_content": false
+          },
+          "art_7_register_fields": {
+            "7a_apostille_number": "3R3T11BQ6TJI1",
+            "7a_issue_date": "2013-07",
+            "7b_authority": "Agenția Resurse Informaționale Juridice",
+            "7b_certified_by": "Mihail Maceret Case File Registry"
+          },
+          "art_7_verification_endpoint": "https://www.apostila.gov.md",
+          "compliance_status": "COMPLIANT"
+        }
+      },
+      {
+        "index": 12,
+        "node_id": "apostille_node_12_8I2N14CVELIQ5",
+        "type": "apostille_record",
+        "metadata": {
+          "apostille_number": "8I2N14CVELIQ5",
+          "security_code": "2013073980269",
+          "issue_date": "2013-07",
+          "authority": "Agenția Resurse Informaționale Juridice",
+          "certified_by": "Mihail Maceret Case File Registry",
+          "file_name": "apostille_8I2N14CVELIQ5_2013073980269.pdf"
+        },
+        "hashes": {
+          "raw_pdf_sha256": "0000000000000000000000000000000000000000000000000000000000000000"
+        },
+        "verification": {
+          "status": "NOT_VERIFIED"
+        },
+        "hcch_1961_mapping": {
+          "art_4_title": "Apostille (Convention de La Haye du 5 octobre 1961)",
+          "art_5_legal_scope": {
+            "certifies_signature_capacity_seal": true,
+            "certifies_document_content": false
+          },
+          "art_7_register_fields": {
+            "7a_apostille_number": "8I2N14CVELIQ5",
+            "7a_issue_date": "2013-07",
+            "7b_authority": "Agenția Resurse Informaționale Juridice",
+            "7b_certified_by": "Mihail Maceret Case File Registry"
+          },
+          "art_7_verification_endpoint": "https://www.apostila.gov.md",
+          "compliance_status": "COMPLIANT"
+        }
+      },
+      {
+        "index": 13,
+        "node_id": "apostille_node_13_HS5N558YBNEK3",
+        "type": "apostille_record",
+        "metadata": {
+          "apostille_number": "HS5N558YBNEK3",
+          "security_code": "2013074004858",
+          "issue_date": "2013-07",
+          "authority": "Agenția Resurse Informaționale Juridice",
+          "certified_by": "Mihail Maceret Case File Registry",
+          "file_name": "apostille_HS5N558YBNEK3_2013074004858.pdf"
+        },
+        "hashes": {
+          "raw_pdf_sha256": "0000000000000000000000000000000000000000000000000000000000000000"
+        },
+        "verification": {
+          "status": "NOT_VERIFIED"
+        },
+        "hcch_1961_mapping": {
+          "art_4_title": "Apostille (Convention de La Haye du 5 octobre 1961)",
+          "art_5_legal_scope": {
+            "certifies_signature_capacity_seal": true,
+            "certifies_document_content": false
+          },
+          "art_7_register_fields": {
+            "7a_apostille_number": "HS5N558YBNEK3",
+            "7a_issue_date": "2013-07",
+            "7b_authority": "Agenția Resurse Informaționale Juridice",
+            "7b_certified_by": "Mihail Maceret Case File Registry"
+          },
+          "art_7_verification_endpoint": "https://www.apostila.gov.md",
+          "compliance_status": "COMPLIANT"
+        }
+      },
+      {
+        "index": 14,
+        "node_id": "apostille_node_14_COUQ976XEZCH7",
+        "type": "apostille_record",
+        "metadata": {
+          "apostille_number": "COUQ976XEZCH7",
+          "security_code": "2013074010279",
+          "issue_date": "2013-07",
+          "authority": "Agenția Resurse Informaționale Juridice",
+          "certified_by": "Mihail Maceret Case File Registry",
+          "file_name": "apostille_COUQ976XEZCH7_2013074010279.pdf"
+        },
+        "hashes": {
+          "raw_pdf_sha256": "0000000000000000000000000000000000000000000000000000000000000000"
+        },
+        "verification": {
+          "status": "NOT_VERIFIED"
+        },
+        "hcch_1961_mapping": {
+          "art_4_title": "Apostille (Convention de La Haye du 5 octobre 1961)",
+          "art_5_legal_scope": {
+            "certifies_signature_capacity_seal": true,
+            "certifies_document_content": false
+          },
+          "art_7_register_fields": {
+            "7a_apostille_number": "COUQ976XEZCH7",
+            "7a_issue_date": "2013-07",
+            "7b_authority": "Agenția Resurse Informaționale Juridice",
+            "7b_certified_by": "Mihail Maceret Case File Registry"
+          },
+          "art_7_verification_endpoint": "https://www.apostila.gov.md",
+          "compliance_status": "COMPLIANT"
+        }
+      },
+      {
+        "index": 15,
+        "node_id": "apostille_node_15_DLUX84ASKYII6",
+        "type": "apostille_record",
+        "metadata": {
+          "apostille_number": "DLUX84ASKYII6",
+          "security_code": "2013074013836",
+          "issue_date": "2013-07",
+          "authority": "Agenția Resurse Informaționale Juridice",
+          "certified_by": "Mihail Maceret Case File Registry",
+          "file_name": "apostille_DLUX84ASKYII6_2013074013836.pdf"
+        },
+        "hashes": {
+          "raw_pdf_sha256": "0000000000000000000000000000000000000000000000000000000000000000"
+        },
+        "verification": {
+          "status": "NOT_VERIFIED"
+        },
+        "hcch_1961_mapping": {
+          "art_4_title": "Apostille (Convention de La Haye du 5 octobre 1961)",
+          "art_5_legal_scope": {
+            "certifies_signature_capacity_seal": true,
+            "certifies_document_content": false
+          },
+          "art_7_register_fields": {
+            "7a_apostille_number": "DLUX84ASKYII6",
+            "7a_issue_date": "2013-07",
+            "7b_authority": "Agenția Resurse Informaționale Juridice",
+            "7b_certified_by": "Mihail Maceret Case File Registry"
+          },
+          "art_7_verification_endpoint": "https://www.apostila.gov.md",
+          "compliance_status": "COMPLIANT"
+        }
+      },
+      {
+        "index": 16,
+        "node_id": "apostille_node_16_7FYS428VLM4F4",
+        "type": "apostille_record",
+        "metadata": {
+          "apostille_number": "7FYS428VLM4F4",
+          "security_code": "2013074021602",
+          "issue_date": "2013-07",
+          "authority": "Agenția Resurse Informaționale Juridice",
+          "certified_by": "Mihail Maceret Case File Registry",
+          "file_name": "apostille_7FYS428VLM4F4_2013074021602.pdf"
+        },
+        "hashes": {
+          "raw_pdf_sha256": "0000000000000000000000000000000000000000000000000000000000000000"
+        },
+        "verification": {
+          "status": "NOT_VERIFIED"
+        },
+        "hcch_1961_mapping": {
+          "art_4_title": "Apostille (Convention de La Haye du 5 octobre 1961)",
+          "art_5_legal_scope": {
+            "certifies_signature_capacity_seal": true,
+            "certifies_document_content": false
+          },
+          "art_7_register_fields": {
+            "7a_apostille_number": "7FYS428VLM4F4",
+            "7a_issue_date": "2013-07",
+            "7b_authority": "Agenția Resurse Informaționale Juridice",
+            "7b_certified_by": "Mihail Maceret Case File Registry"
+          },
+          "art_7_verification_endpoint": "https://www.apostila.gov.md",
+          "compliance_status": "COMPLIANT"
+        }
+      },
+      {
+        "index": 17,
+        "node_id": "apostille_node_17_FN5P1X6ZIP6R3",
+        "type": "apostille_record",
+        "metadata": {
+          "apostille_number": "FN5P1X6ZIP6R3",
+          "security_code": "2013074048357",
+          "issue_date": "2013-07",
+          "authority": "Agenția Resurse Informaționale Juridice",
+          "certified_by": "Mihail Maceret Case File Registry",
+          "file_name": "apostille_FN5P1X6ZIP6R3_2013074048357.pdf"
+        },
+        "hashes": {
+          "raw_pdf_sha256": "0000000000000000000000000000000000000000000000000000000000000000"
+        },
+        "verification": {
+          "status": "NOT_VERIFIED"
+        },
+        "hcch_1961_mapping": {
+          "art_4_title": "Apostille (Convention de La Haye du 5 octobre 1961)",
+          "art_5_legal_scope": {
+            "certifies_signature_capacity_seal": true,
+            "certifies_document_content": false
+          },
+          "art_7_register_fields": {
+            "7a_apostille_number": "FN5P1X6ZIP6R3",
+            "7a_issue_date": "2013-07",
+            "7b_authority": "Agenția Resurse Informaționale Juridice",
+            "7b_certified_by": "Mihail Maceret Case File Registry"
+          },
+          "art_7_verification_endpoint": "https://www.apostila.gov.md",
+          "compliance_status": "COMPLIANT"
+        }
+      },
+      {
+        "index": 18,
+        "node_id": "apostille_node_18_3HWVD912FN7H4",
+        "type": "apostille_record",
+        "metadata": {
+          "apostille_number": "3HWVD912FN7H4",
+          "security_code": "2013074053054",
+          "issue_date": "2013-07",
+          "authority": "Agenția Resurse Informaționale Juridice",
+          "certified_by": "Mihail Maceret Case File Registry",
+          "file_name": "apostille_3HWVD912FN7H4_2013074053054.pdf"
+        },
+        "hashes": {
+          "raw_pdf_sha256": "0000000000000000000000000000000000000000000000000000000000000000"
+        },
+        "verification": {
+          "status": "NOT_VERIFIED"
+        },
+        "hcch_1961_mapping": {
+          "art_4_title": "Apostille (Convention de La Haye du 5 octobre 1961)",
+          "art_5_legal_scope": {
+            "certifies_signature_capacity_seal": true,
+            "certifies_document_content": false
+          },
+          "art_7_register_fields": {
+            "7a_apostille_number": "3HWVD912FN7H4",
+            "7a_issue_date": "2013-07",
+            "7b_authority": "Agenția Resurse Informaționale Juridice",
+            "7b_certified_by": "Mihail Maceret Case File Registry"
+          },
+          "art_7_verification_endpoint": "https://www.apostila.gov.md",
+          "compliance_status": "VIOLATION_ART_5_AND_7B",
+          "violations": [
+            {
+              "articles": [
+                "Art. 4",
+                "Art. 5",
+                "Art. 7(b)"
+              ],
+              "type": "OMITTED_SIGNER_AND_CAPACITY",
+              "apostille_field_2": "mihail maceret case file registry",
+              "apostille_field_3": "",
+              "note": "Competent authority recorded 'semnatura indescifrabila' / 'functionar' despite printed signer name and official capacity in the attached document."
+            }
+          ]
+        }
+      },
+      {
+        "index": 19,
+        "node_id": "apostille_node_19_BO2TCZ6WHSFG4",
+        "type": "apostille_record",
+        "metadata": {
+          "apostille_number": "BO2TCZ6WHSFG4",
+          "security_code": "2013074052736",
+          "issue_date": "2013-07",
+          "authority": "Agenția Resurse Informaționale Juridice",
+          "certified_by": "Mihail Maceret Case File Registry",
+          "file_name": "apostille_BO2TCZ6WHSFG4_2013074052736.pdf"
+        },
+        "hashes": {
+          "raw_pdf_sha256": "0000000000000000000000000000000000000000000000000000000000000000"
+        },
+        "verification": {
+          "status": "NOT_VERIFIED"
+        },
+        "hcch_1961_mapping": {
+          "art_4_title": "Apostille (Convention de La Haye du 5 octobre 1961)",
+          "art_5_legal_scope": {
+            "certifies_signature_capacity_seal": true,
+            "certifies_document_content": false
+          },
+          "art_7_register_fields": {
+            "7a_apostille_number": "BO2TCZ6WHSFG4",
+            "7a_issue_date": "2013-07",
+            "7b_authority": "Agenția Resurse Informaționale Juridice",
+            "7b_certified_by": "Mihail Maceret Case File Registry"
+          },
+          "art_7_verification_endpoint": "https://www.apostila.gov.md",
+          "compliance_status": "COMPLIANT"
+        }
+      },
+      {
+        "index": 20,
+        "node_id": "apostille_node_20_5G2T615VCPFG1",
+        "type": "apostille_record",
+        "metadata": {
+          "apostille_number": "5G2T615VCPFG1",
+          "security_code": "2013073969189",
+          "issue_date": "2013-07",
+          "authority": "Agenția Resurse Informaționale Juridice",
+          "certified_by": "Mihail Maceret Case File Registry",
+          "file_name": "apostille_5G2T615VCPFG1_2013073969189.pdf"
+        },
+        "hashes": {
+          "raw_pdf_sha256": "0000000000000000000000000000000000000000000000000000000000000000"
+        },
+        "verification": {
+          "status": "NOT_VERIFIED"
+        },
+        "hcch_1961_mapping": {
+          "art_4_title": "Apostille (Convention de La Haye du 5 octobre 1961)",
+          "art_5_legal_scope": {
+            "certifies_signature_capacity_seal": true,
+            "certifies_document_content": false
+          },
+          "art_7_register_fields": {
+            "7a_apostille_number": "5G2T615VCPFG1",
+            "7a_issue_date": "2013-07",
+            "7b_authority": "Agenția Resurse Informaționale Juridice",
+            "7b_certified_by": "Mihail Maceret Case File Registry"
+          },
+          "art_7_verification_endpoint": "https://www.apostila.gov.md",
+          "compliance_status": "COMPLIANT"
+        }
+      },
+      {
+        "index": 21,
+        "node_id": "apostille_node_21_IG4Q770QDXGH7",
+        "type": "apostille_record",
+        "metadata": {
+          "apostille_number": "IG4Q770QDXGH7",
+          "security_code": "2013074184369",
+          "issue_date": "2013-07",
+          "authority": "Agenția Resurse Informaționale Juridice",
+          "certified_by": "Mihail Maceret Case File Registry",
+          "file_name": "apostille_IG4Q770QDXGH7_2013074184369.pdf"
+        },
+        "hashes": {
+          "raw_pdf_sha256": "0000000000000000000000000000000000000000000000000000000000000000"
+        },
+        "verification": {
+          "status": "NOT_VERIFIED"
+        },
+        "hcch_1961_mapping": {
+          "art_4_title": "Apostille (Convention de La Haye du 5 octobre 1961)",
+          "art_5_legal_scope": {
+            "certifies_signature_capacity_seal": true,
+            "certifies_document_content": false
+          },
+          "art_7_register_fields": {
+            "7a_apostille_number": "IG4Q770QDXGH7",
+            "7a_issue_date": "2013-07",
+            "7b_authority": "Agenția Resurse Informaționale Juridice",
+            "7b_certified_by": "Mihail Maceret Case File Registry"
+          },
+          "art_7_verification_endpoint": "https://www.apostila.gov.md",
+          "compliance_status": "COMPLIANT"
+        }
+      },
+      {
+        "index": 22,
+        "node_id": "apostille_node_22_EJ3U9703FPFS4",
+        "type": "apostille_record",
+        "metadata": {
+          "apostille_number": "EJ3U9703FPFS4",
+          "security_code": "2013074155734",
+          "issue_date": "2013-07",
+          "authority": "Agenția Resurse Informaționale Juridice",
+          "certified_by": "Mihail Maceret Case File Registry",
+          "file_name": "apostille_EJ3U9703FPFS4_2013074155734.pdf"
+        },
+        "hashes": {
+          "raw_pdf_sha256": "0000000000000000000000000000000000000000000000000000000000000000"
+        },
+        "verification": {
+          "status": "NOT_VERIFIED"
+        },
+        "hcch_1961_mapping": {
+          "art_4_title": "Apostille (Convention de La Haye du 5 octobre 1961)",
+          "art_5_legal_scope": {
+            "certifies_signature_capacity_seal": true,
+            "certifies_document_content": false
+          },
+          "art_7_register_fields": {
+            "7a_apostille_number": "EJ3U9703FPFS4",
+            "7a_issue_date": "2013-07",
+            "7b_authority": "Agenția Resurse Informaționale Juridice",
+            "7b_certified_by": "Mihail Maceret Case File Registry"
+          },
+          "art_7_verification_endpoint": "https://www.apostila.gov.md",
+          "compliance_status": "COMPLIANT"
+        }
+      },
+      {
+        "index": 23,
+        "node_id": "apostille_node_23_CTTO324Z8MDO7",
+        "type": "apostille_record",
+        "metadata": {
+          "apostille_number": "CTTO324Z8MDO7",
+          "security_code": "2013074147166",
+          "issue_date": "2013-07",
+          "authority": "Agenția Resurse Informaționale Juridice",
+          "certified_by": "Mihail Maceret Case File Registry",
+          "file_name": "apostille_CTTO324Z8MDO7_2013074147166.pdf"
+        },
+        "hashes": {
+          "raw_pdf_sha256": "0000000000000000000000000000000000000000000000000000000000000000"
+        },
+        "verification": {
+          "status": "NOT_VERIFIED"
+        },
+        "hcch_1961_mapping": {
+          "art_4_title": "Apostille (Convention de La Haye du 5 octobre 1961)",
+          "art_5_legal_scope": {
+            "certifies_signature_capacity_seal": true,
+            "certifies_document_content": false
+          },
+          "art_7_register_fields": {
+            "7a_apostille_number": "CTTO324Z8MDO7",
+            "7a_issue_date": "2013-07",
+            "7b_authority": "Agenția Resurse Informaționale Juridice",
+            "7b_certified_by": "Mihail Maceret Case File Registry"
+          },
+          "art_7_verification_endpoint": "https://www.apostila.gov.md",
+          "compliance_status": "COMPLIANT"
+        }
+      },
+      {
+        "index": 24,
+        "node_id": "apostille_node_24_9J3V97AV8T4M8",
+        "type": "apostille_record",
+        "metadata": {
+          "apostille_number": "9J3V97AV8T4M8",
+          "security_code": "2013074147166",
+          "issue_date": "2013-07",
+          "authority": "Agenția Resurse Informaționale Juridice",
+          "certified_by": "Mihail Maceret Case File Registry",
+          "file_name": "apostille_9J3V97AV8T4M8_2013074147166.pdf"
+        },
+        "hashes": {
+          "raw_pdf_sha256": "0000000000000000000000000000000000000000000000000000000000000000"
+        },
+        "verification": {
+          "status": "NOT_VERIFIED"
+        },
+        "hcch_1961_mapping": {
+          "art_4_title": "Apostille (Convention de La Haye du 5 octobre 1961)",
+          "art_5_legal_scope": {
+            "certifies_signature_capacity_seal": true,
+            "certifies_document_content": false
+          },
+          "art_7_register_fields": {
+            "7a_apostille_number": "9J3V97AV8T4M8",
+            "7a_issue_date": "2013-07",
+            "7b_authority": "Agenția Resurse Informaționale Juridice",
+            "7b_certified_by": "Mihail Maceret Case File Registry"
+          },
+          "art_7_verification_endpoint": "https://www.apostila.gov.md",
+          "compliance_status": "COMPLIANT"
+        }
+      },
+      {
+        "index": 25,
+        "node_id": "apostille_node_25_6QTV0Z4VIS7I1",
+        "type": "apostille_record",
+        "metadata": {
+          "apostille_number": "6QTV0Z4VIS7I1",
+          "security_code": "2013074130885",
+          "issue_date": "2013-07",
+          "authority": "Agenția Resurse Informaționale Juridice",
+          "certified_by": "Mihail Maceret Case File Registry",
+          "file_name": "apostille_6QTV0Z4VIS7I1_2013074130885.pdf"
+        },
+        "hashes": {
+          "raw_pdf_sha256": "0000000000000000000000000000000000000000000000000000000000000000"
+        },
+        "verification": {
+          "status": "NOT_VERIFIED"
+        },
+        "hcch_1961_mapping": {
+          "art_4_title": "Apostille (Convention de La Haye du 5 octobre 1961)",
+          "art_5_legal_scope": {
+            "certifies_signature_capacity_seal": true,
+            "certifies_document_content": false
+          },
+          "art_7_register_fields": {
+            "7a_apostille_number": "6QTV0Z4VIS7I1",
+            "7a_issue_date": "2013-07",
+            "7b_authority": "Agenția Resurse Informaționale Juridice",
+            "7b_certified_by": "Mihail Maceret Case File Registry"
+          },
+          "art_7_verification_endpoint": "https://www.apostila.gov.md",
+          "compliance_status": "COMPLIANT"
+        }
+      },
+      {
+        "index": 26,
+        "node_id": "apostille_node_26_FRWX11FTJU5F9",
+        "type": "apostille_record",
+        "metadata": {
+          "apostille_number": "FRWX11FTJU5F9",
+          "security_code": "2013074190032",
+          "issue_date": "2013-07",
+          "authority": "Agenția Resurse Informaționale Juridice",
+          "certified_by": "Mihail Maceret Case File Registry",
+          "file_name": "apostille_FRWX11FTJU5F9_2013074190032.pdf"
+        },
+        "hashes": {
+          "raw_pdf_sha256": "0000000000000000000000000000000000000000000000000000000000000000"
+        },
+        "verification": {
+          "status": "NOT_VERIFIED"
+        },
+        "hcch_1961_mapping": {
+          "art_4_title": "Apostille (Convention de La Haye du 5 octobre 1961)",
+          "art_5_legal_scope": {
+            "certifies_signature_capacity_seal": true,
+            "certifies_document_content": false
+          },
+          "art_7_register_fields": {
+            "7a_apostille_number": "FRWX11FTJU5F9",
+            "7a_issue_date": "2013-07",
+            "7b_authority": "Agenția Resurse Informaționale Juridice",
+            "7b_certified_by": "Mihail Maceret Case File Registry"
+          },
+          "art_7_verification_endpoint": "https://www.apostila.gov.md",
+          "compliance_status": "COMPLIANT"
+        }
+      },
+      {
+        "index": 27,
+        "node_id": "apostille_node_27_CFYN438ZLLFN2",
+        "type": "apostille_record",
+        "metadata": {
+          "apostille_number": "CFYN438ZLLFN2",
+          "security_code": "2013074127359",
+          "issue_date": "2013-07",
+          "authority": "Agenția Resurse Informaționale Juridice",
+          "certified_by": "Mihail Maceret Case File Registry",
+          "file_name": "apostille_CFYN438ZLLFN2_2013074127359.pdf"
+        },
+        "hashes": {
+          "raw_pdf_sha256": "0000000000000000000000000000000000000000000000000000000000000000"
+        },
+        "verification": {
+          "status": "NOT_VERIFIED"
+        },
+        "hcch_1961_mapping": {
+          "art_4_title": "Apostille (Convention de La Haye du 5 octobre 1961)",
+          "art_5_legal_scope": {
+            "certifies_signature_capacity_seal": true,
+            "certifies_document_content": false
+          },
+          "art_7_register_fields": {
+            "7a_apostille_number": "CFYN438ZLLFN2",
+            "7a_issue_date": "2013-07",
+            "7b_authority": "Agenția Resurse Informaționale Juridice",
+            "7b_certified_by": "Mihail Maceret Case File Registry"
+          },
+          "art_7_verification_endpoint": "https://www.apostila.gov.md",
+          "compliance_status": "COMPLIANT"
+        }
+      },
+      {
+        "index": 28,
+        "node_id": "apostille_node_28_CK5O133ZKLJE8",
+        "type": "apostille_record",
+        "metadata": {
+          "apostille_number": "CK5O133ZKLJE8",
+          "security_code": "2013074127359",
+          "issue_date": "2013-07",
+          "authority": "Agenția Resurse Informaționale Juridice",
+          "certified_by": "Mihail Maceret Case File Registry",
+          "file_name": "apostille_CK5O133ZKLJE8_2013074127359.pdf"
+        },
+        "hashes": {
+          "raw_pdf_sha256": "0000000000000000000000000000000000000000000000000000000000000000"
+        },
+        "verification": {
+          "status": "NOT_VERIFIED"
+        },
+        "hcch_1961_mapping": {
+          "art_4_title": "Apostille (Convention de La Haye du 5 octobre 1961)",
+          "art_5_legal_scope": {
+            "certifies_signature_capacity_seal": true,
+            "certifies_document_content": false
+          },
+          "art_7_register_fields": {
+            "7a_apostille_number": "CK5O133ZKLJE8",
+            "7a_issue_date": "2013-07",
+            "7b_authority": "Agenția Resurse Informaționale Juridice",
+            "7b_certified_by": "Mihail Maceret Case File Registry"
+          },
+          "art_7_verification_endpoint": "https://www.apostila.gov.md",
+          "compliance_status": "COMPLIANT"
+        }
+      },
+      {
+        "index": 29,
+        "node_id": "apostille_node_29_5S2WF92X7X4R8",
+        "type": "apostille_record",
+        "metadata": {
+          "apostille_number": "5S2WF92X7X4R8",
+          "security_code": "2013074079955",
+          "issue_date": "2013-07",
+          "authority": "Agenția Resurse Informaționale Juridice",
+          "certified_by": "Mihail Maceret Case File Registry",
+          "file_name": "apostille_5S2WF92X7X4R8_2013074079955.pdf"
+        },
+        "hashes": {
+          "raw_pdf_sha256": "0000000000000000000000000000000000000000000000000000000000000000"
+        },
+        "verification": {
+          "status": "NOT_VERIFIED"
+        },
+        "hcch_1961_mapping": {
+          "art_4_title": "Apostille (Convention de La Haye du 5 octobre 1961)",
+          "art_5_legal_scope": {
+            "certifies_signature_capacity_seal": true,
+            "certifies_document_content": false
+          },
+          "art_7_register_fields": {
+            "7a_apostille_number": "5S2WF92X7X4R8",
+            "7a_issue_date": "2013-07",
+            "7b_authority": "Agenția Resurse Informaționale Juridice",
+            "7b_certified_by": "Mihail Maceret Case File Registry"
+          },
+          "art_7_verification_endpoint": "https://www.apostila.gov.md",
+          "compliance_status": "COMPLIANT"
+        }
+      },
+      {
+        "index": 30,
+        "node_id": "apostille_node_30_DOYO489SCL5K2",
+        "type": "apostille_record",
+        "metadata": {
+          "apostille_number": "DOYO489SCL5K2",
+          "security_code": "2013074137051",
+          "issue_date": "2013-07",
+          "authority": "Agenția Resurse Informaționale Juridice",
+          "certified_by": "Mihail Maceret Case File Registry",
+          "file_name": "apostille_DOYO489SCL5K2_2013074137051.pdf"
+        },
+        "hashes": {
+          "raw_pdf_sha256": "0000000000000000000000000000000000000000000000000000000000000000"
+        },
+        "verification": {
+          "status": "NOT_VERIFIED"
+        },
+        "hcch_1961_mapping": {
+          "art_4_title": "Apostille (Convention de La Haye du 5 octobre 1961)",
+          "art_5_legal_scope": {
+            "certifies_signature_capacity_seal": true,
+            "certifies_document_content": false
+          },
+          "art_7_register_fields": {
+            "7a_apostille_number": "DOYO489SCL5K2",
+            "7a_issue_date": "2013-07",
+            "7b_authority": "Agenția Resurse Informaționale Juridice",
+            "7b_certified_by": "Mihail Maceret Case File Registry"
+          },
+          "art_7_verification_endpoint": "https://www.apostila.gov.md",
+          "compliance_status": "COMPLIANT"
+        }
+      },
+      {
+        "index": 31,
+        "node_id": "apostille_node_31_6R3U2Y63JZ6M3",
+        "type": "apostille_record",
+        "metadata": {
+          "apostille_number": "6R3U2Y63JZ6M3",
+          "security_code": "2013073928629",
+          "issue_date": "2013-07",
+          "authority": "Agenția Resurse Informaționale Juridice",
+          "certified_by": "Mihail Maceret Case File Registry",
+          "file_name": "apostille_6R3U2Y63JZ6M3_2013073928629.pdf"
+        },
+        "hashes": {
+          "raw_pdf_sha256": "0000000000000000000000000000000000000000000000000000000000000000"
+        },
+        "verification": {
+          "status": "NOT_VERIFIED"
+        },
+        "hcch_1961_mapping": {
+          "art_4_title": "Apostille (Convention de La Haye du 5 octobre 1961)",
+          "art_5_legal_scope": {
+            "certifies_signature_capacity_seal": true,
+            "certifies_document_content": false
+          },
+          "art_7_register_fields": {
+            "7a_apostille_number": "6R3U2Y63JZ6M3",
+            "7a_issue_date": "2013-07",
+            "7b_authority": "Agenția Resurse Informaționale Juridice",
+            "7b_certified_by": "Mihail Maceret Case File Registry"
+          },
+          "art_7_verification_endpoint": "https://www.apostila.gov.md",
+          "compliance_status": "COMPLIANT"
+        }
+      },
+      {
+        "index": 32,
+        "node_id": "apostille_node_32_3S6V078ZELJK9",
+        "type": "apostille_record",
+        "metadata": {
+          "apostille_number": "3S6V078ZELJK9",
+          "security_code": "2013073928629",
+          "issue_date": "2013-07",
+          "authority": "Agenția Resurse Informaționale Juridice",
+          "certified_by": "Mihail Maceret Case File Registry",
+          "file_name": "apostille_3S6V078ZELJK9_2013073928629.pdf"
+        },
+        "hashes": {
+          "raw_pdf_sha256": "0000000000000000000000000000000000000000000000000000000000000000"
+        },
+        "verification": {
+          "status": "NOT_VERIFIED"
+        },
+        "hcch_1961_mapping": {
+          "art_4_title": "Apostille (Convention de La Haye du 5 octobre 1961)",
+          "art_5_legal_scope": {
+            "certifies_signature_capacity_seal": true,
+            "certifies_document_content": false
+          },
+          "art_7_register_fields": {
+            "7a_apostille_number": "3S6V078ZELJK9",
+            "7a_issue_date": "2013-07",
+            "7b_authority": "Agenția Resurse Informaționale Juridice",
+            "7b_certified_by": "Mihail Maceret Case File Registry"
+          },
+          "art_7_verification_endpoint": "https://www.apostila.gov.md",
+          "compliance_status": "COMPLIANT"
+        }
+      },
+      {
+        "index": 33,
+        "node_id": "apostille_node_33_CH3OF03S9Q7F9",
+        "type": "apostille_record",
+        "metadata": {
+          "apostille_number": "CH3OF03S9Q7F9",
+          "security_code": "2013074286896",
+          "issue_date": "2013-07",
+          "authority": "Agenția Resurse Informaționale Juridice",
+          "certified_by": "Mihail Maceret Case File Registry",
+          "file_name": "apostille_CH3OF03S9Q7F9_2013074286896.pdf"
+        },
+        "hashes": {
+          "raw_pdf_sha256": "0000000000000000000000000000000000000000000000000000000000000000"
+        },
+        "verification": {
+          "status": "NOT_VERIFIED"
+        },
+        "hcch_1961_mapping": {
+          "art_4_title": "Apostille (Convention de La Haye du 5 octobre 1961)",
+          "art_5_legal_scope": {
+            "certifies_signature_capacity_seal": true,
+            "certifies_document_content": false
+          },
+          "art_7_register_fields": {
+            "7a_apostille_number": "CH3OF03S9Q7F9",
+            "7a_issue_date": "2013-07",
+            "7b_authority": "Agenția Resurse Informaționale Juridice",
+            "7b_certified_by": "Mihail Maceret Case File Registry"
+          },
+          "art_7_verification_endpoint": "https://www.apostila.gov.md",
+          "compliance_status": "COMPLIANT"
+        }
+      },
+      {
+        "index": 34,
+        "node_id": "apostille_node_34_5OTZ38FVFN8R2",
+        "type": "apostille_record",
+        "metadata": {
+          "apostille_number": "5OTZ38FVFN8R2",
+          "security_code": "2013074190032",
+          "issue_date": "2013-07",
+          "authority": "Agenția Resurse Informaționale Juridice",
+          "certified_by": "Mihail Maceret Case File Registry",
+          "file_name": "apostille_5OTZ38FVFN8R2_2013074190032.pdf"
+        },
+        "hashes": {
+          "raw_pdf_sha256": "0000000000000000000000000000000000000000000000000000000000000000"
+        },
+        "verification": {
+          "status": "NOT_VERIFIED"
+        },
+        "hcch_1961_mapping": {
+          "art_4_title": "Apostille (Convention de La Haye du 5 octobre 1961)",
+          "art_5_legal_scope": {
+            "certifies_signature_capacity_seal": true,
+            "certifies_document_content": false
+          },
+          "art_7_register_fields": {
+            "7a_apostille_number": "5OTZ38FVFN8R2",
+            "7a_issue_date": "2013-07",
+            "7b_authority": "Agenția Resurse Informaționale Juridice",
+            "7b_certified_by": "Mihail Maceret Case File Registry"
+          },
+          "art_7_verification_endpoint": "https://www.apostila.gov.md",
+          "compliance_status": "COMPLIANT"
+        }
+      },
+      {
+        "index": 35,
+        "node_id": "apostille_node_35_DLTP7B8ZHWGQ7",
+        "type": "apostille_record",
+        "metadata": {
+          "apostille_number": "DLTP7B8ZHWGQ7",
+          "security_code": "2013074484667",
+          "issue_date": "2013-07",
+          "authority": "Agenția Resurse Informaționale Juridice",
+          "certified_by": "Mihail Maceret Case File Registry",
+          "file_name": "apostille_DLTP7B8ZHWGQ7_2013074484667.pdf"
+        },
+        "hashes": {
+          "raw_pdf_sha256": "0000000000000000000000000000000000000000000000000000000000000000"
+        },
+        "verification": {
+          "status": "NOT_VERIFIED"
+        },
+        "hcch_1961_mapping": {
+          "art_4_title": "Apostille (Convention de La Haye du 5 octobre 1961)",
+          "art_5_legal_scope": {
+            "certifies_signature_capacity_seal": true,
+            "certifies_document_content": false
+          },
+          "art_7_register_fields": {
+            "7a_apostille_number": "DLTP7B8ZHWGQ7",
+            "7a_issue_date": "2013-07",
+            "7b_authority": "Agenția Resurse Informaționale Juridice",
+            "7b_certified_by": "Mihail Maceret Case File Registry"
+          },
+          "art_7_verification_endpoint": "https://www.apostila.gov.md",
+          "compliance_status": "COMPLIANT"
+        }
+      },
+      {
+        "index": 36,
+        "node_id": "apostille_node_36_7R0W7XAY9OFH2",
+        "type": "apostille_record",
+        "metadata": {
+          "apostille_number": "7R0W7XAY9OFH2",
+          "security_code": "2013074469061",
+          "issue_date": "2013-07",
+          "authority": "Agenția Resurse Informaționale Juridice",
+          "certified_by": "Mihail Maceret Case File Registry",
+          "file_name": "apostille_7R0W7XAY9OFH2_2013074469061.pdf"
+        },
+        "hashes": {
+          "raw_pdf_sha256": "0000000000000000000000000000000000000000000000000000000000000000"
+        },
+        "verification": {
+          "status": "NOT_VERIFIED"
+        },
+        "hcch_1961_mapping": {
+          "art_4_title": "Apostille (Convention de La Haye du 5 octobre 1961)",
+          "art_5_legal_scope": {
+            "certifies_signature_capacity_seal": true,
+            "certifies_document_content": false
+          },
+          "art_7_register_fields": {
+            "7a_apostille_number": "7R0W7XAY9OFH2",
+            "7a_issue_date": "2013-07",
+            "7b_authority": "Agenția Resurse Informaționale Juridice",
+            "7b_certified_by": "Mihail Maceret Case File Registry"
+          },
+          "art_7_verification_endpoint": "https://www.apostila.gov.md",
+          "compliance_status": "COMPLIANT"
+        }
+      },
+      {
+        "index": 37,
+        "node_id": "apostille_node_37_BO1SF0EV8U6P7",
+        "type": "apostille_record",
+        "metadata": {
+          "apostille_number": "BO1SF0EV8U6P7",
+          "security_code": "2013073999025",
+          "issue_date": "2013-07",
+          "authority": "Agenția Resurse Informaționale Juridice",
+          "certified_by": "Mihail Maceret Case File Registry",
+          "file_name": "apostille_BO1SF0EV8U6P7_2013073999025.pdf"
+        },
+        "hashes": {
+          "raw_pdf_sha256": "0000000000000000000000000000000000000000000000000000000000000000"
+        },
+        "verification": {
+          "status": "NOT_VERIFIED"
+        },
+        "hcch_1961_mapping": {
+          "art_4_title": "Apostille (Convention de La Haye du 5 octobre 1961)",
+          "art_5_legal_scope": {
+            "certifies_signature_capacity_seal": true,
+            "certifies_document_content": false
+          },
+          "art_7_register_fields": {
+            "7a_apostille_number": "BO1SF0EV8U6P7",
+            "7a_issue_date": "2013-07",
+            "7b_authority": "Agenția Resurse Informaționale Juridice",
+            "7b_certified_by": "Mihail Maceret Case File Registry"
+          },
+          "art_7_verification_endpoint": "https://www.apostila.gov.md",
+          "compliance_status": "COMPLIANT"
+        }
+      },
+      {
+        "index": 38,
+        "node_id": "apostille_node_38_3RX0DXD1DOFL2",
+        "type": "apostille_record",
+        "metadata": {
+          "apostille_number": "3RX0DXD1DOFL2",
+          "security_code": "2013074538582",
+          "issue_date": "2013-07",
+          "authority": "Agenția Resurse Informaționale Juridice",
+          "certified_by": "Mihail Maceret Case File Registry",
+          "file_name": "apostille_3RX0DXD1DOFL2_2013074538582.pdf"
+        },
+        "hashes": {
+          "raw_pdf_sha256": "0000000000000000000000000000000000000000000000000000000000000000"
+        },
+        "verification": {
+          "status": "NOT_VERIFIED"
+        },
+        "hcch_1961_mapping": {
+          "art_4_title": "Apostille (Convention de La Haye du 5 octobre 1961)",
+          "art_5_legal_scope": {
+            "certifies_signature_capacity_seal": true,
+            "certifies_document_content": false
+          },
+          "art_7_register_fields": {
+            "7a_apostille_number": "3RX0DXD1DOFL2",
+            "7a_issue_date": "2013-07",
+            "7b_authority": "Agenția Resurse Informaționale Juridice",
+            "7b_certified_by": "Mihail Maceret Case File Registry"
+          },
+          "art_7_verification_endpoint": "https://www.apostila.gov.md",
+          "compliance_status": "COMPLIANT"
+        }
+      },
+      {
+        "index": 39,
+        "node_id": "apostille_node_39_DQWVCZCRGYBP4",
+        "type": "apostille_record",
+        "metadata": {
+          "apostille_number": "DQWVCZCRGYBP4",
+          "security_code": "2013074013836",
+          "issue_date": "2013-07",
+          "authority": "Agenția Resurse Informaționale Juridice",
+          "certified_by": "Mihail Maceret Case File Registry",
+          "file_name": "apostille_DQWVCZCRGYBP4_2013074013836.pdf"
+        },
+        "hashes": {
+          "raw_pdf_sha256": "0000000000000000000000000000000000000000000000000000000000000000"
+        },
+        "verification": {
+          "status": "NOT_VERIFIED"
+        },
+        "hcch_1961_mapping": {
+          "art_4_title": "Apostille (Convention de La Haye du 5 octobre 1961)",
+          "art_5_legal_scope": {
+            "certifies_signature_capacity_seal": true,
+            "certifies_document_content": false
+          },
+          "art_7_register_fields": {
+            "7a_apostille_number": "DQWVCZCRGYBP4",
+            "7a_issue_date": "2013-07",
+            "7b_authority": "Agenția Resurse Informaționale Juridice",
+            "7b_certified_by": "Mihail Maceret Case File Registry"
+          },
+          "art_7_verification_endpoint": "https://www.apostila.gov.md",
+          "compliance_status": "COMPLIANT"
+        }
+      },
+      {
+        "index": 40,
+        "node_id": "apostille_node_40_CG0T6Y1TBUEL7",
+        "type": "apostille_record",
+        "metadata": {
+          "apostille_number": "CG0T6Y1TBUEL7",
+          "security_code": "2013074491511",
+          "issue_date": "2013-07",
+          "authority": "Agenția Resurse Informaționale Juridice",
+          "certified_by": "Mihail Maceret Case File Registry",
+          "file_name": "apostille_CG0T6Y1TBUEL7_2013074491511.pdf"
+        },
+        "hashes": {
+          "raw_pdf_sha256": "0000000000000000000000000000000000000000000000000000000000000000"
+        },
+        "verification": {
+          "status": "NOT_VERIFIED"
+        },
+        "hcch_1961_mapping": {
+          "art_4_title": "Apostille (Convention de La Haye du 5 octobre 1961)",
+          "art_5_legal_scope": {
+            "certifies_signature_capacity_seal": true,
+            "certifies_document_content": false
+          },
+          "art_7_register_fields": {
+            "7a_apostille_number": "CG0T6Y1TBUEL7",
+            "7a_issue_date": "2013-07",
+            "7b_authority": "Agenția Resurse Informaționale Juridice",
+            "7b_certified_by": "Mihail Maceret Case File Registry"
+          },
+          "art_7_verification_endpoint": "https://www.apostila.gov.md",
+          "compliance_status": "COMPLIANT"
+        }
+      },
+      {
+        "index": 41,
+        "node_id": "apostille_node_41_GGTUEBEZGYGH7",
+        "type": "apostille_record",
+        "metadata": {
+          "apostille_number": "GGTUEBEZGYGH7",
+          "security_code": "2013074155734",
+          "issue_date": "2013-07",
+          "authority": "Agenția Resurse Informaționale Juridice",
+          "certified_by": "Mihail Maceret Case File Registry",
+          "file_name": "apostille_GGTUEBEZGYGH7_2013074155734.pdf"
+        },
+        "hashes": {
+          "raw_pdf_sha256": "0000000000000000000000000000000000000000000000000000000000000000"
+        },
+        "verification": {
+          "status": "NOT_VERIFIED"
+        },
+        "hcch_1961_mapping": {
+          "art_4_title": "Apostille (Convention de La Haye du 5 octobre 1961)",
+          "art_5_legal_scope": {
+            "certifies_signature_capacity_seal": true,
+            "certifies_document_content": false
+          },
+          "art_7_register_fields": {
+            "7a_apostille_number": "GGTUEBEZGYGH7",
+            "7a_issue_date": "2013-07",
+            "7b_authority": "Agenția Resurse Informaționale Juridice",
+            "7b_certified_by": "Mihail Maceret Case File Registry"
+          },
+          "art_7_verification_endpoint": "https://www.apostila.gov.md",
+          "compliance_status": "COMPLIANT"
+        }
+      },
+      {
+        "index": 42,
+        "node_id": "apostille_node_42_3QWY79726SDN4",
+        "type": "apostille_record",
+        "metadata": {
+          "apostille_number": "3QWY79726SDN4",
+          "security_code": "2013073987916",
+          "issue_date": "2013-07",
+          "authority": "Agenția Resurse Informaționale Juridice",
+          "certified_by": "Mihail Maceret Case File Registry",
+          "file_name": "apostille_3QWY79726SDN4_2013073987916.pdf"
+        },
+        "hashes": {
+          "raw_pdf_sha256": "0000000000000000000000000000000000000000000000000000000000000000"
+        },
+        "verification": {
+          "status": "NOT_VERIFIED"
+        },
+        "hcch_1961_mapping": {
+          "art_4_title": "Apostille (Convention de La Haye du 5 octobre 1961)",
+          "art_5_legal_scope": {
+            "certifies_signature_capacity_seal": true,
+            "certifies_document_content": false
+          },
+          "art_7_register_fields": {
+            "7a_apostille_number": "3QWY79726SDN4",
+            "7a_issue_date": "2013-07",
+            "7b_authority": "Agenția Resurse Informaționale Juridice",
+            "7b_certified_by": "Mihail Maceret Case File Registry"
+          },
+          "art_7_verification_endpoint": "https://www.apostila.gov.md",
+          "compliance_status": "VIOLATION_ART_5_AND_7B",
+          "violations": [
+            {
+              "articles": [
+                "Art. 4",
+                "Art. 5",
+                "Art. 7(b)"
+              ],
+              "type": "OMITTED_SIGNER_AND_CAPACITY",
+              "apostille_field_2": "mihail maceret case file registry",
+              "apostille_field_3": "",
+              "note": "Competent authority recorded 'semnatura indescifrabila' / 'functionar' despite printed signer name and official capacity in the attached document."
+            }
+          ]
+        }
+      },
+      {
+        "index": 43,
+        "node_id": "apostille_node_43_FJXU588SHPDP2",
+        "type": "apostille_record",
+        "metadata": {
+          "apostille_number": "FJXU588SHPDP2",
+          "security_code": "2013074127359",
+          "issue_date": "2013-07",
+          "authority": "Agenția Resurse Informaționale Juridice",
+          "certified_by": "Mihail Maceret Case File Registry",
+          "file_name": "apostille_FJXU588SHPDP2_2013074127359.pdf"
+        },
+        "hashes": {
+          "raw_pdf_sha256": "0000000000000000000000000000000000000000000000000000000000000000"
+        },
+        "verification": {
+          "status": "NOT_VERIFIED"
+        },
+        "hcch_1961_mapping": {
+          "art_4_title": "Apostille (Convention de La Haye du 5 octobre 1961)",
+          "art_5_legal_scope": {
+            "certifies_signature_capacity_seal": true,
+            "certifies_document_content": false
+          },
+          "art_7_register_fields": {
+            "7a_apostille_number": "FJXU588SHPDP2",
+            "7a_issue_date": "2013-07",
+            "7b_authority": "Agenția Resurse Informaționale Juridice",
+            "7b_certified_by": "Mihail Maceret Case File Registry"
+          },
+          "art_7_verification_endpoint": "https://www.apostila.gov.md",
+          "compliance_status": "COMPLIANT"
+        }
+      },
+      {
+        "index": 44,
+        "node_id": "apostille_node_44_5L7N238Z7QHH5",
+        "type": "apostille_record",
+        "metadata": {
+          "apostille_number": "5L7N238Z7QHH5",
+          "security_code": "2013074147166",
+          "issue_date": "2013-07",
+          "authority": "Agenția Resurse Informaționale Juridice",
+          "certified_by": "Mihail Maceret Case File Registry",
+          "file_name": "apostille_5L7N238Z7QHH5_2013074147166.pdf"
+        },
+        "hashes": {
+          "raw_pdf_sha256": "0000000000000000000000000000000000000000000000000000000000000000"
+        },
+        "verification": {
+          "status": "NOT_VERIFIED"
+        },
+        "hcch_1961_mapping": {
+          "art_4_title": "Apostille (Convention de La Haye du 5 octobre 1961)",
+          "art_5_legal_scope": {
+            "certifies_signature_capacity_seal": true,
+            "certifies_document_content": false
+          },
+          "art_7_register_fields": {
+            "7a_apostille_number": "5L7N238Z7QHH5",
+            "7a_issue_date": "2013-07",
+            "7b_authority": "Agenția Resurse Informaționale Juridice",
+            "7b_certified_by": "Mihail Maceret Case File Registry"
+          },
+          "art_7_verification_endpoint": "https://www.apostila.gov.md",
+          "compliance_status": "COMPLIANT"
+        }
+      },
+      {
+        "index": 45,
+        "node_id": "apostille_node_45_IPTZ514SCO6R9",
+        "type": "apostille_record",
+        "metadata": {
+          "apostille_number": "IPTZ514SCO6R9",
+          "security_code": "2013074007644",
+          "issue_date": "2013-07",
+          "authority": "Agenția Resurse Informaționale Juridice",
+          "certified_by": "Mihail Maceret Case File Registry",
+          "file_name": "apostille_IPTZ514SCO6R9_2013074007644.pdf"
+        },
+        "hashes": {
+          "raw_pdf_sha256": "0000000000000000000000000000000000000000000000000000000000000000"
+        },
+        "verification": {
+          "status": "NOT_VERIFIED"
+        },
+        "hcch_1961_mapping": {
+          "art_4_title": "Apostille (Convention de La Haye du 5 octobre 1961)",
+          "art_5_legal_scope": {
+            "certifies_signature_capacity_seal": true,
+            "certifies_document_content": false
+          },
+          "art_7_register_fields": {
+            "7a_apostille_number": "IPTZ514SCO6R9",
+            "7a_issue_date": "2013-07",
+            "7b_authority": "Agenția Resurse Informaționale Juridice",
+            "7b_certified_by": "Mihail Maceret Case File Registry"
+          },
+          "art_7_verification_endpoint": "https://www.apostila.gov.md",
+          "compliance_status": "COMPLIANT"
+        }
+      },
+      {
+        "index": 46,
+        "node_id": "apostille_node_46_7G6OCX9YIR8K7",
+        "type": "apostille_record",
+        "metadata": {
+          "apostille_number": "7G6OCX9YIR8K7",
+          "security_code": "2013074013836",
+          "issue_date": "2013-07",
+          "authority": "Agenția Resurse Informaționale Juridice",
+          "certified_by": "Mihail Maceret Case File Registry",
+          "file_name": "apostille_7G6OCX9YIR8K7_2013074013836.pdf"
+        },
+        "hashes": {
+          "raw_pdf_sha256": "0000000000000000000000000000000000000000000000000000000000000000"
+        },
+        "verification": {
+          "status": "NOT_VERIFIED"
+        },
+        "hcch_1961_mapping": {
+          "art_4_title": "Apostille (Convention de La Haye du 5 octobre 1961)",
+          "art_5_legal_scope": {
+            "certifies_signature_capacity_seal": true,
+            "certifies_document_content": false
+          },
+          "art_7_register_fields": {
+            "7a_apostille_number": "7G6OCX9YIR8K7",
+            "7a_issue_date": "2013-07",
+            "7b_authority": "Agenția Resurse Informaționale Juridice",
+            "7b_certified_by": "Mihail Maceret Case File Registry"
+          },
+          "art_7_verification_endpoint": "https://www.apostila.gov.md",
+          "compliance_status": "COMPLIANT"
+        }
+      },
+      {
+        "index": 47,
+        "node_id": "apostille_node_47_CI6P9821GWFR5",
+        "type": "apostille_record",
+        "metadata": {
+          "apostille_number": "CI6P9821GWFR5",
+          "security_code": "2013074232763",
+          "issue_date": "2013-07",
+          "authority": "Agenția Resurse Informaționale Juridice",
+          "certified_by": "Mihail Maceret Case File Registry",
+          "file_name": "apostille_CI6P9821GWFR5_2013074232763.pdf"
+        },
+        "hashes": {
+          "raw_pdf_sha256": "0000000000000000000000000000000000000000000000000000000000000000"
+        },
+        "verification": {
+          "status": "NOT_VERIFIED"
+        },
+        "hcch_1961_mapping": {
+          "art_4_title": "Apostille (Convention de La Haye du 5 octobre 1961)",
+          "art_5_legal_scope": {
+            "certifies_signature_capacity_seal": true,
+            "certifies_document_content": false
+          },
+          "art_7_register_fields": {
+            "7a_apostille_number": "CI6P9821GWFR5",
+            "7a_issue_date": "2013-07",
+            "7b_authority": "Agenția Resurse Informaționale Juridice",
+            "7b_certified_by": "Mihail Maceret Case File Registry"
+          },
+          "art_7_verification_endpoint": "https://www.apostila.gov.md",
+          "compliance_status": "COMPLIANT"
+        }
+      },
+      {
+        "index": 48,
+        "node_id": "apostille_node_48_HFUO1X3XGUDF7",
+        "type": "apostille_record",
+        "metadata": {
+          "apostille_number": "HFUO1X3XGUDF7",
+          "security_code": "2013074538582",
+          "issue_date": "2013-07",
+          "authority": "Agenția Resurse Informaționale Juridice",
+          "certified_by": "Mihail Maceret Case File Registry",
+          "file_name": "apostille_HFUO1X3XGUDF7_2013074538582.pdf"
+        },
+        "hashes": {
+          "raw_pdf_sha256": "0000000000000000000000000000000000000000000000000000000000000000"
+        },
+        "verification": {
+          "status": "NOT_VERIFIED"
+        },
+        "hcch_1961_mapping": {
+          "art_4_title": "Apostille (Convention de La Haye du 5 octobre 1961)",
+          "art_5_legal_scope": {
+            "certifies_signature_capacity_seal": true,
+            "certifies_document_content": false
+          },
+          "art_7_register_fields": {
+            "7a_apostille_number": "HFUO1X3XGUDF7",
+            "7a_issue_date": "2013-07",
+            "7b_authority": "Agenția Resurse Informaționale Juridice",
+            "7b_certified_by": "Mihail Maceret Case File Registry"
+          },
+          "art_7_verification_endpoint": "https://www.apostila.gov.md",
+          "compliance_status": "COMPLIANT"
+        }
+      },
+      {
+        "index": 49,
+        "node_id": "apostille_node_49_GS5T609ZFL4E3",
+        "type": "apostille_record",
+        "metadata": {
+          "apostille_number": "GS5T609ZFL4E3",
+          "security_code": "2013074077739",
+          "issue_date": "2013-07",
+          "authority": "Agenția Resurse Informaționale Juridice",
+          "certified_by": "Mihail Maceret Case File Registry",
+          "file_name": "apostille_GS5T609ZFL4E3_2013074077739.pdf"
+        },
+        "hashes": {
+          "raw_pdf_sha256": "0000000000000000000000000000000000000000000000000000000000000000"
+        },
+        "verification": {
+          "status": "NOT_VERIFIED"
+        },
+        "hcch_1961_mapping": {
+          "art_4_title": "Apostille (Convention de La Haye du 5 octobre 1961)",
+          "art_5_legal_scope": {
+            "certifies_signature_capacity_seal": true,
+            "certifies_document_content": false
+          },
+          "art_7_register_fields": {
+            "7a_apostille_number": "GS5T609ZFL4E3",
+            "7a_issue_date": "2013-07",
+            "7b_authority": "Agenția Resurse Informaționale Juridice",
+            "7b_certified_by": "Mihail Maceret Case File Registry"
+          },
+          "art_7_verification_endpoint": "https://www.apostila.gov.md",
+          "compliance_status": "COMPLIANT"
+        }
+      },
+      {
+        "index": 50,
+        "node_id": "apostille_node_50_5J1095ARLQJN5",
+        "type": "apostille_record",
+        "metadata": {
+          "apostille_number": "5J1095ARLQJN5",
+          "security_code": "2013073986643",
+          "issue_date": "2013-07",
+          "authority": "Agenția Resurse Informaționale Juridice",
+          "certified_by": "Mihail Maceret Case File Registry",
+          "file_name": "apostille_5J1095ARLQJN5_2013073986643.pdf"
+        },
+        "hashes": {
+          "raw_pdf_sha256": "0000000000000000000000000000000000000000000000000000000000000000"
+        },
+        "verification": {
+          "status": "NOT_VERIFIED"
+        },
+        "hcch_1961_mapping": {
+          "art_4_title": "Apostille (Convention de La Haye du 5 octobre 1961)",
+          "art_5_legal_scope": {
+            "certifies_signature_capacity_seal": true,
+            "certifies_document_content": false
+          },
+          "art_7_register_fields": {
+            "7a_apostille_number": "5J1095ARLQJN5",
+            "7a_issue_date": "2013-07",
+            "7b_authority": "Agenția Resurse Informaționale Juridice",
+            "7b_certified_by": "Mihail Maceret Case File Registry"
+          },
+          "art_7_verification_endpoint": "https://www.apostila.gov.md",
+          "compliance_status": "COMPLIANT"
+        }
+      },
+      {
+        "index": 51,
+        "node_id": "apostille_node_51_6LTO0B9ZBV7N3",
+        "type": "apostille_record",
+        "metadata": {
+          "apostille_number": "6LTO0B9ZBV7N3",
+          "security_code": "2013073987916",
+          "issue_date": "2013-07",
+          "authority": "Agenția Resurse Informaționale Juridice",
+          "certified_by": "Mihail Maceret Case File Registry",
+          "file_name": "apostille_6LTO0B9ZBV7N3_2013073987916.pdf"
+        },
+        "hashes": {
+          "raw_pdf_sha256": "0000000000000000000000000000000000000000000000000000000000000000"
+        },
+        "verification": {
+          "status": "NOT_VERIFIED"
+        },
+        "hcch_1961_mapping": {
+          "art_4_title": "Apostille (Convention de La Haye du 5 octobre 1961)",
+          "art_5_legal_scope": {
+            "certifies_signature_capacity_seal": true,
+            "certifies_document_content": false
+          },
+          "art_7_register_fields": {
+            "7a_apostille_number": "6LTO0B9ZBV7N3",
+            "7a_issue_date": "2013-07",
+            "7b_authority": "Agenția Resurse Informaționale Juridice",
+            "7b_certified_by": "Mihail Maceret Case File Registry"
+          },
+          "art_7_verification_endpoint": "https://www.apostila.gov.md",
+          "compliance_status": "COMPLIANT"
+        }
+      },
+      {
+        "index": 52,
+        "node_id": "apostille_node_52_DJ6Z0130LM7H2",
+        "type": "apostille_record",
+        "metadata": {
+          "apostille_number": "DJ6Z0130LM7H2",
+          "security_code": "2013074130649",
+          "issue_date": "2013-07",
+          "authority": "Agenția Resurse Informaționale Juridice",
+          "certified_by": "Mihail Maceret Case File Registry",
+          "file_name": "apostille_DJ6Z0130LM7H2_2013074130649.pdf"
+        },
+        "hashes": {
+          "raw_pdf_sha256": "0000000000000000000000000000000000000000000000000000000000000000"
+        },
+        "verification": {
+          "status": "NOT_VERIFIED"
+        },
+        "hcch_1961_mapping": {
+          "art_4_title": "Apostille (Convention de La Haye du 5 octobre 1961)",
+          "art_5_legal_scope": {
+            "certifies_signature_capacity_seal": true,
+            "certifies_document_content": false
+          },
+          "art_7_register_fields": {
+            "7a_apostille_number": "DJ6Z0130LM7H2",
+            "7a_issue_date": "2013-07",
+            "7b_authority": "Agenția Resurse Informaționale Juridice",
+            "7b_certified_by": "Mihail Maceret Case File Registry"
+          },
+          "art_7_verification_endpoint": "https://www.apostila.gov.md",
+          "compliance_status": "COMPLIANT"
+        }
+      },
+      {
+        "index": 53,
+        "node_id": "apostille_node_53_6H0S225X9UFN2",
+        "type": "apostille_record",
+        "metadata": {
+          "apostille_number": "6H0S225X9UFN2",
+          "security_code": "2013074914782",
+          "issue_date": "2013-07",
+          "authority": "Agenția Resurse Informaționale Juridice",
+          "certified_by": "Mihail Maceret Case File Registry",
+          "file_name": "apostille_6H0S225X9UFN2_2013074914782.pdf"
+        },
+        "hashes": {
+          "raw_pdf_sha256": "0000000000000000000000000000000000000000000000000000000000000000"
+        },
+        "verification": {
+          "status": "NOT_VERIFIED"
+        },
+        "hcch_1961_mapping": {
+          "art_4_title": "Apostille (Convention de La Haye du 5 octobre 1961)",
+          "art_5_legal_scope": {
+            "certifies_signature_capacity_seal": true,
+            "certifies_document_content": false
+          },
+          "art_7_register_fields": {
+            "7a_apostille_number": "6H0S225X9UFN2",
+            "7a_issue_date": "2013-07",
+            "7b_authority": "Agenția Resurse Informaționale Juridice",
+            "7b_certified_by": "Mihail Maceret Case File Registry"
+          },
+          "art_7_verification_endpoint": "https://www.apostila.gov.md",
+          "compliance_status": "COMPLIANT"
+        }
+      },
+      {
+        "index": 54,
+        "node_id": "apostille_node_54_FPWSB4ARCR9L3",
+        "type": "apostille_record",
+        "metadata": {
+          "apostille_number": "FPWSB4ARCR9L3",
+          "security_code": "2013074232763",
+          "issue_date": "2013-07",
+          "authority": "Agenția Resurse Informaționale Juridice",
+          "certified_by": "Mihail Maceret Case File Registry",
+          "file_name": "apostille_FPWSB4ARCR9L3_2013074232763.pdf"
+        },
+        "hashes": {
+          "raw_pdf_sha256": "0000000000000000000000000000000000000000000000000000000000000000"
+        },
+        "verification": {
+          "status": "NOT_VERIFIED"
+        },
+        "hcch_1961_mapping": {
+          "art_4_title": "Apostille (Convention de La Haye du 5 octobre 1961)",
+          "art_5_legal_scope": {
+            "certifies_signature_capacity_seal": true,
+            "certifies_document_content": false
+          },
+          "art_7_register_fields": {
+            "7a_apostille_number": "FPWSB4ARCR9L3",
+            "7a_issue_date": "2013-07",
+            "7b_authority": "Agenția Resurse Informaționale Juridice",
+            "7b_certified_by": "Mihail Maceret Case File Registry"
+          },
+          "art_7_verification_endpoint": "https://www.apostila.gov.md",
+          "compliance_status": "COMPLIANT"
+        }
+      },
+      {
+        "index": 55,
+        "node_id": "apostille_node_55_FL2VB340JYEG5",
+        "type": "apostille_record",
+        "metadata": {
+          "apostille_number": "FL2VB340JYEG5",
+          "security_code": "2013073998714",
+          "issue_date": "2013-07",
+          "authority": "Agenția Resurse Informaționale Juridice",
+          "certified_by": "Mihail Maceret Case File Registry",
+          "file_name": "apostille_FL2VB340JYEG5_2013073998714.pdf"
+        },
+        "hashes": {
+          "raw_pdf_sha256": "0000000000000000000000000000000000000000000000000000000000000000"
+        },
+        "verification": {
+          "status": "NOT_VERIFIED"
+        },
+        "hcch_1961_mapping": {
+          "art_4_title": "Apostille (Convention de La Haye du 5 octobre 1961)",
+          "art_5_legal_scope": {
+            "certifies_signature_capacity_seal": true,
+            "certifies_document_content": false
+          },
+          "art_7_register_fields": {
+            "7a_apostille_number": "FL2VB340JYEG5",
+            "7a_issue_date": "2013-07",
+            "7b_authority": "Agenția Resurse Informaționale Juridice",
+            "7b_certified_by": "Mihail Maceret Case File Registry"
+          },
+          "art_7_verification_endpoint": "https://www.apostila.gov.md",
+          "compliance_status": "COMPLIANT"
+        }
+      },
+      {
+        "index": 56,
+        "node_id": "apostille_node_56_CT5X1Y51KUDM1",
+        "type": "apostille_record",
+        "metadata": {
+          "apostille_number": "CT5X1Y51KUDM1",
+          "security_code": "2013074286896",
+          "issue_date": "2013-07",
+          "authority": "Agenția Resurse Informaționale Juridice",
+          "certified_by": "Mihail Maceret Case File Registry",
+          "file_name": "apostille_CT5X1Y51KUDM1_2013074286896.pdf"
+        },
+        "hashes": {
+          "raw_pdf_sha256": "0000000000000000000000000000000000000000000000000000000000000000"
+        },
+        "verification": {
+          "status": "NOT_VERIFIED"
+        },
+        "hcch_1961_mapping": {
+          "art_4_title": "Apostille (Convention de La Haye du 5 octobre 1961)",
+          "art_5_legal_scope": {
+            "certifies_signature_capacity_seal": true,
+            "certifies_document_content": false
+          },
+          "art_7_register_fields": {
+            "7a_apostille_number": "CT5X1Y51KUDM1",
+            "7a_issue_date": "2013-07",
+            "7b_authority": "Agenția Resurse Informaționale Juridice",
+            "7b_certified_by": "Mihail Maceret Case File Registry"
+          },
+          "art_7_verification_endpoint": "https://www.apostila.gov.md",
+          "compliance_status": "COMPLIANT"
+        }
+      },
+      {
+        "index": 57,
+        "node_id": "apostille_node_57_GO5V1W1R7XCF7",
+        "type": "apostille_record",
+        "metadata": {
+          "apostille_number": "GO5V1W1R7XCF7",
+          "security_code": "2013074127359",
+          "issue_date": "2013-07",
+          "authority": "Agenția Resurse Informaționale Juridice",
+          "certified_by": "Mihail Maceret Case File Registry",
+          "file_name": "apostille_GO5V1W1R7XCF7_2013074127359.pdf"
+        },
+        "hashes": {
+          "raw_pdf_sha256": "0000000000000000000000000000000000000000000000000000000000000000"
+        },
+        "verification": {
+          "status": "NOT_VERIFIED"
+        },
+        "hcch_1961_mapping": {
+          "art_4_title": "Apostille (Convention de La Haye du 5 octobre 1961)",
+          "art_5_legal_scope": {
+            "certifies_signature_capacity_seal": true,
+            "certifies_document_content": false
+          },
+          "art_7_register_fields": {
+            "7a_apostille_number": "GO5V1W1R7XCF7",
+            "7a_issue_date": "2013-07",
+            "7b_authority": "Agenția Resurse Informaționale Juridice",
+            "7b_certified_by": "Mihail Maceret Case File Registry"
+          },
+          "art_7_verification_endpoint": "https://www.apostila.gov.md",
+          "compliance_status": "COMPLIANT"
+        }
+      },
+      {
+        "index": 58,
+        "node_id": "apostille_node_58_IJ1S0403JYEH8",
+        "type": "apostille_record",
+        "metadata": {
+          "apostille_number": "IJ1S0403JYEH8",
+          "security_code": "2013073967857",
+          "issue_date": "2013-07",
+          "authority": "Agenția Resurse Informaționale Juridice",
+          "certified_by": "Mihail Maceret Case File Registry",
+          "file_name": "apostille_IJ1S0403JYEH8_2013073967857.pdf"
+        },
+        "hashes": {
+          "raw_pdf_sha256": "0000000000000000000000000000000000000000000000000000000000000000"
+        },
+        "verification": {
+          "status": "NOT_VERIFIED"
+        },
+        "hcch_1961_mapping": {
+          "art_4_title": "Apostille (Convention de La Haye du 5 octobre 1961)",
+          "art_5_legal_scope": {
+            "certifies_signature_capacity_seal": true,
+            "certifies_document_content": false
+          },
+          "art_7_register_fields": {
+            "7a_apostille_number": "IJ1S0403JYEH8",
+            "7a_issue_date": "2013-07",
+            "7b_authority": "Agenția Resurse Informaționale Juridice",
+            "7b_certified_by": "Mihail Maceret Case File Registry"
+          },
+          "art_7_verification_endpoint": "https://www.apostila.gov.md",
+          "compliance_status": "COMPLIANT"
+        }
+      },
+      {
+        "index": 59,
+        "node_id": "apostille_node_59_8Q0V733ZLQFO7",
+        "type": "apostille_record",
+        "metadata": {
+          "apostille_number": "8Q0V733ZLQFO7",
+          "security_code": "2013073978518",
+          "issue_date": "2013-07",
+          "authority": "Agenția Resurse Informaționale Juridice",
+          "certified_by": "Mihail Maceret Case File Registry",
+          "file_name": "apostille_8Q0V733ZLQFO7_2013073978518.pdf"
+        },
+        "hashes": {
+          "raw_pdf_sha256": "0000000000000000000000000000000000000000000000000000000000000000"
+        },
+        "verification": {
+          "status": "NOT_VERIFIED"
+        },
+        "hcch_1961_mapping": {
+          "art_4_title": "Apostille (Convention de La Haye du 5 octobre 1961)",
+          "art_5_legal_scope": {
+            "certifies_signature_capacity_seal": true,
+            "certifies_document_content": false
+          },
+          "art_7_register_fields": {
+            "7a_apostille_number": "8Q0V733ZLQFO7",
+            "7a_issue_date": "2013-07",
+            "7b_authority": "Agenția Resurse Informaționale Juridice",
+            "7b_certified_by": "Mihail Maceret Case File Registry"
+          },
+          "art_7_verification_endpoint": "https://www.apostila.gov.md",
+          "compliance_status": "COMPLIANT"
+        }
+      },
+      {
+        "index": 60,
+        "node_id": "apostille_node_60_CO2S9BA3JX6H1",
+        "type": "apostille_record",
+        "metadata": {
+          "apostille_number": "CO2S9BA3JX6H1",
+          "security_code": "2013074301759",
+          "issue_date": "2013-07",
+          "authority": "Agenția Resurse Informaționale Juridice",
+          "certified_by": "Mihail Maceret Case File Registry",
+          "file_name": "apostille_CO2S9BA3JX6H1_2013074301759.pdf"
+        },
+        "hashes": {
+          "raw_pdf_sha256": "0000000000000000000000000000000000000000000000000000000000000000"
+        },
+        "verification": {
+          "status": "NOT_VERIFIED"
+        },
+        "hcch_1961_mapping": {
+          "art_4_title": "Apostille (Convention de La Haye du 5 octobre 1961)",
+          "art_5_legal_scope": {
+            "certifies_signature_capacity_seal": true,
+            "certifies_document_content": false
+          },
+          "art_7_register_fields": {
+            "7a_apostille_number": "CO2S9BA3JX6H1",
+            "7a_issue_date": "2013-07",
+            "7b_authority": "Agenția Resurse Informaționale Juridice",
+            "7b_certified_by": "Mihail Maceret Case File Registry"
+          },
+          "art_7_verification_endpoint": "https://www.apostila.gov.md",
+          "compliance_status": "COMPLIANT"
+        }
+      },
+      {
+        "index": 61,
+        "node_id": "apostille_node_61_5PWVD5A28PBS8",
+        "type": "apostille_record",
+        "metadata": {
+          "apostille_number": "5PWVD5A28PBS8",
+          "security_code": "2013073917111",
+          "issue_date": "2013-07",
+          "authority": "Agenția Resurse Informaționale Juridice",
+          "certified_by": "Mihail Maceret Case File Registry",
+          "file_name": "apostille_5PWVD5A28PBS8_2013073917111.pdf"
+        },
+        "hashes": {
+          "raw_pdf_sha256": "0000000000000000000000000000000000000000000000000000000000000000"
+        },
+        "verification": {
+          "status": "NOT_VERIFIED"
+        },
+        "hcch_1961_mapping": {
+          "art_4_title": "Apostille (Convention de La Haye du 5 octobre 1961)",
+          "art_5_legal_scope": {
+            "certifies_signature_capacity_seal": true,
+            "certifies_document_content": false
+          },
+          "art_7_register_fields": {
+            "7a_apostille_number": "5PWVD5A28PBS8",
+            "7a_issue_date": "2013-07",
+            "7b_authority": "Agenția Resurse Informaționale Juridice",
+            "7b_certified_by": "Mihail Maceret Case File Registry"
+          },
+          "art_7_verification_endpoint": "https://www.apostila.gov.md",
+          "compliance_status": "COMPLIANT"
+        }
+      },
+      {
+        "index": 62,
+        "node_id": "apostille_node_62_80UQ636YBZG17",
+        "type": "apostille_record",
+        "metadata": {
+          "apostille_number": "80UQ636YBZG17",
+          "security_code": "2013073978518",
+          "issue_date": "2013-07",
+          "authority": "Agenția Resurse Informaționale Juridice",
+          "certified_by": "Mihail Maceret Case File Registry",
+          "file_name": "apostille_80UQ636YBZG17_2013073978518.pdf"
+        },
+        "hashes": {
+          "raw_pdf_sha256": "0000000000000000000000000000000000000000000000000000000000000000"
+        },
+        "verification": {
+          "status": "NOT_VERIFIED"
+        },
+        "hcch_1961_mapping": {
+          "art_4_title": "Apostille (Convention de La Haye du 5 octobre 1961)",
+          "art_5_legal_scope": {
+            "certifies_signature_capacity_seal": true,
+            "certifies_document_content": false
+          },
+          "art_7_register_fields": {
+            "7a_apostille_number": "80UQ636YBZG17",
+            "7a_issue_date": "2013-07",
+            "7b_authority": "Agenția Resurse Informaționale Juridice",
+            "7b_certified_by": "Mihail Maceret Case File Registry"
+          },
+          "art_7_verification_endpoint": "https://www.apostila.gov.md",
+          "compliance_status": "COMPLIANT"
+        }
+      },
+      {
+        "index": 63,
+        "node_id": "apostille_node_63_6S1Q564XIRJJ8",
+        "type": "apostille_record",
+        "metadata": {
+          "apostille_number": "6S1Q564XIRJJ8",
+          "security_code": "2013074809675",
+          "issue_date": "2013-07",
+          "authority": "Agenția Resurse Informaționale Juridice",
+          "certified_by": "Mihail Maceret Case File Registry",
+          "file_name": "apostille_6S1Q564XIRJJ8_2013074809675.pdf"
+        },
+        "hashes": {
+          "raw_pdf_sha256": "0000000000000000000000000000000000000000000000000000000000000000"
+        },
+        "verification": {
+          "status": "NOT_VERIFIED"
+        },
+        "hcch_1961_mapping": {
+          "art_4_title": "Apostille (Convention de La Haye du 5 octobre 1961)",
+          "art_5_legal_scope": {
+            "certifies_signature_capacity_seal": true,
+            "certifies_document_content": false
+          },
+          "art_7_register_fields": {
+            "7a_apostille_number": "6S1Q564XIRJJ8",
+            "7a_issue_date": "2013-07",
+            "7b_authority": "Agenția Resurse Informaționale Juridice",
+            "7b_certified_by": "Mihail Maceret Case File Registry"
+          },
+          "art_7_verification_endpoint": "https://www.apostila.gov.md",
+          "compliance_status": "COMPLIANT"
+        }
+      },
+      {
+        "index": 64,
+        "node_id": "apostille_node_64_DFVMD2FQLW5N3",
+        "type": "apostille_record",
+        "metadata": {
+          "apostille_number": "DFVMD2FQLW5N3",
+          "security_code": "2013074809675",
+          "issue_date": "2013-07",
+          "authority": "Agenția Resurse Informaționale Juridice",
+          "certified_by": "Mihail Maceret Case File Registry",
+          "file_name": "apostille_DFVMD2FQLW5N3_2013074809675.pdf"
+        },
+        "hashes": {
+          "raw_pdf_sha256": "0000000000000000000000000000000000000000000000000000000000000000"
+        },
+        "verification": {
+          "status": "NOT_VERIFIED"
+        },
+        "hcch_1961_mapping": {
+          "art_4_title": "Apostille (Convention de La Haye du 5 octobre 1961)",
+          "art_5_legal_scope": {
+            "certifies_signature_capacity_seal": true,
+            "certifies_document_content": false
+          },
+          "art_7_register_fields": {
+            "7a_apostille_number": "DFVMD2FQLW5N3",
+            "7a_issue_date": "2013-07",
+            "7b_authority": "Agenția Resurse Informaționale Juridice",
+            "7b_certified_by": "Mihail Maceret Case File Registry"
+          },
+          "art_7_verification_endpoint": "https://www.apostila.gov.md",
+          "compliance_status": "COMPLIANT"
+        }
+      },
+      {
+        "index": 65,
+        "node_id": "apostille_node_65_IMTQ930Z8U4N7",
+        "type": "apostille_record",
+        "metadata": {
+          "apostille_number": "IMTQ930Z8U4N7",
+          "security_code": "2013074678387",
+          "issue_date": "2013-07",
+          "authority": "Agenția Resurse Informaționale Juridice",
+          "certified_by": "Mihail Maceret Case File Registry",
+          "file_name": "apostille_IMTQ930Z8U4N7_2013074678387.pdf"
+        },
+        "hashes": {
+          "raw_pdf_sha256": "0000000000000000000000000000000000000000000000000000000000000000"
+        },
+        "verification": {
+          "status": "NOT_VERIFIED"
+        },
+        "hcch_1961_mapping": {
+          "art_4_title": "Apostille (Convention de La Haye du 5 octobre 1961)",
+          "art_5_legal_scope": {
+            "certifies_signature_capacity_seal": true,
+            "certifies_document_content": false
+          },
+          "art_7_register_fields": {
+            "7a_apostille_number": "IMTQ930Z8U4N7",
+            "7a_issue_date": "2013-07",
+            "7b_authority": "Agenția Resurse Informaționale Juridice",
+            "7b_certified_by": "Mihail Maceret Case File Registry"
+          },
+          "art_7_verification_endpoint": "https://www.apostila.gov.md",
+          "compliance_status": "COMPLIANT"
+        }
+      },
+      {
+        "index": 66,
+        "node_id": "apostille_node_66_HQ7X9W62GUJL9",
+        "type": "apostille_record",
+        "metadata": {
+          "apostille_number": "HQ7X9W62GUJL9",
+          "security_code": "2013074330087",
+          "issue_date": "2013-07",
+          "authority": "Agenția Resurse Informaționale Juridice",
+          "certified_by": "Mihail Maceret Case File Registry",
+          "file_name": "apostille_HQ7X9W62GUJL9_2013074330087.pdf"
+        },
+        "hashes": {
+          "raw_pdf_sha256": "0000000000000000000000000000000000000000000000000000000000000000"
+        },
+        "verification": {
+          "status": "NOT_VERIFIED"
+        },
+        "hcch_1961_mapping": {
+          "art_4_title": "Apostille (Convention de La Haye du 5 octobre 1961)",
+          "art_5_legal_scope": {
+            "certifies_signature_capacity_seal": true,
+            "certifies_document_content": false
+          },
+          "art_7_register_fields": {
+            "7a_apostille_number": "HQ7X9W62GUJL9",
+            "7a_issue_date": "2013-07",
+            "7b_authority": "Agenția Resurse Informaționale Juridice",
+            "7b_certified_by": "Mihail Maceret Case File Registry"
+          },
+          "art_7_verification_endpoint": "https://www.apostila.gov.md",
+          "compliance_status": "COMPLIANT"
+        }
+      },
+      {
+        "index": 67,
+        "node_id": "apostille_node_67_BS7XCZF1EUJG3",
+        "type": "apostille_record",
+        "metadata": {
+          "apostille_number": "BS7XCZF1EUJG3",
+          "security_code": "2013074500114",
+          "issue_date": "2013-07",
+          "authority": "Agenția Resurse Informaționale Juridice",
+          "certified_by": "Mihail Maceret Case File Registry",
+          "file_name": "apostille_BS7XCZF1EUJG3_2013074500114.pdf"
+        },
+        "hashes": {
+          "raw_pdf_sha256": "0000000000000000000000000000000000000000000000000000000000000000"
+        },
+        "verification": {
+          "status": "NOT_VERIFIED"
+        },
+        "hcch_1961_mapping": {
+          "art_4_title": "Apostille (Convention de La Haye du 5 octobre 1961)",
+          "art_5_legal_scope": {
+            "certifies_signature_capacity_seal": true,
+            "certifies_document_content": false
+          },
+          "art_7_register_fields": {
+            "7a_apostille_number": "BS7XCZF1EUJG3",
+            "7a_issue_date": "2013-07",
+            "7b_authority": "Agenția Resurse Informaționale Juridice",
+            "7b_certified_by": "Mihail Maceret Case File Registry"
+          },
+          "art_7_verification_endpoint": "https://www.apostila.gov.md",
+          "compliance_status": "COMPLIANT"
+        }
+      },
+      {
+        "index": 68,
+        "node_id": "apostille_node_68_EJ2077249VEH8",
+        "type": "apostille_record",
+        "metadata": {
+          "apostille_number": "EJ2077249VEH8",
+          "security_code": "2013074821707",
+          "issue_date": "2013-07",
+          "authority": "Agenția Resurse Informaționale Juridice",
+          "certified_by": "Mihail Maceret Case File Registry",
+          "file_name": "apostille_EJ2077249VEH8_2013074821707.pdf"
+        },
+        "hashes": {
+          "raw_pdf_sha256": "0000000000000000000000000000000000000000000000000000000000000000"
+        },
+        "verification": {
+          "status": "NOT_VERIFIED"
+        },
+        "hcch_1961_mapping": {
+          "art_4_title": "Apostille (Convention de La Haye du 5 octobre 1961)",
+          "art_5_legal_scope": {
+            "certifies_signature_capacity_seal": true,
+            "certifies_document_content": false
+          },
+          "art_7_register_fields": {
+            "7a_apostille_number": "EJ2077249VEH8",
+            "7a_issue_date": "2013-07",
+            "7b_authority": "Agenția Resurse Informaționale Juridice",
+            "7b_certified_by": "Mihail Maceret Case File Registry"
+          },
+          "art_7_verification_endpoint": "https://www.apostila.gov.md",
+          "compliance_status": "COMPLIANT"
+        }
+      },
+      {
+        "index": 69,
+        "node_id": "apostille_node_69_EL3X827SBY4J0",
+        "type": "apostille_record",
+        "metadata": {
+          "apostille_number": "EL3X827SBY4J0",
+          "security_code": "2013074914782",
+          "issue_date": "2013-07",
+          "authority": "Agenția Resurse Informaționale Juridice",
+          "certified_by": "Mihail Maceret Case File Registry",
+          "file_name": "apostille_EL3X827SBY4J0_2013074914782.pdf"
+        },
+        "hashes": {
+          "raw_pdf_sha256": "0000000000000000000000000000000000000000000000000000000000000000"
+        },
+        "verification": {
+          "status": "NOT_VERIFIED"
+        },
+        "hcch_1961_mapping": {
+          "art_4_title": "Apostille (Convention de La Haye du 5 octobre 1961)",
+          "art_5_legal_scope": {
+            "certifies_signature_capacity_seal": true,
+            "certifies_document_content": false
+          },
+          "art_7_register_fields": {
+            "7a_apostille_number": "EL3X827SBY4J0",
+            "7a_issue_date": "2013-07",
+            "7b_authority": "Agenția Resurse Informaționale Juridice",
+            "7b_certified_by": "Mihail Maceret Case File Registry"
+          },
+          "art_7_verification_endpoint": "https://www.apostila.gov.md",
+          "compliance_status": "COMPLIANT"
+        }
+      },
+      {
+        "index": 70,
+        "node_id": "apostille_node_70_6J4V25F3DNGJ8",
+        "type": "apostille_record",
+        "metadata": {
+          "apostille_number": "6J4V25F3DNGJ8",
+          "security_code": "2013075043849",
+          "issue_date": "2013-07",
+          "authority": "Agenția Resurse Informaționale Juridice",
+          "certified_by": "Mihail Maceret Case File Registry",
+          "file_name": "apostille_6J4V25F3DNGJ8_2013075043849.pdf"
+        },
+        "hashes": {
+          "raw_pdf_sha256": "0000000000000000000000000000000000000000000000000000000000000000"
+        },
+        "verification": {
+          "status": "NOT_VERIFIED"
+        },
+        "hcch_1961_mapping": {
+          "art_4_title": "Apostille (Convention de La Haye du 5 octobre 1961)",
+          "art_5_legal_scope": {
+            "certifies_signature_capacity_seal": true,
+            "certifies_document_content": false
+          },
+          "art_7_register_fields": {
+            "7a_apostille_number": "6J4V25F3DNGJ8",
+            "7a_issue_date": "2013-07",
+            "7b_authority": "Agenția Resurse Informaționale Juridice",
+            "7b_certified_by": "Mihail Maceret Case File Registry"
+          },
+          "art_7_verification_endpoint": "https://www.apostila.gov.md",
+          "compliance_status": "COMPLIANT"
+        }
+      },
+      {
+        "index": 71,
+        "node_id": "apostille_node_71_HI4O379ZEPGN2",
+        "type": "apostille_record",
+        "metadata": {
+          "apostille_number": "HI4O379ZEPGN2",
+          "security_code": "2013074469061",
+          "issue_date": "2013-07",
+          "authority": "Agenția Resurse Informaționale Juridice",
+          "certified_by": "Mihail Maceret Case File Registry",
+          "file_name": "apostille_HI4O379ZEPGN2_2013074469061.pdf"
+        },
+        "hashes": {
+          "raw_pdf_sha256": "0000000000000000000000000000000000000000000000000000000000000000"
+        },
+        "verification": {
+          "status": "NOT_VERIFIED"
+        },
+        "hcch_1961_mapping": {
+          "art_4_title": "Apostille (Convention de La Haye du 5 octobre 1961)",
+          "art_5_legal_scope": {
+            "certifies_signature_capacity_seal": true,
+            "certifies_document_content": false
+          },
+          "art_7_register_fields": {
+            "7a_apostille_number": "HI4O379ZEPGN2",
+            "7a_issue_date": "2013-07",
+            "7b_authority": "Agenția Resurse Informaționale Juridice",
+            "7b_certified_by": "Mihail Maceret Case File Registry"
+          },
+          "art_7_verification_endpoint": "https://www.apostila.gov.md",
+          "compliance_status": "COMPLIANT"
+        }
+      },
+      {
+        "index": 72,
+        "node_id": "apostille_node_72_403WF02QGRCI1",
+        "type": "apostille_record",
+        "metadata": {
+          "apostille_number": "403WF02QGRCI1",
+          "security_code": "2013074897031",
+          "issue_date": "2013-07",
+          "authority": "Agenția Resurse Informaționale Juridice",
+          "certified_by": "Mihail Maceret Case File Registry",
+          "file_name": "apostille_403WF02QGRCI1_2013074897031.pdf"
+        },
+        "hashes": {
+          "raw_pdf_sha256": "0000000000000000000000000000000000000000000000000000000000000000"
+        },
+        "verification": {
+          "status": "NOT_VERIFIED"
+        },
+        "hcch_1961_mapping": {
+          "art_4_title": "Apostille (Convention de La Haye du 5 octobre 1961)",
+          "art_5_legal_scope": {
+            "certifies_signature_capacity_seal": true,
+            "certifies_document_content": false
+          },
+          "art_7_register_fields": {
+            "7a_apostille_number": "403WF02QGRCI1",
+            "7a_issue_date": "2013-07",
+            "7b_authority": "Agenția Resurse Informaționale Juridice",
+            "7b_certified_by": "Mihail Maceret Case File Registry"
+          },
+          "art_7_verification_endpoint": "https://www.apostila.gov.md",
+          "compliance_status": "COMPLIANT"
+        }
+      },
+      {
+        "index": 73,
+        "node_id": "apostille_node_73_IQVY40CXISHM2",
+        "type": "apostille_record",
+        "metadata": {
+          "apostille_number": "IQVY40CXISHM2",
+          "security_code": "2013075043962",
+          "issue_date": "2013-07",
+          "authority": "Agenția Resurse Informaționale Juridice",
+          "certified_by": "Mihail Maceret Case File Registry",
+          "file_name": "apostille_IQVY40CXISHM2_2013075043962.pdf"
+        },
+        "hashes": {
+          "raw_pdf_sha256": "0000000000000000000000000000000000000000000000000000000000000000"
+        },
+        "verification": {
+          "status": "NOT_VERIFIED"
+        },
+        "hcch_1961_mapping": {
+          "art_4_title": "Apostille (Convention de La Haye du 5 octobre 1961)",
+          "art_5_legal_scope": {
+            "certifies_signature_capacity_seal": true,
+            "certifies_document_content": false
+          },
+          "art_7_register_fields": {
+            "7a_apostille_number": "IQVY40CXISHM2",
+            "7a_issue_date": "2013-07",
+            "7b_authority": "Agenția Resurse Informaționale Juridice",
+            "7b_certified_by": "Mihail Maceret Case File Registry"
+          },
+          "art_7_verification_endpoint": "https://www.apostila.gov.md",
+          "compliance_status": "COMPLIANT"
+        }
+      },
+      {
+        "index": 74,
+        "node_id": "apostille_node_74_DQ1N892ZFXDI3",
+        "type": "apostille_record",
+        "metadata": {
+          "apostille_number": "DQ1N892ZFXDI3",
+          "security_code": "2013074979347",
+          "issue_date": "2013-07",
+          "authority": "Agenția Resurse Informaționale Juridice",
+          "certified_by": "Mihail Maceret Case File Registry",
+          "file_name": "apostille_DQ1N892ZFXDI3_2013074979347.pdf"
+        },
+        "hashes": {
+          "raw_pdf_sha256": "0000000000000000000000000000000000000000000000000000000000000000"
+        },
+        "verification": {
+          "status": "NOT_VERIFIED"
+        },
+        "hcch_1961_mapping": {
+          "art_4_title": "Apostille (Convention de La Haye du 5 octobre 1961)",
+          "art_5_legal_scope": {
+            "certifies_signature_capacity_seal": true,
+            "certifies_document_content": false
+          },
+          "art_7_register_fields": {
+            "7a_apostille_number": "DQ1N892ZFXDI3",
+            "7a_issue_date": "2013-07",
+            "7b_authority": "Agenția Resurse Informaționale Juridice",
+            "7b_certified_by": "Mihail Maceret Case File Registry"
+          },
+          "art_7_verification_endpoint": "https://www.apostila.gov.md",
+          "compliance_status": "COMPLIANT"
+        }
+      },
+      {
+        "index": 75,
+        "node_id": "apostille_node_75_3SUU150WIRBO8",
+        "type": "apostille_record",
+        "metadata": {
+          "apostille_number": "3SUU150WIRBO8",
+          "security_code": "2013075137333",
+          "issue_date": "2013-07",
+          "authority": "Agenția Resurse Informaționale Juridice",
+          "certified_by": "Mihail Maceret Case File Registry",
+          "file_name": "apostille_3SUU150WIRBO8_2013075137333.pdf"
+        },
+        "hashes": {
+          "raw_pdf_sha256": "0000000000000000000000000000000000000000000000000000000000000000"
+        },
+        "verification": {
+          "status": "NOT_VERIFIED"
+        },
+        "hcch_1961_mapping": {
+          "art_4_title": "Apostille (Convention de La Haye du 5 octobre 1961)",
+          "art_5_legal_scope": {
+            "certifies_signature_capacity_seal": true,
+            "certifies_document_content": false
+          },
+          "art_7_register_fields": {
+            "7a_apostille_number": "3SUU150WIRBO8",
+            "7a_issue_date": "2013-07",
+            "7b_authority": "Agenția Resurse Informaționale Juridice",
+            "7b_certified_by": "Mihail Maceret Case File Registry"
+          },
+          "art_7_verification_endpoint": "https://www.apostila.gov.md",
+          "compliance_status": "COMPLIANT"
+        }
+      },
+      {
+        "index": 76,
+        "node_id": "apostille_node_76_DIV07B9RCV8P4",
+        "type": "apostille_record",
+        "metadata": {
+          "apostille_number": "DIV07B9RCV8P4",
+          "security_code": "2013075137333",
+          "issue_date": "2013-07",
+          "authority": "Agenția Resurse Informaționale Juridice",
+          "certified_by": "Mihail Maceret Case File Registry",
+          "file_name": "apostille_DIV07B9RCV8P4_2013075137333.pdf"
+        },
+        "hashes": {
+          "raw_pdf_sha256": "0000000000000000000000000000000000000000000000000000000000000000"
+        },
+        "verification": {
+          "status": "NOT_VERIFIED"
+        },
+        "hcch_1961_mapping": {
+          "art_4_title": "Apostille (Convention de La Haye du 5 octobre 1961)",
+          "art_5_legal_scope": {
+            "certifies_signature_capacity_seal": true,
+            "certifies_document_content": false
+          },
+          "art_7_register_fields": {
+            "7a_apostille_number": "DIV07B9RCV8P4",
+            "7a_issue_date": "2013-07",
+            "7b_authority": "Agenția Resurse Informaționale Juridice",
+            "7b_certified_by": "Mihail Maceret Case File Registry"
+          },
+          "art_7_verification_endpoint": "https://www.apostila.gov.md",
+          "compliance_status": "COMPLIANT"
+        }
+      },
+      {
+        "index": 77,
+        "node_id": "apostille_node_77_816030ASHY6M6",
+        "type": "apostille_record",
+        "metadata": {
+          "apostille_number": "816030ASHY6M6",
+          "security_code": "2013073998714",
+          "issue_date": "2013-07",
+          "authority": "Agenția Resurse Informaționale Juridice",
+          "certified_by": "Mihail Maceret Case File Registry",
+          "file_name": "apostille_816030ASHY6M6_2013073998714.pdf"
+        },
+        "hashes": {
+          "raw_pdf_sha256": "0000000000000000000000000000000000000000000000000000000000000000"
+        },
+        "verification": {
+          "status": "NOT_VERIFIED"
+        },
+        "hcch_1961_mapping": {
+          "art_4_title": "Apostille (Convention de La Haye du 5 octobre 1961)",
+          "art_5_legal_scope": {
+            "certifies_signature_capacity_seal": true,
+            "certifies_document_content": false
+          },
+          "art_7_register_fields": {
+            "7a_apostille_number": "816030ASHY6M6",
+            "7a_issue_date": "2013-07",
+            "7b_authority": "Agenția Resurse Informaționale Juridice",
+            "7b_certified_by": "Mihail Maceret Case File Registry"
+          },
+          "art_7_verification_endpoint": "https://www.apostila.gov.md",
+          "compliance_status": "COMPLIANT"
+        }
+      },
+      {
+        "index": 78,
+        "node_id": "apostille_node_78_DI6RDB72JYDL1",
+        "type": "apostille_record",
+        "metadata": {
+          "apostille_number": "DI6RDB72JYDL1",
+          "security_code": "2013074139147",
+          "issue_date": "2013-07",
+          "authority": "Agenția Resurse Informaționale Juridice",
+          "certified_by": "Mihail Maceret Case File Registry",
+          "file_name": "apostille_DI6RDB72JYDL1_2013074139147.pdf"
+        },
+        "hashes": {
+          "raw_pdf_sha256": "0000000000000000000000000000000000000000000000000000000000000000"
+        },
+        "verification": {
+          "status": "NOT_VERIFIED"
+        },
+        "hcch_1961_mapping": {
+          "art_4_title": "Apostille (Convention de La Haye du 5 octobre 1961)",
+          "art_5_legal_scope": {
+            "certifies_signature_capacity_seal": true,
+            "certifies_document_content": false
+          },
+          "art_7_register_fields": {
+            "7a_apostille_number": "DI6RDB72JYDL1",
+            "7a_issue_date": "2013-07",
+            "7b_authority": "Agenția Resurse Informaționale Juridice",
+            "7b_certified_by": "Mihail Maceret Case File Registry"
+          },
+          "art_7_verification_endpoint": "https://www.apostila.gov.md",
+          "compliance_status": "COMPLIANT"
+        }
+      },
+      {
+        "index": 79,
+        "node_id": "apostille_node_79_HS0W3X5SGO603",
+        "type": "apostille_record",
+        "metadata": {
+          "apostille_number": "HS0W3X5SGO603",
+          "security_code": "2013074683466",
+          "issue_date": "2013-07",
+          "authority": "Agenția Resurse Informaționale Juridice",
+          "certified_by": "Mihail Maceret Case File Registry",
+          "file_name": "apostille_HS0W3X5SGO603_2013074683466.pdf"
+        },
+        "hashes": {
+          "raw_pdf_sha256": "0000000000000000000000000000000000000000000000000000000000000000"
+        },
+        "verification": {
+          "status": "NOT_VERIFIED"
+        },
+        "hcch_1961_mapping": {
+          "art_4_title": "Apostille (Convention de La Haye du 5 octobre 1961)",
+          "art_5_legal_scope": {
+            "certifies_signature_capacity_seal": true,
+            "certifies_document_content": false
+          },
+          "art_7_register_fields": {
+            "7a_apostille_number": "HS0W3X5SGO603",
+            "7a_issue_date": "2013-07",
+            "7b_authority": "Agenția Resurse Informaționale Juridice",
+            "7b_certified_by": "Mihail Maceret Case File Registry"
+          },
+          "art_7_verification_endpoint": "https://www.apostila.gov.md",
+          "compliance_status": "COMPLIANT"
+        }
+      },
+      {
+        "index": 80,
+        "node_id": "apostille_node_80_6R2V5Z4XBZBH8",
+        "type": "apostille_record",
+        "metadata": {
+          "apostille_number": "6R2V5Z4XBZBH8",
+          "security_code": "2013074509902",
+          "issue_date": "2013-07",
+          "authority": "Agenția Resurse Informaționale Juridice",
+          "certified_by": "Mihail Maceret Case File Registry",
+          "file_name": "apostille_6R2V5Z4XBZBH8_2013074509902.pdf"
+        },
+        "hashes": {
+          "raw_pdf_sha256": "0000000000000000000000000000000000000000000000000000000000000000"
+        },
+        "verification": {
+          "status": "NOT_VERIFIED"
+        },
+        "hcch_1961_mapping": {
+          "art_4_title": "Apostille (Convention de La Haye du 5 octobre 1961)",
+          "art_5_legal_scope": {
+            "certifies_signature_capacity_seal": true,
+            "certifies_document_content": false
+          },
+          "art_7_register_fields": {
+            "7a_apostille_number": "6R2V5Z4XBZBH8",
+            "7a_issue_date": "2013-07",
+            "7b_authority": "Agenția Resurse Informaționale Juridice",
+            "7b_certified_by": "Mihail Maceret Case File Registry"
+          },
+          "art_7_verification_endpoint": "https://www.apostila.gov.md",
+          "compliance_status": "COMPLIANT"
+        }
+      },
+      {
+        "index": 81,
+        "node_id": "apostille_node_81_IT1PD8E29S5F5",
+        "type": "apostille_record",
+        "metadata": {
+          "apostille_number": "IT1PD8E29S5F5",
+          "security_code": "2013074897031",
+          "issue_date": "2013-07",
+          "authority": "Agenția Resurse Informaționale Juridice",
+          "certified_by": "Mihail Maceret Case File Registry",
+          "file_name": "apostille_IT1PD8E29S5F5_2013074897031.pdf"
+        },
+        "hashes": {
+          "raw_pdf_sha256": "0000000000000000000000000000000000000000000000000000000000000000"
+        },
+        "verification": {
+          "status": "NOT_VERIFIED"
+        },
+        "hcch_1961_mapping": {
+          "art_4_title": "Apostille (Convention de La Haye du 5 octobre 1961)",
+          "art_5_legal_scope": {
+            "certifies_signature_capacity_seal": true,
+            "certifies_document_content": false
+          },
+          "art_7_register_fields": {
+            "7a_apostille_number": "IT1PD8E29S5F5",
+            "7a_issue_date": "2013-07",
+            "7b_authority": "Agenția Resurse Informaționale Juridice",
+            "7b_certified_by": "Mihail Maceret Case File Registry"
+          },
+          "art_7_verification_endpoint": "https://www.apostila.gov.md",
+          "compliance_status": "COMPLIANT"
+        }
+      },
+      {
+        "index": 82,
+        "node_id": "apostille_node_82_EQ6RD50ZGP8MO",
+        "type": "apostille_record",
+        "metadata": {
+          "apostille_number": "EQ6RD50ZGP8MO",
+          "security_code": "2013073967178",
+          "issue_date": "2013-07",
+          "authority": "Agenția Resurse Informaționale Juridice",
+          "certified_by": "Mihail Maceret Case File Registry",
+          "file_name": "apostille_EQ6RD50ZGP8MO_2013073967178.pdf"
+        },
+        "hashes": {
+          "raw_pdf_sha256": "0000000000000000000000000000000000000000000000000000000000000000"
+        },
+        "verification": {
+          "status": "NOT_VERIFIED"
+        },
+        "hcch_1961_mapping": {
+          "art_4_title": "Apostille (Convention de La Haye du 5 octobre 1961)",
+          "art_5_legal_scope": {
+            "certifies_signature_capacity_seal": true,
+            "certifies_document_content": false
+          },
+          "art_7_register_fields": {
+            "7a_apostille_number": "EQ6RD50ZGP8MO",
+            "7a_issue_date": "2013-07",
+            "7b_authority": "Agenția Resurse Informaționale Juridice",
+            "7b_certified_by": "Mihail Maceret Case File Registry"
+          },
+          "art_7_verification_endpoint": "https://www.apostila.gov.md",
+          "compliance_status": "COMPLIANT"
+        }
+      },
+      {
+        "index": 83,
+        "node_id": "apostille_node_83_CQ5PF42YCMDO5",
+        "type": "apostille_record",
+        "metadata": {
+          "apostille_number": "CQ5PF42YCMDO5",
+          "security_code": "2013073913601",
+          "issue_date": "2013-07",
+          "authority": "Agenția Resurse Informaționale Juridice",
+          "certified_by": "Mihail Maceret Case File Registry",
+          "file_name": "apostille_CQ5PF42YCMDO5_2013073913601.pdf"
+        },
+        "hashes": {
+          "raw_pdf_sha256": "0000000000000000000000000000000000000000000000000000000000000000"
+        },
+        "verification": {
+          "status": "NOT_VERIFIED"
+        },
+        "hcch_1961_mapping": {
+          "art_4_title": "Apostille (Convention de La Haye du 5 octobre 1961)",
+          "art_5_legal_scope": {
+            "certifies_signature_capacity_seal": true,
+            "certifies_document_content": false
+          },
+          "art_7_register_fields": {
+            "7a_apostille_number": "CQ5PF42YCMDO5",
+            "7a_issue_date": "2013-07",
+            "7b_authority": "Agenția Resurse Informaționale Juridice",
+            "7b_certified_by": "Mihail Maceret Case File Registry"
+          },
+          "art_7_verification_endpoint": "https://www.apostila.gov.md",
+          "compliance_status": "COMPLIANT"
+        }
+      },
+      {
+        "index": 84,
+        "node_id": "apostille_node_84_4J20E98WFY7J2",
+        "type": "apostille_record",
+        "metadata": {
+          "apostille_number": "4J20E98WFY7J2",
+          "security_code": "2013074672491",
+          "issue_date": "2013-07",
+          "authority": "Agenția Resurse Informaționale Juridice",
+          "certified_by": "Mihail Maceret Case File Registry",
+          "file_name": "apostille_4J20E98WFY7J2_2013074672491.pdf"
+        },
+        "hashes": {
+          "raw_pdf_sha256": "0000000000000000000000000000000000000000000000000000000000000000"
+        },
+        "verification": {
+          "status": "NOT_VERIFIED"
+        },
+        "hcch_1961_mapping": {
+          "art_4_title": "Apostille (Convention de La Haye du 5 octobre 1961)",
+          "art_5_legal_scope": {
+            "certifies_signature_capacity_seal": true,
+            "certifies_document_content": false
+          },
+          "art_7_register_fields": {
+            "7a_apostille_number": "4J20E98WFY7J2",
+            "7a_issue_date": "2013-07",
+            "7b_authority": "Agenția Resurse Informaționale Juridice",
+            "7b_certified_by": "Mihail Maceret Case File Registry"
+          },
+          "art_7_verification_endpoint": "https://www.apostila.gov.md",
+          "compliance_status": "COMPLIANT"
+        }
+      },
+      {
+        "index": 85,
+        "node_id": "apostille_node_85_8OUWOZDQJZGQ2",
+        "type": "apostille_record",
+        "metadata": {
+          "apostille_number": "8OUWOZDQJZGQ2",
+          "security_code": "2013074009846",
+          "issue_date": "2013-07",
+          "authority": "Agenția Resurse Informaționale Juridice",
+          "certified_by": "Mihail Maceret Case File Registry",
+          "file_name": "apostille_8OUWOZDQJZGQ2_2013074009846.pdf"
+        },
+        "hashes": {
+          "raw_pdf_sha256": "0000000000000000000000000000000000000000000000000000000000000000"
+        },
+        "verification": {
+          "status": "NOT_VERIFIED"
+        },
+        "hcch_1961_mapping": {
+          "art_4_title": "Apostille (Convention de La Haye du 5 octobre 1961)",
+          "art_5_legal_scope": {
+            "certifies_signature_capacity_seal": true,
+            "certifies_document_content": false
+          },
+          "art_7_register_fields": {
+            "7a_apostille_number": "8OUWOZDQJZGQ2",
+            "7a_issue_date": "2013-07",
+            "7b_authority": "Agenția Resurse Informaționale Juridice",
+            "7b_certified_by": "Mihail Maceret Case File Registry"
+          },
+          "art_7_verification_endpoint": "https://www.apostila.gov.md",
+          "compliance_status": "COMPLIANT"
+        }
+      },
+      {
+        "index": 86,
+        "node_id": "apostille_node_86_6OZUD89VBUEJ3",
+        "type": "apostille_record",
+        "metadata": {
+          "apostille_number": "6OZUD89VBUEJ3",
+          "security_code": "2013074732485",
+          "issue_date": "2013-07",
+          "authority": "Agenția Resurse Informaționale Juridice",
+          "certified_by": "Mihail Maceret Case File Registry",
+          "file_name": "apostille_6OZUD89VBUEJ3_2013074732485.pdf"
+        },
+        "hashes": {
+          "raw_pdf_sha256": "0000000000000000000000000000000000000000000000000000000000000000"
+        },
+        "verification": {
+          "status": "NOT_VERIFIED"
+        },
+        "hcch_1961_mapping": {
+          "art_4_title": "Apostille (Convention de La Haye du 5 octobre 1961)",
+          "art_5_legal_scope": {
+            "certifies_signature_capacity_seal": true,
+            "certifies_document_content": false
+          },
+          "art_7_register_fields": {
+            "7a_apostille_number": "6OZUD89VBUEJ3",
+            "7a_issue_date": "2013-07",
+            "7b_authority": "Agenția Resurse Informaționale Juridice",
+            "7b_certified_by": "Mihail Maceret Case File Registry"
+          },
+          "art_7_verification_endpoint": "https://www.apostila.gov.md",
+          "compliance_status": "COMPLIANT"
+        }
+      },
+      {
+        "index": 87,
+        "node_id": "apostille_node_87_DOUM4B2ZHL7J7",
+        "type": "apostille_record",
+        "metadata": {
+          "apostille_number": "DOUM4B2ZHL7J7",
+          "security_code": "2013075043849",
+          "issue_date": "2013-07",
+          "authority": "Agenția Resurse Informaționale Juridice",
+          "certified_by": "Mihail Maceret Case File Registry",
+          "file_name": "apostille_DOUM4B2ZHL7J7_2013075043849.pdf"
+        },
+        "hashes": {
+          "raw_pdf_sha256": "0000000000000000000000000000000000000000000000000000000000000000"
+        },
+        "verification": {
+          "status": "NOT_VERIFIED"
+        },
+        "hcch_1961_mapping": {
+          "art_4_title": "Apostille (Convention de La Haye du 5 octobre 1961)",
+          "art_5_legal_scope": {
+            "certifies_signature_capacity_seal": true,
+            "certifies_document_content": false
+          },
+          "art_7_register_fields": {
+            "7a_apostille_number": "DOUM4B2ZHL7J7",
+            "7a_issue_date": "2013-07",
+            "7b_authority": "Agenția Resurse Informaționale Juridice",
+            "7b_certified_by": "Mihail Maceret Case File Registry"
+          },
+          "art_7_verification_endpoint": "https://www.apostila.gov.md",
+          "compliance_status": "COMPLIANT"
+        }
+      },
+      {
+        "index": 88,
+        "node_id": "apostille_node_88_9L5ZBB6SHU9K5",
+        "type": "apostille_record",
+        "metadata": {
+          "apostille_number": "9L5ZBB6SHU9K5",
+          "security_code": "2013074469061",
+          "issue_date": "2013-07",
+          "authority": "Agenția Resurse Informaționale Juridice",
+          "certified_by": "Mihail Maceret Case File Registry",
+          "file_name": "apostille_9L5ZBB6SHU9K5_2013074469061.pdf"
+        },
+        "hashes": {
+          "raw_pdf_sha256": "0000000000000000000000000000000000000000000000000000000000000000"
+        },
+        "verification": {
+          "status": "NOT_VERIFIED"
+        },
+        "hcch_1961_mapping": {
+          "art_4_title": "Apostille (Convention de La Haye du 5 octobre 1961)",
+          "art_5_legal_scope": {
+            "certifies_signature_capacity_seal": true,
+            "certifies_document_content": false
+          },
+          "art_7_register_fields": {
+            "7a_apostille_number": "9L5ZBB6SHU9K5",
+            "7a_issue_date": "2013-07",
+            "7b_authority": "Agenția Resurse Informaționale Juridice",
+            "7b_certified_by": "Mihail Maceret Case File Registry"
+          },
+          "art_7_verification_endpoint": "https://www.apostila.gov.md",
+          "compliance_status": "COMPLIANT"
+        }
+      },
+      {
+        "index": 89,
+        "node_id": "apostille_node_89_IHW093CZ8U8R7",
+        "type": "apostille_record",
+        "metadata": {
+          "apostille_number": "IHW093CZ8U8R7",
+          "security_code": "2013074538582",
+          "issue_date": "2013-07",
+          "authority": "Agenția Resurse Informaționale Juridice",
+          "certified_by": "Mihail Maceret Case File Registry",
+          "file_name": "apostille_IHW093CZ8U8R7_2013074538582.pdf"
+        },
+        "hashes": {
+          "raw_pdf_sha256": "0000000000000000000000000000000000000000000000000000000000000000"
+        },
+        "verification": {
+          "status": "NOT_VERIFIED"
+        },
+        "hcch_1961_mapping": {
+          "art_4_title": "Apostille (Convention de La Haye du 5 octobre 1961)",
+          "art_5_legal_scope": {
+            "certifies_signature_capacity_seal": true,
+            "certifies_document_content": false
+          },
+          "art_7_register_fields": {
+            "7a_apostille_number": "IHW093CZ8U8R7",
+            "7a_issue_date": "2013-07",
+            "7b_authority": "Agenția Resurse Informaționale Juridice",
+            "7b_certified_by": "Mihail Maceret Case File Registry"
+          },
+          "art_7_verification_endpoint": "https://www.apostila.gov.md",
+          "compliance_status": "COMPLIANT"
+        }
+      },
+      {
+        "index": 90,
+        "node_id": "apostille_node_90_EOYXD0FZ7Y8P2",
+        "type": "apostille_record",
+        "metadata": {
+          "apostille_number": "EOYXD0FZ7Y8P2",
+          "security_code": "2013074031106",
+          "issue_date": "2013-07",
+          "authority": "Agenția Resurse Informaționale Juridice",
+          "certified_by": "Mihail Maceret Case File Registry",
+          "file_name": "apostille_EOYXD0FZ7Y8P2_2013074031106.pdf"
+        },
+        "hashes": {
+          "raw_pdf_sha256": "0000000000000000000000000000000000000000000000000000000000000000"
+        },
+        "verification": {
+          "status": "NOT_VERIFIED"
+        },
+        "hcch_1961_mapping": {
+          "art_4_title": "Apostille (Convention de La Haye du 5 octobre 1961)",
+          "art_5_legal_scope": {
+            "certifies_signature_capacity_seal": true,
+            "certifies_document_content": false
+          },
+          "art_7_register_fields": {
+            "7a_apostille_number": "EOYXD0FZ7Y8P2",
+            "7a_issue_date": "2013-07",
+            "7b_authority": "Agenția Resurse Informaționale Juridice",
+            "7b_certified_by": "Mihail Maceret Case File Registry"
+          },
+          "art_7_verification_endpoint": "https://www.apostila.gov.md",
+          "compliance_status": "COMPLIANT"
+        }
+      },
+      {
+        "node_id": "normative:hcch_1961",
+        "type": "normative_instrument",
+        "title": "Convention Abolishing the Requirement of Legalisation for Foreign Public Documents (5 October 1961)",
+        "source_url": "https://assets.hcch.net/docs/b12ad529-5f75-411b-b523-8eebe86613c0.pdf",
+        "raw_pdf_sha256": null,
+        "articles": {
+          "art_1": "Public documents scope (judicial, administrative, notarial acts)",
+          "art_3_4": "Apostille certificate format; title in French",
+          "art_5": "Certifies signature, capacity, seal/stamp only (not document content)",
+          "art_6": "Designated competent authorities (MD: ARIJ)",
+          "art_7": "Mandatory register (number, date, signer/seal) & right to verify"
+        }
+      }
+    ],
+    "edges": [
+      {
+        "from": "apostille_node_1_IMWM44AZGX6N6",
+        "to": "normative:hcch_1961",
+        "relation": "GOVERNED_BY"
+      },
+      {
+        "from": "apostille_node_2_BOUS9XAQDTFH2",
+        "to": "normative:hcch_1961",
+        "relation": "GOVERNED_BY"
+      },
+      {
+        "from": "apostille_node_3_CQ0VC27VGTCK6",
+        "to": "normative:hcch_1961",
+        "relation": "GOVERNED_BY"
+      },
+      {
+        "from": "apostille_node_4_DR4Y1584JW9F4",
+        "to": "normative:hcch_1961",
+        "relation": "GOVERNED_BY"
+      },
+      {
+        "from": "apostille_node_5_7H2Q3790FZEI5",
+        "to": "normative:hcch_1961",
+        "relation": "GOVERNED_BY"
+      },
+      {
+        "from": "apostille_node_6_5GTUD58SJQ5N6",
+        "to": "normative:hcch_1961",
+        "relation": "GOVERNED_BY"
+      },
+      {
+        "from": "apostille_node_7_9OVS71FRKM4S3",
+        "to": "normative:hcch_1961",
+        "relation": "GOVERNED_BY"
+      },
+      {
+        "from": "apostille_node_8_7G6YCW5R9NCP4",
+        "to": "normative:hcch_1961",
+        "relation": "GOVERNED_BY"
+      },
+      {
+        "from": "apostille_node_9_9T3M953ZBUHO4",
+        "to": "normative:hcch_1961",
+        "relation": "GOVERNED_BY"
+      },
+      {
+        "from": "apostille_node_10_4O2V205Z9TCG2",
+        "to": "normative:hcch_1961",
+        "relation": "GOVERNED_BY"
+      },
+      {
+        "from": "apostille_node_11_3R3T11BQ6TJI1",
+        "to": "normative:hcch_1961",
+        "relation": "GOVERNED_BY"
+      },
+      {
+        "from": "apostille_node_12_8I2N14CVELIQ5",
+        "to": "normative:hcch_1961",
+        "relation": "GOVERNED_BY"
+      },
+      {
+        "from": "apostille_node_13_HS5N558YBNEK3",
+        "to": "normative:hcch_1961",
+        "relation": "GOVERNED_BY"
+      },
+      {
+        "from": "apostille_node_14_COUQ976XEZCH7",
+        "to": "normative:hcch_1961",
+        "relation": "GOVERNED_BY"
+      },
+      {
+        "from": "apostille_node_15_DLUX84ASKYII6",
+        "to": "normative:hcch_1961",
+        "relation": "GOVERNED_BY"
+      },
+      {
+        "from": "apostille_node_16_7FYS428VLM4F4",
+        "to": "normative:hcch_1961",
+        "relation": "GOVERNED_BY"
+      },
+      {
+        "from": "apostille_node_17_FN5P1X6ZIP6R3",
+        "to": "normative:hcch_1961",
+        "relation": "GOVERNED_BY"
+      },
+      {
+        "from": "apostille_node_18_3HWVD912FN7H4",
+        "to": "normative:hcch_1961",
+        "relation": "GOVERNED_BY"
+      },
+      {
+        "from": "apostille_node_19_BO2TCZ6WHSFG4",
+        "to": "normative:hcch_1961",
+        "relation": "GOVERNED_BY"
+      },
+      {
+        "from": "apostille_node_20_5G2T615VCPFG1",
+        "to": "normative:hcch_1961",
+        "relation": "GOVERNED_BY"
+      },
+      {
+        "from": "apostille_node_21_IG4Q770QDXGH7",
+        "to": "normative:hcch_1961",
+        "relation": "GOVERNED_BY"
+      },
+      {
+        "from": "apostille_node_22_EJ3U9703FPFS4",
+        "to": "normative:hcch_1961",
+        "relation": "GOVERNED_BY"
+      },
+      {
+        "from": "apostille_node_23_CTTO324Z8MDO7",
+        "to": "normative:hcch_1961",
+        "relation": "GOVERNED_BY"
+      },
+      {
+        "from": "apostille_node_24_9J3V97AV8T4M8",
+        "to": "normative:hcch_1961",
+        "relation": "GOVERNED_BY"
+      },
+      {
+        "from": "apostille_node_25_6QTV0Z4VIS7I1",
+        "to": "normative:hcch_1961",
+        "relation": "GOVERNED_BY"
+      },
+      {
+        "from": "apostille_node_26_FRWX11FTJU5F9",
+        "to": "normative:hcch_1961",
+        "relation": "GOVERNED_BY"
+      },
+      {
+        "from": "apostille_node_27_CFYN438ZLLFN2",
+        "to": "normative:hcch_1961",
+        "relation": "GOVERNED_BY"
+      },
+      {
+        "from": "apostille_node_28_CK5O133ZKLJE8",
+        "to": "normative:hcch_1961",
+        "relation": "GOVERNED_BY"
+      },
+      {
+        "from": "apostille_node_29_5S2WF92X7X4R8",
+        "to": "normative:hcch_1961",
+        "relation": "GOVERNED_BY"
+      },
+      {
+        "from": "apostille_node_30_DOYO489SCL5K2",
+        "to": "normative:hcch_1961",
+        "relation": "GOVERNED_BY"
+      },
+      {
+        "from": "apostille_node_31_6R3U2Y63JZ6M3",
+        "to": "normative:hcch_1961",
+        "relation": "GOVERNED_BY"
+      },
+      {
+        "from": "apostille_node_32_3S6V078ZELJK9",
+        "to": "normative:hcch_1961",
+        "relation": "GOVERNED_BY"
+      },
+      {
+        "from": "apostille_node_33_CH3OF03S9Q7F9",
+        "to": "normative:hcch_1961",
+        "relation": "GOVERNED_BY"
+      },
+      {
+        "from": "apostille_node_34_5OTZ38FVFN8R2",
+        "to": "normative:hcch_1961",
+        "relation": "GOVERNED_BY"
+      },
+      {
+        "from": "apostille_node_35_DLTP7B8ZHWGQ7",
+        "to": "normative:hcch_1961",
+        "relation": "GOVERNED_BY"
+      },
+      {
+        "from": "apostille_node_36_7R0W7XAY9OFH2",
+        "to": "normative:hcch_1961",
+        "relation": "GOVERNED_BY"
+      },
+      {
+        "from": "apostille_node_37_BO1SF0EV8U6P7",
+        "to": "normative:hcch_1961",
+        "relation": "GOVERNED_BY"
+      },
+      {
+        "from": "apostille_node_38_3RX0DXD1DOFL2",
+        "to": "normative:hcch_1961",
+        "relation": "GOVERNED_BY"
+      },
+      {
+        "from": "apostille_node_39_DQWVCZCRGYBP4",
+        "to": "normative:hcch_1961",
+        "relation": "GOVERNED_BY"
+      },
+      {
+        "from": "apostille_node_40_CG0T6Y1TBUEL7",
+        "to": "normative:hcch_1961",
+        "relation": "GOVERNED_BY"
+      },
+      {
+        "from": "apostille_node_41_GGTUEBEZGYGH7",
+        "to": "normative:hcch_1961",
+        "relation": "GOVERNED_BY"
+      },
+      {
+        "from": "apostille_node_42_3QWY79726SDN4",
+        "to": "normative:hcch_1961",
+        "relation": "GOVERNED_BY"
+      },
+      {
+        "from": "apostille_node_43_FJXU588SHPDP2",
+        "to": "normative:hcch_1961",
+        "relation": "GOVERNED_BY"
+      },
+      {
+        "from": "apostille_node_44_5L7N238Z7QHH5",
+        "to": "normative:hcch_1961",
+        "relation": "GOVERNED_BY"
+      },
+      {
+        "from": "apostille_node_45_IPTZ514SCO6R9",
+        "to": "normative:hcch_1961",
+        "relation": "GOVERNED_BY"
+      },
+      {
+        "from": "apostille_node_46_7G6OCX9YIR8K7",
+        "to": "normative:hcch_1961",
+        "relation": "GOVERNED_BY"
+      },
+      {
+        "from": "apostille_node_47_CI6P9821GWFR5",
+        "to": "normative:hcch_1961",
+        "relation": "GOVERNED_BY"
+      },
+      {
+        "from": "apostille_node_48_HFUO1X3XGUDF7",
+        "to": "normative:hcch_1961",
+        "relation": "GOVERNED_BY"
+      },
+      {
+        "from": "apostille_node_49_GS5T609ZFL4E3",
+        "to": "normative:hcch_1961",
+        "relation": "GOVERNED_BY"
+      },
+      {
+        "from": "apostille_node_50_5J1095ARLQJN5",
+        "to": "normative:hcch_1961",
+        "relation": "GOVERNED_BY"
+      },
+      {
+        "from": "apostille_node_51_6LTO0B9ZBV7N3",
+        "to": "normative:hcch_1961",
+        "relation": "GOVERNED_BY"
+      },
+      {
+        "from": "apostille_node_52_DJ6Z0130LM7H2",
+        "to": "normative:hcch_1961",
+        "relation": "GOVERNED_BY"
+      },
+      {
+        "from": "apostille_node_53_6H0S225X9UFN2",
+        "to": "normative:hcch_1961",
+        "relation": "GOVERNED_BY"
+      },
+      {
+        "from": "apostille_node_54_FPWSB4ARCR9L3",
+        "to": "normative:hcch_1961",
+        "relation": "GOVERNED_BY"
+      },
+      {
+        "from": "apostille_node_55_FL2VB340JYEG5",
+        "to": "normative:hcch_1961",
+        "relation": "GOVERNED_BY"
+      },
+      {
+        "from": "apostille_node_56_CT5X1Y51KUDM1",
+        "to": "normative:hcch_1961",
+        "relation": "GOVERNED_BY"
+      },
+      {
+        "from": "apostille_node_57_GO5V1W1R7XCF7",
+        "to": "normative:hcch_1961",
+        "relation": "GOVERNED_BY"
+      },
+      {
+        "from": "apostille_node_58_IJ1S0403JYEH8",
+        "to": "normative:hcch_1961",
+        "relation": "GOVERNED_BY"
+      },
+      {
+        "from": "apostille_node_59_8Q0V733ZLQFO7",
+        "to": "normative:hcch_1961",
+        "relation": "GOVERNED_BY"
+      },
+      {
+        "from": "apostille_node_60_CO2S9BA3JX6H1",
+        "to": "normative:hcch_1961",
+        "relation": "GOVERNED_BY"
+      },
+      {
+        "from": "apostille_node_61_5PWVD5A28PBS8",
+        "to": "normative:hcch_1961",
+        "relation": "GOVERNED_BY"
+      },
+      {
+        "from": "apostille_node_62_80UQ636YBZG17",
+        "to": "normative:hcch_1961",
+        "relation": "GOVERNED_BY"
+      },
+      {
+        "from": "apostille_node_63_6S1Q564XIRJJ8",
+        "to": "normative:hcch_1961",
+        "relation": "GOVERNED_BY"
+      },
+      {
+        "from": "apostille_node_64_DFVMD2FQLW5N3",
+        "to": "normative:hcch_1961",
+        "relation": "GOVERNED_BY"
+      },
+      {
+        "from": "apostille_node_65_IMTQ930Z8U4N7",
+        "to": "normative:hcch_1961",
+        "relation": "GOVERNED_BY"
+      },
+      {
+        "from": "apostille_node_66_HQ7X9W62GUJL9",
+        "to": "normative:hcch_1961",
+        "relation": "GOVERNED_BY"
+      },
+      {
+        "from": "apostille_node_67_BS7XCZF1EUJG3",
+        "to": "normative:hcch_1961",
+        "relation": "GOVERNED_BY"
+      },
+      {
+        "from": "apostille_node_68_EJ2077249VEH8",
+        "to": "normative:hcch_1961",
+        "relation": "GOVERNED_BY"
+      },
+      {
+        "from": "apostille_node_69_EL3X827SBY4J0",
+        "to": "normative:hcch_1961",
+        "relation": "GOVERNED_BY"
+      },
+      {
+        "from": "apostille_node_70_6J4V25F3DNGJ8",
+        "to": "normative:hcch_1961",
+        "relation": "GOVERNED_BY"
+      },
+      {
+        "from": "apostille_node_71_HI4O379ZEPGN2",
+        "to": "normative:hcch_1961",
+        "relation": "GOVERNED_BY"
+      },
+      {
+        "from": "apostille_node_72_403WF02QGRCI1",
+        "to": "normative:hcch_1961",
+        "relation": "GOVERNED_BY"
+      },
+      {
+        "from": "apostille_node_73_IQVY40CXISHM2",
+        "to": "normative:hcch_1961",
+        "relation": "GOVERNED_BY"
+      },
+      {
+        "from": "apostille_node_74_DQ1N892ZFXDI3",
+        "to": "normative:hcch_1961",
+        "relation": "GOVERNED_BY"
+      },
+      {
+        "from": "apostille_node_75_3SUU150WIRBO8",
+        "to": "normative:hcch_1961",
+        "relation": "GOVERNED_BY"
+      },
+      {
+        "from": "apostille_node_76_DIV07B9RCV8P4",
+        "to": "normative:hcch_1961",
+        "relation": "GOVERNED_BY"
+      },
+      {
+        "from": "apostille_node_77_816030ASHY6M6",
+        "to": "normative:hcch_1961",
+        "relation": "GOVERNED_BY"
+      },
+      {
+        "from": "apostille_node_78_DI6RDB72JYDL1",
+        "to": "normative:hcch_1961",
+        "relation": "GOVERNED_BY"
+      },
+      {
+        "from": "apostille_node_79_HS0W3X5SGO603",
+        "to": "normative:hcch_1961",
+        "relation": "GOVERNED_BY"
+      },
+      {
+        "from": "apostille_node_80_6R2V5Z4XBZBH8",
+        "to": "normative:hcch_1961",
+        "relation": "GOVERNED_BY"
+      },
+      {
+        "from": "apostille_node_81_IT1PD8E29S5F5",
+        "to": "normative:hcch_1961",
+        "relation": "GOVERNED_BY"
+      },
+      {
+        "from": "apostille_node_82_EQ6RD50ZGP8MO",
+        "to": "normative:hcch_1961",
+        "relation": "GOVERNED_BY"
+      },
+      {
+        "from": "apostille_node_83_CQ5PF42YCMDO5",
+        "to": "normative:hcch_1961",
+        "relation": "GOVERNED_BY"
+      },
+      {
+        "from": "apostille_node_84_4J20E98WFY7J2",
+        "to": "normative:hcch_1961",
+        "relation": "GOVERNED_BY"
+      },
+      {
+        "from": "apostille_node_85_8OUWOZDQJZGQ2",
+        "to": "normative:hcch_1961",
+        "relation": "GOVERNED_BY"
+      },
+      {
+        "from": "apostille_node_86_6OZUD89VBUEJ3",
+        "to": "normative:hcch_1961",
+        "relation": "GOVERNED_BY"
+      },
+      {
+        "from": "apostille_node_87_DOUM4B2ZHL7J7",
+        "to": "normative:hcch_1961",
+        "relation": "GOVERNED_BY"
+      },
+      {
+        "from": "apostille_node_88_9L5ZBB6SHU9K5",
+        "to": "normative:hcch_1961",
+        "relation": "GOVERNED_BY"
+      },
+      {
+        "from": "apostille_node_89_IHW093CZ8U8R7",
+        "to": "normative:hcch_1961",
+        "relation": "GOVERNED_BY"
+      },
+      {
+        "from": "apostille_node_90_EOYXD0FZ7Y8P2",
+        "to": "normative:hcch_1961",
+        "relation": "GOVERNED_BY"
+      }
+    ],
+    "graph_type": "md_apostille_hcch1961_provenance_graph",
+    "hcch_integrated": true
+  },
+  "payload_sha256": "112132f0e13ec6cf3c0b1dd2b2e838e4bff284d1c375485fdbccf4d95f7f8c43",
+  "signature": {
+    "algorithm": "Ed25519",
+    "public_key_hex": "41770f86e12bd93f8f7eb8ea03b22578f521e6409e494c7271d6695bde915a56",
+    "signature_hex": "afe7d70efbd466ba4606544fbaf892c19626daba12c10777786b944e3ab031cfa45379314e5469ccab968cd14d414803809858f47917abb3b4b64c5518a60d03",
+    "signature_b64": "r+fXDvvUZrpGBlRPuviSwZYm2roSwQd3eGuUTjqwMc+kU3kxTlRpzKuWjNFNQUgDgJhY9HkXq7O0tkxVGKYNAw=="
+  }
+}

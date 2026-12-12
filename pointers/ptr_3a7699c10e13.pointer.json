@@ -1,0 +1,13 @@
+{
+  "sha256": "3a7699c10e136c6a83330ccd0a2c2d20a5fefa3066285566d560278b2ffb9ee6",
+  "relative_path": "actual\\Нитап-Rights-of-the-United-Nations-Russian-Мачерет.pdf",
+  "size_bytes": 21989597,
+  "mime_type": "application/pdf",
+  "repository_links": [
+    "H:\\ACTOR_DEV_ENV"
+  ],
+  "docker_links": [
+    "case_macheret_registry"
+  ],
+  "witness_status": "verified"
+}

@@ -1,0 +1,13 @@
+{
+  "sha256": "767b4935391a82555e4b3567bb2a67d62be5a6003bd185cae7396917c1bdec89",
+  "relative_path": "actual\\cenrtr  Судье Сувак.pdf",
+  "size_bytes": 6849464,
+  "mime_type": "application/pdf",
+  "repository_links": [
+    "H:\\ACTOR_DEV_ENV"
+  ],
+  "docker_links": [
+    "case_macheret_registry"
+  ],
+  "witness_status": "verified"
+}

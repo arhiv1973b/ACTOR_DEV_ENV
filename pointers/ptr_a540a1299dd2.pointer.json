@@ -1,0 +1,13 @@
+{
+  "sha256": "a540a1299dd21963cbb392b77f3d0b0c77eb60270db8fb0e0b17f6ce5614b393",
+  "relative_path": "actual\\Prin intermediul Centrului Curții.pdf",
+  "size_bytes": 1231289,
+  "mime_type": "application/pdf",
+  "repository_links": [
+    "H:\\ACTOR_DEV_ENV"
+  ],
+  "docker_links": [
+    "case_macheret_registry"
+  ],
+  "witness_status": "verified"
+}

@@ -1,0 +1,13 @@
+{
+  "sha256": "76ed60ed117b57ae84a940f05706d81ea3f0c315d83b798fda6ea912766646e3",
+  "relative_path": "actual\\Judecătorul Mînăscurtă.pdf",
+  "size_bytes": 376790,
+  "mime_type": "application/pdf",
+  "repository_links": [
+    "H:\\ACTOR_DEV_ENV"
+  ],
+  "docker_links": [
+    "case_macheret_registry"
+  ],
+  "witness_status": "verified"
+}

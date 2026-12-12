@@ -1,0 +1,13 @@
+{
+  "sha256": "4b4e9ca20c0d37793b10d65b0f712edcdbc5a5c3e1bbc035d571772f9b047a4c",
+  "relative_path": "actual\\Фин Ком Банк РМ.pdf",
+  "size_bytes": 739367,
+  "mime_type": "application/pdf",
+  "repository_links": [
+    "H:\\ACTOR_DEV_ENV"
+  ],
+  "docker_links": [
+    "case_macheret_registry"
+  ],
+  "witness_status": "verified"
+}

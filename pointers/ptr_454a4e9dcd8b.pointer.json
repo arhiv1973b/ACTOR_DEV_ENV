@@ -1,0 +1,13 @@
+{
+  "sha256": "454a4e9dcd8b173c9b324546363a7685ec1a972328b63a64e327059e1e9e46ab",
+  "relative_path": "actual\\Мачерет и A©tor- ходатайствуя об ознакомлении с материалами дела.pdf",
+  "size_bytes": 1448928,
+  "mime_type": "application/pdf",
+  "repository_links": [
+    "H:\\ACTOR_DEV_ENV"
+  ],
+  "docker_links": [
+    "case_macheret_registry"
+  ],
+  "witness_status": "verified"
+}

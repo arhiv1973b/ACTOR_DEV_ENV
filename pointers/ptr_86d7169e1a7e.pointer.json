@@ -1,0 +1,13 @@
+{
+  "sha256": "86d7169e1a7e8730f1e664d5073e9d6bdc8aadbe5a8630dd93a526cab0be29e2",
+  "relative_path": "actual\\Задания на неделю.pdf",
+  "size_bytes": 159894,
+  "mime_type": "application/pdf",
+  "repository_links": [
+    "H:\\ACTOR_DEV_ENV"
+  ],
+  "docker_links": [
+    "case_macheret_registry"
+  ],
+  "witness_status": "verified"
+}

@@ -1,0 +1,13 @@
+{
+  "sha256": "f437de235674edcf8a96481a8c264c1b434fde6c8cea794decd2e8df95949e2a",
+  "relative_path": "actual\\Прецендент - Остаточного механизма   - Бачелет и Ндериту  Гаагского Трибунала -поддерка ь приговора  Ратко Младича.pdf",
+  "size_bytes": 566511,
+  "mime_type": "application/pdf",
+  "repository_links": [
+    "H:\\ACTOR_DEV_ENV"
+  ],
+  "docker_links": [
+    "case_macheret_registry"
+  ],
+  "witness_status": "verified"
+}

@@ -1,0 +1,13 @@
+{
+  "sha256": "d17721f7e496a051c52566cda5ce7a5655ba7277c8b62e31c298992ed52313d0",
+  "relative_path": "actual\\ACFrOgAfVoXnIWLEbUs4APaR510mfNr---c6qIhnD7P_jCkbc_Nni3gWKv_cdDi8KNXUxic0VoZyg9ioFfYGbt4mm-hFuBe4byb03QqsULxrsHOnFP-hdoLWyley-e2gYNtG6UQBhRac3xPfMRsu.pdf",
+  "size_bytes": 606685,
+  "mime_type": "application/pdf",
+  "repository_links": [
+    "H:\\ACTOR_DEV_ENV"
+  ],
+  "docker_links": [
+    "case_macheret_registry"
+  ],
+  "witness_status": "verified"
+}

@@ -1,0 +1,13 @@
+{
+  "sha256": "71e35871022d8e9e7a478e405448f10fd5aa32fba0693443ac3be9990666644e",
+  "relative_path": "actual\\Gmail - A©tor объясняя Судье Стамбол что дело № 1-776_2008 и Дело № 1а-42_09 это дымовая _завеса_ чтобы выдавать Дело № 1-58_98 Дулча - за Дело Мачерет.pdf",
+  "size_bytes": 356964,
+  "mime_type": "application/pdf",
+  "repository_links": [
+    "H:\\ACTOR_DEV_ENV"
+  ],
+  "docker_links": [
+    "case_macheret_registry"
+  ],
+  "witness_status": "verified"
+}

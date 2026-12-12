@@ -1,0 +1,13 @@
+{
+  "sha256": "be3d24ab876f9c2b18394dee1c7be0c2f14609f91868965f6fe7abb5c58b63cd",
+  "relative_path": "actual\\ICJ and ICC.pdf",
+  "size_bytes": 649642,
+  "mime_type": "application/pdf",
+  "repository_links": [
+    "H:\\ACTOR_DEV_ENV"
+  ],
+  "docker_links": [
+    "case_macheret_registry"
+  ],
+  "witness_status": "verified"
+}

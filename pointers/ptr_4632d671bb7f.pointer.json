@@ -1,0 +1,13 @@
+{
+  "sha256": "4632d671bb7f5861497bed7864e83f993e16b8fd003bca6d325c90d4f337c900",
+  "relative_path": "actual\\Авасилае1.pdf",
+  "size_bytes": 858763,
+  "mime_type": "application/pdf",
+  "repository_links": [
+    "H:\\ACTOR_DEV_ENV"
+  ],
+  "docker_links": [
+    "case_macheret_registry"
+  ],
+  "witness_status": "verified"
+}

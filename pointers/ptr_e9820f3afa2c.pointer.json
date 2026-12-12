@@ -1,0 +1,13 @@
+{
+  "sha256": "e9820f3afa2cd0fce1691cf6992f8dd913376925be99a173b98999603a827fc1",
+  "relative_path": "actual\\Proces 53 и 64 -A©tor.pdf",
+  "size_bytes": 2606990,
+  "mime_type": "application/pdf",
+  "repository_links": [
+    "H:\\ACTOR_DEV_ENV"
+  ],
+  "docker_links": [
+    "case_macheret_registry"
+  ],
+  "witness_status": "verified"
+}

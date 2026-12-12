@@ -1,0 +1,13 @@
+{
+  "sha256": "3ad3dd9f65e0611f105bdf8bde5760de6e6bdbce3faff6c1097f97e2c17ae6b8",
+  "relative_path": "actual\\CERTIFICAT DE CAZIER JUDICIAR CJLA-21-035953 21.05.2021.pdf",
+  "size_bytes": 335484,
+  "mime_type": "application/pdf",
+  "repository_links": [
+    "H:\\ACTOR_DEV_ENV"
+  ],
+  "docker_links": [
+    "case_macheret_registry"
+  ],
+  "witness_status": "verified"
+}
